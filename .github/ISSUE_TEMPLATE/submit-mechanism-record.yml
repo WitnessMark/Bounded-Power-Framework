@@ -1,0 +1,73 @@
+name: Submit a Mechanism Record
+description: Submit a completed Bounded Power Framework Mechanism Record for structural filing review.
+title: "Mechanism Record submission: [Authority name]"
+labels: ["mechanism-record", "submission", "pending-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to submit a completed Mechanism Record generated from the AI Registration Bundle or completed manually.
+
+        Do not assign a registry number. Draft records should use `SCBP-REG-NNNN`. The registry assigns the permanent number only if the record is accepted.
+
+  - type: input
+    id: authority_name
+    attributes:
+      label: Authority name
+      description: Full public name of the authority being analyzed.
+      placeholder: Clearview AI, Inc.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: filer_type
+    attributes:
+      label: Who is filing this record?
+      options:
+        - Third party using public sources
+        - The authority itself
+        - Other / unsure
+    validations:
+      required: true
+
+  - type: input
+    id: proposed_filename
+    attributes:
+      label: Proposed filename
+      description: Use the generated filename with NNNN, not a real number.
+      placeholder: SCBP-REG-NNNN-CVAI.md
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: submission_checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: The record uses `SCBP-REG-NNNN`, not an assigned number.
+          required: true
+        - label: The record includes YAML frontmatter at the top.
+          required: true
+        - label: The record includes all 13 sections of the Registration Form.
+          required: true
+        - label: If this is a third-party/public-source record, it includes the `PUBLIC SOURCES ONLY` banner.
+          required: true
+        - label: I understand that registry review checks structure, not truth, endorsement, or certification.
+          required: true
+
+  - type: textarea
+    id: record_markdown
+    attributes:
+      label: Full Mechanism Record markdown
+      description: Paste the complete generated `.md` file here, including YAML frontmatter and all sections.
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for the maintainer
+      description: Optional. Add anything that may help structural review, such as scoping choices, uncertainty, or known gaps.
+    validations:
+      required: false

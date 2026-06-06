@@ -1,0 +1,61 @@
+# GitHub Action: rebuild the AI Registration Bundle automatically.
+#
+# WHAT IT DOES, IN PLAIN TERMS:
+#   Whenever you change one of the canonical source files on GitHub, this runs the
+#   builder in the cloud, rebuilds 00-Reading/06-AI-Registration-Bundle.md, and commits
+#   the fresh bundle back for you. You never install Python or open a terminal.
+#   If the builder's safety checks fail, the run goes red and NOTHING is committed —
+#   so a broken bundle can't sneak in.
+#
+# WHERE THIS FILE GOES:
+#   .github/workflows/build-bundle.yml   (the .github/workflows folder already exists)
+#
+# HOW TO RUN IT BY HAND (optional):
+#   On GitHub, open the "Actions" tab, pick "Build AI Bundle", click "Run workflow".
+
+name: Build AI Bundle
+
+on:
+  # Run automatically when any of these canonical files change.
+  push:
+    paths:
+      - '02-Forms/01-Registration.md'
+      - '01-Framework/SCBP-04-Structural-Constitution.md'
+      - '01-Framework/SCBP-09-Registry-Acceptance-Standards.md'
+      - '05-Reference/02-Registration-Process-Methodology.md'
+      - '05-Reference/Tools/bundle-part1-shell.md'
+      - '05-Reference/Tools/build_bundle.py'
+      - '.github/workflows/build-bundle.yml'
+  # Also allow a manual "Run workflow" button in the Actions tab.
+  workflow_dispatch: {}
+
+# Let the run commit the rebuilt bundle back to the repo.
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the repo
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Rebuild the bundle (and run the safety checks)
+        run: python3 05-Reference/Tools/build_bundle.py
+
+      - name: Commit the rebuilt bundle if it changed
+        run: |
+          if git diff --quiet -- 00-Reading/06-AI-Registration-Bundle.md; then
+            echo "Bundle already up to date — nothing to commit."
+          else
+            git config user.name  "bundle-builder"
+            git config user.email "bundle-builder@users.noreply.github.com"
+            git add 00-Reading/06-AI-Registration-Bundle.md
+            git commit -m "Auto-rebuild AI bundle from canonical sources"
+            git push
+          fi

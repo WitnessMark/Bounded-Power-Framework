@@ -1,2 +1,15 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Line-ending policy for the Frameworks repository.
+# Matches the Canonical Text Standard: every text file is stored and
+# checked out with LF (Unix) line endings on all operating systems.
+# This stops Windows from silently converting files to CRLF, which would
+# violate the standard and change the file hashes used by the freeze step.
+
+* text=auto eol=lf
+
+# Binary types: never apply line-ending conversion.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary

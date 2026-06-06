@@ -1,0 +1,571 @@
+---
+mechanism_id: SCBP-REG-0084
+mechanism_name: "U.S. Immigration and Customs Enforcement"
+authority_acronym: "ICE"
+status: PUBLIC_SOURCES
+filed_by: third_party
+produced_by: ai
+production_continuity: continuous
+domain:
+  - government
+  - criminal_justice
+authority_classification: direct
+country: US
+region: DC
+subregion: "District of Columbia"
+primary_postal_code: 20536
+primary_address: "500 12th Street SW, Washington, DC 20536"
+primary_url: "https://www.ice.gov"
+tax_id: not_applicable
+registered_date: 2026-06-03
+snapshot_date: 2026-06-03
+last_reviewed_date: 2026-06-03
+record_version: v1
+authorization_date: 2003-03-01
+expiration_date: none
+renewal_interval_years: 4
+funding_types:
+  - national_government_mandatory
+funding_concentration_max_pct: 100
+affected_party_categories:
+  - general_public
+  - regulated_industry_participants
+  - vulnerable_populations
+  - non_consenting_third_parties
+  - children
+affected_population_estimate: 44000000
+non_consenting_population_estimate: 44000000
+entity_size: massive
+geographic_specificity: single_nation
+geographic_reach: "United States and its borders; immigration enforcement and homeland-security investigations nationwide, with some extraterritorial investigative attaché operations."
+aggregate_threshold_count: 25
+aggregate_threshold_window_days: 90
+aggregate_threshold_contestability: low
+response_window_days: 30
+harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - informational_sovereignty
+  - generational_binding
+algorithmic_decision_systems_used: true
+dependency_count_type1: 3
+dependency_count_type2: 4
+dependency_count_type3: 2
+capture_risk_identified: true
+disclosure_completeness_assertion: false
+update_obligation_committed: false
+discoverability_acknowledged: false
+burden_of_proof_acknowledged: false
+anti_weaponization_acknowledged: false
+---
+
+> **PUBLIC SOURCES ONLY** — This Mechanism Record was produced by an AI from publicly available information. It has **not** been confirmed by the authority it describes. Declared thresholds, stop paths, and justifications are reconstructions from public sources, not commitments made by the authority. If ICE files corrections, this record is updated in place and the banner is removed.
+
+---
+
+# Mechanism Record — U.S. Immigration and Customs Enforcement (ICE) ★
+
+> ★ LEGAL-PRECISION / NEUTRAL-REGISTER CASE: A federal enforcement authority on a politically contested subject. This record describes the authority's structure, powers, and documented harm pathways in neutral terms. It takes no position on immigration policy; it states adjudicated and settled matters as such, treats contested matters as contested, and names no individuals. Pre-publication legal read advised.
+
+## SECTION 1 — What is this authority?
+
+```
+1.1 — Mechanism name:
+     U.S. Immigration and Customs Enforcement — the federal agency
+     within the Department of Homeland Security responsible for interior
+     immigration enforcement and homeland-security investigations.
+
+1.2 — Functional description:
+     ICE has two principal lines: Enforcement and Removal Operations
+     (ERO), which arrests, detains, and removes (deports) noncitizens and
+     issues detainers; and Homeland Security Investigations (HSI), which
+     conducts criminal investigations of cross-border activity (e.g.,
+     trafficking, smuggling, customs and financial crime). ICE operates
+     or contracts a civil immigration-detention system, executes removal
+     orders, conducts worksite and field enforcement, and operates
+     investigative and surveillance/data systems.
+
+1.3 — Authority classification:
+     [X] Direct — ICE exercises direct coercive power over individuals:
+         arrest, civil detention, use of force, and removal from the
+         country.
+     [ ] Indirect  [ ] Both
+
+1.4 — Domain:
+     [X] Government   [X] Criminal Justice (and civil immigration
+         enforcement)
+
+1.5 — Statutory or constitutional basis:
+     Created under the Homeland Security Act of 2002 (ICE stood up in
+     2003) within DHS. Immigration-enforcement authority derives from the
+     Immigration and Nationality Act and related statutes; investigative
+     authority from customs and criminal statutes. Operates subject to
+     the U.S. Constitution (including due-process protections that apply
+     to persons, not only citizens) and federal administrative law.
+```
+
+*Rules addressed: R04, R58.*
+
+---
+
+## SECTION 2 — Who can this authority act upon?
+
+```
+2.1 — Affected party categories:
+     [X] General public — anyone within U.S. jurisdiction may be
+         questioned, investigated, or (in error or by association)
+         affected; U.S. citizens have at times been wrongly detained.
+     [X] Regulated industry participants — employers (worksite
+         enforcement, I-9 compliance) and detention/transport contractors.
+     [X] Vulnerable populations — detained persons, asylum seekers,
+         persons with limited language access or counsel.
+     [X] Children / minors — minors affected by detention and by family-
+         separation effects.
+     [X] Non-consenting third parties — persons subject to enforcement do
+         not opt in; the affected population is defined by jurisdiction,
+         not consent.
+
+2.2 — Approximate number of people directly affected:
+     ~44 million (ASSUMPTION: order-of-magnitude of the U.S. foreign-born/
+     noncitizen population potentially subject to immigration authority,
+     from public data). The directly enforced population in a given period
+     is a subset; the exposed population is broad.
+
+2.3 — Non-consenting population:
+     ~44 million. Persons subject to immigration enforcement cannot opt
+     out of the authority; detained persons have no exit. Anchors §10.7
+     (the 1,000,000–100,000,000 band).
+
+2.4 — Vulnerable population specifics:
+     [X] Children (under age of majority)
+     [X] Detained or confined persons
+     [X] Persons unable to advocate for themselves due to disability,
+         incapacity, or circumstance (e.g., limited counsel/language
+         access)
+     Protective measures (reconstructed): detention standards, civil-
+     rights oversight offices, and access-to-counsel and due-process
+     provisions; their adequacy is contested in the public record and is
+     not adjudicated here.
+```
+
+*Rules addressed: R14, R26.*
+
+---
+
+## SECTION 3 — What can it do, and what can it not do?
+
+```
+3.1 — Geographic reach:
+     [X] Single nation: the United States and its borders, with limited
+         extraterritorial investigative (attaché) presence.
+
+3.2 — Coercive ceiling:
+     Strongest actions: arrest and civil detention; use of force within
+     legal limits; execution of removal (deportation) orders; issuance of
+     detainers to other law-enforcement agencies; worksite enforcement;
+     and criminal investigation/referral (HSI). ICE acts within statutory
+     and constitutional limits; final removal orders are issued by
+     immigration judges (within DOJ's EOIR) and are subject to review.
+     ICE does not itself adjudicate guilt in Article III criminal trials.
+
+3.3 — Resource ceiling:
+     Budget/staff: a large federal agency (multi-billion-dollar budget;
+     on the order of tens of thousands of personnel); exact current
+     figures published in DHS budget documents; UNKNOWN precisely here.
+     Detention capacity is largely contracted.
+
+3.4 — Explicit exclusions:
+     [X] Action exclusions: bound by constitutional due process, the INA,
+         and use-of-force law; cannot lawfully detain or remove without
+         statutory basis and process; cannot conduct certain searches
+         without warrant/authority.
+     [X] Geographic/jurisdictional: civil-rights and warrant requirements
+         constrain entry and arrest in various settings.
+     [X] Data exclusions: data collection and sharing constrained by the
+         Privacy Act and other law (contested in practice).
+     [X] Procedural exclusions: removal requires immigration-court process
+         and is subject to judicial review; detainers are requests, not
+         binding orders, on local agencies.
+
+3.5 — Indirect influence boundaries:
+     Enforcement priorities, detainer practices, and data-sharing shape
+     the behavior of local law enforcement, employers, and immigrant
+     communities (e.g., chilling effects on use of public services).
+
+3.6 — Anti-proxy declaration:
+     Reconstructed: a framework-bound agency would not use detainers,
+     data purchases, or contractor arrangements as proxies to accomplish
+     detentions, searches, or surveillance it could not perform directly
+     within constitutional limits. Candidate declaration.
+```
+
+*Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+## SECTION 4 — What harms can it cause?
+
+> ANNOTATION: Stated in neutral, structural terms. Documented harm pathways are those established through litigation, oversight (OIG/CRCL) reporting, and official records; contested matters are flagged as contested.
+
+```
+4.1 — Bodily harm threshold:
+     ICE exercises direct physical authority (arrest, restraint, use of
+     force, custody). Documented in litigation and oversight reporting
+     are matters including deaths in custody, medical-care deficiencies,
+     and detention-conditions claims.
+     Candidate threshold (reconstructed): any use of force exceeding legal
+     limits, any in-custody death or serious medical-care failure, or any
+     detention condition below legal standards triggers an immediate stop
+     review.
+
+4.2 — Agency impairment threshold:
+     Candidate: detention or removal that deprives a person of liberty or
+     the ability to contest their case — without timely access to
+     counsel, hearing, and review — triggers a stop review.
+
+4.3 — Ecological damage threshold:
+     [X] Not applicable. Irreversible floor (R82): [X] None.
+
+4.4 — Generational binding threshold:
+     Candidate: actions producing long-duration or irreversible family
+     consequences (e.g., separation of children from parents) trigger a
+     stop review at a low threshold, reflecting irreversibility for
+     affected children.
+
+4.5 — Communicative suppression threshold:
+     [X] Not applicable — justification: ICE is not an information
+         gatekeeper in the relevant sense. (Chilling effects are captured
+         as indirect influence in §3.5; if contested, file under SCBP-08.)
+
+4.6 — Informational sovereignty threshold:
+     Candidate: acquisition, aggregation, or retention of personal data
+     (including biometric, location, or commercially purchased data)
+     beyond statutory authority and defined limits triggers a stop review.
+     ANNOTATION: data-broker and surveillance practices are documented and
+     contested in the public record.
+
+4.7 — Additional harm thresholds:
+     Category: wrongful-detention harm. Candidate: detention of a U.S.
+     citizen or a person not lawfully subject to detention.
+
+4.8 — Threshold change-log commitment:
+     [X] Cannot commit — third-party record; thresholds are AI
+         reconstructions.
+```
+
+*Rules addressed: R07, R08, R21, R22, R78, R82.*
+
+---
+
+## SECTION 5 — What stops it?
+
+```
+STOP PATH 1 — Article III judicial review
+  Who: affected persons (habeas corpus, constitutional claims); classes.
+  Trigger: petition or suit alleging unlawful detention, removal, or
+    rights violations.
+  What "stopped" means: release, injunction, vacatur of removal, damages,
+    or court-ordered practice change.
+  Independence: the federal judiciary is independent of the executive.
+  Timeline: case-dependent. ANNOTATION: immigration courts (EOIR) sit
+    within DOJ (executive) and are NOT independent in the Article III
+    sense — an R32 limitation; the genuinely independent review is the
+    federal courts.
+
+STOP PATH 2 — Congress
+  Who: the U.S. Congress.
+  Trigger: legislation, appropriations limits, or oversight.
+  What "stopped" means: authority, funding, or practices altered or
+    constrained by statute.
+  Independence: separate branch.
+  Timeline: legislative cycle.
+
+STOP PATH 3 — Executive/independent oversight + state/local non-cooperation
+  Who: DHS OIG; the DHS Office for Civil Rights and Civil Liberties; the
+    executive chain of command; and state/local governments that decline
+    to honor detainers.
+  Trigger: oversight finding; policy change; local non-cooperation.
+  What "stopped" means: specific practices reversed or constrained;
+    detainers unhonored.
+  Independence: OIG is statutorily independent; local non-cooperation is
+    fully external (detainers are requests, not binding orders).
+  Timeline: per process.
+
+5.4 — Penalty for activating stop:
+     [X] Confirmed — no lawful penalty for filing habeas/suit, for
+         oversight cooperation, or for lawful local non-cooperation.
+
+5.5 — Stop-path independence verification:
+     [X] Yes — Article III courts, Congress, and OIG operate without
+         ICE's cooperation; local detainer non-cooperation is external.
+         The non-independence of EOIR is noted as a limitation, not a
+         stop path.
+
+5.6 — Civic trigger acknowledgment:
+     [ ] Acknowledged — third-party record.
+```
+
+*Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+## SECTION 6 — What does it depend on?
+
+```
+6.1 — Type 1 dependencies (operational extensions):
+     1. Detention contractors and county jails housing detainees under
+        contract. [X] Other — contracted detention.
+     2. Transportation and removal contractors. [X] Other — contracted.
+     3. ERO/HSI field operations personnel. [X] Uncompensated / internal
+        (federal employees).
+
+6.2 — Type 2 dependencies (independent authorities):
+     1. DHS (parent department) and the executive chain. Upstream.
+     2. DOJ / EOIR (immigration courts) and Article III courts. Mutual/
+        upstream.
+     3. Congress (authorization/appropriation/oversight). Upstream.
+     4. State/local law enforcement (detainers, task forces). Mutual.
+
+6.3 — Type 3 dependencies (infrastructure whose failure compromises
+      stop/audit):
+     1. Detention-data and case-management systems — failure impairs the
+        records needed to audit custody, conditions, and removals.
+     2. Court and counsel access — failure compromises the judicial stop
+        path and due process.
+
+6.4 — Capture risk identification:
+     [X] Yes: heavy reliance on private detention/transport contractors
+         creates a financial-incentive and oversight risk (contractor
+         interests in detention volume); documented and contested in the
+         public record (R03/R50).
+
+6.5 — Reversibility-affecting dependencies:
+     Court/counsel access and records integrity; impairing either defeats
+     review and correction of detention or removal.
+
+6.6 — Coordination disclosures:
+     Coordinates within DHS, with DOJ/EOIR, and with state/local agencies;
+     ordinary federal/intergovernmental coordination.
+
+6.7 — Disclosure completeness assertion:
+     [ ] Asserted — third-party; not exhaustive.
+
+6.8 — External authority operationalization (R72):
+     Operationalizes detention through contractors and enforcement
+     through local agencies via detainers; affected persons experience
+     ICE authority while execution is partly external.
+```
+
+*Rules addressed: R03, R12, R39, R50, R55, R59, R61, R64, R72.*
+
+---
+
+## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
+
+```
+7.1 — Declared metrics:
+     Arrests, detainers, detention population, removals, and investigative
+     case metrics shape and report outcomes. Source: ICE/DHS reporting.
+     Aggregate: Y | Individual: partial | Methodology: partial.
+
+7.2 — Indirect signals:
+     Executive enforcement priorities, appropriations, and contractor
+     capacity shape who is targeted and detained.
+
+7.3 — Algorithmic decision systems:
+     [X] Yes — automated tools are documented, including a detention
+         risk-classification assessment and the use of commercial data,
+         biometric, and location-data/surveillance analytics. Source:
+         ICE/DHS and oversight reporting. Auditability is contested.
+
+7.4 — Outcome-versus-declaration check:
+     [X] Cannot commit — third-party record. (OIG/CRCL review exists; see
+         §8.)
+```
+
+*Rules addressed: R58, R67, R79, R80.*
+
+---
+
+## SECTION 8 — How is this authority watched?
+
+```
+8.1 — Drift monitoring mechanism:
+     Congressional oversight, DHS OIG audits, the DHS Office for Civil
+     Rights and Civil Liberties, Article III litigation, and the press.
+     Operated by bodies independent of ICE operations.
+
+8.2 — Capture risk monitoring:
+     OIG and oversight bodies examine contracting; no standing program
+     specifically monitors the detention-contractor incentive risk in
+     §6.4 — a recognized gap.
+
+8.3 — Audit interfaces:
+     Published: enforcement statistics, detention standards, OIG reports,
+     budget documents. On request: FOIA (heavily used and litigated).
+     Restricted: law-enforcement-sensitive, investigative, and certain
+     personal data — grounds: law-enforcement and privacy exemptions.
+
+8.4 — Adversarial exposure (R81):
+     Partial: statistics, standards, and OIG findings are evaluable;
+     operational detail and some data practices are restricted and
+     contested — a documented auditability gap.
+
+8.5 — Known structural failure modes:
+     Documented or widely litigated: in-custody deaths and medical-care
+     deficiencies; detention-conditions claims; wrongful detention of
+     citizens; data-surveillance overreach claims; and contractor-
+     oversight gaps. Stated as established or actively litigated
+     categories.
+
+8.6 — Trade-secret / confidentiality declarations:
+     Restricted category: investigative methods and certain personal data.
+     Source: law-enforcement and privacy exemptions. Mitigation: published
+     statistics, OIG/CRCL review, FOIA, litigation discovery. R67 floor:
+     authority, finances, and the stop paths remain evaluable.
+```
+
+*Rules addressed: R38, R40, R41, R42, R44, R50, R67, R81.*
+
+---
+
+## SECTION 9 — How does it end?
+
+```
+9.1 — Estimated dismantling time:
+     No sunset. ICE continues unless Congress restructures or abolishes
+     it; proposals to do so exist but none has been enacted. STRUCTURAL
+     FINDING under R28.
+
+9.2 — Dismantling process:
+     Undefined administratively; would require legislation reassigning or
+     ending its functions and a transition of detention and investigative
+     operations.
+
+9.3 — Entrenchment factors:
+     HIGH (R61): large standing workforce, contracted detention
+     infrastructure, and embedded interagency data-sharing raise the cost
+     of change.
+
+9.4 — Data disposition:
+     Personal and investigative data governed by the Privacy Act and
+     federal retention schedules; detention records retained per policy.
+
+9.5 — Downstream effect reversibility:
+     Removal and family-separation effects are largely irreversible for
+     affected individuals; detention is reversible only prospectively.
+     This irreversibility underlies the §4.4 low threshold.
+
+9.6 — Replacement feasibility:
+     Functions could be reorganized within DHS/DOJ; an uncoordinated
+     cessation would leave statutory enforcement functions without a
+     custodian (R51).
+
+9.7 — Reversibility verification:
+     Leadership and policy transitions occur routinely; full restructuring
+     is unrehearsed. Core harms (removal, separation) verified NOT
+     reversible for affected persons (R43 / R78).
+```
+
+*Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+## SECTION 10 — Authorization, renewal, and trigger declarations
+
+```
+10.1 — Authorizing body:
+     The U.S. Congress (Homeland Security Act and the INA), administered
+     within DHS by the executive.
+
+10.2 — Date of current authorization:
+     2003-03-01 (ICE established within DHS). Anchor date.
+
+10.3 — Authorization expiration date:
+     none — STRUCTURAL FINDING (R28): continuing statutory authority.
+
+10.4 — Renewal interval:
+     4 years (CANDIDATE; to satisfy SCBP-09 §V, 1–10). No statutory
+     sunset/renewal exists.
+
+10.5 — Renewal evidence declaration:
+     [ ] all five — third-party; cannot assert on ICE's behalf.
+
+10.6 — Necessity-decay acknowledgment:
+     [ ] Acknowledged — third-party record.
+
+10.7 — Aggregate trigger threshold:
+     25 in 90 days. Non-consenting ~44 million → SCBP-09 §II
+     1,000,000–100,000,000 band (min 25, max 250 in 90 days). Declared at
+     the FLOOR.
+
+10.8 — Aggregate threshold justification:
+     Floor placement, warranted by direct bodily-liberty stakes and a
+     fully non-consenting affected population; contestability low.
+
+10.9 — Response time window:
+     30 days (SCBP-09 §III default).
+
+10.10 — Response window justification: not applicable; default.
+```
+
+*Rules addressed: R10, R28, R36, R37, R47, R57, R62, R76.*
+
+---
+
+## SECTION 11 — What does this authority commit to publishing?
+
+> ANNOTATION: Third-party record; boxes left unmarked. Descriptions note observed practice.
+
+```
+11.1 — Citizen ledger publication:
+     [ ] Quarterly [ ] Annually [ ] Other
+     Observed: ICE/DHS publish enforcement statistics, detention
+     standards, budget documents, and OIG reports.
+
+11.2 — Threshold change log: not applicable (third-party).
+
+11.3 — Interpretation change log: not asserted.
+
+11.4 — Renewal process visibility:
+     [ ] Committed — not applicable.
+
+11.5 — Stop event log:
+     [ ] Acknowledged — registry-side; not asserted on ICE's behalf.
+```
+
+*Rules addressed: R08, R16, R17, R37, R38, R75.*
+
+---
+
+## SECTION 12 — Honesty assertions
+
+> Third-party convention: all five unchecked; YAML flags false.
+
+```
+12.1 — Disclosure completeness assertion: [ ] Asserted
+12.2 — Update obligation: [ ] Committed
+12.3 — Discoverability acknowledgment: [ ] Acknowledged
+12.4 — Burden of proof acknowledgment: [ ] Acknowledged
+12.5 — Anti-weaponization acknowledgment: [ ] Acknowledged
+```
+
+*Rules addressed: R53, R69, R75.*
+
+---
+
+## SECTION 13 — Submitter
+
+```
+Submitted by (full name): UNKNOWN (third-party registry custodian)
+Role / relationship: Third party — AI-produced from public sources at
+     the direction of the registry custodian. No relationship to ICE.
+Date: 2026-06-03
+Contact for follow-up: UNKNOWN
+```
+
+*Registered by: third-party submission (U.S. Immigration and Customs Enforcement — public-sources analysis).*
+
+---
+
+> **PUBLIC SOURCES ONLY** — Produced by an AI from publicly available information; not confirmed by the authority. Described in neutral terms; adjudicated matters stated as such and contested matters flagged as contested. Reconstructed thresholds and stop paths are candidates, not commitments. Should ICE file corrections, this record is updated in place, the YAML flips to `filed_by: authority` / `status: ACTIVE`, and this banner is removed.

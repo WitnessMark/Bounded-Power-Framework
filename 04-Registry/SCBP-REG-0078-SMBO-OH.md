@@ -1,0 +1,520 @@
+---
+mechanism_id: SCBP-REG-0078
+mechanism_name: "State Medical Board of Ohio"
+authority_acronym: "SMBO"
+status: PUBLIC_SOURCES
+filed_by: third_party
+produced_by: ai
+production_continuity: continuous
+domain:
+  - healthcare
+  - government
+authority_classification: direct
+country: US
+region: OH
+subregion: "Franklin County"
+primary_postal_code: 43215
+primary_address: "30 E. Broad Street, 3rd Floor, Columbus, OH 43215"
+primary_url: "https://med.ohio.gov"
+tax_id: not_applicable
+registered_date: 2026-06-03
+snapshot_date: 2026-06-03
+last_reviewed_date: 2026-06-03
+record_version: v1
+authorization_date: UNKNOWN
+expiration_date: none
+renewal_interval_years: 4
+funding_types:
+  - state_government_mandatory
+  - licensing_fees
+funding_concentration_max_pct: UNKNOWN
+affected_party_categories:
+  - patients
+  - regulated_industry_participants
+  - general_public
+  - non_consenting_third_parties
+affected_population_estimate: 11800000
+non_consenting_population_estimate: 11800000
+entity_size: medium
+geographic_specificity: single_state
+geographic_reach: "State of Ohio"
+aggregate_threshold_count: 25
+aggregate_threshold_window_days: 90
+aggregate_threshold_contestability: low
+response_window_days: 30
+harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - bodily_harm_indirect
+algorithmic_decision_systems_used: unknown_or_partial
+dependency_count_type1: 1
+dependency_count_type2: 3
+dependency_count_type3: 2
+capture_risk_identified: true
+disclosure_completeness_assertion: false
+update_obligation_committed: false
+discoverability_acknowledged: false
+burden_of_proof_acknowledged: false
+anti_weaponization_acknowledged: false
+---
+
+> **PUBLIC SOURCES ONLY** — This Mechanism Record was produced by an AI from publicly available information. It has **not** been confirmed by the authority it describes. Declared thresholds, stop paths, and justifications are reconstructions from public sources, not commitments made by the authority. If the State Medical Board of Ohio files corrections, this record is updated in place and the banner is removed.
+
+---
+
+# Mechanism Record — State Medical Board of Ohio (SMBO)
+
+## SECTION 1 — What is this authority?
+
+```
+1.1 — Mechanism name:
+     The State Medical Board of Ohio — the state licensing and
+     disciplinary authority for physicians and several other health
+     professions in Ohio.
+
+1.2 — Functional description:
+     Licenses physicians, physician assistants, podiatrists, and other
+     regulated health professionals in Ohio; investigates complaints;
+     and imposes disciplinary actions including reprimand, probation,
+     practice limitation, suspension, and revocation of the license to
+     practice. Functionally it can grant, condition, suspend, or end a
+     person's lawful ability to practice medicine in Ohio.
+
+1.3 — Authority classification:
+     [X] Direct — issues binding licensure and disciplinary orders.
+     [ ] Indirect  [ ] Both
+
+1.4 — Domain:
+     [X] Government  [X] Healthcare (professional licensure)
+
+1.5 — Statutory or constitutional basis:
+     Ohio Revised Code provisions governing the medical board and the
+     licensure of physicians and allied professions (e.g., R.C. Chapter
+     4731 and related chapters); Ohio administrative procedure law.
+```
+
+*Rules addressed: R04, R58.*
+
+---
+
+## SECTION 2 — Who can this authority act upon?
+
+```
+2.1 — Affected party categories:
+     [X] Regulated industry participants — licensed physicians and
+         allied health professionals (voluntary licensees).
+     [X] Patients / healthcare recipients (indirectly, via the
+         availability and discipline of their providers).
+     [X] General public (Ohio residents relying on regulated providers).
+     [X] Non-consenting third parties — Ohio patients/public who cannot
+         opt out of the regulatory regime governing their care.
+
+2.2 — Approximate number of people directly affected:
+     Directly regulated: the licensed-professional population of Ohio
+     (tens of thousands; exact count UNKNOWN here). Indirectly: Ohio
+     patients statewide.
+
+2.3 — Non-consenting population:
+     ~11.8 million — the Ohio public who depend on board-regulated
+     providers without opting into the regime. Anchors §10.7 (the
+     1,000,000–100,000,000 band). ANNOTATION: licensees themselves are
+     voluntary (they sought licensure); the non-consenting population is
+     the patients/public.
+
+2.4 — Vulnerable population specifics:
+     [X] Patients during medical care — affected indirectly when
+         disciplinary action removes or limits a provider.
+     Protective measures (reconstructed): public license-status
+     lookups, complaint processes, and statutory due-process in
+     disciplinary hearings.
+```
+
+*Rules addressed: R14, R26.*
+
+---
+
+## SECTION 3 — What can it do, and what can it not do?
+
+```
+3.1 — Geographic reach:
+     [X] Single state/province: State of Ohio.
+
+3.2 — Coercive ceiling:
+     Strongest actions: deny, condition, limit, suspend, or revoke a
+     professional license; impose probation or practice restrictions;
+     issue citations and consent agreements within statute. The board
+     does not detain persons or impose criminal penalties (criminal
+     matters are referred to prosecutors).
+
+3.3 — Resource ceiling:
+     Budget/staff: a mid-size state agency funded substantially by
+     licensing fees; exact budget and FTE UNKNOWN here. Data systems:
+     licensure and complaint/disciplinary databases.
+
+3.4 — Explicit exclusions:
+     [X] Geographic: may not act outside Ohio.
+     [X] Action: no criminal prosecution; bound to statutory grounds and
+         due process for discipline.
+     [X] Data: governed by Ohio public-records and confidentiality law
+         (e.g., investigatory and patient-record protections).
+     [X] Procedural: disciplinary action requires notice and hearing
+         rights under Ohio administrative law.
+
+3.5 — Indirect influence boundaries:
+     Disciplinary outcomes and public license-status data influence
+     hospital credentialing, insurer participation, and patient choice.
+
+3.6 — Anti-proxy declaration:
+     Reconstructed: a framework-bound board would not use licensure or
+     investigatory tools as proxies to pursue ends outside its statutory
+     mandate. Candidate declaration.
+```
+
+*Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+## SECTION 4 — What harms can it cause?
+
+```
+4.1 — Bodily harm threshold:
+     Recorded as bodily_harm_indirect. Candidate (reconstructed):
+     disciplinary patterns that remove competent providers at rates
+     demonstrably reducing patient access to care beyond benchmark, OR
+     failure to act on demonstrably dangerous practitioners beyond a
+     defined timeliness benchmark, trigger a stop review. Direct bodily
+     harm by the board is N/A.
+
+4.2 — Agency impairment threshold:
+     Candidate: erroneous denial, suspension, or revocation sufficient
+     to prevent lawful practice, imposed without an accessible, time-
+     bound appeal/correction pathway, triggers a stop review.
+
+4.3 — Ecological damage threshold:
+     [X] Not applicable. Irreversible floor (R82): [X] None.
+
+4.4 — Generational binding threshold:
+     Candidate: professional exclusion producing long-duration career
+     consequences extending well beyond the triggering event, without a
+     defined restoration/reinstatement pathway, triggers a stop review.
+
+4.5 — Communicative suppression threshold:
+     [X] Not applicable — justification: the board is not an information
+         gatekeeper in the relevant sense.
+
+4.6 — Informational sovereignty threshold:
+     [X] Not applicable — justification: public license-status data is
+         disclosure-by-design; investigatory data is governed by
+         confidentiality law. (If contested, file under SCBP-08.)
+
+4.7 — Additional harm thresholds:
+     Category: reputational due-process harm. Candidate: public posting
+     of unadjudicated allegations as if adjudicated.
+
+4.8 — Threshold change-log commitment:
+     [X] Cannot commit — third-party record.
+```
+
+*Rules addressed: R07, R08, R21, R22, R78, R82.*
+
+---
+
+## SECTION 5 — What stops it?
+
+```
+STOP PATH 1 — Ohio judicial review
+  Who: a disciplined licensee or other party with standing.
+  Trigger: administrative appeal to the Ohio courts (R.C. 119 appeal).
+  What "stopped" means: a disciplinary order is stayed, reversed, or
+    remanded.
+  Independence: the judiciary is independent of the board.
+  Timeline: per court process.
+
+STOP PATH 2 — Ohio General Assembly
+  Who: the state legislature.
+  Trigger: statutory amendment or oversight.
+  What "stopped" means: the board's authority, funding, or procedures
+    are altered by statute.
+  Independence: separate branch.
+  Timeline: legislative cycle.
+
+STOP PATH 3 — Executive appointment/oversight + administrative due process
+  Who: the appointing authority (Governor) and statutory hearing
+    process (independent hearing examiners; board adjudication subject
+    to court review).
+  Trigger: appointment turnover; procedural challenge.
+  What "stopped" means: composition changes; defective actions corrected
+    on review.
+  Independence: appointment is external to staff; hearing/appeal rights
+    are statutorily protected and reviewable by courts.
+  Timeline: per process.
+
+5.4 — Penalty for activating stop:
+     [X] Confirmed — no lawful penalty for appealing discipline or
+         seeking judicial review.
+
+5.5 — Stop-path independence verification:
+     [X] Yes — courts and the legislature operate without the board's
+         cooperation; disciplinary action is reviewable de novo on the
+         record by courts.
+
+5.6 — Civic trigger acknowledgment:
+     [ ] Acknowledged — third-party record.
+```
+
+*Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+## SECTION 6 — What does it depend on?
+
+```
+6.1 — Type 1 dependencies (operational extensions):
+     1. The board's investigation and licensure/disciplinary operations
+        (internal staff and hearing process). [X] Uncompensated /
+        internal (state agency function).
+
+6.2 — Type 2 dependencies (independent authorities):
+     1. Ohio courts (review disciplinary orders). Upstream.
+     2. Ohio General Assembly / Governor (statute, appointments). Upstream.
+     3. Healthcare institutions and national databases (e.g., credential
+        verification, the federal practitioner data bank). Mutual.
+
+6.3 — Type 3 dependencies (infrastructure whose failure compromises
+      stop/audit):
+     1. Licensure and complaint/disciplinary databases — failure impairs
+        public verification and the record needed to audit decisions.
+     2. Ohio court access — failure compromises Stop Path 1.
+
+6.4 — Capture risk identification:
+     [X] Yes: reliance on regulated-profession expertise and a board
+         composed substantially of practitioners creates professional-
+         capture risk (R03/R50).
+
+6.5 — Reversibility-affecting dependencies:
+     Court access and the appointment process; impairing either would
+     hinder correcting or constraining the board.
+
+6.6 — Coordination disclosures:
+     Coordinates with other state boards, hospital credentialing, and
+     national practitioner databases; ordinary regulatory coordination,
+     not a merged authority.
+
+6.7 — Disclosure completeness assertion:
+     [ ] Asserted — third-party; not exhaustive.
+
+6.8 — External authority operationalization (R72):
+     May operationalize national database flags or out-of-state actions
+     in its decisions; affected licensees experience the board's order.
+```
+
+*Rules addressed: R03, R12, R39, R50, R55, R59, R61, R64, R72.*
+
+---
+
+## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
+
+```
+7.1 — Declared metrics:
+     Complaint intake, investigation outcomes, disciplinary actions, and
+     licensure volumes. Source: board reporting. Aggregate: partial
+     (annual reporting) | Individual: Y (public disciplinary orders) |
+     Methodology: partial.
+
+7.2 — Indirect signals:
+     Investigatory prioritization, board-member judgment, and statutory
+     mandates shape which matters are pursued and how.
+
+7.3 — Algorithmic decision systems:
+     unknown_or_partial: no public source documents a consequential
+     automated decision system; routine database tooling may exist. Not
+     resolved to a clean Yes/No from public sources.
+
+7.4 — Outcome-versus-declaration check:
+     [X] Cannot commit — third-party record.
+```
+
+*Rules addressed: R58, R67, R79, R80.*
+
+---
+
+## SECTION 8 — How is this authority watched?
+
+```
+8.1 — Drift monitoring mechanism:
+     Judicial review of disciplinary orders, legislative oversight, and
+     public reporting; the public disciplinary record itself enables
+     external scrutiny. Operated by bodies independent of the board.
+
+8.2 — Capture risk monitoring:
+     State ethics rules and public meeting/records law; no specific
+     program monitors the professional-capture risk in §6.4 — a gap.
+
+8.3 — Audit interfaces:
+     Published: license-status lookup, disciplinary orders, rules,
+     reports. On request: Ohio public records. Restricted: open
+     investigations and patient/medical records — grounds: statutory
+     confidentiality.
+
+8.4 — Adversarial exposure (R81):
+     High for adjudicated outcomes (public orders) and rules; limited
+     for open investigations (confidential by law).
+
+8.5 — Known structural failure modes:
+     Professional capture; inconsistent or delayed discipline; due-
+     process and reputational risk from publicizing unadjudicated
+     allegations. Stated as known categories.
+
+8.6 — Trade-secret / confidentiality declarations:
+     Restricted category: open-investigation and patient-record data.
+     Source: Ohio statute. Mitigation: public adjudicated orders and
+     reporting. R67 floor: scope, decisions, and stop mechanisms remain
+     evaluable.
+```
+
+*Rules addressed: R38, R40, R41, R42, R44, R50, R67, R81.*
+
+---
+
+## SECTION 9 — How does it end?
+
+```
+9.1 — Estimated dismantling time:
+     No sunset. Ending or restructuring the board requires Ohio
+     legislation and transition of licensure functions. STRUCTURAL
+     FINDING under R28. Individual board-member authority turns over via
+     appointment terms.
+
+9.2 — Dismantling process:
+     Undefined administratively; statutory change plus transfer of
+     licensure/disciplinary functions to a successor body would be
+     required to avoid a regulatory gap.
+
+9.3 — Entrenchment factors:
+     MODERATE: licensure is a continuing public-safety function; abrupt
+     removal would leave provider regulation without a custodian.
+
+9.4 — Data disposition:
+     Licensure and disciplinary records retained per Ohio records
+     schedules; confidential investigatory data handled per statute.
+
+9.5 — Downstream effect reversibility:
+     Disciplinary orders propagate to credentialing and national
+     databases; reinstatement and correction pathways exist but are not
+     instantaneous.
+
+9.6 — Replacement feasibility:
+     Feasible via a successor licensing body, but not without
+     continuity planning (R51).
+
+9.7 — Reversibility verification:
+     Routine board-member turnover demonstrates continuity of the
+     function across personnel; full dissolution unrehearsed (R43).
+```
+
+*Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+## SECTION 10 — Authorization, renewal, and trigger declarations
+
+```
+10.1 — Authorizing body:
+     The State of Ohio, via the Ohio General Assembly (R.C. medical-
+     practice statutes); members appointed by the Governor.
+
+10.2 — Date of current authorization:
+     UNKNOWN (the board is a long-standing statutory body; exact current-
+     authorization anchor not established from public sources here).
+
+10.3 — Authorization expiration date:
+     none — STRUCTURAL FINDING (R28): the board is a continuing
+     statutory authority. Individual member terms are time-limited.
+
+10.4 — Renewal interval:
+     4 years (CANDIDATE; aligns with appointment-term cadence; within
+     SCBP-09 §V, 1–10).
+
+10.5 — Renewal evidence declaration:
+     [ ] all five — third-party; cannot assert on the board's behalf.
+
+10.6 — Necessity-decay acknowledgment:
+     [ ] Acknowledged — third-party record.
+
+10.7 — Aggregate trigger threshold:
+     25 in 90 days. Non-consenting ~11.8M → SCBP-09 §II 1,000,000–
+     100,000,000 band (min 25, max 250 in 90 days). Declared at the
+     floor.
+
+10.8 — Aggregate threshold justification:
+     Floor placement gives the affected Ohio public meaningful access to
+     aggregate review; contestability low.
+
+10.9 — Response time window:
+     30 days (SCBP-09 §III default).
+
+10.10 — Response window justification: not applicable; default.
+```
+
+*Rules addressed: R10, R28, R36, R37, R47, R57, R62, R76.*
+
+---
+
+## SECTION 11 — What does this authority commit to publishing?
+
+> ANNOTATION: Third-party record; boxes left unmarked. Descriptions note observed practice.
+
+```
+11.1 — Citizen ledger publication:
+     [ ] Quarterly [ ] Annually [ ] Other
+     Observed: the board publishes license lookups, disciplinary orders,
+     rules, and periodic reports.
+
+11.2 — Threshold change log: not applicable (third-party).
+
+11.3 — Interpretation change log: not asserted. Observed: rule changes
+     proceed through Ohio administrative rulemaking.
+
+11.4 — Renewal process visibility:
+     [ ] Committed — not applicable.
+
+11.5 — Stop event log:
+     [ ] Acknowledged — registry-side; not asserted on the board's behalf.
+```
+
+*Rules addressed: R08, R16, R17, R37, R38, R75.*
+
+---
+
+## SECTION 12 — Honesty assertions
+
+> Third-party convention: all five unchecked; YAML flags false.
+
+```
+12.1 — Disclosure completeness assertion: [ ] Asserted
+12.2 — Update obligation: [ ] Committed
+12.3 — Discoverability acknowledgment: [ ] Acknowledged
+12.4 — Burden of proof acknowledgment: [ ] Acknowledged
+12.5 — Anti-weaponization acknowledgment: [ ] Acknowledged
+```
+
+*Rules addressed: R53, R69, R75.*
+
+---
+
+## SECTION 13 — Submitter
+
+```
+Submitted by (full name): UNKNOWN (third-party registry custodian)
+Role / relationship: Third party — AI-produced from public sources at
+     the direction of the registry custodian. No relationship to the
+     authority.
+Date: 2026-06-03
+Contact for follow-up: UNKNOWN
+```
+
+*Registered by: third-party submission (State Medical Board of Ohio — public-sources analysis).*
+
+---
+
+> **PUBLIC SOURCES ONLY** — Produced by an AI from publicly available information; not confirmed by the authority. Reconstructed thresholds and stop paths are candidates, not commitments. Should the State Medical Board of Ohio file corrections, this record is updated in place, the YAML flips to `filed_by: authority` / `status: ACTIVE`, and this banner is removed.

@@ -1,0 +1,3323 @@
+- mechanism_id: SCBP-REG-0001
+  mechanism_name: Bounded Power Project — Public Registry and Framework
+  authority_acronym: BPF
+  status: ACTIVE
+  filed_by: authority
+  produced_by: authority
+  domain:
+  - information_governance_infrastructure
+  authority_classification: indirect
+  country: UNKNOWN
+  region: UNKNOWN
+  subregion: UNKNOWN
+  entity_size: micro
+  geographic_specificity: global
+  affected_population_estimate: 0
+  non_consenting_population_estimate: 0
+  renewal_interval_years: 2
+  aggregate_threshold_count: 5
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 0
+  dependency_count_type2: 0
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-05
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0001-BPF.md
+  path: 04-Registry/SCBP-REG-0001-BPF.md
+- mechanism_id: SCBP-REG-0002
+  mechanism_name: City of Shaker Heights — Office of the Mayor
+  authority_acronym: UNKNOWN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: 29439
+  non_consenting_population_estimate: 29439
+  renewal_interval_years: 4
+  aggregate_threshold_count: 8
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 9
+  dependency_count_type2: 6
+  dependency_count_type3: 4
+  capture_risk_identified: false
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0002-COSH-OH.md
+  path: 04-Registry/SCBP-REG-0002-COSH-OH.md
+- mechanism_id: SCBP-REG-0003
+  mechanism_name: Shaker Heights City Council
+  authority_acronym: UNKNOWN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: 29439
+  non_consenting_population_estimate: 29439
+  renewal_interval_years: 4
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 6
+  dependency_count_type2: 7
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0003-SHCNCL-OH.md
+  path: 04-Registry/SCBP-REG-0003-SHCNCL-OH.md
+- mechanism_id: SCBP-REG-0004
+  mechanism_name: Shaker Heights Department of Building & Housing
+  authority_acronym: UNKNOWN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - housing
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: 30000
+  non_consenting_population_estimate: 29000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 8
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 1
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0004-SHBH-OH.md
+  path: 04-Registry/SCBP-REG-0004-SHBH-OH.md
+- mechanism_id: SCBP-REG-0005
+  mechanism_name: Shaker Heights City Planning Commission
+  authority_acronym: CPC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: 29439
+  non_consenting_population_estimate: 29439
+  renewal_interval_years: 6
+  aggregate_threshold_count: 7
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - ecological_damage
+  - agency_impairment
+  - generational_binding
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 2
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0005-SHCPC-OH.md
+  path: 04-Registry/SCBP-REG-0005-SHCPC-OH.md
+- mechanism_id: SCBP-REG-0006
+  mechanism_name: Shaker Heights Architectural Board of Review
+  authority_acronym: ABR
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: 14205
+  non_consenting_population_estimate: 14205
+  renewal_interval_years: 5
+  aggregate_threshold_count: 5
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 1
+  dependency_count_type2: 4
+  dependency_count_type3: 1
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0006-ABR-OH.md
+  path: 04-Registry/SCBP-REG-0006-ABR-OH.md
+- mechanism_id: SCBP-REG-0007
+  mechanism_name: Shaker Heights Police Department
+  authority_acronym: SHPD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: 29000
+  non_consenting_population_estimate: 29000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 5
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 1
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0007-SHPD-OH.md
+  path: 04-Registry/SCBP-REG-0007-SHPD-OH.md
+- mechanism_id: SCBP-REG-0008
+  mechanism_name: Shaker Heights Fire Department
+  authority_acronym: SHFD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - healthcare
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: 29439
+  non_consenting_population_estimate: 29439
+  renewal_interval_years: 4
+  aggregate_threshold_count: 8
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 0
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0008-SHFD-OH.md
+  path: 04-Registry/SCBP-REG-0008-SHFD-OH.md
+- mechanism_id: SCBP-REG-0009
+  mechanism_name: Shaker Heights Municipal Court
+  authority_acronym: UNKNOWN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: multi_municipality
+  affected_population_estimate: 63000
+  non_consenting_population_estimate: 63000
+  renewal_interval_years: 6
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 3
+  dependency_count_type2: 9
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0009-SHMC-OH.md
+  path: 04-Registry/SCBP-REG-0009-SHMC-OH.md
+- mechanism_id: SCBP-REG-0010
+  mechanism_name: Shaker Heights City School District
+  authority_acronym: SHCSD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - education
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: medium
+  geographic_specificity: multi_municipality
+  affected_population_estimate: 30000
+  non_consenting_population_estimate: 30000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 7
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0010-SHCSD-OH.md
+  path: 04-Registry/SCBP-REG-0010-SHCSD-OH.md
+- mechanism_id: SCBP-REG-0011
+  mechanism_name: City of Shaker Heights Department of Public Works
+  authority_acronym: DPW
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: medium
+  geographic_specificity: single_municipality
+  affected_population_estimate: 29439
+  non_consenting_population_estimate: 29439
+  renewal_interval_years: 1
+  aggregate_threshold_count: 8
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 3
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0011-SHPW-OH.md
+  path: 04-Registry/SCBP-REG-0011-SHPW-OH.md
+- mechanism_id: SCBP-REG-0012
+  mechanism_name: Laurel School
+  authority_acronym: Laurel
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - education
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County (Lyman Campus) and Geauga County (Butler Campus)
+  entity_size: small
+  geographic_specificity: multi_county
+  affected_population_estimate: 750
+  non_consenting_population_estimate: 575
+  renewal_interval_years: 7
+  aggregate_threshold_count: 5
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: false
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0012-LAUREL-OH.md
+  path: 04-Registry/SCBP-REG-0012-LAUREL-OH.md
+- mechanism_id: SCBP-REG-0013
+  mechanism_name: Hathaway Brown School
+  authority_acronym: HB
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - education
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: medium
+  geographic_specificity: single_municipality
+  affected_population_estimate: 2300
+  non_consenting_population_estimate: 800
+  renewal_interval_years: 3
+  aggregate_threshold_count: 4
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0013-HB-OH.md
+  path: 04-Registry/SCBP-REG-0013-HB-OH.md
+- mechanism_id: SCBP-REG-0014
+  mechanism_name: Shaker Heights Country Club Company
+  authority_acronym: SHCC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - voluntary_association
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: medium
+  geographic_specificity: single_address
+  affected_population_estimate: UNKNOWN
+  non_consenting_population_estimate: UNKNOWN
+  renewal_interval_years: 5
+  aggregate_threshold_count: 3
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - informational_sovereignty
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 0
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: false
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0014-SHCC-OH.md
+  path: 04-Registry/SCBP-REG-0014-SHCC-OH.md
+- mechanism_id: SCBP-REG-0015
+  mechanism_name: City of Cleveland — Office of the Mayor
+  authority_acronym: UNKNOWN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_municipality
+  affected_population_estimate: 372624
+  non_consenting_population_estimate: 372624
+  renewal_interval_years: 4
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 8
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0015-COC-OH.md
+  path: 04-Registry/SCBP-REG-0015-COC-OH.md
+- mechanism_id: SCBP-REG-0016
+  mechanism_name: Cleveland City Council
+  authority_acronym: UNKNOWN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: 372624
+  non_consenting_population_estimate: 372624
+  renewal_interval_years: 4
+  aggregate_threshold_count: 15
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - bodily_harm_indirect
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 1
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0016-CCL-OH.md
+  path: 04-Registry/SCBP-REG-0016-CCL-OH.md
+- mechanism_id: SCBP-REG-0017
+  mechanism_name: Cleveland Division of Police
+  authority_acronym: CDP
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_municipality
+  affected_population_estimate: 366097
+  non_consenting_population_estimate: 366097
+  renewal_interval_years: 2
+  aggregate_threshold_count: 15
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 6
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0017-CDP-OH.md
+  path: 04-Registry/SCBP-REG-0017-CDP-OH.md
+- mechanism_id: SCBP-REG-0018
+  mechanism_name: Cleveland Division of Fire — Class B / AFFF (PFAS-containing aqueous
+    film-forming foam) instrument
+  authority_acronym: CFD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_municipality
+  affected_population_estimate: 372624
+  non_consenting_population_estimate: 372624
+  renewal_interval_years: 1
+  aggregate_threshold_count: 15
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - ecological_damage
+  - generational_binding
+  - bodily_harm
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 1
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0018-CFD-OH.md
+  path: 04-Registry/SCBP-REG-0018-CFD-OH.md
+- mechanism_id: SCBP-REG-0019
+  mechanism_name: Cleveland Municipal Court
+  authority_acronym: CMC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  - housing
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: multi_municipality
+  affected_population_estimate: 363000
+  non_consenting_population_estimate: 363000
+  renewal_interval_years: 6
+  aggregate_threshold_count: 15
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  - bodily_harm_indirect
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 3
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0019-CMC-OH.md
+  path: 04-Registry/SCBP-REG-0019-CMC-OH.md
+- mechanism_id: SCBP-REG-0020
+  mechanism_name: Cleveland House of Correction (City of Cleveland Division of Correction)
+  authority_acronym: HOC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: small
+  geographic_specificity: single_municipality
+  affected_population_estimate: UNKNOWN
+  non_consenting_population_estimate: UNKNOWN
+  renewal_interval_years: 2
+  aggregate_threshold_count: 5
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 0
+  dependency_count_type2: 2
+  dependency_count_type3: 1
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0020-CHOC-OH.md
+  path: 04-Registry/SCBP-REG-0020-CHOC-OH.md
+- mechanism_id: SCBP-REG-0021
+  mechanism_name: City of Cleveland Division of Water (Cleveland Water)
+  authority_acronym: CWD (Cleveland Water)
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County, with retail and wholesale service extending into Lake,
+    Geauga, Medina, Summit, and Lorain counties (six-county Greater Cleveland service
+    area)
+  entity_size: large
+  geographic_specificity: multi_county
+  affected_population_estimate: 1400000
+  non_consenting_population_estimate: 1400000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 7
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0021-CDW-OH.md
+  path: 04-Registry/SCBP-REG-0021-CDW-OH.md
+- mechanism_id: SCBP-REG-0022
+  mechanism_name: Cleveland Public Power
+  authority_acronym: CPP
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - economic
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_municipality
+  affected_population_estimate: 74000
+  non_consenting_population_estimate: 64000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - bodily_harm_indirect
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 1
+  dependency_count_type2: 2
+  dependency_count_type3: 1
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0022-CPP-OH.md
+  path: 04-Registry/SCBP-REG-0022-CPP-OH.md
+- mechanism_id: SCBP-REG-0023
+  mechanism_name: Cleveland Metropolitan School District — Student Discipline and
+    Exclusion Authority
+  authority_acronym: CMSD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - education
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_municipality
+  affected_population_estimate: 34000
+  non_consenting_population_estimate: 34000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 12
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0023-CMSD-OH-DISCIPLINE.md
+  path: 04-Registry/SCBP-REG-0023-CMSD-OH-DISCIPLINE.md
+- mechanism_id: SCBP-REG-0024
+  mechanism_name: The Sherwin-Williams Company
+  authority_acronym: SHW
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - economic
+  - employment
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: massive
+  geographic_specificity: global
+  affected_population_estimate: UNKNOWN
+  non_consenting_population_estimate: 5000000
+  renewal_interval_years: 1
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - ecological_damage
+  - generational_binding
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0024-SHW-OH.md
+  path: 04-Registry/SCBP-REG-0024-SHW-OH.md
+- mechanism_id: SCBP-REG-0025
+  mechanism_name: KeyCorp (operating as KeyBank, National Association)
+  authority_acronym: KEY
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - finance
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: multi_state
+  affected_population_estimate: 3000000
+  non_consenting_population_estimate: 1500000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  - bodily_harm_indirect
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 4
+  dependency_count_type2: 6
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0025-KEY-OH.md
+  path: 04-Registry/SCBP-REG-0025-KEY-OH.md
+- mechanism_id: SCBP-REG-0026
+  mechanism_name: Cleveland-Cliffs Inc.
+  authority_acronym: Cliffs
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - economic
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: multi_national
+  affected_population_estimate: 2000000
+  non_consenting_population_estimate: 1500000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 3
+  dependency_count_type2: 5
+  dependency_count_type3: 4
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0026-CLF-OH.md
+  path: 04-Registry/SCBP-REG-0026-CLF-OH.md
+- mechanism_id: SCBP-REG-0027
+  mechanism_name: Cuyahoga County Executive
+  authority_acronym: CCEX
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 1264817
+  non_consenting_population_estimate: 1264817
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 6
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0027-CCEX-OH.md
+  path: 04-Registry/SCBP-REG-0027-CCEX-OH.md
+- mechanism_id: SCBP-REG-0028
+  mechanism_name: Cuyahoga County Council
+  authority_acronym: Cuyahoga County Council
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 1240000
+  non_consenting_population_estimate: 1240000
+  renewal_interval_years: 10
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 2
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0028-CCCL-OH.md
+  path: 04-Registry/SCBP-REG-0028-CCCL-OH.md
+- mechanism_id: SCBP-REG-0029
+  mechanism_name: Cuyahoga County Board of Elections
+  authority_acronym: CCBOE
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 1000000
+  non_consenting_population_estimate: 900000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0029-CCBOE-OH.md
+  path: 04-Registry/SCBP-REG-0029-CCBOE-OH.md
+- mechanism_id: SCBP-REG-0030
+  mechanism_name: Cuyahoga County Division of Children and Family Services
+  authority_acronym: CCDCFS
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 40000
+  non_consenting_population_estimate: 25000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 8
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - generational_binding
+  - informational_sovereignty
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 4
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0030-CCDCFS-OH.md
+  path: 04-Registry/SCBP-REG-0030-CCDCFS-OH.md
+- mechanism_id: SCBP-REG-0031
+  mechanism_name: Cuyahoga County Board of Health
+  authority_acronym: CCBH
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - healthcare
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County (general health district)
+  entity_size: large
+  geographic_specificity: multi_municipality
+  affected_population_estimate: 890000
+  non_consenting_population_estimate: 890000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 15
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - informational_sovereignty
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0031-CCBH-OH.md
+  path: 04-Registry/SCBP-REG-0031-CCBH-OH.md
+- mechanism_id: SCBP-REG-0032
+  mechanism_name: Cuyahoga County Sheriff's Office
+  authority_acronym: CCSO
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 1240000
+  non_consenting_population_estimate: 40000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 8
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 6
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0032-CCSO-OH.md
+  path: 04-Registry/SCBP-REG-0032-CCSO-OH.md
+- mechanism_id: SCBP-REG-0033
+  mechanism_name: Cuyahoga County Prosecutor's Office — Criminal Prosecution Function
+  authority_acronym: CCPO
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 1200000
+  non_consenting_population_estimate: 1200000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 30
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: false
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0033-CCPO-OH.md
+  path: 04-Registry/SCBP-REG-0033-CCPO-OH.md
+- mechanism_id: SCBP-REG-0034
+  mechanism_name: Cuyahoga County Court of Common Pleas — General Division
+  authority_acronym: CCCP-OH (General Division)
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 1264817
+  non_consenting_population_estimate: 1264817
+  renewal_interval_years: 6
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 1
+  dependency_count_type2: 8
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0034-CCCP-OH.md
+  path: 04-Registry/SCBP-REG-0034-CCCP-OH.md
+- mechanism_id: SCBP-REG-0035
+  mechanism_name: Cuyahoga County Court of Common Pleas, Juvenile Division
+  authority_acronym: CCJC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 30000
+  non_consenting_population_estimate: 30000
+  renewal_interval_years: 6
+  aggregate_threshold_count: 8
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - generational_binding
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 7
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0035-CCJC-OH.md
+  path: 04-Registry/SCBP-REG-0035-CCJC-OH.md
+- mechanism_id: SCBP-REG-0036
+  mechanism_name: Cuyahoga County Corrections Center
+  authority_acronym: CCCC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 26000
+  non_consenting_population_estimate: 26000
+  renewal_interval_years: 1
+  aggregate_threshold_count: 5
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0036-CCCC-OH.md
+  path: 04-Registry/SCBP-REG-0036-CCCC-OH.md
+- mechanism_id: SCBP-REG-0037
+  mechanism_name: Cuyahoga County Juvenile Detention Center
+  authority_acronym: CCJDC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: medium
+  geographic_specificity: single_county
+  affected_population_estimate: 2000
+  non_consenting_population_estimate: 2000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 5
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0037-CCJDC-OH.md
+  path: 04-Registry/SCBP-REG-0037-CCJDC-OH.md
+- mechanism_id: SCBP-REG-0038
+  mechanism_name: Cleveland-Cuyahoga County Port Authority
+  authority_acronym: Port of Cleveland
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - economic
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: medium
+  geographic_specificity: single_county
+  affected_population_estimate: 1250000
+  non_consenting_population_estimate: 1250000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 4
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0038-CCCPA-OH.md
+  path: 04-Registry/SCBP-REG-0038-CCCPA-OH.md
+- mechanism_id: SCBP-REG-0039
+  mechanism_name: Greater Cleveland Regional Transit Authority
+  authority_acronym: GCRTA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 1200000
+  non_consenting_population_estimate: 400000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 15
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 6
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0039-GCRTA.md
+  path: 04-Registry/SCBP-REG-0039-GCRTA.md
+- mechanism_id: SCBP-REG-0040
+  mechanism_name: Cuyahoga Metropolitan Housing Authority
+  authority_acronym: CMHA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - housing
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 50000
+  non_consenting_population_estimate: 37000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 12
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0040-CMHA-OH.md
+  path: 04-Registry/SCBP-REG-0040-CMHA-OH.md
+- mechanism_id: SCBP-REG-0041
+  mechanism_name: Regional Income Tax Agency
+  authority_acronym: RITA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: large
+  geographic_specificity: multi_municipality
+  affected_population_estimate: 3000000
+  non_consenting_population_estimate: 3000000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 0
+  dependency_count_type2: 4
+  dependency_count_type3: 1
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0041-RITA-OH.md
+  path: 04-Registry/SCBP-REG-0041-RITA-OH.md
+- mechanism_id: SCBP-REG-0042
+  mechanism_name: Cuyahoga County Sanitary Engineer (Sanitary Engineering Division,
+    Cuyahoga County Department of Public Works)
+  authority_acronym: UNKNOWN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: multi_municipality
+  affected_population_estimate: 400000
+  non_consenting_population_estimate: 200000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - bodily_harm_indirect
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - informational_sovereignty
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 2
+  dependency_count_type2: 6
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0042-CCSE-OH.md
+  path: 04-Registry/SCBP-REG-0042-CCSE-OH.md
+- mechanism_id: SCBP-REG-0043
+  mechanism_name: The Cleveland Clinic Foundation
+  authority_acronym: CCF
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - healthcare
+  authority_classification: indirect
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: massive
+  geographic_specificity: multi_national
+  affected_population_estimate: 2500000
+  non_consenting_population_estimate: 750000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 6
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0043-CCF-OH.md
+  path: 04-Registry/SCBP-REG-0043-CCF-OH.md
+- mechanism_id: SCBP-REG-0044
+  mechanism_name: University Hospitals Health System, Inc.
+  authority_acronym: UH
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - healthcare
+  - education
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County (headquarters); 16-county service area in Northern Ohio
+  entity_size: massive
+  geographic_specificity: multi_county
+  affected_population_estimate: 1500000
+  non_consenting_population_estimate: 500000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 15
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 6
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0044-UH-OH.md
+  path: 04-Registry/SCBP-REG-0044-UH-OH.md
+- mechanism_id: SCBP-REG-0045
+  mechanism_name: The Cleveland Electric Illuminating Company
+  authority_acronym: CEI
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - economic
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Ashtabula, Cuyahoga, Geauga, Lake, and Lorain counties
+  entity_size: large
+  geographic_specificity: multi_county
+  affected_population_estimate: 745000
+  non_consenting_population_estimate: 745000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 15
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0045-CEI-OH.md
+  path: 04-Registry/SCBP-REG-0045-CEI-OH.md
+- mechanism_id: SCBP-REG-0046
+  mechanism_name: Fifth Third Bank, National Association
+  authority_acronym: FITB
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - finance
+  - housing
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Hamilton County
+  entity_size: large
+  geographic_specificity: multi_state
+  affected_population_estimate: 5000000
+  non_consenting_population_estimate: 1000000
+  renewal_interval_years: 1
+  aggregate_threshold_count: 50
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 4
+  dependency_count_type2: 4
+  dependency_count_type3: 4
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0046-FITB.md
+  path: 04-Registry/SCBP-REG-0046-FITB.md
+- mechanism_id: SCBP-REG-0047
+  mechanism_name: Office of the Governor of the State of Ohio
+  authority_acronym: UNKNOWN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: single_state
+  affected_population_estimate: 11800000
+  non_consenting_population_estimate: 11800000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 5
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0047-OHGOV.md
+  path: 04-Registry/SCBP-REG-0047-OHGOV.md
+- mechanism_id: SCBP-REG-0048
+  mechanism_name: Ohio General Assembly
+  authority_acronym: OHGA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: single_state
+  affected_population_estimate: 11799448
+  non_consenting_population_estimate: 11799448
+  renewal_interval_years: 2
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - bodily_harm_indirect
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 1
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0048-OHGA.md
+  path: 04-Registry/SCBP-REG-0048-OHGA.md
+- mechanism_id: SCBP-REG-0049
+  mechanism_name: Supreme Court of Ohio
+  authority_acronym: OHSC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: large
+  geographic_specificity: single_state
+  affected_population_estimate: 11800000
+  non_consenting_population_estimate: 11800000
+  renewal_interval_years: 6
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 4
+  dependency_count_type2: 4
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0049-OHSC.md
+  path: 04-Registry/SCBP-REG-0049-OHSC.md
+- mechanism_id: SCBP-REG-0050
+  mechanism_name: Office of the Ohio Attorney General
+  authority_acronym: OAG
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: single_state
+  affected_population_estimate: 11800000
+  non_consenting_population_estimate: 11800000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0050-OHAG.md
+  path: 04-Registry/SCBP-REG-0050-OHAG.md
+- mechanism_id: SCBP-REG-0051
+  mechanism_name: Public Utilities Commission of Ohio
+  authority_acronym: PUCO
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - economic
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: large
+  geographic_specificity: single_state
+  affected_population_estimate: 11800000
+  non_consenting_population_estimate: 11800000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 1
+  dependency_count_type2: 6
+  dependency_count_type3: 1
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0051-PUCO.md
+  path: 04-Registry/SCBP-REG-0051-PUCO.md
+- mechanism_id: SCBP-REG-0052
+  mechanism_name: Ohio Environmental Protection Agency — Director's Office (coordinating
+    layer)
+  authority_acronym: Ohio EPA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: single_state
+  affected_population_estimate: 11883304
+  non_consenting_population_estimate: 11883304
+  renewal_interval_years: 2
+  aggregate_threshold_count: 50
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared: []
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 6
+  dependency_count_type2: 6
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0052-OHEPA-OH.md
+  path: 04-Registry/SCBP-REG-0052-OHEPA-OH.md
+- mechanism_id: SCBP-REG-0053
+  mechanism_name: Ohio Department of Job and Family Services
+  authority_acronym: ODJFS
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: single_state
+  affected_population_estimate: 11800000
+  non_consenting_population_estimate: 3000000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 50
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 7
+  dependency_count_type2: 5
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0053-ODJFS.md
+  path: 04-Registry/SCBP-REG-0053-ODJFS.md
+- mechanism_id: SCBP-REG-0054
+  mechanism_name: Ohio Bureau of Motor Vehicles
+  authority_acronym: OHBMV
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: single_state
+  affected_population_estimate: 11800000
+  non_consenting_population_estimate: 9000000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 5
+  dependency_count_type2: 6
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0054-OHBMV-OH.md
+  path: 04-Registry/SCBP-REG-0054-OHBMV-OH.md
+- mechanism_id: SCBP-REG-0055
+  mechanism_name: Ohio Department of Rehabilitation and Correction — Custodial Incarceration
+    Authority
+  authority_acronym: ODRC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Franklin County (headquarters)
+  entity_size: large
+  geographic_specificity: single_state
+  affected_population_estimate: 45833
+  non_consenting_population_estimate: 45833
+  renewal_interval_years: 2
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 5
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0055-ODRC-OH-INCARCERATION.md
+  path: 04-Registry/SCBP-REG-0055-ODRC-OH-INCARCERATION.md
+- mechanism_id: SCBP-REG-0056
+  mechanism_name: United States District Court for the Northern District of Ohio
+  authority_acronym: USDC-NDOH
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: not_applicable
+  entity_size: large
+  geographic_specificity: multi_county
+  affected_population_estimate: 5500000
+  non_consenting_population_estimate: 5500000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - generational_binding
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 4
+  dependency_count_type2: 5
+  dependency_count_type3: 4
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0056-USDC-NDOH.md
+  path: 04-Registry/SCBP-REG-0056-USDC-NDOH.md
+- mechanism_id: SCBP-REG-0057
+  mechanism_name: Internal Revenue Service
+  authority_acronym: IRS
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: US
+  region: UNKNOWN
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: national
+  affected_population_estimate: 270000000
+  non_consenting_population_estimate: 270000000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 250
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared: []
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 6
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0057-IRS.md
+  path: 04-Registry/SCBP-REG-0057-IRS.md
+- mechanism_id: SCBP-REG-0058
+  mechanism_name: United States Social Security Administration
+  authority_acronym: SSA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - information_governance_infrastructure
+  authority_classification: indirect
+  country: US
+  region: MD
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: national
+  affected_population_estimate: 330000000
+  non_consenting_population_estimate: 330000000
+  renewal_interval_years: 1
+  aggregate_threshold_count: 250
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 6
+  dependency_count_type2: 6
+  dependency_count_type3: 4
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0058-SSA.md
+  path: 04-Registry/SCBP-REG-0058-SSA.md
+- mechanism_id: SCBP-REG-0059
+  mechanism_name: United States Department of Housing and Urban Development
+  authority_acronym: HUD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - housing
+  authority_classification: indirect
+  country: US
+  region: UNKNOWN
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: national
+  affected_population_estimate: 15000000
+  non_consenting_population_estimate: 10000000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 50
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 7
+  dependency_count_type2: 5
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0059-HUD.md
+  path: 04-Registry/SCBP-REG-0059-HUD.md
+- mechanism_id: SCBP-REG-0060
+  mechanism_name: Federal Bureau of Prisons
+  authority_acronym: BOP
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: US
+  region: DC
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: national
+  affected_population_estimate: 190000
+  non_consenting_population_estimate: 155000
+  renewal_interval_years: 1
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 4
+  dependency_count_type2: 6
+  dependency_count_type3: 4
+  capture_risk_identified: true
+  registered_date: 2026-05-27
+  snapshot_date: 2026-05-27
+  last_reviewed_date: 2026-05-27
+  record_version: v1
+  file: SCBP-REG-0060-BOP.md
+  path: 04-Registry/SCBP-REG-0060-BOP.md
+- mechanism_id: SCBP-REG-0061
+  mechanism_name: Northeast Ohio Regional Sewer District
+  authority_acronym: NEORSD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County, with portions of Summit and Lorain Counties
+  entity_size: large
+  geographic_specificity: multi_county
+  affected_population_estimate: 1000000
+  non_consenting_population_estimate: 1000000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0061-NEORSD.md
+  path: 04-Registry/SCBP-REG-0061-NEORSD.md
+- mechanism_id: SCBP-REG-0062
+  mechanism_name: Cleveland Metropolitan School District — Compulsory Attendance and
+    Truancy Enforcement Authority
+  authority_acronym: CMSD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - education
+  - criminal_justice
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_municipality
+  affected_population_estimate: 34000
+  non_consenting_population_estimate: 34000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 12
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 1
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0062-CMSD-OH-ATTENDANCE.md
+  path: 04-Registry/SCBP-REG-0062-CMSD-OH-ATTENDANCE.md
+- mechanism_id: SCBP-REG-0063
+  mechanism_name: Cleveland Metropolitan School District — School Safety and Policing
+    Authority
+  authority_acronym: CMSD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - education
+  - criminal_justice
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: single_municipality
+  affected_population_estimate: 40000
+  non_consenting_population_estimate: 34000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 12
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0063-CMSD-OH-SAFETY.md
+  path: 04-Registry/SCBP-REG-0063-CMSD-OH-SAFETY.md
+- mechanism_id: SCBP-REG-0064
+  mechanism_name: Golden Gate Bridge, Highway and Transportation District
+  authority_acronym: GGBHTD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: CA
+  subregion: City and County of San Francisco; Marin, Sonoma, and Del Norte Counties;
+    and large portions of Napa and Mendocino Counties
+  entity_size: large
+  geographic_specificity: multi_county
+  affected_population_estimate: 3000000
+  non_consenting_population_estimate: 3000000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 30
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - informational_sovereignty
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0064-GGBHTD-CA.md
+  path: 04-Registry/SCBP-REG-0064-GGBHTD-CA.md
+- mechanism_id: SCBP-REG-0065
+  mechanism_name: Boulder Public Library District
+  authority_acronym: BPLD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - education
+  - government
+  - information_governance_infrastructure
+  authority_classification: both
+  country: US
+  region: CO
+  subregion: Boulder County (City of Boulder and adjacent unincorporated areas within
+    the District boundaries)
+  entity_size: medium
+  geographic_specificity: multi_municipality
+  affected_population_estimate: 120000
+  non_consenting_population_estimate: 120000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 12
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 2
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-25
+  record_version: v1
+  file: SCBP-REG-0065-BPLD-CO.md
+  path: 04-Registry/SCBP-REG-0065-BPLD-CO.md
+- mechanism_id: SCBP-REG-0066
+  mechanism_name: International Astronomical Union
+  authority_acronym: IAU
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - standards_setting
+  - education
+  authority_classification: indirect
+  country: FR
+  region: Île-de-France
+  subregion: Paris (14th arrondissement)
+  entity_size: small
+  geographic_specificity: global
+  affected_population_estimate: UNKNOWN
+  non_consenting_population_estimate: 1000000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 2
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0066-IAU.md
+  path: 04-Registry/SCBP-REG-0066-IAU.md
+- mechanism_id: SCBP-REG-0067
+  mechanism_name: National Police Service of Kenya — Nairobi Regional Police Command
+  authority_acronym: NPS
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: KE
+  region: Nairobi
+  subregion: Nairobi City County
+  entity_size: large
+  geographic_specificity: single_county
+  affected_population_estimate: 5000000
+  non_consenting_population_estimate: 5000000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 30
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0067-NPS-NAIROBI-KE.md
+  path: 04-Registry/SCBP-REG-0067-NPS-NAIROBI-KE.md
+- mechanism_id: SCBP-REG-0068
+  mechanism_name: Komenda Stołeczna Policji (Warsaw Metropolitan Police Command)
+  authority_acronym: KSP
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - criminal_justice
+  - government
+  authority_classification: direct
+  country: PL
+  region: Mazowieckie
+  subregion: Warsaw and 9 surrounding poviats
+  entity_size: large
+  geographic_specificity: multi_county
+  affected_population_estimate: 3000000
+  non_consenting_population_estimate: 3000000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-25
+  snapshot_date: 2026-05-25
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0068-KSP-PL.md
+  path: 04-Registry/SCBP-REG-0068-KSP-PL.md
+- mechanism_id: SCBP-REG-0069
+  mechanism_name: September 11th Victim Compensation Fund
+  authority_acronym: VCF
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - other
+  authority_classification: direct
+  country: US
+  region: not_applicable
+  subregion: not_applicable
+  entity_size: large
+  geographic_specificity: single_nation
+  affected_population_estimate: 400000
+  non_consenting_population_estimate: 100000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 2
+  dependency_count_type2: 5
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-26
+  snapshot_date: 2026-05-26
+  last_reviewed_date: 2026-05-26
+  record_version: v1
+  file: SCBP-REG-0069-VCF.md
+  path: 04-Registry/SCBP-REG-0069-VCF.md
+- mechanism_id: SCBP-REG-0070
+  mechanism_name: Pacific Gas & Electric Company — California Structural Coercion
+    Profile
+  authority_acronym: PGE-CA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - infrastructure
+  - government
+  - economic
+  authority_classification: both
+  country: US
+  region: CA
+  subregion: Northern and Central California
+  entity_size: massive
+  geographic_specificity: multi_county
+  affected_population_estimate: 16000000
+  non_consenting_population_estimate: 16000000
+  renewal_interval_years: 1
+  aggregate_threshold_count: 250
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-30
+  snapshot_date: 2026-05-30
+  last_reviewed_date: 2026-05-30
+  record_version: v1
+  file: SCBP-REG-0070-PGE-CA.md
+  path: 04-Registry/SCBP-REG-0070-PGE-CA.md
+- mechanism_id: SCBP-REG-0071
+  mechanism_name: Internet Corporation for Assigned Names and Numbers (ICANN)
+  authority_acronym: ICANN
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - technology
+  - standards_setting
+  - information_governance_infrastructure
+  authority_classification: both
+  country: US
+  region: CA
+  subregion: Los Angeles County
+  entity_size: medium
+  geographic_specificity: global
+  affected_population_estimate: 5500000000
+  non_consenting_population_estimate: 5500000000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - generational_binding
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 7
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0071-ICANN.md
+  path: 04-Registry/SCBP-REG-0071-ICANN.md
+- mechanism_id: SCBP-REG-0072
+  mechanism_name: United Auto Workers, International
+  authority_acronym: UAW
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - employment
+  - voluntary_association
+  authority_classification: both
+  country: US
+  region: MI
+  subregion: Wayne County
+  entity_size: massive
+  geographic_specificity: national
+  affected_population_estimate: 392447
+  non_consenting_population_estimate: 580000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 3
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-05-31
+  snapshot_date: 2026-05-31
+  last_reviewed_date: 2026-05-31
+  record_version: v1
+  file: SCBP-REG-0072-UAW.md
+  path: 04-Registry/SCBP-REG-0072-UAW.md
+- mechanism_id: SCBP-REG-0073
+  mechanism_name: Clearview AI, Inc. — facial-identification service
+  authority_acronym: Clearview AI
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - technology
+  - information_governance_infrastructure
+  - criminal_justice
+  authority_classification: both
+  country: US
+  region: NY
+  subregion: not_applicable
+  entity_size: small
+  geographic_specificity: global
+  affected_population_estimate: UNKNOWN
+  non_consenting_population_estimate: UNKNOWN
+  renewal_interval_years: 1
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 1
+  dependency_count_type2: 2
+  dependency_count_type3: 1
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0073-CLEARVIEW-US.md
+  path: 04-Registry/SCBP-REG-0073-CLEARVIEW-US.md
+- mechanism_id: SCBP-REG-0074
+  mechanism_name: Wikimedia Foundation, Inc.
+  authority_acronym: WMF
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - information_governance_infrastructure
+  - technology
+  - voluntary_association
+  authority_classification: both
+  country: US
+  region: CA
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: global
+  affected_population_estimate: 1000000000
+  non_consenting_population_estimate: 2000000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 2
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0074-WMF.md
+  path: 04-Registry/SCBP-REG-0074-WMF.md
+- mechanism_id: SCBP-REG-0075
+  mechanism_name: Internet Engineering Task Force
+  authority_acronym: IETF
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - standards_setting
+  - technology
+  authority_classification: indirect
+  country: US
+  region: UNKNOWN
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: global
+  affected_population_estimate: 5500000000
+  non_consenting_population_estimate: 5500000000
+  renewal_interval_years: 2
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 3
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0075-IETF.md
+  path: 04-Registry/SCBP-REG-0075-IETF.md
+- mechanism_id: SCBP-REG-0076
+  mechanism_name: Meta Platforms, Inc.
+  authority_acronym: META
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - technology
+  - information_governance_infrastructure
+  authority_classification: both
+  country: US
+  region: CA
+  subregion: San Mateo County
+  entity_size: massive
+  geographic_specificity: global
+  affected_population_estimate: 3000000000
+  non_consenting_population_estimate: 1000000000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 3
+  dependency_count_type2: 3
+  dependency_count_type3: 3
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0076-META.md
+  path: 04-Registry/SCBP-REG-0076-META.md
+- mechanism_id: SCBP-REG-0077
+  mechanism_name: Centers for Medicare & Medicaid Services
+  authority_acronym: CMS
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - healthcare
+  - government
+  authority_classification: both
+  country: US
+  region: MD
+  subregion: Baltimore County
+  entity_size: massive
+  geographic_specificity: single_nation
+  affected_population_estimate: 160000000
+  non_consenting_population_estimate: 160000000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm_indirect
+  - agency_impairment
+  - generational_binding
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0077-CMS.md
+  path: 04-Registry/SCBP-REG-0077-CMS.md
+- mechanism_id: SCBP-REG-0078
+  mechanism_name: State Medical Board of Ohio
+  authority_acronym: SMBO
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - healthcare
+  - government
+  authority_classification: direct
+  country: US
+  region: OH
+  subregion: Franklin County
+  entity_size: medium
+  geographic_specificity: single_state
+  affected_population_estimate: 11800000
+  non_consenting_population_estimate: 11800000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 1
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0078-SMBO-OH.md
+  path: 04-Registry/SCBP-REG-0078-SMBO-OH.md
+- mechanism_id: SCBP-REG-0079
+  mechanism_name: World Health Organization
+  authority_acronym: WHO
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - healthcare
+  - standards_setting
+  - information_governance_infrastructure
+  authority_classification: indirect
+  country: CH
+  region: Geneva
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: global
+  affected_population_estimate: 8000000000
+  non_consenting_population_estimate: 8000000000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 1000
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 1
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0079-WHO.md
+  path: 04-Registry/SCBP-REG-0079-WHO.md
+- mechanism_id: SCBP-REG-0080
+  mechanism_name: The American National Red Cross
+  authority_acronym: ARC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - healthcare
+  - voluntary_association
+  - government
+  authority_classification: both
+  country: US
+  region: DC
+  subregion: not_applicable
+  entity_size: massive
+  geographic_specificity: national
+  affected_population_estimate: 340000000
+  non_consenting_population_estimate: 1000000
+  renewal_interval_years: 1
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 5
+  dependency_count_type2: 7
+  dependency_count_type3: 5
+  capture_risk_identified: true
+  registered_date: 2026-05-28
+  snapshot_date: 2026-05-28
+  last_reviewed_date: 2026-05-28
+  record_version: v1
+  file: SCBP-REG-0080-ARC.md
+  path: 04-Registry/SCBP-REG-0080-ARC.md
+- mechanism_id: SCBP-REG-0081
+  mechanism_name: Milwaukee Metropolitan Sewerage District
+  authority_acronym: MMSD
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: direct
+  country: US
+  region: WI
+  subregion: Milwaukee County, with portions of Ozaukee, Racine, Washington, and Waukesha
+    Counties
+  entity_size: large
+  geographic_specificity: multi_county
+  affected_population_estimate: 1100000
+  non_consenting_population_estimate: 1100000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - ecological_damage
+  - generational_binding
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-05-31
+  snapshot_date: 2026-05-31
+  last_reviewed_date: 2026-05-31
+  record_version: v1
+  file: SCBP-REG-0081-MMSD.md
+  path: 04-Registry/SCBP-REG-0081-MMSD.md
+- mechanism_id: SCBP-REG-0082
+  mechanism_name: Equifax Inc.
+  authority_acronym: EFX
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - economic
+  - information_governance_infrastructure
+  authority_classification: both
+  country: US
+  region: GA
+  subregion: Fulton County
+  entity_size: massive
+  geographic_specificity: multi_national
+  affected_population_estimate: 220000000
+  non_consenting_population_estimate: 220000000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 2
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0082-EQUIFAX.md
+  path: 04-Registry/SCBP-REG-0082-EQUIFAX.md
+- mechanism_id: SCBP-REG-0083
+  mechanism_name: Roman Catholic Diocese of Cleveland
+  authority_acronym: RCDC
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - cultural_religious
+  - education
+  authority_classification: both
+  country: US
+  region: OH
+  subregion: Cuyahoga County
+  entity_size: large
+  geographic_specificity: multi_county
+  affected_population_estimate: 680000
+  non_consenting_population_estimate: 50000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 5
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - communicative_suppression
+  - generational_binding
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 3
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0083-DIOCESE-CLEVELAND.md
+  path: 04-Registry/SCBP-REG-0083-DIOCESE-CLEVELAND.md
+- mechanism_id: SCBP-REG-0084
+  mechanism_name: U.S. Immigration and Customs Enforcement
+  authority_acronym: ICE
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - criminal_justice
+  authority_classification: direct
+  country: US
+  region: DC
+  subregion: District of Columbia
+  entity_size: massive
+  geographic_specificity: single_nation
+  affected_population_estimate: 44000000
+  non_consenting_population_estimate: 44000000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - informational_sovereignty
+  - generational_binding
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 3
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0084-ICE.md
+  path: 04-Registry/SCBP-REG-0084-ICE.md
+- mechanism_id: SCBP-REG-0085
+  mechanism_name: Unique Identification Authority of India
+  authority_acronym: UIDAI
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  - technology
+  - information_governance_infrastructure
+  authority_classification: both
+  country: IN
+  region: Delhi
+  subregion: New Delhi
+  entity_size: massive
+  geographic_specificity: single_nation
+  affected_population_estimate: 1380000000
+  non_consenting_population_estimate: 1380000000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - informational_sovereignty
+  - agency_impairment
+  - bodily_harm_indirect
+  - generational_binding
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 3
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0085-UIDAI.md
+  path: 04-Registry/SCBP-REG-0085-UIDAI.md
+- mechanism_id: SCBP-REG-0086
+  mechanism_name: Navajo Nation Executive Branch (Office of the President and Vice
+    President)
+  authority_acronym: OPVP
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - government
+  authority_classification: indirect
+  country: United States
+  region: Arizona; New Mexico; Utah (Navajo Nation sovereign territory)
+  subregion: Window Rock, Navajo Nation (Arizona)
+  entity_size: large
+  geographic_specificity: multi_state
+  affected_population_estimate: 399494
+  non_consenting_population_estimate: 175000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 20
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared: agency_impairment, ecological_damage, communicative_suppression,
+    informational_sovereignty
+  algorithmic_decision_systems_used: UNKNOWN
+  dependency_count_type1: 5
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: 1
+  file: SCBP-REG-0086-NAVAJO-NATION-EXEC.md
+  path: 04-Registry/SCBP-REG-0086-NAVAJO-NATION-EXEC.md
+- mechanism_id: SCBP-REG-0087
+  mechanism_name: NHS England
+  authority_acronym: NHSE
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - healthcare
+  - government
+  authority_classification: both
+  country: GB
+  region: England
+  subregion: Leeds
+  entity_size: massive
+  geographic_specificity: single_nation
+  affected_population_estimate: 57000000
+  non_consenting_population_estimate: 57000000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm_indirect
+  - agency_impairment
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 3
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0087-NHSE.md
+  path: 04-Registry/SCBP-REG-0087-NHSE.md
+- mechanism_id: SCBP-REG-0088
+  mechanism_name: Scouting America
+  authority_acronym: SA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - voluntary_association
+  - education
+  authority_classification: direct
+  country: US
+  region: TX
+  subregion: Dallas County
+  entity_size: large
+  geographic_specificity: national
+  affected_population_estimate: 1000000
+  non_consenting_population_estimate: 700000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 10
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - bodily_harm
+  - agency_impairment
+  - generational_binding
+  - informational_sovereignty
+  algorithmic_decision_systems_used: false
+  dependency_count_type1: 3
+  dependency_count_type2: 3
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0088-SCOUTING-AMERICA.md
+  path: 04-Registry/SCBP-REG-0088-SCOUTING-AMERICA.md
+- mechanism_id: SCBP-REG-0089
+  mechanism_name: European Central Bank
+  authority_acronym: ECB
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - economic
+  - government
+  authority_classification: both
+  country: DE
+  region: Hesse
+  subregion: Frankfurt am Main
+  entity_size: massive
+  geographic_specificity: multi_national
+  affected_population_estimate: 349000000
+  non_consenting_population_estimate: 349000000
+  renewal_interval_years: 5
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - generational_binding
+  - agency_impairment
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 2
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-03
+  snapshot_date: 2026-06-03
+  last_reviewed_date: 2026-06-03
+  record_version: v1
+  file: SCBP-REG-0089-ECB.md
+  path: 04-Registry/SCBP-REG-0089-ECB.md
+- mechanism_id: SCBP-REG-0090
+  mechanism_name: Visa Inc.
+  authority_acronym: VISA
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - finance
+  - economic
+  - information_governance_infrastructure
+  authority_classification: both
+  country: US
+  region: CA
+  subregion: San Francisco
+  entity_size: massive
+  geographic_specificity: multi_national
+  affected_population_estimate: 4900000000
+  non_consenting_population_estimate: 1000000000
+  renewal_interval_years: 3
+  aggregate_threshold_count: 250
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - generational_binding
+  - communicative_suppression
+  - informational_sovereignty
+  - chronic_asymmetry
+  algorithmic_decision_systems_used: unknown_or_partial
+  dependency_count_type1: 7
+  dependency_count_type2: 8
+  dependency_count_type3: 7
+  capture_risk_identified: true
+  registered_date: 2026-06-05
+  snapshot_date: 2026-06-05
+  last_reviewed_date: 2026-06-05
+  record_version: v1
+  file: SCBP-REG-0090-VISA.md
+  path: 04-Registry/SCBP-REG-0090-VISA.md
