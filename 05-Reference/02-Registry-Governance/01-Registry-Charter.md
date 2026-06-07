@@ -8,7 +8,7 @@ This Charter defines the registry as an institution. It establishes what the reg
 
 ## What this document is
 
-This Charter is not the Bounded Power Framework. The Framework — defined by [the Structural Constitution (SCBP-04)](../01-Framework/SCBP-04-Structural-Constitution.md) and its operational documents — sets the rules that apply to all authority. This Charter governs only the operation of the registry that records Mechanism Records and Violation Reports under the Framework.
+This Charter is not the Bounded Power Framework. The Framework — defined by [the Structural Constitution (SCBP-04)](../../01-Framework/SCBP-04-Structural-Constitution.md) and its operational documents — sets the rules that apply to all authority. This Charter governs only the operation of the registry that records Mechanism Records and Violation Reports under the Framework.
 
 The Charter is subordinate to the Structural Constitution. Nothing in this Charter authorizes the registry to act in ways the Constitution prohibits. Where conflict exists, the Constitution governs.
 
@@ -127,7 +127,7 @@ An expired Mechanism Record is not deleted. It remains in the registry as histor
 
 ## Section 8 — Relationship to the Framework
 
-This Charter is governed by [SCBP-04 — Structural Constitution](../01-Framework/SCBP-04-Structural-Constitution.md). The Constitution defines the rules that apply to all authority; this Charter defines how the registry operates within those rules.
+This Charter is governed by [SCBP-04 — Structural Constitution](../../01-Framework/SCBP-04-Structural-Constitution.md). The Constitution defines the rules that apply to all authority; this Charter defines how the registry operates within those rules.
 
 If conflict exists between this Charter and the Constitution, the Constitution governs.
 
