@@ -68,7 +68,7 @@ for header, desc, path in PARTS:
     bodies[path] = body or ""
 
 # ---- assemble ----
-today = datetime.date.today().isoformat()
+timestamp = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 prov_lines = [">", "> *Build provenance (source SHA-256, first 12 hex):*"]
 prov_lines.append(f">   - Part 1 shell `{SHELL}` — `{sha12(shell)}`")
 for header, desc, path in PARTS:
