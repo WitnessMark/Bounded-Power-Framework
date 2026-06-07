@@ -2,19 +2,19 @@
 
 Generated: 2026-06-07
 
-Total accepted records: 90
+Total accepted records: 91
 
 ## By filing status
-- PUBLIC_SOURCES: 89
+- PUBLIC_SOURCES: 90
 - ACTIVE: 1
 
 ## By filer type
-- third_party: 89
+- third_party: 90
 - authority: 1
 
 ## By authority classification
 - direct: 38
-- both: 36
+- both: 37
 - indirect: 16
 
 ## By domain
@@ -27,7 +27,7 @@ Total accepted records: 90
 - technology: 6
 - housing: 5
 - voluntary_association: 5
-- standards_setting: 4
+- standards_setting: 5
 - finance: 3
 - employment: 2
 - other: 1
@@ -44,15 +44,16 @@ Total accepted records: 90
 - ecological_damage: 26
 - chronic_asymmetry: 16
 - agency_impairment, ecological_damage, communicative_suppression, informational_sovereignty: 1
+- 4: 1
 
 ## Algorithmic decision systems used
 - unknown_or_partial: 53
 - false: 24
-- true: 12
+- true: 13
 - UNKNOWN: 1
 
 ## Capture risk
-- Records with capture risk identified: 86
+- Records with capture risk identified: 87
 - Records without capture risk identified or unknown: 4
 
 ## Notes

@@ -10,7 +10,7 @@ Forms: [`../02-Forms/01-Registration.md`](../02-Forms/01-Registration.md) · AI 
 
 ## Records filed
 
-Total accepted records: **90**
+Total accepted records: **91**
 
 ### Meta — framework self-registration (1)
 
@@ -100,7 +100,7 @@ Total accepted records: **90**
 | [SCBP-REG-0059](SCBP-REG-0059-HUD.md) | United States Department of Housing and Urban Development | third_party | PUBLIC_SOURCES |
 | [SCBP-REG-0060](SCBP-REG-0060-BOP.md) | Federal Bureau of Prisons | third_party | PUBLIC_SOURCES |
 
-### Other — out-of-jurisdiction, edge-case, and later records (27)
+### Other — out-of-jurisdiction, edge-case, and later records (28)
 
 | ID | Mechanism | Filed by | Status |
 |---|---|---|---|
@@ -131,6 +131,7 @@ Total accepted records: **90**
 | [SCBP-REG-0088](SCBP-REG-0088-SCOUTING-AMERICA.md) | Scouting America | third_party | PUBLIC_SOURCES |
 | [SCBP-REG-0089](SCBP-REG-0089-ECB.md) | European Central Bank | third_party | PUBLIC_SOURCES |
 | [SCBP-REG-0090](SCBP-REG-0090-VISA.md) | Visa Inc. | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0091](SCBP-REG-0091-FIDE.md) | International Chess Federation (FIDE) | third_party | PUBLIC_SOURCES |
 
 
 *Registry index generated from YAML frontmatter. Regenerate after filing or updating records.*

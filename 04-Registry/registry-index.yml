@@ -3321,3 +3321,34 @@
   record_version: v1
   file: SCBP-REG-0090-VISA.md
   path: 04-Registry/SCBP-REG-0090-VISA.md
+- mechanism_id: SCBP-REG-0091
+  mechanism_name: International Chess Federation (FIDE)
+  authority_acronym: FIDE
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain: standards_setting
+  authority_classification: both
+  country: Switzerland
+  region: Vaud
+  subregion: Lausanne
+  entity_size: international_federation_small_secretariat
+  geographic_specificity: global
+  affected_population_estimate: 1000000
+  non_consenting_population_estimate: 400000
+  renewal_interval_years: 4
+  aggregate_threshold_count: 25
+  aggregate_threshold_window_days: 180
+  response_window_days: 30
+  harm_categories_declared: 4
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 3
+  dependency_count_type2: 4
+  dependency_count_type3: 2
+  capture_risk_identified: true
+  registered_date: 2026-06-07
+  snapshot_date: 2026-06-07
+  last_reviewed_date: 2026-06-07
+  record_version: '1.0'
+  file: SCBP-REG-0091-FIDE.md
+  path: 04-Registry/SCBP-REG-0091-FIDE.md
