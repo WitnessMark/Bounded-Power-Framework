@@ -65,6 +65,8 @@ generated bundle.
 
 **Snapshot date:** {{REBUILD_DATE}}
 
+**Snapshot timestamp (UTC):** {{REBUILD_TIMESTAMP}}
+
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
 - Registration Form — canonical path: `02-Forms/01-Registration.md`
