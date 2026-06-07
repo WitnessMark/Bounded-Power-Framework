@@ -60,7 +60,7 @@ generated bundle.
 `>
 > *Build provenance (source SHA-256, first 12 hex):*
 >   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `fc3e78b2f8f3`
->   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `b3dce59da91d`
+>   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `7859026ef7fb`
 >   - `02-Forms/01-Registration.md` — `42a097d821ff`
 >   - `01-Framework/SCBP-04-Structural-Constitution.md` — `f3f688344180`
 >   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `b9ed94ca04b9``
@@ -348,7 +348,7 @@ Do not ask the user which they want. Default to a **Mechanism Record** whenever 
 
 *Version 1.0*
 
-*The reusable method for completing the [Registration Form](../02-Forms/01-Registration.md) for any authority — a real registration or a worked example. Steps run in order; later steps depend on the outputs of earlier ones.*
+*The reusable method for completing the [Registration Form](../../02-Forms/01-Registration.md) for any authority — a real registration or a worked example. Steps run in order; later steps depend on the outputs of earlier ones.*
 
 ---
 
@@ -469,7 +469,7 @@ Final placement:
 ---
 
 *Bounded Power Framework — Registration Process & Methodology*
-*Companion to the [Registration Form](../02-Forms/01-Registration.md) and the worked examples in [03-Examples/](../03-Examples/).*
+*Companion to the [Registration Form](../../02-Forms/01-Registration.md) and the worked examples in [03-Examples/](../../03-Examples/).*
 
 ---
 
