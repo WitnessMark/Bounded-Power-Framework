@@ -59,7 +59,7 @@ generated bundle.
 
 `>
 > *Build provenance (source SHA-256, first 12 hex):*
->   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `fc3e78b2f8f3`
+>   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `aad002060f58`
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `7859026ef7fb`
 >   - `02-Forms/01-Registration.md` — `571d9fa74a43`
 >   - `01-Framework/SCBP-04-Structural-Constitution.md` — `f3f688344180`
@@ -70,6 +70,8 @@ generated bundle.
 # Bounded Power Framework — AI Registration Bundle
 
 **Snapshot date:** 2026-06-07
+
+**Snapshot timestamp (UTC):** 2026-06-07T20:30:07Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
