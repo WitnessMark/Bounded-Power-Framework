@@ -68,6 +68,7 @@ for header, desc, path in PARTS:
     bodies[path] = body or ""
 
 # ---- assemble ----
+today = datetime.date.today().isoformat()
 timestamp = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
 prov_lines = [">", "> *Build provenance (source SHA-256, first 12 hex):*"]
 prov_lines.append(f">   - Part 1 shell `{SHELL}` — `{sha12(shell)}`")
@@ -75,7 +76,7 @@ for header, desc, path in PARTS:
     prov_lines.append(f">   - `{path}` — `{sha12(bodies[path])}`")
 provenance = "\n".join(prov_lines)
 
-out = shell.replace("{{REBUILD_DATE}}", today).replace("{{PROVENANCE}}", provenance)
+out = shell.replace("{{REBUILD_DATE}}", today).replace("{{REBUILD_TIMESTAMP}}", timestamp).replace("{{PROVENANCE}}", provenance)
 
 for header, desc, path in PARTS:
     out += "\n---\n\n" + header + "\n\n" + desc + "\n\n---\n\n" + bodies[path].strip() + "\n"
@@ -119,7 +120,7 @@ if errors:
     sys.exit(1)
 
 open(os.path.join(REPO, OUTPUT), "w", encoding="utf-8").write(out)
-print(f"OK  wrote {OUTPUT}  ({len(out):,} bytes, rebuilt {today})")
+print(f"OK  wrote {OUTPUT}  ({len(out):,} bytes, rebuilt {timestamp})")
 print("OK  verification passed:")
 print("      - R82 ecological floor present in Part 4")
 print("      - §4.3 irreversible prong present in Part 3")
