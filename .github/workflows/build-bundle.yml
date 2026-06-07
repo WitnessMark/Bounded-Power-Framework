@@ -22,7 +22,7 @@ on:
       - '02-Forms/01-Registration.md'
       - '01-Framework/SCBP-04-Structural-Constitution.md'
       - '01-Framework/SCBP-09-Registry-Acceptance-Standards.md'
-      - '05-Reference/02-Registration-Process-Methodology.md'
+      - '05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md'
       - '05-Reference/Tools/bundle-part1-shell.md'
       - '05-Reference/Tools/build_bundle.py'
       - '.github/workflows/build-bundle.yml'
