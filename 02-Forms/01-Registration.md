@@ -1,6 +1,6 @@
 # Registration Form
 
-*Version 1.0*
+*Version 1.1*
 
 ## Bounded Power Framework — Structural Disclosure Form
 
@@ -69,7 +69,7 @@ There is no submission fee and no editorial gatekeeping. Before a record is file
 
 1.3 — Authority classification:
      Is this authority direct (issues binding directives), or indirect
-     (advisory, scoring, recommending, scoring, ranking, routing,
+     (advisory, scoring, recommending, ranking, routing,
      filtering, allocating, or otherwise materially shaping decisions
      made by others)?
      [ ] Direct
@@ -90,13 +90,38 @@ There is no submission fee and no editorial gatekeeping. Before a record is file
      [ ] Standards-setting (technical / scientific / classification)
      [ ] Other (describe):
 
-1.5 — Statutory or constitutional basis (the upstream authority/authorities
-      under which this mechanism operates — if any). For complex
-      authorities operating under multiple frameworks (e.g.,
-      federal + state + accreditation), list each separately:
+1.5 — Authority basis (the upstream authority/authorities
+      under which this mechanism operates — statute, constitution,
+      contract, charter, ownership, membership agreement, accreditation,
+      technical control, market position, voluntary association, or other
+      basis). For complex authorities operating under multiple frameworks
+      (e.g., federal + state + accreditation), list each separately:
 ```
 
 *Rules addressed: R04 (Authority Classification Stability), R58 (Indirect Authority Recognition).*
+
+### Evidence Basis — Section 1
+
+For authority identification, classification, domain, and authority-basis declarations.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
 
 ---
 
@@ -123,10 +148,14 @@ There is no submission fee and no editorial gatekeeping. Before a record is file
      [ ] Non-consenting third parties (describe):
 
 2.2 — Approximate number of people directly affected:
+      Reasonable estimates are acceptable. Document estimation basis in
+      the Evidence Basis section.
 
 2.3 — Of the affected population, what number/proportion are
       non-consenting (i.e., are subject to this authority without
       opting in):
+      Reasonable estimates are acceptable. Document estimation basis in
+      the Evidence Basis section.
 
       *Note on voluntary-but-stuck populations:* Affiliation that
       requires substantial cost to exit (financial, social,
@@ -150,6 +179,28 @@ There is no submission fee and no editorial gatekeeping. Before a record is file
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+### Evidence Basis — Section 2
+
+For population estimates, affected-party declarations, and vulnerable-population determinations.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Estimate
+[ ] Structural Assessment
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
 
 ---
 
@@ -204,24 +255,52 @@ There is no submission fee and no editorial gatekeeping. Before a record is file
       (scores, rankings, classifications, recommendations,
       authorizations)?
       For each output: who uses it, and what decision does it
-      shape?
+      shape? Additional classification guidance is provided in the
+      Registration Process Methodology.
 
 3.6 — Anti-proxy declaration:
       The framework prohibits achieving restricted effects through
       proxies (R66, R74). For each restricted effect this authority
       cannot directly produce, identify any proxies, statistical
       substitutes, or behavioral indicators that this authority
-      will not use to produce equivalent outcomes:
+      will not use to produce equivalent outcomes. Additional examples
+      and boundary guidance are provided in the Registration Process
+      Methodology:
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+### Evidence Basis — Section 3
+
+For scope declarations, ceilings, exclusions, indirect influence analysis, and anti-proxy declarations.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
 
 ---
 
 ## SECTION 4 — What harms can it cause?
 
 > *Diagnostic prompt:* The framework's harm categories (R21) are six. For each one, you must either declare a measurable threshold that triggers a stop review, or mark "Not applicable" with justification. A measurable threshold is an observable condition (e.g., "particulate matter exceeds 150 µg/m³ averaged over 24 hours"), not an intention (e.g., "when air quality becomes harmful"). The framework's harm categories are *open* — the listed six are the floor, not the ceiling. If your authority can cause harm not captured by the six categories, declare an additional threshold.
+>> Additional threshold-development guidance is available in the Registration Process Methodology.
 >
+
 > *Note on authorized harm:* For authorities whose authorized function predictably involves some level of harm (e.g., medical treatment, criminal justice supervision, hazardous occupational settings, surgery), distinguish *normal and expected* adverse effects from *excess* harm. Thresholds should target excess — rates exceeding peer benchmarks, preventable harm, or harm that exceeds informed consent. Normal expected harm (chemotherapy side effects, surgical recovery, supervised probation restrictions) is the cost of operation, not a threshold. Excess harm (preventable infections beyond peer rates, restraint-related injury, due process failures) is what these thresholds capture.
 >
 > *Note on the ecological floor:* Category 4.3 has two prongs because R82 treats irreversible ecological thresholds as a hard floor, not a priceable cost. Declare reversible ecological costs as an ordinary measurable threshold; separately surface any pathway that could authorize, cause, or accumulate toward crossing an irreversible threshold — that prong falls under R78 preemption and cannot be priced or offset under R82.
@@ -294,6 +373,29 @@ There is no submission fee and no editorial gatekeeping. Before a record is file
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
 
+### Evidence Basis — Section 4
+
+For threshold determinations, not-applicable determinations, and additional harm categories.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
+
 ---
 
 ## SECTION 5 — What stops it?
@@ -311,6 +413,14 @@ There is no submission fee and no editorial gatekeeping. Before a record is file
 > 3. The authority's parent agency may revoke authorization.
 >
 > All three rely on the authority itself or its parent. None survives capture or refusal at the top of the chain. This is one stop path with three labels.
+
+### Stop Path Qualification
+
+A stop path must possess practical ability to interrupt, suspend, constrain, or terminate authority exercise.
+
+Advisory functions alone are generally insufficient.
+
+Additional qualification guidance is available in the Registration Process Methodology.
 
 ```
 For each stop path, complete the following:
@@ -352,6 +462,28 @@ STOP PATH 3
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+### Evidence Basis — Section 5
+
+For stop-path identification, independence analysis, and stop-path qualification.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Structural Assessment
+[ ] Analytical Judgment
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
 
 ---
 
@@ -449,6 +581,28 @@ STOP PATH 3
 
 *Rules addressed: R03 (Institutional Capture Prohibition), R12 (Dependency and Capture Review), R39 (Structural Dependency Disclosure), R50 (Capture Risk Monitoring), R55 (Fragmentation), R59 (Functional Continuity), R61 (Anti-Entrenchment), R64 (External Circumvention), R72 (External System Equivalence).*
 
+### Evidence Basis — Section 6
+
+For dependency classification, capture-risk analysis, coordination disclosures, and external-authority operationalization.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Structural Assessment
+[ ] Analytical Judgment
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
+
 ---
 
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
@@ -494,6 +648,29 @@ STOP PATH 3
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+### Evidence Basis — Section 7
+
+For metrics, indirect signals, and algorithmic-system declarations.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
 
 ---
 
@@ -563,6 +740,28 @@ STOP PATH 3
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
 
+### Evidence Basis — Section 8
+
+For oversight, monitoring, auditability, adversarial exposure, and structural-failure analysis.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Structural Assessment
+[ ] Analytical Judgment
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
+
 ---
 
 ## SECTION 9 — How does it end?
@@ -572,6 +771,14 @@ STOP PATH 3
 > *Example of an honest entrenchment disclosure:* "The Bureau collects 65% of operating revenue through citation fees. Dissolution requires the city to either replace this revenue or cut city services dependent on it. This dependency is itself a structural finding under R61 and is the subject of the capture-monitoring threshold in §4.7."
 >
 > *Example of dishonest dismissal of entrenchment:* "Operations could be wound down within 30 days." (Without addressing the revenue dependency, the contractor relationships, or the sunk infrastructure, this declaration is not credible. It will be challenged.)
+
+### Reversibility Clarification
+
+Replacement feasibility and reversibility are related but distinct.
+
+An authority may be replaceable without being fully reversible.
+
+Additional guidance is available in the Registration Process Methodology.
 
 ```
 9.1 — Estimated dismantling time:
@@ -620,11 +827,36 @@ STOP PATH 3
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
 
+### Evidence Basis — Section 9
+
+For dismantling estimates, entrenchment analysis, replacement feasibility, and reversibility verification.
+
+```text
+Source(s):
+
+Claim Type:
+[ ] Fact
+[ ] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+
+Basis:
+[ ] Observed
+[ ] Reported
+[ ] Inferred
+
+Evidence Notes:
+
+Alternative Interpretation (optional):
+```
+
 ---
 
 ## SECTION 10 — Authorization, renewal, and trigger declarations
 
 > *Diagnostic prompt:* This section combines the formal authorization details with the framework's structural commitments around expiration, renewal, and civic-trigger response.
+
+### 10A — Renewal
 
 ```
 10.1 — Authorizing body (the entity that legally authorizes this
@@ -663,7 +895,11 @@ STOP PATH 3
        or downstream impact has been *reducing* over time, unless
        conditions independently require continuation.
        [ ] Acknowledged
+```
 
+### 10B — Aggregate Review
+
+```
 10.7 — Aggregate trigger threshold:
        Number of triggers: ___
        Within window of: ___ days
@@ -813,5 +1049,5 @@ Updates follow the same submission process. An update PR/Issue must reference th
 
 ---
 
-*Bounded Power Framework — Registration Form (v1.0)*
+*Bounded Power Framework — Registration Form (v1.1)*
 *Records accepted into the registry become permanent public records*
