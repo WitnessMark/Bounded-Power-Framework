@@ -60,7 +60,7 @@ generated bundle.
 `>
 > *Build provenance (source SHA-256, first 12 hex):*
 >   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `aad002060f58`
->   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `6fd73a043285`
+>   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `f720d05ad354`
 >   - `02-Forms/01-Registration.md` — `571d9fa74a43`
 >   - `01-Framework/SCBP-04-Structural-Constitution.md` — `f3f688344180`
 >   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `b9ed94ca04b9``
@@ -71,7 +71,7 @@ generated bundle.
 
 **Snapshot date:** 2026-06-07
 
-**Snapshot timestamp (UTC):** 2026-06-07T20:52:05Z
+**Snapshot timestamp (UTC):** 2026-06-07T21:02:52Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
@@ -350,81 +350,100 @@ Do not ask the user which they want. Default to a **Mechanism Record** whenever 
 
 *Version 1.1*
 
-## Change Summary
-
-This version adds:
-
-- Evidence Basis Guidance
-- Threshold Development Guidance
-- Stop Path Qualification Guidance
-- Dependency Classification Guidance
-- Scope Analysis Guidance
-- Oversight & Auditability Guidance
-- Reversibility Guidance
-- Examples Library structure
-- Registration.md v1.1 alignment
+*The reusable method for completing the Registration Form for any authority — a real registration or a worked example. Steps run in order; later steps depend on the outputs of earlier ones.*
 
 ---
 
 ## Step 1 — Decide what you're producing
 
-(Existing Step 1 content retained.)
+Two deliverables, with different rules:
+
+| Deliverable | Location | Identifier / status | Register |
+|---|---|---|---|
+| Real registration | `04-Registry/SCBP-REG-NNNN-{SUFFIX}.md` | `SCBP-REG-NNNN`; `ACTIVE` or `PUBLIC_SOURCES` | Dull-truth / plain-disclosure |
+| Worked example | `03-Examples/{Domain}.md` | `SCBP-REG-EXAMPLE-{DOMAIN}`; `EXAMPLE` | Dull-truth / plain-disclosure |
+
+Don't mix them.
+
+---
 
 ## Step 2 — Map the authority before drafting
 
+Before writing anything in the form, write down:
+
+1. What is the institution called?
+2. What does it actually do?
+3. What is the authority basis?
+4. Who is the affected population?
+5. What stops it?
+6. What does it depend on?
+7. What's the entrenchment story?
+
 ### Scope Analysis Guidance (NEW)
 
-Before drafting, determine whether the target is:
+Determine whether the target is:
 
 - A single bounded authority
 - A coordinating layer
 - A multi-instrument authority
-- A composite government entity
+- A composite authority
 
-Document scope decisions as ANNOTATION entries when required.
+Document scope decisions and exclusions.
 
 ### Evidence Basis Guidance (NEW)
 
 Every substantive declaration should identify its basis:
 
-- DOCUMENTED — directly supported by public documentation
-- DERIVED — calculated from documented information
-- ESTIMATED — reasonable approximation
-- ASSUMPTION — necessary working assumption
-- UNKNOWN — not currently supportable
+- DOCUMENTED
+- DERIVED
+- ESTIMATED
+- ASSUMPTION
+- UNKNOWN
 
 Prefer UNKNOWN over unsupported certainty.
 
+---
+
 ## Step 3 — Draft the form, section by section
 
-### Section 4 Threshold Development Guidance (NEW)
+The v1.1 form has 13 sections.
+
+1. §1 — Establish institution and scope.
+2. §2 — Affected populations.
+3. §3 — Geographic reach, coercive ceiling, exclusions.
+4. §4 — Harm thresholds.
+5. §5 — Stop paths.
+6. §6 — Dependencies.
+7. §7 — Metrics and systems.
+8. §8 — Oversight and monitoring.
+9. §9 — Dismantling and reversibility.
+10. §10 — Authorization, renewal, triggers.
+11. §11 — Publication obligations.
+12. §12 — Assertions.
+13. §13 — Submitter metadata.
+
+### Threshold Development Guidance (NEW)
 
 Thresholds should:
 
 1. Use documented benchmarks where available.
-2. Use peer comparison where available.
-3. Use absolute limits where benchmarks are absent.
+2. Use peer benchmarks where available.
+3. Use absolute limits where needed.
 4. State rationale.
-5. Identify evidence basis.
+5. State Evidence Basis.
 
-### Section 5 Stop Path Qualification Guidance (NEW)
+### Stop Path Qualification Guidance (NEW)
 
-A stop path qualifies only when:
+A stop path qualifies only if it:
 
-- It can realistically interrupt authority action.
-- It is independent of the authority.
-- It is accessible to affected parties.
-- It is not merely theoretical.
+- Can realistically interrupt authority action.
+- Is meaningfully independent.
+- Is accessible.
+- Is not purely theoretical.
 
-Insufficient examples:
+Internal discretion is not normally a stop path.
 
-- Internal discretion
-- Voluntary restraint
-- Informal expectations
-
-Document independence rationale.
-
-### Section 6 Dependency Classification Guidance (NEW)
+### Dependency Classification Guidance (NEW)
 
 Type 1:
 Operational extensions acting under authority direction.
@@ -435,9 +454,9 @@ Independent authorities interacting with the authority.
 Type 3:
 Infrastructure dependencies whose compromise would weaken accountability or stop paths.
 
-Document classification rationale where ambiguity exists.
+Document ambiguous classifications.
 
-### Section 7 Oversight & Auditability Guidance (NEW)
+### Oversight & Auditability Guidance (NEW)
 
 Identify:
 
@@ -445,9 +464,9 @@ Identify:
 - Hidden metrics
 - Algorithmic systems
 - Audit interfaces
-- Public verification opportunities
+- Verification opportunities
 
-### Section 9 Reversibility Guidance (NEW)
+### Reversibility Guidance (NEW)
 
 Evaluate:
 
@@ -457,63 +476,101 @@ Evaluate:
 - Data reversibility
 - Downstream-effect reversibility
 
-Distinguish:
+Classify outcomes as:
 
-- Easily reversible
+- Reversible
 - Partially reversible
 - Functionally irreversible
 
+---
+
 ## Step 4 — Apply the register
 
-(Existing content retained.)
+Use the dull-truth / plain-disclosure register.
+
+- Institutional voice
+- Framework vocabulary
+- Direct numerical statements
+- No opinion-forcing language
+
+The test: both defenders and critics should consider the wording factually accurate.
+
+---
 
 ## Step 5 — Genericize, if producing a worked example
 
-(Existing content retained.)
+1. Authority references → domain labels
+2. Geography → placeholders
+3. External bodies → placeholders
+4. Statutes → placeholders
+5. Vendors → placeholders
+6. Dates → placeholders
+7. Nonessential named entities → genericize
+
+Preserve quantitative values and framework citations.
+
+---
 
 ## Step 6 — Verify before publishing
 
-Add verification checks:
+Before declaring complete:
 
-- Evidence Basis present where required.
-- Stop paths independently qualified.
-- Dependency classifications justified.
-- Threshold rationales documented.
-- Reversibility assessment completed.
-- Scope decision documented.
+1. Check fictional-name leaks.
+2. Check register violations.
+3. Verify metadata.
+4. Confirm status field.
+5. Confirm mechanism_id.
+6. Cross-reference citations.
 
-## Step 7 — Calibration check for the specific authority type
+### Additional v1.1 Verification Checks (NEW)
 
-(Existing content retained.)
+7. Evidence Basis present where required.
+8. Threshold rationale documented.
+9. Stop-path qualification documented.
+10. Dependency classifications justified.
+11. Scope decision documented.
+12. Reversibility assessment completed.
+
+---
+
+## Step 7 — Calibration check for authority type
+
+Retain domain-specific calibration guidance for:
+
+- Government enforcement
+- Data/scoring authorities
+- Healthcare
+- Religious/membership institutions
+- Platforms
+- HOAs
+- Voluntary advocacy/ratings
+
+---
 
 ## Step 8 — Cross-link and file
 
-(Existing content retained.)
+- Real registrations → `04-Registry/SCBP-REG-NNNN-{SUFFIX}.md`
+- Worked examples → `03-Examples/{Domain}.md`
 
 ---
 
-# Appendix A — Evidence Basis Examples (NEW)
+# Appendix A — Evidence Basis Examples
 
-DOCUMENTED:
-Supported by published law, policy, contract, filing, report, or official statement.
+DOCUMENTED — directly supported.
 
-DERIVED:
-Calculated from documented information.
+DERIVED — calculated from documented information.
 
-ESTIMATED:
-Approximation supported by available evidence.
+ESTIMATED — approximation supported by evidence.
 
-ASSUMPTION:
-Working judgment requiring future verification.
+ASSUMPTION — working judgment requiring future verification.
 
-UNKNOWN:
-Evidence unavailable.
+UNKNOWN — insufficient evidence.
 
 ---
 
-# Appendix B — Threshold Examples Library (NEW)
+# Appendix B — Threshold Examples Library
 
-Structure for storing threshold examples by domain:
+Structure examples by:
 
 - Government
 - Healthcare
@@ -525,27 +582,27 @@ Structure for storing threshold examples by domain:
 
 ---
 
-# Appendix C — Stop Path Examples Library (NEW)
+# Appendix C — Stop Path Examples Library
 
-Examples of:
+Examples:
 
-- Judicial stop paths
-- Electoral stop paths
-- Regulatory stop paths
-- Contractual stop paths
-- Administrative stop paths
+- Judicial
+- Electoral
+- Regulatory
+- Contractual
+- Administrative
 
 ---
 
-# Appendix D — Dependency Examples Library (NEW)
+# Appendix D — Dependency Examples Library
 
 Examples of Type 1, Type 2, and Type 3 dependencies.
 
 ---
 
-# Appendix E — Reversibility Examples Library (NEW)
+# Appendix E — Reversibility Examples Library
 
-Examples illustrating:
+Examples of:
 
 - Reversible actions
 - Partially reversible actions
