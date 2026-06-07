@@ -1,7 +1,6 @@
 ## On Structural Constitution Of Bounded Power Reasoning
 
-### A Philosophical Assessment
-
+### A-Reading-Note-on-the-Frameworks-Reasoning.md
 \---
 
 There is a move in this document that most political writing never makes. It treats power
