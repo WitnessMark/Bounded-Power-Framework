@@ -22,7 +22,15 @@ No discretionary gap is permitted between identifying a violation and the enforc
 This document specifies what must happen when an authority is found non-compliant; it does not give the registry or the Project power to carry those actions out. Most records in the registry are produced by third parties from public sources, about authorities that have not themselves registered — and against those authorities "enforcement" resolves to a public, structured finding, the same visibility mechanism the rest of the framework relies on, not an action the framework can impose. Where an authority has filed its own record, or filed corrections to a third-party record about it, the actions below are commitments it has bound itself to, run through its own declared stop paths and independent oversight. Either way, the framework executes nothing itself; it makes non-compliance visible and hard to ignore.
 
 ---
+### Consequence Mapping vs. Enforcement
 
+The framework distinguishes between consequence mapping and enforcement.
+For authorities that have not voluntarily adopted the framework, SCBP-06 produces consequence mappings and public findings only. The framework itself possesses no enforcement power and executes no actions against non-participating authorities.
+For authorities that voluntarily register under the framework, identified stakeholders, governing bodies, contractual parties, or other designated actors may agree in advance to execute specified consequences when defined trigger conditions are met.
+In such cases, the framework records the consequence structure and the conditions under which consequences apply. Enforcement remains the responsibility of the identified actors, not the framework itself.
+Accordingly, SCBP-06 defines what consequences follow from framework findings. Whether those consequences are executed depends on the authority's registration status and the actors identified to carry them out.
+
+---
 ## Section I — Enforcement Triggers
 
 ### Entry Condition
