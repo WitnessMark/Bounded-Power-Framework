@@ -1,7 +1,7 @@
 BOUNDED POWER FRAMEWORK — HASH REGISTRY
 ================================================
 
-STATUS: Generated 2026-06-04
+STATUS: Generated 2026-06-06
 
 ------------------------------------------------
 
@@ -74,18 +74,18 @@ HASHES
     bytes:  26305
 
 02-Forms/01-Registration.md
-    sha256: 9802ed2e474449fcfcd526a82c93f3ddba428e61a895271eb37d75dc4d1197e0
-    bytes:  47031
+    sha256: 42a097d821ff765cff83b2fe0d1a4d5fc5965fcddb66d4105f069ea7b4e7e0eb
+    bytes:  47007
 
 02-Forms/02-Stop-Trigger.md
     sha256: abf917586501bd0a6e14aa94421a3b3ffdf030bf31a6eca6c6b3d1d4edaeeec2
     bytes:  7886
 
 04-Registry/SCBP-REG-0001-BPF.md
-    sha256: 023f57f9f54d2d56e7d7126dcc28e9a5175a563f164e8b02a3a0093076464628
-    bytes:  29495
+    sha256: a2f624bd619bc100ed5a6eb586346a49a5a47aad664e72b5c0aaf237e59d9e07
+    bytes:  29481
 
-05-Reference/01-Registry-Charter.md
+05-Reference/02-Registry-Governance/01-Registry-Charter.md
     sha256: 99eb0e736bc101cf90319ecd4d37c60f8bd043d9db9d8744a6f68b437c06e404
     bytes:  10576
 
@@ -93,9 +93,9 @@ HASHES
     sha256: 73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f
     bytes:  33725
 
-05-Reference/Major-US-Political-Events-1900-2026.csv
-    sha256: cafc637b9710093dbcc407e8e57d9c3d4179bf9aff62b3cef67a45c52bf48d27
-    bytes:  29933
+05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv
+    sha256: ffda7891815dfad6cde16060a19a992b49e2f4c4e7fa44c9e4003b0baf984a8c
+    bytes:  29957
 
 ------------------------------------------------
 
@@ -119,10 +119,10 @@ f3f68834418018f4b85b1986f36e32275c288de1346e2a3a011b002c4e58bb5e  32246  01-Fram
 7b5740d5946c3304368a66acf98afa99f9b671f958a6ea9796bbf20648de9ef3  4871  01-Framework/SCBP-07-Integration-and-Adversarial-Testing.md
 e79346647c19d8189784f13a950a42cd975d0816731a86e7e7a73770f0e17d04  17312  01-Framework/SCBP-08-Civic-Trigger-Protocol.md
 b9ed94ca04b9ac6fbf196a079540e94a43f8916c63f57e6812d08d2ea9f12bc2  26305  01-Framework/SCBP-09-Registry-Acceptance-Standards.md
-9802ed2e474449fcfcd526a82c93f3ddba428e61a895271eb37d75dc4d1197e0  47031  02-Forms/01-Registration.md
+42a097d821ff765cff83b2fe0d1a4d5fc5965fcddb66d4105f069ea7b4e7e0eb  47007  02-Forms/01-Registration.md
 abf917586501bd0a6e14aa94421a3b3ffdf030bf31a6eca6c6b3d1d4edaeeec2  7886  02-Forms/02-Stop-Trigger.md
-023f57f9f54d2d56e7d7126dcc28e9a5175a563f164e8b02a3a0093076464628  29495  04-Registry/SCBP-REG-0001-BPF.md
-99eb0e736bc101cf90319ecd4d37c60f8bd043d9db9d8744a6f68b437c06e404  10576  05-Reference/01-Registry-Charter.md
+a2f624bd619bc100ed5a6eb586346a49a5a47aad664e72b5c0aaf237e59d9e07  29481  04-Registry/SCBP-REG-0001-BPF.md
+99eb0e736bc101cf90319ecd4d37c60f8bd043d9db9d8744a6f68b437c06e404  10576  05-Reference/02-Registry-Governance/01-Registry-Charter.md
 73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f  33725  00-Reading/01-BPF-Reasoning.md
-cafc637b9710093dbcc407e8e57d9c3d4179bf9aff62b3cef67a45c52bf48d27  29933  05-Reference/Major-US-Political-Events-1900-2026.csv
+ffda7891815dfad6cde16060a19a992b49e2f4c4e7fa44c9e4003b0baf984a8c  29957  05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv
 ----- END HASHES -----
