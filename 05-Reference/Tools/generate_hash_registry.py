@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-generate_hash_registry.py — (re)mint 05-Reference/00-SCBP-Hash-Registry.txt.
+generate_hash_registry.py — (re)mint 05-Reference/05-Maintainer-Resources/00-SCBP-Hash-Registry.txt.
 
 WHAT IT DOES
   Computes a SHA-256 over the raw bytes of each canonical artifact (the same hash
@@ -26,7 +26,7 @@ import sys, hashlib, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT  = ROOT / "05-Reference" / "00-SCBP-Hash-Registry.txt"
+OUT  = ROOT / "05-Reference" / "05-Maintainer-Resources" / "00-SCBP-Hash-Registry.txt"
 
 # --- The canonical set. Edit these lists if filenames change. ----------------
 # Paths are relative to the repo root.
@@ -43,12 +43,12 @@ CANONICAL = [
     "02-Forms/01-Registration.md",
     "02-Forms/02-Stop-Trigger.md",
     "04-Registry/SCBP-REG-0001-BPF.md",
-    "05-Reference/01-Registry-Charter.md",
+    "05-Reference/02-Registry-Governance/01-Registry-Charter.md",
 ]
 # Provenance / origin documents — what BPF was built from.
 PROVENANCE = [
     "00-Reading/01-BPF-Reasoning.md",                    # renamed from 01-Reasoning-BPF.md
-    "05-Reference/Major-US-Political-Events-1900-2026.csv",  # add the CSV here, then re-run
+    "05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv",  # add the CSV here, then re-run
 ]
 
 BEGIN = "----- BEGIN HASHES (sha256  bytes  path) -----"
