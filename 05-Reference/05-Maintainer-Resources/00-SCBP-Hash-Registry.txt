@@ -1,7 +1,7 @@
 BOUNDED POWER FRAMEWORK — HASH REGISTRY
 ================================================
 
-STATUS: Generated 2026-06-06
+STATUS: Generated 2026-06-07
 
 ------------------------------------------------
 
@@ -86,16 +86,16 @@ HASHES
     bytes:  29481
 
 05-Reference/02-Registry-Governance/01-Registry-Charter.md
-    sha256: 99eb0e736bc101cf90319ecd4d37c60f8bd043d9db9d8744a6f68b437c06e404
-    bytes:  10576
+    sha256: d34f0293dcb2e1206946d36e78a66d5ab532d4aed339fed80f0bb25d38d53802
+    bytes:  10582
 
 00-Reading/01-BPF-Reasoning.md
     sha256: 73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f
     bytes:  33725
 
 05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv
-    sha256: ffda7891815dfad6cde16060a19a992b49e2f4c4e7fa44c9e4003b0baf984a8c
-    bytes:  29957
+    sha256: 7fc8c4d555bff7b24654b7ed639d3168cd6f4f8fe498171e98a6593f66079471
+    bytes:  29798
 
 ------------------------------------------------
 
@@ -122,7 +122,7 @@ b9ed94ca04b9ac6fbf196a079540e94a43f8916c63f57e6812d08d2ea9f12bc2  26305  01-Fram
 42a097d821ff765cff83b2fe0d1a4d5fc5965fcddb66d4105f069ea7b4e7e0eb  47007  02-Forms/01-Registration.md
 abf917586501bd0a6e14aa94421a3b3ffdf030bf31a6eca6c6b3d1d4edaeeec2  7886  02-Forms/02-Stop-Trigger.md
 a2f624bd619bc100ed5a6eb586346a49a5a47aad664e72b5c0aaf237e59d9e07  29481  04-Registry/SCBP-REG-0001-BPF.md
-99eb0e736bc101cf90319ecd4d37c60f8bd043d9db9d8744a6f68b437c06e404  10576  05-Reference/02-Registry-Governance/01-Registry-Charter.md
+d34f0293dcb2e1206946d36e78a66d5ab532d4aed339fed80f0bb25d38d53802  10582  05-Reference/02-Registry-Governance/01-Registry-Charter.md
 73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f  33725  00-Reading/01-BPF-Reasoning.md
-ffda7891815dfad6cde16060a19a992b49e2f4c4e7fa44c9e4003b0baf984a8c  29957  05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv
+7fc8c4d555bff7b24654b7ed639d3168cd6f4f8fe498171e98a6593f66079471  29798  05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv
 ----- END HASHES -----
