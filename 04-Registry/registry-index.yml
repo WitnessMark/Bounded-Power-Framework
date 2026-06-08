@@ -3352,3 +3352,40 @@
   record_version: '1.0'
   file: SCBP-REG-0091-FIDE.md
   path: 04-Registry/SCBP-REG-0091-FIDE.md
+- mechanism_id: SCBP-REG-0092
+  mechanism_name: Fair Isaac Corporation — FICO Score (Consumer Credit Scoring Function)
+  authority_acronym: FICO
+  status: PUBLIC_SOURCES
+  filed_by: third_party
+  produced_by: ai
+  domain:
+  - finance
+  - standards_setting
+  - information_governance_infrastructure
+  authority_classification: indirect
+  country: US
+  region: MT
+  subregion: Gallatin County
+  entity_size: large
+  geographic_specificity: multi_national
+  affected_population_estimate: 200000000
+  non_consenting_population_estimate: 200000000
+  renewal_interval_years: 1
+  aggregate_threshold_count: 100
+  aggregate_threshold_window_days: 90
+  response_window_days: 30
+  harm_categories_declared:
+  - agency_impairment
+  - informational_sovereignty
+  - bodily_harm_indirect
+  algorithmic_decision_systems_used: true
+  dependency_count_type1: 3
+  dependency_count_type2: 3
+  dependency_count_type3: 1
+  capture_risk_identified: true
+  registered_date: 2026-06-07
+  snapshot_date: 2026-06-07
+  last_reviewed_date: 2026-06-07
+  record_version: v1
+  file: SCBP-REG-0092-FICO-SCORE-US.md
+  path: 04-Registry/SCBP-REG-0092-FICO-SCORE-US.md
