@@ -61,7 +61,7 @@ generated bundle.
 > *Build provenance (source SHA-256, first 12 hex):*
 >   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `aad002060f58`
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `74a585af5b90`
->   - `02-Forms/01-Registration.md` — `6e99626bb512`
+>   - `02-Forms/01-Registration.md` — `a73906be4ae8`
 >   - `01-Framework/SCBP-04-Structural-Constitution.md` — `f3f688344180`
 >   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `b9ed94ca04b9``
 
@@ -71,7 +71,7 @@ generated bundle.
 
 **Snapshot date:** 2026-06-08
 
-**Snapshot timestamp (UTC):** 2026-06-08T23:00:19Z
+**Snapshot timestamp (UTC):** 2026-06-08T23:07:59Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
@@ -920,7 +920,7 @@ Alternative Interpretation (optional):
 
 ## SECTION 4 — What harms can it cause?
 
-> *Diagnostic prompt:* TThe framework's harm categories are defined under R21. For each one, you must either declare a measurable threshold that triggers a stop review, or mark "Not applicable" with justification. A measurable threshold is an observable condition (e.g., "particulate matter exceeds 150 µg/m³ averaged over 24 hours"), not an intention (e.g., "when air quality becomes harmful"). The framework's harm categories are open — the categories identified under R21 establish the floor, not the ceiling. If your authority can cause harm not captured by the six categories, declare an additional threshold.
+> *Diagnostic prompt:* TThe framework's harm categories are defined under R21. For each one, you must either declare a measurable threshold that triggers a stop review, or mark "Not applicable" with justification. A measurable threshold is an observable condition (e.g., "particulate matter exceeds 150 µg/m³ averaged over 24 hours"), not an intention (e.g., "when air quality becomes harmful"). The framework's harm categories are open — the categories identified under R21 establish the floor, not the ceiling. If your authority can cause harm not captured by the declared categories, declare an additional threshold.
 >> Additional threshold-development guidance is available in the Registration Process Methodology.
 >
 
