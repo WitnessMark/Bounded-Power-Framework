@@ -16,7 +16,7 @@ Total accepted records: **92**
 
 | ID | Mechanism | Filed by | Status |
 |---|---|---|---|
-| [SCBP-REG-0001](SCBP-REG-0001-BPF.md) | Bounded Power Project — Public Registry and Framework | authority | ACTIVE |
+| [SCBP-REG-0001](SCBP-REG-0001-BPF.md) | WitnessMark — Bounded Power Framework Registry | authority | ACTIVE |
 
 ### Tier 1 — Shaker Heights, OH (13)
 

@@ -131,6 +131,25 @@ operations recorded in §6.1, not by the executive office itself.
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Title 45 and OAC Title 4501:1; the BMV (within the Ohio Department of Public Safety; Registrar Charlie Norman) as the coordinating layer over driver/CDL licensing, registration/titling, ID cards, financial-responsibility enforcement, suspension/reinstatement, and dealer licensing; its direct acts (Registrar oversight, rulemaking, deputy-registrar RFP contracts, fee schedules, data systems incl. the LEADS interface, inter-agency referrals).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect under the coordinating-layer convention; the coercive instruments (license/registration refusal, suspension, reinstatement conditions) are wielded by the per-instrument programs and resolve to their records. The deputy-registrar network is a private-contractor delivery layer. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both," counting suspensions as direct; the record keeps "indirect" with the suspension instruments handed off.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -191,6 +210,25 @@ conservatism. ANNOTATION: any per-instrument record may refine this.
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): All Ohio drivers, vehicle owners, ID-card holders, and licensed dealers (millions); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the statewide population of drivers, vehicle owners, ID holders, and licensed dealers; the figure anchors the §10.7 threshold range. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to those affected by a specific instrument (e.g., suspended drivers); the record uses the statewide reach at the coordinating layer.
+```
 
 ---
 
@@ -301,6 +339,25 @@ revenue-tied enforcement (R66/R74).
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Title 45 / OAC Title 4501:1 (the BMV's direct administrative ceiling - Registrar oversight, rulemaking, deputy-registrar contracting, fees, data-system operation, and inter-agency referrals); the operationalized coercive ceiling (refusing/revoking driving privileges, registration, or title; financial-responsibility and court-ordered suspensions) handed off to the per-instrument records.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The BMV's own direct ceiling is administrative; the coercive instruments that residents experience (license/registration refusal and suspension) are wielded by the per-instrument programs and resolve to their records. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could emphasize the suspension/reinstatement system as the heaviest practical edge; the record records it as a hand-off to the per-instrument records.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -380,6 +437,25 @@ or median time to reinstatement exceeding a defined window.
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers; candidate thresholds (for those records) include suspensions reversed on appeal above peer-state benchmarks, reinstatement backlog beyond a median wait, and erroneous-suspension rate. The documented policy concern is debt-based / non-driving license suspensions (child-support, court debt) that impair access to work and services.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds resolve to UNKNOWN at the executive level with per-instrument pointers, per the coordinating-layer rule; the documented debt-based-suspension concern is named as the policy issue the per-instrument records would carry. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attach more accountability to the coordinating layer that designs the suspension/reinstatement system; the record records the rule/data/referral link as the indirect pathway.
+```
 
 ---
 
@@ -465,6 +541,25 @@ independent but are not).
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Administrative appeals and the courts (BMV suspensions are appealable); the General Assembly (Title 45 amendment - e.g., reinstatement-fee and debt-suspension reform); the Department of Public Safety and Registrar oversight; data-accuracy and due-process requirements.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from suspension appeals and the courts, the legislature (incl. reinstatement-fee/debt-suspension reform), and Public Safety/Registrar oversight. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note legislative reform has been the main lever against debt-based suspensions; the record records it among the stops.
+```
 
 ---
 
@@ -619,6 +714,25 @@ coordinating partners.
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): ORC Title 45 authority and appropriation; the Department of Public Safety; the deputy-registrar contractor network; the LEADS / driver-vehicle data systems; courts, law enforcement, and child-support enforcement (the referral sources that trigger suspensions).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: statutory authority, the Public Safety department, the deputy-registrar contractor network, the data systems, and the referral sources that trigger suspensions. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note many BMV suspensions originate as referrals from courts/child-support enforcement; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -679,6 +793,25 @@ from public sources at this scope.
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Licensing/registration volumes; suspension and reinstatement data; deputy-registrar performance evaluations; appeal outcomes.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are licensing/registration volumes, suspension/reinstatement data, deputy-registrar evaluations, and appeal outcomes; per-instrument operational metrics live in those records. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the volume and routineness of BMV actions make systemic error patterns the key signal; the record records the appeal data.
+```
 
 ---
 
@@ -759,6 +892,25 @@ ANNOTATION: per-instrument records should restate and refine.
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The courts; the General Assembly; the Department of Public Safety; the press; the public.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the courts, the legislature, the Public Safety department, and the press; suspension appeals provide a per-case check. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note debt-based-suspension reform drew sustained advocacy attention; the record records the legislature among the watchers.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -834,6 +986,25 @@ declared timeline is treated as estimated, not verified (R43).
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The BMV persists under Title 45; the Registrar serves under the Public Safety Director/Governor; structural change requires legislative action; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The BMV does not "end" in the ordinary sense; the Registrar serves under the Public Safety Director/Governor and the bureau changes only by legislative action. (Sources are ORC Title 45 and OAC Title 4501:1 and the BMV's framework; per-instrument coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat legislative reform (e.g., of the suspension/reinstatement regime) as the realistic structural-change lever.
+```
 
 ---
 

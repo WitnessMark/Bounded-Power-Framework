@@ -85,6 +85,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Clearview AI, a private for-profit facial-identification service that scrapes publicly accessible online images, converts each to a biometric vector, and stores them in a searchable database (the company has claimed 20+ billion, later 50+ billion, images); on a probe image it returns ranked candidate matches with source links; clients are principally government/law-enforcement agencies. It holds no public-law authorization, and multiple data-protection regulators (France CNIL, Italy Garante, UK ICO, the Netherlands AP, plus Australia, Canada, Greece) have found the processing unlawful and fined/ordered it.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against public reporting and the enforcement record; direct as to informational-sovereignty harm (it indexes people who never interact with it - the harm is complete at indexing), indirect as to enforcement harm (its outputs shape client agencies' decisions, R58). (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify it indirect-only (a vendor); the record keeps "both" because the biometric indexing is itself a direct act on non-consenting persons.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -102,6 +121,25 @@ anti_weaponization_acknowledged: false
 - [x] Persons unable to advocate for themselves: individuals are generally unaware of inclusion and so cannot advocate against it. Protective measures: none identified.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Any person whose face appears in a publicly accessible online image - a non-consenting population exceeding 100,000,000 (likely far more), who never opted in, are typically unaware, and in most jurisdictions have no removal path; the contracting client agencies are not the population it acts upon; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the general online public whose faces are scraped - a non-consenting population well over 100,000,000, placing the mechanism in the top aggregate-trigger bracket; the client agencies are not the population acted upon. The figure anchors the §10.7 threshold range. (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note distinct-person counts are not publicly established; the record records the lower bound and the dominant non-consenting character.
+```
 
 ---
 
@@ -123,6 +161,25 @@ anti_weaponization_acknowledged: false
 **3.6 — Anti-proxy declaration:** No self-imposed anti-proxy commitments are identifiable from public sources. Relevant proxy concern: where direct sale of database access is externally barred (per §3.4), equivalent effects could be reached through restructured offerings (e.g., licensing, "consent-based" rebrandings, or government-only channels). Whether such substitution occurs is UNKNOWN from public sources and is flagged for R66 (Anti-Proxy) / R74 (Proxy Equivalence Expansion) attention.
 
 *Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The mechanism's asserted ceiling (collect and biometrically index public facial images without consent; match a probe face to identities and other online appearances; supply identifications to clients) - a quasi-surveillance power asserted by a private actor with no authorizing instrument; the indexing harm is complete regardless of any query; it does not itself detain or arrest (clients act); its only legal bounds are general law and the data-protection regimes that have found it unlawful.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a privately-asserted quasi-surveillance power with no authorizing instrument - non-consensual biometric indexing and identification - bounded only by general law and the data-protection regimes that have found it unlawful. (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the lack of any authorizing instrument is itself the central structural feature; the record records it as a power asserted rather than granted.
+```
 
 ---
 
@@ -148,6 +205,25 @@ anti_weaponization_acknowledged: false
 **4.8 — Threshold change-log commitment:** [ ] Not committed — third-party record; the authority has made no such commitment identifiable from public sources.
 
 *Rules addressed: R07, R08, R21, R22, R78, R82.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: informational-sovereignty harm (non-consensual biometric enrolment of the general public, complete at indexing); enforcement harm via clients (misidentification leading to wrongful investigation/detention; chilling of anonymity in public life); and the absence of any removal path in most jurisdictions. The multi-country unlawfulness findings calibrate these.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - population-scale non-consensual biometric indexing (the dominant, query-independent harm), enforcement misidentification via clients, and the absence of a removal path - calibrated by the multi-jurisdiction unlawfulness findings. (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the enforcement misidentification risk as the most acute individual harm; the record records the population-scale indexing as the dominant, consent-independent harm.
+```
 
 ---
 
@@ -186,6 +262,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): Data-protection regulators (CNIL EUR 20M plus EUR 5.2M, Garante EUR 20M, ICO ~GBP 7.5M, the Dutch AP EUR 30.5M plus a ban; Australia/Canada/Greece orders); the ACLU/BIPA settlement (May 2022), which permanently bars selling the faceprint database to most US private entities and lets Illinois residents block their data; and the courts (the UK Upper Tribunal ruled in Oct 2025 that Clearview is bound by UK GDPR, rejecting its jurisdictional defense).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the data-protection regulators, the ACLU/BIPA settlement (the one broadly effective US limit), and the courts (the 2025 UK Upper Tribunal jurisdiction ruling) - but the central structural problem is the absence of any authorizing instrument, so the stops are mostly after-the-fact and unevenly enforced, with Clearview contesting jurisdiction. (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the BIPA settlement is the one broadly effective US limit; the record records the regulatory findings as numerous but unevenly enforced.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 **6.1 — Type 1 dependencies (operational extensions acting under this authority):**
@@ -212,6 +307,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The public availability of scrapeable images; its client contracts (principally government/law-enforcement revenue); its biometric-matching technology; and the practical limits of cross-border enforcement (which it has exploited).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: scrapeable public images, government/law-enforcement client revenue, the matching technology, and the gaps in cross-border enforcement it has exploited. (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note its viability depends on the continued availability of scrapeable images and on enforcement gaps; the record records both.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -225,6 +339,25 @@ anti_weaponization_acknowledged: false
 **7.4 — Outcome-versus-declaration check:** [ ] Not committed — third-party record; no such process is identifiable from public sources (R79, R80 gap).
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Its own (sparse) disclosures and marketing claims; regulators' published decisions; litigation filings; investigative journalism (the 2020 NYT expose).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals come mostly from regulators' decisions, litigation, and investigative journalism rather than the company - much of what is known is external. (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the company's own disclosures are sparse and self-serving; the record records the external sources as primary.
+```
 
 ---
 
@@ -253,6 +386,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Data-protection regulators worldwide; the courts; the ACLU and privacy organizations (Privacy International, noyb); and investigative journalists.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from data-protection regulators, the courts, privacy organizations, and journalists - dense in rights-respecting jurisdictions but limited where the company denies jurisdiction. (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note oversight effectiveness varies sharply by jurisdiction; the record records that unevenness.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:** Estimated **90 days** from a termination order to verified cessation and deletion, on the assumption of cloud-provider cooperation for export and verified deletion. This is an estimate only (see §9.7); entrenchment factors in §9.3 could extend it.
@@ -277,6 +429,25 @@ anti_weaponization_acknowledged: false
 **9.7 — Reversibility verification:** [x] **Not yet attempted** — no public rehearsal, simulation, or verification of the dismantling timeline is identifiable. The §9.1 figure is therefore estimated, not verified (R43).
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): As a private corporation it persists at will; it would be curtailed by binding enforcement, loss of its client base, or comprehensive biometric-privacy legislation; no sunset, and no authorizing instrument to lapse - its operation is the default unless externally stopped.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The mechanism does not "end" in the ordinary sense; with no authorizing instrument to lapse, its operation is the default unless curtailed by binding enforcement, loss of clients, or new legislation. (Sources are public reporting, the multi-jurisdiction data-protection enforcement record, and the ACLU/BIPA settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that unlike chartered authorities, there is nothing to expire - the structural asymmetry is that stopping it requires affirmative action; the record records this.
+```
 
 ---
 

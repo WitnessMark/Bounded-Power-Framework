@@ -109,6 +109,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The World Health Organization (a UN specialized agency, Constitution 1948; Director-General Dr. Tedros Adhanom Ghebreyesus); it sets international health norms/guidelines; administers the International Health Regulations (under which it can declare a Public Health Emergency of International Concern and issue temporary recommendations to member states); maintains global classifications (the ICD); prequalifies medicines/vaccines; and coordinates outbreak response - shaping member-state policy and the global health information environment largely through guidance, classification, and coordination rather than direct coercion of individuals.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "indirect" classification verified against the WHO Constitution and the IHR; WHO sets norms and recommendations that states adopt, but cannot compel a state or any individual. Leadership and current developments verified against public sources. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the IHR is binding international law in form; the record records that compliance nonetheless rests on member-state consent, not enforcement.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -139,6 +158,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): WHO member states and, through their adoption of its norms, the global public; the record's estimates. Adoption is consent-based.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the member states and, via their adoption of WHO norms, the global public - the top aggregate bracket. The figure anchors the §10.7 threshold range. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note WHO acts on states, not individuals; the record records the state-mediated global reach.
+```
 
 ---
 
@@ -189,6 +227,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The WHO Constitution / IHR (declare a PHEIC and issue temporary recommendations; set norms, guidelines, and the ICD; prequalify medicines/vaccines; coordinate response); the bounds of member-state sovereignty (states may reject recommendations, withdraw, or defund) and the consensus-based World Health Assembly; the limit that it compels no state and no individual.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is influence over global health policy through guidance, classification, and coordination - bounded by member-state sovereignty and the consensus-based WHA - with no power to compel a state or an individual. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the PHEIC declaration and ICD are its most consequential levers; the record records them within the consent-based ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -235,6 +292,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07, R08, R21, R22, R78, R82.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates, in the normative/coordinative register: guidance or PHEIC-timing failures with global consequences (the COVID-19 response drew criticism on both); classification choices (the ICD) that define what counts as a disease; prequalification decisions that gate vaccine/medicine access; and the information-environment effects of its guidance. No direct bodily/liberty coercion.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates in the normative/coordinative register - guidance/PHEIC-timing failures, disease-defining classification, access-gating prequalification, and information effects - with no direct bodily or liberty coercion available to this authority. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note WHO's failures are of influence/coordination, not coercion; the record records the high-stakes normative role.
+```
 
 ---
 
@@ -292,6 +368,25 @@ STOP PATH 3 — State non-adoption + external legal/oversight
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): Member-state sovereignty (the ultimate check: states can reject IHR recommendations, withhold funding, or withdraw); the consensus-based World Health Assembly; the IHR's own review mechanisms; and donor/funding leverage. The live demonstration is the 2025-26 US withdrawal (EO 14155, Jan 2025, effective ~Jan 2026) - the founding member and largest funder exiting, which forced a budget reduction (to ~$4.2B for 2026-27) and cast doubt on the reach of the May 2025 Pandemic Agreement (adopted 124-0 with the US absent).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from member-state sovereignty (rejection, defunding, withdrawal), the consensus-based WHA, the IHR review mechanisms, and donor leverage - with the 2025-26 US withdrawal as the live demonstration of the consent-and-funding limit. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the withdrawal weakens global health security (WHO's stated view) even as it illustrates the consent-based limit; the record records the fact of the withdrawal neutrally as the structural check in action.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 ```
@@ -341,6 +436,25 @@ STOP PATH 3 — State non-adoption + external legal/oversight
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Member-state membership, assessed and voluntary contributions (heavily concentrated in a few large funders), and consent to its norms; the WHA's consensus; national health authorities to implement; scientific/technical networks.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: member membership and contributions (concentrated in a few large funders), consent to its norms, the WHA, national implementers, and technical networks. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note funding concentration is a structural vulnerability the 2025-26 withdrawal exposed; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -365,6 +479,25 @@ STOP PATH 3 — State non-adoption + external legal/oversight
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Published guidelines and the ICD; PHEIC determinations; prequalification lists; the program budget; outbreak surveillance data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are published guidelines and the ICD, PHEIC determinations, prequalification lists, the program budget, and surveillance data - WHO's outputs are public. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note surveillance depends on member-state reporting candor; the record records the published outputs.
+```
 
 ---
 
@@ -411,6 +544,25 @@ STOP PATH 3 — State non-adoption + external legal/oversight
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The member states and the WHA; the Executive Board; donor governments; the scientific community and press; and independent review committees (e.g., the IHR review committees after COVID).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the member states/WHA, the Executive Board, donor governments, the scientific community/press, and independent review committees - accountability is member- and peer-based. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note post-COVID independent review committees were a distinctive accountability mechanism; the record records them.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -445,6 +597,25 @@ STOP PATH 3 — State non-adoption + external legal/oversight
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): WHO persists as a UN specialized agency so long as members sustain it; its authority is consent- and funding-based and contracts when members withdraw or defund (as the 2025-26 US withdrawal shows); structural change comes via the WHA; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: WHO does not "end" in the ordinary sense; its authority is consent- and funding-based and contracts when members withdraw or defund, with structural change coming via the WHA. (Sources are the WHO Constitution and the International Health Regulations, and public reporting on current developments, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the US withdrawal is the clearest recent contraction of its reach; the record records the consent/funding basis of its persistence.
+```
 
 ---
 

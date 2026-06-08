@@ -162,6 +162,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ICANN (a US not-for-profit, founded 1998) coordinating the Internet's unique-identifier systems - authority over the DNS root zone (the master list of TLDs); allocation of IP-address blocks and AS numbers and protocol-parameter registries (the IANA functions, performed by its affiliate PTI); and gTLD policy (rules for new gTLDs, registry/registrar contracts). The IANA stewardship transition completed Oct 1, 2016, when the US NTIA's oversight contract expired, transferring stewardship to the global multistakeholder community, with new accountability mechanisms (the Empowered Community, which can veto budgets, change bylaws, and remove Board members).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and classification verified against ICANN's bylaws and the transition framework; ICANN's power over the root is a coordination/standards authority, exercised through contracts and the multistakeholder process rather than state force. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify ICANN purely standards-setting; the record records both its direct contractual control of the root/gTLD program and its indirect policy-shaping of the global namespace.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -219,6 +238,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The entire Internet-using public (indirectly, via the namespace/addressing they rely on), and directly the registries, registrars, RIRs, and TLD operators it contracts with; the record's affected estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans the global Internet public indirectly and the contracted registries/registrars/RIRs/operators directly; the figure anchors the §10.7 threshold range. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to the contracted parties only; the record records the broader namespace-dependent public.
+```
 
 ---
 
@@ -326,6 +364,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ICANN's coordination ceiling (set root-zone and gTLD policy; contract with registries/registrars; direct the IANA functions via PTI; allocate identifiers); the bounds of the multistakeholder process, the Empowered Community's powers, the Independent Review Process, and the ultimate limit that the root operates only by voluntary global adoption (a fork is possible but catastrophic); the limit that it does not regulate content or exercise state power.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is control of a global coordination chokepoint, bounded by the multistakeholder process, the Empowered Community, the IRP, and the consent-based nature of root adoption. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the theoretical power to redelegate a ccTLD is the sharpest edge; the record records it within the consensus-bounded coordination ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: Bodily harm and ecological damage do not attach to ICANN's coordinating function from public sources and are marked Not applicable with justification. The structural floor is met by the four categories that attach directly to control of the namespace and registration data.
@@ -414,6 +471,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: a namespace decision that harms a community (e.g., contested ccTLD redelegation, or gTLD approvals/denials affecting groups); capture of the policy process by one stakeholder bloc (governments, registries) - the risk the 2016 accountability reforms specifically targeted; and instability/security failures in root management. The register is coordination/communicative, not bodily or economic-coercive.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates in the coordination/communicative register - namespace-decision effects, stakeholder capture, and root-stability failures - not bodily or economic coercion. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ICANN's harms are mostly indirect and systemic; the record records the capture risk and namespace-decision effects as the relevant thresholds.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths are reconstructed from ICANN's post-2016 Bylaws, its accountability mechanisms, California nonprofit law, and the voluntary nature of root adoption. They are real mechanisms; their characterization here is third-party reconstruction.
@@ -494,6 +570,25 @@ STOP PATH 3 — External legal accountability + operator non-adoption
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Empowered Community (veto budgets/bylaws, remove the Board); the Independent Review Process and Request for Reconsideration; the multistakeholder policy-development process (GNSO/ccNSO/GAC/ALAC); the RIRs and IETF (which hold their own communities); and the ultimate check of voluntary adoption. The 2016 transition deliberately removed the single point of US-government control while adding these.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the Empowered Community, the IRP/Reconsideration, the multistakeholder PDP, the RIR/IETF communities, and voluntary adoption - the 2016 transition having replaced single-government oversight with these community mechanisms. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note governments retained influence via the GAC; the record records the GAC as advisory within a community designed against single-bloc capture.
+```
 
 ---
 
@@ -603,6 +698,25 @@ STOP PATH 3 — External legal accountability + operator non-adoption
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The voluntary adoption of its coordination by the global Internet (the root only works by consensus); PTI and the technical operators; the RIRs, registries, and registrars; its multistakeholder community's legitimacy; California nonprofit law.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: voluntary global adoption, PTI and the technical operators, the RIRs/registries/registrars, community legitimacy, and US nonprofit law. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ICANN's authority is ultimately consent-dependent; the record records that as its defining dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -643,6 +757,25 @@ STOP PATH 3 — External legal accountability + operator non-adoption
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Published policies and contracts; root-zone changes; the gTLD program records; board and community proceedings; IRP decisions.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are published policies/contracts, root-zone changes, gTLD records, community proceedings, and IRP decisions - ICANN's processes are substantially public. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the transparency of the multistakeholder process is itself the accountability mechanism; the record records the public outputs.
+```
 
 ---
 
@@ -699,6 +832,25 @@ STOP PATH 3 — External legal accountability + operator non-adoption
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The multistakeholder community itself (the GAC, GNSO, ccNSO, ALAC, RIRs); the Empowered Community; the IRP panels; governments; and the technical community/press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the multistakeholder community, the Empowered Community, the IRP, governments, and the technical community/press - oversight is now community-based rather than governmental. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the shift from US-government to community oversight is the defining 2016 change; the record records it.
+```
 
 ---
 
@@ -761,6 +913,25 @@ STOP PATH 3 — External legal accountability + operator non-adoption
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ICANN persists as the coordinating body so long as the community treats its coordination as authoritative; structural change comes via bylaws (which the Empowered Community must approve) or, in extremis, a community fork of the root; its authority is consent-based, not legal; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ICANN does not "end" in the ordinary sense; its authority persists by consensus and changes via bylaws (Empowered Community approval) or, in extremis, a root fork. (Sources are ICANN's bylaws and the IANA stewardship-transition/accountability framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note a root fork is technically possible but catastrophic, making consensus the practical binding constraint; the record records it.
+```
 
 ---
 

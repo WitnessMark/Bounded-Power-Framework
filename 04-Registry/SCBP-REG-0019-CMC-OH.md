@@ -106,6 +106,25 @@ What it cannot do: try felonies to verdict; hear civil actions above $15,000 (th
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Ohio Const. Art. IV (judicial power; Ohio Supreme Court superintendence, Art. IV §5); ORC Ch. 1901 (establishment, territory, jurisdiction; 1901.17 civil to $15,000; 1901.18-.19; 1901.20 criminal/traffic; 1901.181 Housing/Environmental Division); ORC Ch. 2929 (misdemeanor ceilings); the court also serves the Village of Bratenahl; judges by nonpartisan election to six-year terms.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (misdemeanor/traffic sentencing, felony preliminary hearings/bind-over, bail, civil to $15,000, exclusive Housing Division jurisdiction over eviction and building/housing/health/fire/zoning code enforcement, contempt/warrants) and the "both" classification verified against the cited statutes; the indirect channel is durable public records read by background-check/tenant-screening/credit vendors (R58/R60). (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the court direct-only; the record keeps "both" because its records outlast and operate beyond the original case.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories (select all that apply):**
@@ -128,6 +147,25 @@ ASSUMPTION: substantially all of the standing exposed population (~363,000) is n
 - [X] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — unrepresented litigants and tenants. Protective measures: court-provided Housing Court specialists and mediation referrals (information, not legal advice); referral to Legal Aid; appointed counsel in criminal matters where the right attaches.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): ORC 1901 (territory: City of Cleveland plus the Village of Bratenahl); 2020 census (~363,000-372,624); the court acts on anyone charged, sued, or holding property within the territory.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~363,000 reflects the Cleveland-plus-Bratenahl resident base; the acted-upon population is larger (anyone present or transacting in the territory). Defendants and tenants are non-consenting; plaintiffs/landlords are voluntary users (the framework weights the non-consenting group, R26). The figure anchors the §10.7 threshold range. (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting only parties in a given year would be smaller but fall in the same band.
+```
 
 ---
 
@@ -177,6 +215,25 @@ Candidate / not declared by the authority. ANNOTATION for reviewer: the framewor
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC 1901.17 ($15,000 civil), 1901.20 (criminal/traffic), 1901.181 (Housing Division), 1901.13/1901.19 (orders, garnishment, attachment, contempt), 1901.32 (bailiff); ORC 2929.24/2929.28 (first-degree misdemeanor max $1,000 / 180 days); the court cannot try felonies (binds over per 1901.20(B)) or hear civil over $15,000.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = misdemeanor sentencing (jail/fines/community control), pretrial detention via bond, civil money judgments to $15,000, eviction judgments and housing-code enforcement, garnishment/attachment, and contempt/bench warrants; it may not try felonies or exceed the misdemeanor ceilings. Verified against the cited statutes. (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the exclusive Housing Division eviction jurisdiction carries outsized practical stakes; the record records it explicitly.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ANNOTATION: All thresholds below are third-party candidate reconstructions (produced_by: ai), not commitments the court has made. They are stated as measurable conditions per SCBP-09 §VI so a reviewer or the authority can adopt, revise, or reject them.
@@ -207,6 +264,25 @@ Candidate threshold: If, in any rolling 12-month period, the share of defendants
 - [X] Yes — committed (registry-side note). ANNOTATION: in a third-party record this marks that the *record's* candidate thresholds will be change-logged by the registry; it is not a commitment by the court.
 
 *Rules addressed: R07, R08, R21, R22.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): Pretrial-detention data (the Cuyahoga County Jail is the proximate custodial actor; the court's bond decision is the contribution); eviction/default and pro-se rates; records sealing/expungement law (R22); ORC fines-and-costs and ability-to-pay practices; Ohio HB 29 (registration-hold changes).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily harm (indirect: detention deaths/injuries on the court's bond orders, mediated by the county jail), agency impairment (default/eviction rates, unrepresented defendants), informational sovereignty (sealing/expungement-eligible records remaining publicly indexed and commercially redistributed, R22), and fines-and-costs/ability-to-pay collateral consequences (calibrated to the post-HB 29 regime). (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attribute detention harm wholly to the county jail; the record tags it bodily_harm_indirect, locating the court's contribution in the bond decision.
+```
 
 ---
 
@@ -245,6 +321,25 @@ ANNOTATION: A court is, by design, primarily stopped at the level of its individ
 - [ ] Acknowledged — ANNOTATION: left unchecked. As a third-party record, the registry cannot record the court's acknowledgment of the SCBP-08 civic-trigger process; this would be supplied only by an authority filing.
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Court of Appeals of Ohio, Eighth Appellate District, and the Supreme Court of Ohio (appellate reversal); the Supreme Court of Ohio's judicial-discipline process (Office of Disciplinary Counsel / Board of Professional Conduct) and six-year-term elections; the Ohio General Assembly (whole-institution cessation via ORC Ch. 1901).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed and assessed for independence: appellate reversal (higher courts the municipal court cannot control), judicial discipline plus elections (Supreme Court process and the electorate), and legislative cessation. Per the record's R13 finding, decision-level and personnel-level stops are strong and independent; whole-institution cessation requires legislation. (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note appellate reversal addresses individual orders, not systemic patterns; the record records the appeal, discipline/election, and legislative paths together.
+```
 
 ---
 
@@ -292,6 +387,25 @@ The municipal court coordinates operationally with the Common Pleas court and co
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Case intake from CDP and other police plus private filers; the Clerk of the Cleveland Municipal Court; funding from the City (and Bratenahl); downstream systems (background-check, tenant-screening, credit) that operationalize the court's records (R60).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: case intake (Type 1), the clerk and municipal funding (Type 2), and the downstream commercial databases that operationalize the court's records (R60). (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the downstream databases as effects rather than dependencies; the record records them as the indirect-authority channel (R58/R60).
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -312,6 +426,25 @@ Case-assignment and docket-scheduling practices, charging decisions by the City 
 - [ ] Committed — ANNOTATION: left unmarked in a third-party record. The court reports statistics to the Supreme Court of Ohio, but no public commitment to a framework-style outcome-vs-declaration reconciliation (R79/R80) was located.
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Ohio Supreme Court case statistics and Rules of Superintendence (records, public access); the court's published criminal/traffic/civil dockets and the Housing Division eviction docket.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping records are the published dockets and dispositions and the court's reporting under Supreme Court superintendence; case records are publicly indexed. No proprietary scoring layer. (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that public indexing creates the lasting collateral effects captured at §4.6; the record treats the public docket as the transparency signal while flagging the retention concern.
+```
 
 ---
 
@@ -340,6 +473,25 @@ An external party can evaluate the court's scope, coercive ceiling, dispositions
 The principal restricted item is the PSA tool's internal methodology and case-level scoring (vendor IP / methodology). Source of restriction: vendor and methodology. Auditability mitigation: the developer publishes the general factor set, but case-level auditability is limited. ANNOTATION: under R67 this may alter the form of disclosure but does not eliminate the floor; the limitation is itself a finding (§7.1).
 
 *Rules addressed: R38, R40, R41, R42, R44, R50, R67, R81.*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Supreme Court of Ohio (superintendence; Rules of Superintendence on public access/records); the Eighth District Court of Appeals; the Board of Professional Conduct / Disciplinary Counsel; judicial elections; the Ohio Public Records Act.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Supreme Court superintendence, appellate review, judicial-conduct discipline, elections, and public-records access, all external to the trial court. (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that high-volume limited-jurisdiction courts receive less case-level scrutiny than their volume warrants; the record distinguishes available from exercised oversight.
+```
 
 ---
 
@@ -372,6 +524,25 @@ The court's functions could be transferred to the Cuyahoga County court structur
 Not yet attempted. No public record of a rehearsed or simulated wind-down; the §9.1 estimate is therefore estimated, not verified (R43).
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 1901 (the court exists by state statute; its territory and existence are set by statute); the Ohio General Assembly (creation, consolidation, or abolition); the six-year judgeships by election.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The court does not "end" in the ordinary sense; it exists by state statute and changes only through legislative action altering ORC Ch. 1901, or through the judgeships by election; no self-executing sunset. (Sources are the cited ORC Ch. 1901/2929 and Ohio Supreme Court superintendence provisions and public court records, with court facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat legislative consolidation of municipal courts as the realistic structural-change lever rather than dissolution.
+```
 
 ---
 

@@ -96,6 +96,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC §3313.66/.661/.662/.668 (suspension, expulsion, permanent exclusion, PreK-3 restrictions); OAC 3301-35-15 (restraint/seclusion; prone-restraint prohibition); Gun-Free Schools Act (20 U.S.C. §7961); IDEA (20 U.S.C. §1415(k)); ORC 3321 (compulsory attendance); governance under HB 269 (1998 mayoral board, reaffirmed 2002) and the 2012 Cleveland Plan (HB 525, CEO model).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (suspension up to 10 days, expulsion up to 80, permanent exclusion, restraint/seclusion, disciplinary records) and the "direct" classification verified against the cited statutes; the mayoral-appointed-board / CEO governance verified against public sources. The function acts on children whom the same government compels to attend (ORC 3321), so removal is exclusion from a compelled service. (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both" given disciplinary records transfer to other schools/authorities; the record keeps "direct" because the binding action falls on the student without an intermediary.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -117,6 +136,25 @@ anti_weaponization_acknowledged: false
 ANNOTATION: Protective measures that exist in public sources are statutory rather than self-declared: IDEA manifestation-determination review before a change of placement exceeding 10 days; OAC 3301-35-15 limits on restraint/seclusion and parental-notification duties; ORC 3313.668 limits on excluding the youngest grades. Whether CMSD's operational practice meets these floors is not determinable from public sources and is marked UNKNOWN where relevant below.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): CMSD enrollment (~34,000, 2025-26; ~90% economically disadvantaged); ORC 3321 (compulsory attendance, ages 6-18); the function can act on the entire enrolled population.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~34,000 enrolled students (down from ~70,000 two decades earlier); treated as non-consenting because Ohio compels attendance and CMSD is the default district for nearly all of Cleveland, with exit (private tuition/relocation) unaffordable for the district's predominantly low-income families. School-choice-within-district is a choice of building, not release from this authority. The figure anchors the §10.7 threshold range. (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could count only students actually disciplined in a year; the record uses the full enrolled population the function can act upon.
+```
 
 ---
 
@@ -153,6 +191,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a district pledge not to refer dis
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC 3313.66 (suspension <=10 days; expulsion <=80 days, longer for specified offenses), 3313.662 (permanent exclusion), 3313.668 (PreK-3 restrictions; no exclusion solely for unexcused absence); OAC 3301-35-15 (restraint/seclusion limits; prone restraint prohibited); Gun-Free Schools Act (one-year firearm expulsion, case-by-case reducible).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = in-school discipline, out-of-school suspension (<=10 days), expulsion (<=80 days, longer for specified offenses), recommendation for permanent exclusion, and physical restraint/seclusion within OAC limits; it cannot detain beyond school authority or impose criminal penalties. Verified against the cited statutes. (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note permanent exclusion (3313.662) is the most severe lever; the record records it explicitly.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 *All thresholds below are reconstructed candidates (produced_by: ai). They are not thresholds the authority has declared or committed to. They are stated as measurable conditions so that a reviewer or the authority can adopt, revise, or reject them.*
@@ -181,6 +238,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a district pledge not to refer dis
 - [x] Not applicable in a third-party record — the authority has not adopted the framework, so it has made no change-log commitment. This box is left unchecked per the third-party convention.
 
 *Rules addressed: R07, R08, R21, R22.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): OAC 3301-35-15 (restraint/seclusion injury; prohibited prone/locked seclusion; ODE/DEW annual reporting); ORC 3313.66 (notice/appeal) and IDEA (20 U.S.C. §1415(k), manifestation determination, 10-day rule); FERPA (20 U.S.C. §1232g, applicable to this public district); documented school-exclusion-to-disengagement/juvenile-justice pathways.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily (restraint/seclusion injury or prohibited prone/locked seclusion), agency-impairment (exclusion-days disproportionality by subgroup; exclusion without 3313.66 notice/appeal or IDEA manifestation review), informational sovereignty (disciplinary-record retention/transfer to law enforcement without contest - and note FERPA DOES apply to this public district, unlike private schools), and developmental/trajectory harm (the documented school-to-disengagement/juvenile-justice pathway). (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat discipline data under district policy as sufficient; the record frames disproportionality and process gaps as candidate triggers.
+```
 
 ---
 
@@ -221,6 +297,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a district pledge not to refer dis
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): The courts (Cuyahoga County Common Pleas / federal court; due process under Goss v. Lopez; IDEA); the Ohio Department of Education and Workforce (IDEA state complaints / due-process hearings; OAC 3301-35-15 restraint/seclusion complaints); Disability Rights Ohio (federal protection-and-advocacy entity).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from judicial review (Goss v. Lopez due process; IDEA), state administrative oversight (DEW IDEA and restraint/seclusion processes), and the federal protection-and-advocacy system, all external to the district and its mayoral-appointment chain. (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note these stops act case-by-case; systemic patterns may require class litigation or a DEW investigation.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 **6.1 — Type 1 dependencies (operational extensions, R64):**
@@ -253,6 +348,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a district pledge not to refer dis
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The mayoral-appointed Board of Education and CEO (governance under HB 269 / the Cleveland Plan); state and federal education funding conditioned on IDEA/civil-rights compliance; the ODE/DEW reporting framework.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the mayoral-appointed board/CEO governance, state and federal funding conditioned on IDEA and civil-rights compliance, and the DEW reporting/oversight framework. (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the mayoral-appointment chain reduces the board's independence from the executive - a governance-dependency nuance the record carries into §5/§8.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:** Reconstructed; publication status as observed.
@@ -269,6 +383,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a district pledge not to refer dis
 - [ ] Committed — left unchecked (third-party record). ANNOTATION: a complete record would compare observed exclusion outcomes (e.g., subgroup disproportionality) against the declared metric set; that comparison is the substance of R79 and is not a commitment a third party can make for the authority.
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): ODE/DEW discipline and restraint/seclusion reporting (suspension/expulsion counts, disproportionality data); the Ohio School Report Card; the student disciplinary record; IDEA manifestation-determination records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the discipline and restraint/seclusion data reported to ODE/DEW (including subgroup disproportionality), the disciplinary record, and IDEA process records; aggregate data are publicly reported while individual records are FERPA-protected. (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note subgroup disproportionality is visible in aggregate state data, enabling the §4.2 disproportionality trigger.
+```
 
 ---
 
@@ -293,6 +426,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a district pledge not to refer dis
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Ohio Department of Education and Workforce (discipline/restraint reporting and complaint processes); the courts; Disability Rights Ohio; FERPA/IDEA federal oversight; the mayoral-appointed board (internal governance).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from DEW reporting/complaints, the courts, the federal P&A system, and FERPA/IDEA federal oversight (external), plus the mayoral-appointed board's internal governance, whose independence from the executive is limited. (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the mayoral-appointment structure means the board is not an independent check on the administration; external oversight (courts, DEW) carries more weight.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:** Not separable as a standalone wind-down — the exclusion authority is a statutory power of an Ohio school district and ends only if the legislature removes it or the district ceases to operate. A change in *practice* (ending exclusionary discipline, ending restraint/seclusion) is achievable on a policy timeline of one school year. Full removal of the statutory power: indefinite absent legislative action. **This is a structural finding under R28/R61 (see §10.3).**
@@ -314,6 +466,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a district pledge not to refer dis
 **9.7 — Reversibility verification (R43):** No public-source evidence that any dismantling or practice-removal has been rehearsed or simulated. The §9.1 estimate is therefore estimated, not verified.
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 3313 / the Cleveland Plan (the district and this function exist by statute; governance set by HB 269/HB 525); no sunset; the function persists as long as the district operates.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The disciplinary function does not "end" in the ordinary sense; it persists as long as the district operates under ORC Ch. 3313 and the Cleveland Plan; changes would come through statute (e.g., a return to an elected board, under active debate) or revised discipline policy. (Sources are the cited ORC 3313 / IDEA / Gun-Free-Schools-Act provisions and OAC 3301-35-15, with CMSD's governance and enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a statutory governance change (elected board) or a discipline-policy overhaul as the realistic structural-change lever.
+```
 
 ---
 

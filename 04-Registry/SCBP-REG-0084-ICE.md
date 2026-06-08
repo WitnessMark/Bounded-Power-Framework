@@ -108,6 +108,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): U.S. Immigration and Customs Enforcement (a DHS agency created by the Homeland Security Act of 2002; Acting Director Todd M. Lyons, 2026); two lines - Enforcement and Removal Operations (ERO: arrest, detain, remove noncitizens, issue detainers) and Homeland Security Investigations (HSI: cross-border criminal investigations); it operates/contracts a civil immigration-detention system (over 200 facilities), executes removal orders, conducts worksite/field enforcement, and runs investigative/surveillance systems; framework - the INA (8 U.S.C. 1101 et seq.), the Homeland Security Act, 8 CFR Parts 1003/241.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "direct" classification verified against the INA/HSA framework and DHS/ICE data; ICE's arrest, detention, and removal actions are binding on the noncitizens subject to them. Immigration adjudication occurs in DOJ's EOIR (immigration courts), not Article III courts. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could split ERO (enforcement) from HSI (investigations) into separate records; the record keeps the agency-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -149,6 +168,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The noncitizens subject to its enforcement - as of Feb 26, 2026, ~66,978 in detention and a non-detained docket of ~7.3 million (including ~1.6 million with final removal orders) - plus their families and communities; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the noncitizens subject to detention and removal (the cited Feb 2026 figures) plus their families and communities - the top aggregate bracket. The figure anchors the §10.7 threshold range. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to the detained docket only; the record records the far larger non-detained docket as well.
+```
 
 ---
 
@@ -200,6 +238,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The INA/HSA framework (arrest and detain noncitizens - mandatory for some categories, discretionary for others; execute removal orders; issue detainers; conduct worksite/field enforcement; investigate cross-border crime via HSI); the bounds of the INA, the Constitution (due process), the EOIR immigration courts and the BIA, and Article III review (the 2025 Supreme Court decision Smith v. DHS required periodic 90-day custody reviews to limit prolonged detention); the fact that it is civil, not criminal, detention.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a federal civil-enforcement and detention power - arrest, detain, remove, investigate - bounded by the INA, due process, the EOIR/BIA, and Article III review (Smith v. DHS the recent example), and distinct from criminal prosecution. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note mandatory-detention categories narrow ICE's discretion in some cases and widen it in others; the record records the statutory ceiling.
+```
 
 ---
 
@@ -257,6 +314,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates targeting EXCESS harm above the lawful enforcement floor: detention conditions and in-custody deaths (2025 was described, in congressional correspondence, as a record year for ICE-detention deaths, including reported suicides and documented medical-care and provider-payment failures); wrongful detention (including of citizens); family separation; and due-process compression (e.g., EOIR's Feb 2026 streamlined hearings as short as ~30 minutes). Measured against the constitutional/statutory floor, not the authorized enforcement function.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates following the framework's excess-harm convention - in-custody deaths/conditions, wrongful detention, family separation, and due-process compression - measured against the constitutional/statutory floor, drawing on documented congressional and oversight correspondence. Stated neutrally. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight in-custody deaths and wrongful detention as the gravest; the record records them among the excess-harm thresholds, distinct from lawful enforcement.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -306,6 +382,25 @@ STOP PATH 3 — Executive/independent oversight + state/local non-cooperation
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The EOIR immigration courts and the BIA (adjudication, bond, appeal); Article III courts via habeas and review (Smith v. DHS the recent example); the DHS Office of Inspector General; Congress (funding and oversight); and litigation by detainees and advocates. Oversight bodies and congressional members have, in 2025-26, raised documented concerns about reduced internal oversight and restricted inspections amid expanded enforcement.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the EOIR/BIA, Article III habeas/review, the DHS OIG, Congress, and detainee/advocate litigation - with documented 2025-26 concerns about reduced oversight access noted neutrally. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the immigration courts sit within the executive (DOJ), not Article III - a structural feature affecting independence; the record records both the EOIR and the Article III backstop.
+```
 
 ---
 
@@ -360,6 +455,25 @@ STOP PATH 3 — Executive/independent oversight + state/local non-cooperation
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Congressional authorization and appropriations (e.g., the 2025 OBBBA funding); the INA framework; DHS direction and DOJ's EOIR; detention contractors and facilities; and data/enforcement infrastructure.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: congressional authorization/appropriations, the INA framework, DHS/EOIR, detention contractors and facilities, and enforcement infrastructure. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ICE's reliance on contracted detention capacity is a structural dependency; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -384,6 +498,25 @@ STOP PATH 3 — Executive/independent oversight + state/local non-cooperation
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Detention-population and removal data; the non-detained docket; in-custody death reports; OIG findings; and EOIR caseload data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are detention/removal data, the non-detained docket, in-custody death reports, OIG findings, and EOIR caseload data - ICE publishes statistics, though oversight access has been contested. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note in-custody death and conditions data are the signals most tied to the excess-harm thresholds; the record records them.
+```
 
 ---
 
@@ -429,6 +562,25 @@ STOP PATH 3 — Executive/independent oversight + state/local non-cooperation
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The EOIR/BIA and Article III courts; the DHS OIG; Congress (with recent oversight-access disputes); advocacy organizations and the press; and detainee litigation.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the immigration and Article III courts, the DHS OIG, Congress, advocacy organizations and the press, and detainee litigation - with documented recent disputes over oversight access. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the contested oversight access is itself a live issue; the record records it neutrally.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -468,6 +620,25 @@ STOP PATH 3 — Executive/independent oversight + state/local non-cooperation
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ICE persists under the Homeland Security Act; its leadership turns over by appointment; enforcement priorities shift markedly by administration; structural change requires congressional action; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ICE does not "end" in the ordinary sense; leadership turns over by appointment, priorities shift by administration, and structural change requires congressional action. (Sources are the INA and Homeland Security Act framework, DHS/ICE data, and documented oversight reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the wide administration-to-administration variation in enforcement posture; the record records the statutory permanence of the agency.
+```
 
 ---
 

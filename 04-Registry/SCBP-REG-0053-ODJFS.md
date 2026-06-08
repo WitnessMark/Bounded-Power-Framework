@@ -199,6 +199,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ODJFS's enabling framework as Ohio's cabinet department for public assistance and workforce programs - SNAP/Food Assistance and Ohio Works First (TANF) eligibility and termination; Unemployment Compensation (eligibility, weekly amount, overpayment recoupment via wage garnishment, tax intercept, civil action); IV-D child support (establish/modify/enforce orders; income withholding, tax-refund intercept, professional and driver's-license suspension, liens); adult protective services.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "both" classification verified against the SNAP/UC/IV-D frameworks; direct = benefit determinations, garnishment, intercept, and license-suspension referrals, indirect = the county agencies it supervises (R58). UPDATE: since the record was drafted, Ohio's child welfare and publicly-funded child-care functions transferred to the new Department of Children & Youth (DCY, created in the FY24-25 budget; operational across the 2026-27 biennium), so the §1.2 references to "child welfare" and "child care licensing" now sit with DCY (warranting its own record); SNAP/TANF, child support, unemployment, and adult protective services remain with ODJFS (Director Matt Damschroder). (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could split ODJFS into per-program records (UC vs SNAP vs IV-D), each with distinct coercion; the record keeps the department-level scope and points to the per-program detail.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -328,6 +347,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Benefit applicants and recipients, UC claimants, and child-support obligors and obligees statewide (millions across programs); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans benefit recipients, UC claimants, and child-support parties statewide; the figure anchors the §10.7 threshold range. (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to a single program's caseload; the record uses the combined department reach.
+```
 
 ---
 
@@ -490,6 +528,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The SNAP/UC/IV-D statutory ceiling - determine and terminate benefits (SNAP/OWF) on fraud/overpayment/non-cooperation; set and recoup UC (garnishment, tax intercept, civil action); establish/modify/enforce child support (income withholding, refund intercept, license suspension, liens) - bounded by federal program rules and due-process notice/hearing; child-welfare and child-care licensing now sit with DCY.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is direct economic coercion - benefit termination, garnishment, tax intercept, and license-suspension referral - bounded by federal program rules and due-process requirements, with child-welfare/child-care authority now transferred to DCY. (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank child-support license suspension (which can cost a person their livelihood) as the heaviest edge; the record records it within the IV-D ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -613,6 +670,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: benefit loss correlating with health effects (child-welfare bodily-harm thresholds now belong to DCY/county records); overpayment determinations (UC/SNAP/OWF) reversed on first-level appeal above a benchmark (systemic error); more than 5% of child-support license suspensions improper; ecological None.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - benefit-loss health effects, overpayment-reversal rates as a systemic-error signal, and improper license suspensions - with the child-welfare bodily-harm pathway now resolving to DCY/county records and the ecological prong None. (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight wrongful benefit termination as the heaviest direct harm; the record records it via the appeal-reversal rate.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -717,6 +793,25 @@ STOP PATH 4 — Ohio General Assembly oversight
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Administrative hearings and appeals (state hearing rights; federal SNAP due process; UC and IV-D appeal tracks); the courts; federal program oversight (USDA FNS for SNAP, U.S. DOL for UC, federal OCSE/IV-D for child support); the General Assembly.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from administrative hearing/appeal rights, the courts, federal program oversight, and the legislature - due-process notice and hearing is the front-line check on each adverse determination. (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the hearing right is only as strong as claimants' ability to use it; the record records the appeal tracks as the structural stop.
+```
 
 ---
 
@@ -878,6 +973,25 @@ STOP PATH 4 — Ohio General Assembly oversight
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Federal program authority and funding (SNAP, TANF, UC, IV-D); the county Job and Family Services agencies it supervises; the Ohio Benefits eligibility system; employer wage data and tax-intercept mechanisms; the General Assembly.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: federal program authority/funding, the county agencies it supervises, the Ohio Benefits system, wage/tax-intercept mechanisms, and the legislature. (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the federal-funding dependency means federal rules set much of the program floor; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -946,6 +1060,25 @@ STOP PATH 4 — Ohio General Assembly oversight
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Caseload and error-rate data; appeal-reversal rates; overpayment/recoupment data; UC trust-fund status.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are caseload and error-rate data, appeal-reversal rates, overpayment/recoupment data, and UC trust-fund status; federal program reporting drives much of the published metrics. (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note federal error-rate measurement (esp. SNAP) is a distinctive external signal; the record records it.
+```
 
 ---
 
@@ -1039,6 +1172,25 @@ STOP PATH 4 — Ohio General Assembly oversight
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Federal program agencies (FNS, DOL, OCSE); administrative hearing officers and the courts; the Ohio Auditor; the General Assembly; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from federal program agencies, hearing officers and courts, state audit, the legislature, and the press - a layered federal/state oversight environment. (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note federal program oversight is the most consequential external check; the record records it among the watchers.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -1128,6 +1280,25 @@ STOP PATH 4 — Ohio General Assembly oversight
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The department persists under statute; the Director serves at the Governor's pleasure; programs are continuously re-authorized by federal and state law (the recent DCY reorganization shows functions can be moved); no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The department does not "end" in the ordinary sense; the Director serves at the Governor's pleasure and programs are continuously re-authorized, with the recent DCY reorganization showing functions can be statutorily moved. (Sources are ODJFS's statutory framework (SNAP/TANF, UC, and IV-D child support) and the 2023-24 reorganization record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat reorganization (as with DCY) as the realistic structural-change lever rather than sunset.
+```
 
 ---
 
@@ -1277,7 +1448,7 @@ Role / position within or relationship to the authority:
 Date: 2026-05-27
 Contact for follow-up (email or other): via the Bounded Power Framework
                           repository
-                          (https://github.com/WitnessMark/Frameworks).
+                          (https://github.com/WitnessMark/Bounded-Power-Framework).
 ```
 
 ---

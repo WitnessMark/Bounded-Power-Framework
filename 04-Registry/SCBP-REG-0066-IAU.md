@@ -142,6 +142,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The IAU (founded 1919; HQ Paris; ~12,000 individual members plus national/country members); the internationally recognized authority for the classification and official naming of celestial objects and their surface features; its instruments - General Assembly resolutions adopting definitions/taxonomy (the 2006 Resolution B5 defining "planet," "dwarf planet," and "small Solar System body," reclassifying Pluto); the nomenclature working groups and the Minor Planet Center (assigning official names/designations of planets, moons, minor planets, comets, exoplanets, and surface features); and the published standard nomenclature, constants, and reference systems.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect / standards-setting - the IAU's power is recognitional: it confers or withholds official recognition of a name or classification, which the scientific community adopts voluntarily but near-universally; it commands no force and deprives no one of liberty or property. Founding, structure, and Resolution B5 verified against public sources. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could argue the IAU has no "power" in the coercive sense at all; the record records its genuine monopoly on official scientific nomenclature as an epistemic/communicative authority.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 > ANNOTATION: The IAU "acts upon" no one in the coercive sense. Its reach is over a *shared vocabulary*: the people who must use IAU nomenclature and classifications to participate in, teach, publish, or build software for astronomy. Those people did not individually consent to the IAU, and the cost of not using its standards is professional unintelligibility — a "voluntary-but-stuck" exposure under §2.3. There is no penalty, only non-recognition.
@@ -192,6 +211,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The global astronomical community and, more broadly, everyone who relies on a common scientific naming/classification standard; the record's affected estimates.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the astronomical community and the broader public that relies on a shared naming/classification standard; adoption is voluntary but effectively universal. The figure anchors the §10.7 threshold range. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note there is no "non-consenting" set in the coercive sense; the record records the community of voluntary adopters.
+```
 
 ---
 
@@ -278,6 +316,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The IAU's recognitional ceiling - adopt definitions and taxonomy by resolution; assign/approve official names and designations; publish the standard nomenclature/constants/reference systems; and confer or withhold official recognition; the limits that it cannot compel usage, enforce against dissent, or prevent informal naming (its only sanction is non-recognition). The IAU explicitly disclaims and does not recognize commercial "buy a star" naming.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is bounded entirely to recognition - definitions, names, and published standards - with non-recognition as the only sanction; the IAU's public refusal to recognize commercial star-naming is a documented self-limitation of its recognition power. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the commercial-naming disclaimer shows an authority declining to monetize its recognition; the record records it as a bounded-power feature.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: Every threshold below is a third-party reconstruction (`produced_by: ai`), stated as a candidate measurable condition. The IAU has not declared these thresholds. Because the authority is non-coercive, three of the six core categories are marked Not applicable rather than fitted with invented thresholds; the live categories are agency impairment (process accessibility), generational binding (the permanence of names), and communicative suppression (monopoly of official nomenclature).
@@ -355,6 +412,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates, all in the epistemic/communicative register: a classification or naming decision that marginalizes a community's claim or sows confusion (the Pluto reclassification's public controversy is the canonical example); naming choices that encode bias (addressed by the working groups' diversity/decolonization efforts); and the reputational effect of non-recognition. No bodily, economic, or liberty harm.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates confined to the communicative register - contested classifications, biased naming, and the effect of non-recognition - with no bodily, economic, or liberty harm available to this authority. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat these as non-harms (mere scientific housekeeping); the record records the communicative-authority dimension as the relevant bounded power.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: For a voluntary, recognition-based authority the strongest stop is unusually direct and entirely external — the community can simply decline to adopt. Independence is assessed against that fact. Two of the three paths below need no IAU cooperation whatsoever; the third (the General Assembly's revision power) is internal-but-distributed and is annotated as such.
@@ -420,6 +496,25 @@ STOP PATH 3 — The General Assembly's revision and rescission power
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The General Assembly's own deliberative/voting process (members can revise resolutions); the voluntary nature of adoption (the community can reject or ignore a decision); scientific debate and publication; national astronomical bodies; the absence of any enforcement power.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the IAU's own deliberative process, the voluntary nature of adoption, scientific debate, national bodies, and the simple absence of any enforcement power. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the ultimate check is that recognition only works by consent; the record records that as the binding limit.
+```
 
 ---
 
@@ -497,6 +592,25 @@ STOP PATH 3 — The General Assembly's revision and rescission power
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Its members and national adhering bodies (the source of its legitimacy); the voluntary adoption of its standards by journals, agencies, and astronomers; the Minor Planet Center and working-group infrastructure; the continued consensus that one common standard is valuable.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the membership and national bodies that legitimize it, voluntary adoption by the field, the nomenclature infrastructure, and the consensus value of a single standard. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the IAU's authority is entirely consent-dependent; the record records that as its defining dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -531,6 +645,25 @@ STOP PATH 3 — The General Assembly's revision and rescission power
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Adopted resolutions; the published nomenclature and designation databases; working-group reports; General Assembly proceedings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are adopted resolutions, the published nomenclature/designation databases, working-group reports, and General Assembly proceedings - all public. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the transparency of the resolution process is itself the accountability mechanism; the record records the public outputs.
+```
 
 ---
 
@@ -573,6 +706,25 @@ STOP PATH 3 — The General Assembly's revision and rescission power
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The global scientific community (peer review, debate); national astronomical societies; the press and public (the Pluto decision drew global attention); the membership.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the scientific community's peer review and debate, national societies, the press/public, and the membership - a decision that fails to persuade simply is not adopted. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note public/scientific reaction is the only real check; the record records it.
+```
 
 ---
 
@@ -627,6 +779,25 @@ STOP PATH 3 — The General Assembly's revision and rescission power
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The IAU persists as an international scientific union; its decisions are revisable by future General Assemblies; its authority would "end" only if the community stopped treating its recognition as authoritative - a consent-based, not legal, persistence; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The union does not "end" in the ordinary sense; its decisions are revisable and its authority persists only so long as the community treats its recognition as authoritative - a consent-based persistence. (Sources are the IAU's statutes, resolutions, and nomenclature framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note its authority could erode without any formal act, simply by loss of consensus; the record records that consent-based fragility.
+```
 
 ---
 

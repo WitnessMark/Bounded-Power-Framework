@@ -111,6 +111,25 @@ The coercive force experienced by people — disability denials, benefit cessati
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Social Security Act; the SSA as the agency administering OASDI (Title II) and SSI (Title XVI); the executive/coordinating layer (Commissioner Frank Bisignano) - agency-wide policy, regulations/rulings/POMS binding every component and the state DDS offices, SSN-issuance standards, budget (LAE allocation), leadership designation, the agency's data-sharing posture (Privacy Act, Social Security Act, IRC), and litigation.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect under the coordinating-layer convention; the executive sets policy/rules/budget/data-posture, while the coercive force (disability denials/cessations, overpayment clawbacks, SSN refusals, OIG investigations, ALJ adjudications) is exercised by the directed sub-bodies and resolves to per-instrument records. Leadership verified against public sources. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both," counting agency-wide rules (e.g., the overpayment-recovery rate) as direct coercion; the record keeps "indirect" with the instruments handed off.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -143,6 +162,25 @@ Approximately 330 million. Of the affected population, the framework's non-conse
 - [x] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — disability claimants with cognitive impairments, persons assigned representative payees, decedents' estates.
 
 Protective measures publicly documented include: representative payee designation for beneficiaries unable to manage their own funds; ALJ-level due process review of denied disability claims; SSI eligibility protections for children; statutory requirement that personally identifiable information be safeguarded under the Privacy Act.
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): OASDI and SSI beneficiaries and applicants nationwide (tens of millions), plus SSN holders; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the nationwide OASDI/SSI beneficiary and applicant population plus SSN holders; the figure anchors the §10.7 threshold range. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to a specific program or instrument; the record uses the agency-wide reach at the coordinating layer.
+```
 
 ---
 
@@ -203,6 +241,25 @@ At the coordinating-layer scope, the executive layer commits structurally to the
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Social Security Act (the executive's direct ceiling - agency-wide policy, binding regulations/POMS, SSN-issuance standards, budget allocation, leadership designation, and data-sharing posture); the operationalized coercive ceiling (benefit determination/termination, overpayment recovery, SSN issuance, OIG investigation, ALJ adjudication) handed off to the per-instrument records. A coordinating-layer policy choice with direct downstream effect is the overpayment-recovery rate - the default clawback was returned to 100% in 2025 (reversing the 2024 cap at 10%).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The executive's own direct ceiling is governance - policy, POMS/regulations, SSN standards, budget, leadership, data-posture - while the coercive instruments resolve to the per-instrument records; the 2025 return to a 100% default overpayment clawback is recorded as a coordinating-layer policy choice with direct downstream effect. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the clawback-rate choice as direct coercion warranting a "both" classification; the record records it in §3 while routing recovery mechanics to the per-instrument record.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 `ANNOTATION: At the coordinating-layer scope, most §4 thresholds correctly resolve to "UNKNOWN at the executive level — see per-department Mechanism Records," per the bundle's coordinating-layer protocol. The two harm categories declared below (4.2 agency impairment and 4.6 informational sovereignty) are those the coordinating layer itself directly governs at an agency-wide level. The remaining categories are handed off; the failure to avoid here is upward fabrication of department-level specifics.`
@@ -256,6 +313,25 @@ At the coordinating-layer scope, the executive layer commits structurally to the
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Most §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers (benefit denial/termination linked in research to adverse health outcomes - bodily-indirect, per-dept). The coordinating layer directly governs administrative-process design: a candidate agency-impairment threshold is the 800-number average speed of answer exceeding 30 minutes for two consecutive months, or the initial disability-claims pending caseload exceeding 1.0 million for two consecutive quarters (FY2026 figures: ~853,000 backlog, down from 1.27M; ~6.6-minute average wait). Ecological None; communicative-suppression Not applicable (the agency publishes actuary, Trustees, and OIG reports); generational binding handed to a Congress-and-Trustees record.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds mostly resolve to per-instrument records, with the coordinating layer directly governing administrative-process design - the candidate agency-impairment threshold uses published FY2026 service-level figures (800-number wait, disability backlog) as the reference. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the 100% overpayment clawback as the heaviest coordinating-layer harm choice; the record records it in §3 and routes recovery to the per-instrument record.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 **STOP PATH 1 — Congressional action.**
@@ -296,6 +372,25 @@ At the coordinating-layer scope, the executive layer commits structurally to the
 - [ ] Acknowledged — left unchecked because this is a third-party-produced record; the authority itself has not acknowledged this commitment under this framework.
 
 `ANNOTATION: Stop paths 1, 2, and 4 are robustly independent. Stop path 3 (presidential removal) is structurally independent of the agency itself but is within the same executive branch; whether to count it as fully independent depends on framework interpretation. It is included because, in practice and in recent caselaw, it functions as a stop path against the agency's executive layer.`
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The administrative appeal chain (reconsideration -> ALJ hearing -> Appeals Council -> federal-court review); the SSA Office of the Inspector General; Congress (Social Security Act amendment and appropriation; the Social Security Fairness Act is a recent example); the Privacy Act and the courts (on data-sharing).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the multi-step administrative appeal chain culminating in federal-court review, the SSA OIG, Congress, and the Privacy Act/courts on data-sharing. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the appeal chain's effectiveness depends on wait times the agency itself sets; the record records both the appeal right and the §4.2 service-level threshold.
+```
 
 ---
 
@@ -359,6 +454,25 @@ Affected parties can usually distinguish only with effort — the agency's commu
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Congress (the Social Security Act, the trust funds, the LAE appropriation); the state DDS offices (initial disability determinations under federal direction); the Treasury disbursement system; the data systems and inter-agency data; the OIG.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: congressional authority/trust funds/appropriation, the state DDS offices, the Treasury disbursement system, the data systems, and the OIG. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note initial disability determinations are made by state DDS offices, not SSA directly; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics (at the coordinating-layer scope):**
@@ -391,6 +505,25 @@ At the coordinating-layer scope, the following influences are documented or reas
 **7.4 — Outcome-versus-declaration check:**
 - [ ] Committed — left unchecked because this is a third-party-produced record. The agency does conduct outcome reporting through its Annual Performance Plan, Agency Financial Report, and OIG audits; whether that infrastructure satisfies R79/R80 in framework terms is a question for the authority's own filing.
 - [ ] Cannot commit
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Published performance data (800-number speed of answer, disability backlog and hearing wait times, my Social Security usage); the Trustees Report; OIG audits; the Statistical Supplement.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the agency's published performance data, the Trustees Report, OIG audits, and the Statistical Supplement - SSA performance reporting is substantially public. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note service-level metrics are the coordinating layer's most direct accountability signal; the record records them in §4.2.
+```
 
 ---
 
@@ -430,6 +563,25 @@ The following are documented from public sources:
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Congress (and the GAO); the SSA Office of the Inspector General; the federal courts (via the appeal chain); the Office of the Chief Actuary and the Trustees; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Congress/GAO, the SSA OIG, the federal courts, the independent Chief Actuary and Trustees, and the press - a layered environment, though recent service-level and data-posture changes drew intense scrutiny. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the independent Chief Actuary is a distinctive internal-but-independent check; the record records it among the watchers.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:**
@@ -461,6 +613,25 @@ Could the coordinating layer be dissolved without destabilizing services beyond 
 
 **9.7 — Reversibility verification:**
 No public record of a rehearsed dismantling, simulated shutdown, or other reversibility verification exists. Per R43, the §9.1 declaration is treated as estimated (UNKNOWN), not verified.
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The agency persists under the Social Security Act; the Commissioner serves a fixed statutory term and turns over by appointment; programs are continuously authorized by statute and the trust funds; congressional action for structural change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The agency does not "end" in the ordinary sense; the Commissioner turns over by appointment and the programs are continuously authorized by statute and the trust funds, with structural change requiring congressional action. (Sources are the Social Security Act, SSA regulations/POMS, and the agency's public performance reporting; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the trust-fund solvency horizon is the real long-term constraint on the programs; the record routes that generational question to a Congress-and-Trustees record.
+```
 
 ---
 

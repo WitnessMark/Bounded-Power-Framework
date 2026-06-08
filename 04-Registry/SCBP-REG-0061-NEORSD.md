@@ -114,6 +114,25 @@ The District issues binding directives (rates, fees, discharge-permit conditions
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 6119 (regional water/sewer district); the District serving Cleveland and ~62 communities (CEO Kyle Dreyfuss-Wells); its powers - require properties to be served by and pay for regional treatment; set sewer rates and a parcel-based regional stormwater fee and certify delinquent charges as county liens; issue/condition/enforce industrial discharge permits under its Sewer Use Code (monitoring, surcharges, civil penalties, permit suspension/revocation, Board hearings); construct/acquire facilities incl. by eminent domain (ORC Ch. 6119); discharge treated effluent and combined-sewer overflows under federal/state NPDES permits; three plants (Easterly, Southerly, Westerly), ~80-90 billion gal/yr, ~344 mi interceptors, ~489 mi stormwater system.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against ORC Ch. 6119 and the District's permits; its rate/fee/lien/permit directives bind without an intermediary. Scale and the consent-decree / stormwater-fee history verified against public sources. (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the parcel-level impervious-surface classification has an indirect-shaping character; the record records the dominant direct character.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories (select all that apply):**
@@ -147,6 +166,25 @@ Approximately 1,000,000 — effectively the entire served population. There is n
 ANNOTATION: The relevant vulnerability is economic. The District maintains income-based assistance (Homestead and Affordability/Rate Reduction discounts of ~40% for qualifying low-income, senior, or disabled homeowners; a Crisis Assistance program; and a Water and Sewer Plumbing Assistance Program). These mitigate but do not eliminate exposure for households near or below 200% of the Federal Poverty Level, for whom unpaid charges can be certified as a property-tax lien.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The properties and ratepayers of Cleveland and the ~62 member communities (plus the industrial dischargers it permits); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the properties and ratepayers across the service area plus permitted dischargers; all within the area are non-consenting (mandatory connection/charge). The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish residential ratepayers from permitted industrial dischargers; the record uses the combined service-area reach.
+```
 
 ---
 
@@ -194,6 +232,25 @@ The District is classified as direct (§1.3). To the limited extent it produces 
 Restricted effects the District cannot directly produce (e.g., disconnecting a household's water service) may not be achieved by proxy. ANNOTATION: This is a third-party reconstruction. A live structural question under R66/R72 is whether the District's sewer charges, collected through a shared billing system whose operator can disconnect water and place liens, achieve a coercive collection effect the District does not itself hold. This is surfaced in §6.8.
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 6119 (mandate connection and charge for regional treatment; set sewer rates and the regional stormwater fee and lien delinquencies to the county; permit/penalize/suspend industrial dischargers under the Sewer Use Code; acquire property by eminent domain; discharge under NPDES permits); the bounds of ORC Ch. 6119, the courts (the stormwater fee was challenged as an unvoted tax and upheld as a lawful fee by the Ohio Supreme Court in 2015), and the federal/state discharge permits. The District is itself a regulated entity - it operates under the Project Clean Lake federal consent decree.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a direct utility/regulatory power - mandatory connection and charge, rate/fee setting and liens, discharge permitting and penalties, and eminent domain - bounded by ORC Ch. 6119, the courts (which upheld the stormwater fee as a fee not a tax in 2015), and the District's own federal/state discharge obligations. (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the unvoted parcel stormwater fee and eminent domain as the heaviest edges; the record records them with the litigation that tested the fee.
+```
 
 ---
 
@@ -245,6 +302,25 @@ ANNOTATION: This is a first-person commitment the authority makes about itself; 
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: rate/fee burden and lien enforcement on properties (a regressive-cost concern); industrial-permit penalties; and the environmental pathway it both causes and remediates - combined-sewer overflows to Lake Erie, the very harm the Project Clean Lake consent decree (a 25-year, ~$3B program; ~2 billion gallons/year of overflow eliminated as of 2023) is reducing under the Clean Water Act.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - rate/fee/lien burden, industrial-permit penalties, and the CSO environmental pathway the District both produces and is under federal order to reduce (Project Clean Lake). (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the unvoted stormwater fee/lien as the heaviest direct burden; the record records it alongside the CSO environmental pathway.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > Note: In this third-party record, the stop paths below are reconstructed from public sources. Their independence is described as it appears in public law and structure, not as the District has declared it.
@@ -286,6 +362,25 @@ ANNOTATION: This is a first-person commitment the authority makes about itself; 
 ANNOTATION: This acknowledgment is a first-person commitment by the authority; in a third-party record it is left unmarked. The structural avenues that would carry a civic trigger (regulators, courts, public Board process) are documented above.
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The U.S. District Court (N.D. Ohio, REG-0056) and EPA/DOJ/Ohio EPA (enforcing the Project Clean Lake consent decree); the Ohio courts (which tested and upheld the stormwater fee, and review rate/permit/eminent-domain actions); the District's Board and its administrative-hearing process; ratepayers and member communities.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the federal court and EPA/DOJ/Ohio EPA enforcing the consent decree, the Ohio courts (which upheld the fee and review District actions), the Board's hearings, and ratepayers/communities - notably, this coercive authority is itself bound and policed by a federal court consent decree. (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note member communities have limited exit (the district is regional and mandatory); the record records the courts and the consent decree as the operative checks.
+```
 
 ---
 
@@ -331,6 +426,25 @@ ANNOTATION: First-person assertion; left unmarked in a third-party record.
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): ORC Ch. 6119 authority; ratepayer revenue and the bond market (the ~$3B capital program); the EPA/DOJ consent decree and NPDES permits; the member communities' local collection systems that feed the interceptors; the county (lien collection); the U.S. District Court (decree oversight).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: statutory authority, ratepayer/bond financing, the consent decree and NPDES permits, the member communities' feeder systems, the county for lien collection, and the federal court's decree oversight. (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the District depends on member communities' local sewers it does not own; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -353,6 +467,25 @@ Capital-program sequencing and value-engineering decisions under the consent dec
 ANNOTATION: First-person commitment; left unmarked in a third-party record. The closest public analogue is consent-decree progress reporting and the independent annual financial audit.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Rate and fee schedules; NPDES compliance data (>4,700 compliance points/year); consent-decree progress reporting (projects complete, overflow volume reduced); Board proceedings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are rate/fee schedules, NPDES compliance data, consent-decree progress reporting, and Board proceedings - much is public. (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the consent-decree reporting provides unusually granular public progress data; the record records it.
+```
 
 ---
 
@@ -384,6 +517,25 @@ No broad trade-secret claim is evident from public sources. Restricted categorie
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The U.S. District Court and EPA/DOJ/Ohio EPA (consent-decree compliance); the Ohio courts; the Board; ratepayers and member communities; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the federal court and environmental regulators (consent-decree compliance), the Ohio courts, the Board, ratepayers/communities, and the press - the consent decree imposes unusually structured external monitoring. (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the federal-court decree is a stronger ongoing monitor than typical for a local utility; the record records it.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:**
@@ -411,6 +563,25 @@ Could not be dissolved without destabilizing an essential regional service (R51/
 No public source indicates the District has rehearsed or simulated dismantling/transfer. The §9.1 timeline is therefore treated as estimated, not verified (R43).
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The District persists under ORC Ch. 6119; the Project Clean Lake consent decree has a defined ~25-year term (to ~2036), after which that specific federal oversight concludes while the District continues; legislative/charter action for structural change; no sunset of the District itself.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The District does not "end" in the ordinary sense; the consent decree has a defined term after which that federal oversight concludes (the District continues), and structural change requires legislative/charter action. (Sources are ORC Ch. 6119, the District's Sewer Use Code and NPDES permits, the Project Clean Lake federal consent decree, and the stormwater-fee litigation record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the consent decree's conclusion (~2036) changes the oversight posture without ending the District; the record records that distinction.
+```
 
 ---
 

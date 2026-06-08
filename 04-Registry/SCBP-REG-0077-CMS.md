@@ -102,6 +102,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Centers for Medicare & Medicaid Services (an HHS agency; Administrator Dr. Mehmet Oz) administering Medicare and overseeing state Medicaid/CHIP and the ACA Marketplace; framework - the Social Security Act (Titles XVIII Medicare, XIX Medicaid, XXI CHIP), the ACA, 42 CFR; functionally it sets conditions of participation, reimbursement methods/rates, and binding program rules, and can deny/suspend reimbursement, impose conditions, and exclude providers from federal health programs; it covers ~160 million people.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against the Social Security Act and CMS rules; direct over providers/facilities/insurers/contractors/beneficiaries (binding rules, payment, participation), indirect over the wider market via pricing benchmarks and fiscal commitments (R58). Leadership and scale verified against public sources. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could split CMS into per-program records (Medicare vs Medicaid vs Marketplace); the record keeps the agency-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -133,6 +152,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The ~160 million Medicare/Medicaid/CHIP/Marketplace beneficiaries, plus the providers, facilities, insurers, and contractors it pays and regulates; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the ~160 million beneficiaries plus the providers/insurers/contractors CMS pays and regulates - the top aggregate bracket. The figure anchors the §10.7 threshold range. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish beneficiaries from regulated providers; the record records the combined reach.
+```
 
 ---
 
@@ -174,6 +212,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Social Security Act / ACA (set conditions of participation, reimbursement methods and rates, and binding program rules; deny/suspend reimbursement; exclude providers from federal programs; and, under the IRA, negotiate Medicare drug prices); the bounds of the statutes, congressional appropriation, the APA rulemaking process, and the courts; the limits that it does not legislate (Congress) or itself deliver care.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is the purchasing and rule-making power of the largest single US healthcare payer - rates, conditions of participation, exclusion, and (under the IRA) drug-price negotiation - bounded by statute, appropriation, the APA, and the courts. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank provider exclusion (a death sentence for a Medicare-dependent provider) as the sharpest edge; the record records it within the payer ceiling.
+```
 
 ---
 
@@ -226,6 +283,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: coverage/eligibility changes reducing access (e.g., the 2025 OBBBA Medicaid work-requirement and eligibility changes; the expiration of ACA enhanced premium tax credits, projected to affect millions); reimbursement/exclusion decisions that destabilize providers or access; and the indirect effects of its pricing benchmarks on the whole market.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - access-reducing coverage/eligibility changes, destabilizing reimbursement/exclusion decisions, and market-wide pricing effects - many flowing from congressional choices CMS implements. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note many of these flow from congressional choices CMS implements; the record records CMS's implementing role and its own rule/payment/exclusion powers.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -267,6 +343,25 @@ STOP PATH 3 — Executive/independent oversight
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Congress (the authorizing statutes and appropriations - the OBBBA and IRA are recent examples); the courts (APA review; a noted setback to CMS's Medicare Advantage audit effort); HHS and OMB; the notice-and-comment rulemaking process; and provider/beneficiary administrative appeals.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from Congress (statutes/appropriations), the courts, HHS/OMB, the APA rulemaking process, and administrative appeals. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note CMS's direction shifts substantially with administrations; the record records the structural stops that persist.
+```
 
 ---
 
@@ -319,6 +414,25 @@ STOP PATH 3 — Executive/independent oversight
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Congress (authority and appropriations); the states (which administer Medicaid under CMS oversight); the providers/insurers/contractors that deliver and process care; the Treasury; the data and payment systems.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: congressional authority/appropriations, the states that administer Medicaid, the providers/insurers/contractors, the Treasury, and the payment systems. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note CMS depends on the states to administer Medicaid; the record records that federal-state dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -344,6 +458,25 @@ STOP PATH 3 — Executive/independent oversight
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Enrollment and spending data; payment rates and the Medicare Trustees report; quality/conditions-of-participation metrics; drug-negotiation outcomes; audit findings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are enrollment/spending data, payment rates and the Trustees report, quality metrics, drug-negotiation outcomes, and audits - much is public. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Trustees' solvency projections are a key long-run signal; the record records them.
+```
 
 ---
 
@@ -385,6 +518,25 @@ STOP PATH 3 — Executive/independent oversight
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Congress (and the GAO, CBO, HHS OIG, MedPAC/MACPAC); the courts; the states; providers and beneficiaries; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Congress and its analytic bodies (GAO/CBO/OIG/MedPAC/MACPAC), the courts, the states, providers/beneficiaries, and the press - a dense oversight environment. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the specialized advisory bodies (MedPAC/MACPAC) are a distinctive technical check; the record records them.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -418,6 +570,25 @@ STOP PATH 3 — Executive/independent oversight
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): CMS persists under the Social Security Act; the Administrator turns over by appointment; programs are continuously re-authorized and re-appropriated (and reshaped, as by the OBBBA); structural change requires congressional action; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: CMS does not "end" in the ordinary sense; programs are continuously re-authorized and reshaped by Congress (the OBBBA the recent example), with structural change requiring congressional action. (Sources are the Social Security Act (Titles XVIII/XIX/XXI), the ACA, CMS rules, and public reporting on current programs, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note statutory reshaping (OBBBA/IRA) is the realistic structural-change lever; the record records it.
+```
 
 ---
 

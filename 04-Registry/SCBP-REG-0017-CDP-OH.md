@@ -155,6 +155,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City of Cleveland Charter and ORC municipal police powers; CDP use-of-force policy and public reporting (less-lethal instruments, K-9, firearms; surveillance/camera systems); records feeding prosecutors/courts; the U.S. v. City of Cleveland consent-decree record.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (stop/detain/search, arrest, force up to deadly force under constitutional limits, pursuits, surveillance, record production) and the "both" classification verified against the city's public record and the consent-decree materials; the indirect channel is records and Brady disclosures shaping charging and adjudication (R58). (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify direct-only; the record keeps "both" because CDP records and classifications are operationalized by prosecutors and courts.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -210,6 +229,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (~366,097-372,624 residents); CDP jurisdiction over all persons within the city (residents, non-resident motorists, visitors).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~366,097 is a resident-based anchor; the acted-upon population is larger (non-residents present in the city) and not precisely boundable. Non-consenting (no opt-in to policing); the figure anchors the §10.7 threshold range. (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): The true acted-upon population is larger; the resident figure is used as the conservative anchor.
+```
 
 ---
 
@@ -302,6 +340,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC municipal police/arrest/use-of-force law and constitutional limits; CDP use-of-force policy (as revised under the consent decree); ~1,300 sworn officers (2026 reporting); felony referral to the Cuyahoga County Prosecutor and Common Pleas; misdemeanor adjudication in Cleveland Municipal Court.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = arrest, detention, and force (including deadly force under constitutional limits); CDP charges and refers but does not convict or sentence (the courts do). The force policy operates under consent-decree-revised standards. Staffing ~1,300 (public reporting). (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat surveillance/records reach as part of the ceiling; the record records it as an indirect data channel.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION (third-party): Every threshold below is a candidate reconstructed by
@@ -378,6 +435,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): The DOJ pattern-or-practice findings (2014) and the consent decree's use-of-force / stop-and-search standards; the Monitoring Team's 2025-2026 compliance assessments (272 force instances reviewed for 2023-2024); CDP's crisis-intervention program; the Tamir Rice (2014) and 2012 pursuit incidents that prompted the decree.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on use-of-force / in-custody injury, stop-and-search documentation, and equitable treatment, calibrated against the consent-decree findings and the monitor's published compliance assessments rather than invented. The historical incidents are documented public matters. (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could read the monitor's recent high marks as evidence the thresholds are largely met; the record records both the original findings and the compliance trajectory.
+```
 
 ---
 
@@ -476,6 +552,25 @@ STOP PATH 3 — Cleveland City Council
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): The U.S. v. City of Cleveland consent decree (Judge Solomon Oliver Jr.; independent Monitoring Team); the Community Police Commission, Civilian Police Review Board, and Office of Professional Standards (Charter §115; voter-enacted Issue 24, 2021); City Council; the courts (including 42 U.S.C. §1983).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the public oversight structure: the federal consent decree (the most structurally independent path and, per the record's R61 note, the least durable, as the City and DOJ jointly moved in February 2026 to terminate it), the charter-based CPC/CPRB/OPS (independence real but partial and contested), Council, and the courts. Verified against the consent-decree record and the charter. (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the charter-based CPC as the durable check once the decree ends; the record records each path's independence as partial and notes the pending termination.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 ```
@@ -568,6 +663,25 @@ STOP PATH 3 — Cleveland City Council
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City funding (Council appropriation); the Cuyahoga County Prosecutor and Cleveland Municipal Court (adjudication dependencies); CDP records/evidence and surveillance systems; the consent-decree Monitoring Team (oversight dependency pending termination).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: city appropriation, the prosecutor and courts for disposition (Type 2), records/evidence and surveillance systems (Type 3), and, pending its termination, the federal monitoring structure. (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the monitor as oversight rather than a dependency; the record records the oversight relationship in §5/§8.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -614,6 +728,25 @@ STOP PATH 3 — Cleveland City Council
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Consent-decree-mandated data (use-of-force, stop, and search reporting; the monitor's reviews); CDP incident/arrest/complaint records; OPS/CPRB complaint data; public monitor reports.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals = use-of-force/stop/search data, incident and complaint records, and the monitor's compliance metrics; the consent decree substantially increased the public availability of these (the monitor reviewed 272 force instances for 2023-2024). The monitor flagged stop/search documentation and stop-data tracking as areas to improve. (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that the documentation gaps the monitor flagged limit the reliability of the signals.
+```
 
 ---
 
@@ -664,6 +797,25 @@ STOP PATH 3 — Cleveland City Council
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The federal court and independent Monitoring Team (consent decree); the Community Police Commission / Civilian Police Review Board / Office of Professional Standards (Charter); City Council; the Ohio Public Records Act; the courts.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the consent-decree monitoring structure (independent, but pending termination as of February 2026), the charter-based civilian oversight bodies, Council, public-records access, and the courts; this is among the more heavily watched authorities in the registry. (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that the depth of external oversight is tied to the consent decree, whose termination would shift reliance to the charter bodies and the city's proposed Police Accountability Team.
+```
 
 ---
 
@@ -722,6 +874,25 @@ STOP PATH 3 — Cleveland City Council
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter and ORC Ch. 737 (CDP exists by charter/ordinance under the Mayor; the Chief is appointed); the consent decree (a federal-court process whose termination is pending); no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The division does not "end" in the ordinary sense; it persists by charter/ordinance and changes only through executive/legislative restructuring; the most consequential current structural change is the pending termination of federal oversight, after which accountability shifts to the charter bodies and the city's proposed self-sustained reform structure. (Sources are the cited charter/ORC provisions, the City budget, and the public consent-decree and oversight record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the consent-decree termination as the salient near-term structural change rather than any dissolution of the division itself.
+```
 
 ---
 

@@ -156,6 +156,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Cuyahoga County Charter (post-2009 reform; elected County Executive heads the executive branch; appoints/removes department directors and the Sheriff subject to Council confirmation; Board of Control; veto subject to override); the 2026-2027 recommended budget (~$1.94B all-funds; ~$634M general fund 2026); the 2009 charter-reform history ("Operation Airball").
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect under the coordinating-layer convention (R58): direct acts are organizational/fiscal (appointment incl. the Sheriff, budget submission, contracting, legislation/veto) while coercion runs through directed departments. Cuyahoga is the only Ohio county where the Sheriff is appointed by the executive (Council-confirmed since 2019), verified against public sources. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both," counting appointments and contracting as direct; the record keeps "indirect" because coercion runs through departments.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -223,6 +242,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (Cuyahoga County 1,264,817); the County Charter (residents and county employees subject to the executive's administration).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: 1,264,817 county residents (Cleveland plus 58 suburbs) is the anchor; all are non-consenting in the framework's sense (county authority applies without opt-in). The figure anchors the §10.7 threshold range. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish residents reached by specific county services from the full population; the record uses the county population.
+```
 
 ---
 
@@ -349,6 +387,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): County Charter (executive powers: appointment/removal incl. the Sheriff, budget submission, Board-of-Control contracting, veto subject to override; no legislation/appropriation/adjudication in its own name); the ~$1.94B all-funds / ~$634M general-fund budget.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling is UNKNOWN at the executive level and handed off to per-department records (notably the Sheriff, which the Executive appoints); the office's own ceiling is organizational/fiscal. Budget magnitude from the 2026-2027 recommended budget. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the appointment of the Sheriff links the Executive to custodial harm; the record records that indirect pathway in §4.7 while keeping the direct ceiling administrative.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: At the coordinating-layer scope, the most severe direct
@@ -456,6 +513,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): County Charter and Ohio public-records law; the Sheriff/Corrections, DCFS, and Board of Health per-department records (where custodial, child-removal, and public-health harms belong).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Direct harms at the executive level are limited to its own levers (budget, appointment, contracting, debt, county-held data); custodial bodily harm (the documented county-jail deaths) is handed off to the Sheriff record, with the Executive's appointment of the Sheriff recorded as the indirect pathway (§4.7). Thresholds are AI-reconstructed candidates. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attach more harm accountability to the executive that appoints and funds the Sheriff; the record records the appointment/budget link as the indirect channel.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: These three independent stop paths act on the executive office
@@ -542,6 +618,25 @@ ADDITIONAL STOP PATH (4) — State oversight
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): County Council (Sheriff confirmation since 2019, budget authority, veto override); the electorate (election, charter amendment); the County Inspector General and Ohio Auditor; the courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from Council (confirmation/appropriation/override - the 2019 charter change gave Council final approval of the Executive's sheriff nominees specifically to strengthen this check), the electorate, the post-reform County Inspector General, state audit, and the courts, all external to the office. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the ongoing Executive-Sheriff overtime feud and the calls to restore an elected sheriff as evidence the appointment-oversight structure is contested.
+```
 
 ---
 
@@ -699,6 +794,25 @@ ADDITIONAL STOP PATH (4) — State oversight
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): County Charter (directed departments as Type 1 executive extensions, incl. the appointed Sheriff); County Council (appropriation dependency); the county budget; Health & Human Services property-tax levies (voter-approved funding).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the directed departments are Type 1 extensions (the Sheriff notably so, given the appointment power), Council appropriation is upstream, and major county functions depend on voter-approved H&HS levies. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat Council as a Type 2 independent authority; the record records the appropriation/confirmation interdependence.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -747,6 +861,25 @@ ADDITIONAL STOP PATH (4) — State oversight
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The county budget and Board-of-Control contract records; executive appointments; the published legislative record (Ohio Open Meetings); department-level metrics handed off.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office's decision-shaping outputs are the proposed budget, appointments (incl. the Sheriff), and contract awards, published through budget documents and the Board-of-Control/legislative record; operational metrics live at the department level. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note executive influence is hard to measure separately from the departments it directs.
+```
 
 ---
 
@@ -820,6 +953,25 @@ ADDITIONAL STOP PATH (4) — State oversight
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The County Inspector General (created by the post-2009 charter); the Ohio Auditor of State; County Council oversight; Ohio Open Meetings/Public Records; elections; the courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the charter's Inspector General (a reform-era anti-corruption office), state audit, Council, transparency law, elections, and the courts, a comparatively strong oversight structure built in response to the corruption scandal. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the corruption history and the current Executive-Sheriff feud show oversight is actively contested, not merely formal.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -882,6 +1034,25 @@ ADDITIONAL STOP PATH (4) — State oversight
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): County Charter (four-year elected term; the office persists by charter, not by sunset); Ohio election law; the voter-initiated charter-amendment process.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office does not "end" in the ordinary sense; the officeholder's authority is term-bounded and re-authorized by the electorate (R28); the office and the charter structure change only through voter-approved charter amendment (the structure itself was created by the 2009 amendment). (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; custodial and department harms are handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat electoral defeat as the realistic ending lever for an officeholder and charter amendment as the lever for structural change.
+```
 
 ---
 

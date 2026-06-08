@@ -72,6 +72,25 @@ anti_weaponization_acknowledged: false
 
 1.5 Statutory / constitutional basis: National Labor Relations Act and Labor Management Relations Act; Labor-Management Reporting and Disclosure Act (LMRDA); the UAW Constitution; certified bargaining-unit representation rights; and collective bargaining agreements. Additionally, since 2021 the union operates under a federal Consent Decree (*United States v. International Union, UAW*, No. 20-cv-13293, E.D. Mich.), an external court-supervised authority described in §10.
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The UAW (United Auto Workers), exclusive bargaining representative for certified units; its functions - negotiate/administer CBAs, process grievances, authorize/conduct strikes, collect dues, organize, govern internal affairs (officer elections, discipline, funds), and advocate; framework - NLRA, LMRA, LMRDA, the UAW Constitution, certified representation rights; and, since 2021, a federal consent decree (United States v. International Union, UAW, E.D. Mich., No. 20-cv-13293) with an independent monitor.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against the labor-law framework and the consent decree; direct over internal governance/discipline/dues/strikes, indirect (R58) over employer compensation/staffing via bargaining leverage. The consent decree followed a documented corruption scandal (multiple convictions, including two former presidents imprisoned) and required the member referendum that produced direct "one member, one vote" officer elections (Shawn Fain elected 2023). (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the union indirect-only as to employers; the record keeps "both" because its authority over members and represented non-members is direct.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 2.1 Affected party categories: members (voluntary affiliation); workers in represented bargaining units (including non-members bound by exclusive representation); retirees bound by negotiated benefit terms; non-consenting third parties (represented non-members).
@@ -81,6 +100,25 @@ anti_weaponization_acknowledged: false
 2.3 Non-consenting population estimate: 580,000 (ASSUMPTION). ANNOTATION: the non-consenting category for a union is contestable. Candidate members are (a) workers in units where the UAW holds exclusive representation who did not personally opt in but are bound by the negotiated contract, and (b) retirees bound by changes to negotiated benefits without a current membership vote. No clean public figure isolates these groups; the estimate is an assumption and a Challenge-class trigger could contest it.
 
 2.4 Vulnerable populations: workers dependent on represented employment for income, healthcare, and pensions, for whom loss of representation or benefit terms is materially consequential.
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): ~392,447 active members (LM-2, year-end 2025) plus represented non-members bound by exclusive representation and retirees bound by negotiated terms (a materially larger affected population - upward of a million eligible to vote in the 2026 officer election); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is active members plus represented non-members and retirees bound by negotiated terms - materially larger than active membership alone. The figure anchors the §10.7 threshold range. (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could contest the non-consenting figure (represented non-members and retirees are hard to isolate); the record flags it as an assumption.
+```
+
+---
 
 ## SECTION 3 — What can it do, and what can it not do?
 
@@ -97,6 +135,25 @@ anti_weaponization_acknowledged: false
 3.6 Anti-proxy declaration: UNKNOWN.
 
 *Rules addressed: R04, R35, R58, R66.*
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The union's authority (authorize/conduct strikes; collect member dues; administer exclusive representation and grievance rights; impose internal discipline up to removal from office/membership under its Constitution); the bounds of federal labor law, the LMRDA's member bill of rights, and (currently) the consent decree; the limits that it may not impose criminal penalties, detain, tax, or compel non-represented parties.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is strikes, dues, exclusive representation, and internal discipline - bounded by federal labor law, the LMRDA, and the consent decree - with no criminal, detention, or taxing power. (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank exclusive representation (binding non-members) as the heaviest edge over individuals; the record records it within the labor-law ceiling.
+```
+
+---
 
 ## SECTION 4 — What harms can it cause?
 
@@ -118,6 +175,25 @@ anti_weaponization_acknowledged: false
 
 *Rules addressed: R07, R08, R21, R22, R82.*
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: the documented self-dealing/corruption pathway (the 2010s embezzlement-and-bribery scandal that produced the convictions and the consent decree); internal-discipline or retaliation abuses (the monitor has, since 2024, opened investigations into current leadership, including retaliation allegations); and the binding of represented non-members/retirees to terms without a personal opt-in.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - the documented corruption pathway, internal-discipline/retaliation abuses (with the monitor's ongoing investigations into current leadership), and the binding of non-members/retirees. (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the corruption harm as historical (now under correction); the record records both the past scandal and the ongoing monitor investigations as the relevant thresholds.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 STOP PATH 1 — Direct member election. Since the 2021 referendum (adopted 63%–37%) and the 2022 first direct election, members elect International officers by one-member-one-vote. Activator: the membership. Independence: structurally internal but not controlled by incumbent officers; ballots in the 2026 officer election are administered and counted by the federal monitor.
@@ -129,6 +205,25 @@ STOP PATH 3 — Federal labor regulators and courts. The Department of Labor (OL
 5.4 Penalty for activating stop: UNKNOWN (third-party record). 5.5 Independence verification: Stop paths 2 and 3 operate without the union's cooperation. 5.6 Civic trigger acknowledgment: UNKNOWN.
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The federal consent decree and its independent monitor (which can investigate and discipline/remove leaders); the member referendum and direct elections (the "one member, one vote" reform); the LMRDA (member bill of rights, DOL enforcement); the NLRB and the courts; and the members themselves.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the consent decree/monitor, direct elections, the LMRDA/DOL, the NLRB and courts, and the membership - a documented capture-then-correction arc (top-level corruption, then court-supervised oversight and democratic reform), with the monitor's continuing investigations showing the correction is ongoing. (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could debate whether the reform changed the underlying culture; the record records the structural correction while noting the monitor's continuing scrutiny.
+```
+
+---
 
 ## SECTION 6 — What does it depend on?
 
@@ -148,11 +243,49 @@ STOP PATH 3 — Federal labor regulators and courts. The Department of Labor (OL
 
 *Rules addressed: R03, R12, R39, R50, R55, R59, R64, R72.*
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Its members and dues revenue (and the strike fund); certified representation rights under the NLRA; the consent decree's terms (currently); the employers it bargains with; the DOL/NLRB framework.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: members and dues/strike-fund revenue, NLRA representation rights, the consent decree, the employers it bargains with, and the DOL/NLRB framework. (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note dues and membership levels directly bound the union's capacity; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — Metrics, signals, decision inputs
 
 7.1 Declared metrics (publicly observable): active membership counts (LM-2); contract ratification votes; strike authorization and outcomes; grievance activity; organizing win/loss; financial disclosures (LM-2). 7.2 Indirect signals: leadership-slate politics; caucus organizing (e.g., the reform slate that won in 2022). 7.3 Algorithmic decision systems: unknown_or_partial. 7.4 Outcome-versus-declaration check: UNKNOWN (third-party record).
 
 *Rules addressed: R58, R67, R79, R80.*
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): LM-2 financial filings; membership numbers; strike actions; grievance and election data; the monitor's status reports.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the LM-2 filings, membership data, strike/grievance/election data, and the monitor's status reports - LM-2s and monitor reports are public. (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the monitor's reports provide unusually detailed internal visibility; the record records them.
+```
+
+---
 
 ## SECTION 8 — How is this authority watched?
 
@@ -162,11 +295,49 @@ STOP PATH 3 — Federal labor regulators and courts. The Department of Labor (OL
 
 *Rules addressed: R38, R40, R41, R42, R44, R50, R67, R81.*
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The federal monitor and the district court; the DOL (LMRDA) and NLRB; the members (direct elections); the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the federal monitor and court, the DOL/NLRB, the members via direct elections, and the press - the monitor's status reports being a recurring external check. (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note direct elections made the membership a stronger internal check; the record records both the monitor and the electoral check.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 9.1 Estimated dismantling time: 1–5 years (ASSUMPTION). 9.2 Process: wind-down would require unwinding collective bargaining agreements, benefit/pension obligations, and local structures. 9.3 Entrenchment factors: existing contracts, pension obligations, local infrastructure, member obligations. 9.4 Data disposition: subject to applicable law and internal governance. 9.5 Downstream effect reversibility: negotiated contract and benefit terms persist by their own terms. 9.6 Replacement feasibility: moderate (workers may organize successor representation). 9.7 Reversibility verification: not attempted.
 
 *Rules addressed: R27, R28, R43, R51, R61, R63, R65.*
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The union persists as a voluntary association under labor law; the consent decree is time-limited (six years, with possible extension); leadership turns over by direct election; a unit can decertify; no sunset of the union itself.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The union does not "end" in the ordinary sense; the consent decree is time-limited, leadership turns over by election, and a unit can decertify, while the union persists as a voluntary association. (Sources are the NLRA/LMRDA framework, the UAW Constitution, and the 2021 federal consent-decree record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the consent decree's expiry as the key near-term structural question; the record records its time-limited term.
+```
+
+---
 
 ## SECTION 10 — Authorization, renewal, and trigger declarations
 

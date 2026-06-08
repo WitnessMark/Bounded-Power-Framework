@@ -151,6 +151,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Golden Gate Bridge, Highway and Transportation District (a California special district created by the Golden Gate Bridge and Highway District Act, 1928; renamed 1969 when regional transit was added; ~19-member Board representing San Francisco and five North Bay counties); it owns/operates/maintains/finances the Golden Gate Bridge (US-101), sets the toll by Board ordinance, collects southbound only (northbound and pedestrian/bicycle free), runs all-electronic tolling (since March 2013; FasTrak, pay-by-plate, or invoice to the registered owner), and operates Golden Gate Transit (bus) and Golden Gate Ferry.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against the District's framework; toll amounts (toll year July 2025-June 2026: ~$9.75 FasTrak / $10.00 pay-by-plate), the escalation sequence, and the transit operations verified against public sources. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could split the bridge-toll and transit-operator functions into separate records; the record keeps the District-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 > ANNOTATION: The toll applies to the southbound road-crossing population. Most of that population is treated here as **non-consenting in the framework's sense** (§2.3): the Golden Gate Bridge is the only direct road link on U.S. 101 between San Francisco and the North Bay (Marin/Sonoma), and the alternative — a long detour around the Bay over other tolled crossings — imposes a substantial exit cost. Transit riders (bus/ferry) are voluntary fee-for-service customers and are recorded separately.
@@ -207,6 +226,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Every southbound vehicle's registered owner (toll and penalty liability) and the transit riders the District serves; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is southbound registered owners (toll/penalty liability) and transit riders; bridge users are effectively non-consenting since US-101 is the crossing. The figure anchors the §10.7 threshold range. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish toll-payers from transit riders; the record uses the combined reach.
+```
 
 ---
 
@@ -303,6 +341,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The District's toll/transit authority (set and collect the toll by ordinance; image license plates and bill registered owners; escalate unpaid tolls through penalties - roughly $25, then $70 - to a California DMV registration hold and collections; operate regional transit); the bounds of the Board's ordinance process, California law, the BATA/DMV-coordinated penalty framework (incl. a first-time waiver), and the courts.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a direct toll/financial-coercion and transit power - tolling, plate imaging, escalating penalties to a DMV registration hold, and transit operation - bounded by the ordinance process, California law, the BATA/DMV penalty framework, and the courts. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the penalty/registration-hold mechanics are administered jointly with BATA and the DMV; the record records the District as the toll-setting authority whose charges drive the consequence.
+```
 
 ---
 
@@ -403,6 +460,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: escalating toll penalties and the DMV registration hold operating against registered owners (incl. out-of-state owners, or where invoices reach an old address) - a financial-coercion pathway; license-plate imaging and registered-owner data (the informational dimension of all-electronic tolling); transit-service decisions. The toll funds capital projects including seismic retrofit and a suicide-deterrent net.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - penalty escalation and DMV registration holds as a financial-coercion pathway, the informational dimension of plate imaging, and transit-service effects. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the registration-hold consequence is administered with BATA and the DMV; the record records the District's toll-setting as the upstream driver.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths below are reconstructed by a third party from the District's statutory basis, governance, and operating environment. Independence is assessed against that structure. Relative to a typical municipal department, the strongest external lever is that the District exists only by state statute and operates a state-and-federal highway across federally administered park land.
@@ -478,6 +554,25 @@ STOP PATH 3 — External land, highway, and waterway authorities with jurisdicti
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Board's public ordinance process; California law and the legislative/regulatory framework for districts; the toll-violation appeal and first-time-waiver process; the courts; the BATA/DMV coordination rules.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the Board's public ordinance process, California law, the toll-violation appeal/waiver process, the courts, and the BATA/DMV coordination rules. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the waiver/appeal process is the practical front-line check for an erroneously billed owner; the record records it.
+```
 
 ---
 
@@ -579,6 +674,25 @@ STOP PATH 3 — External land, highway, and waterway authorities with jurisdicti
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Its enabling act and the Board; toll and transit revenue (and the bond market) for the bridge and transit; the California DMV (registered-owner data and registration holds); BATA/FasTrak systems; Caltrans (US-101 is a state highway); the five-county/San Francisco constituency.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the enabling act and Board, toll/transit revenue and bonds, the DMV's data and registration-hold mechanism, the BATA/FasTrak systems, Caltrans, and the constituent jurisdictions. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the District depends on the DMV to make its penalties enforceable; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -616,6 +730,25 @@ STOP PATH 3 — External land, highway, and waterway authorities with jurisdicti
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The toll schedule and traffic/transit ridership data; toll-evasion and penalty data; the capital program.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the toll schedule, traffic/ridership data, toll-evasion and penalty data, and the capital program - District finances and Board actions are public. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note toll/transit cross-subsidy decisions are a key signal; the record records the public financial data.
+```
 
 ---
 
@@ -663,6 +796,25 @@ STOP PATH 3 — External land, highway, and waterway authorities with jurisdicti
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Board and its constituent counties; California oversight; the courts; BATA/MTC (regional toll coordination); the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the Board and constituent counties, California oversight, the courts, regional toll coordination (BATA/MTC), and the press - a public-agency oversight environment. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note regional toll coordination (BATA/MTC) is a distinctive multi-agency layer; the record records it.
+```
 
 ---
 
@@ -724,6 +876,25 @@ STOP PATH 3 — External land, highway, and waterway authorities with jurisdicti
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The District persists under its enabling act; the Board turns over by appointment from the constituent jurisdictions; the toll continues as long as bridge/transit financing requires (it has long outlasted the original construction debt); California legislative action for structural change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The District does not "end" in the ordinary sense; the Board turns over by jurisdictional appointment and the toll continues as financing requires (long past the original construction debt), with structural change requiring California legislative action. (Sources are the District's enabling act and toll/transit framework and the BATA/DMV toll-enforcement process, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the toll's persistence beyond the original construction debt is itself a bounded-power observation; the record records it.
+```
 
 ---
 

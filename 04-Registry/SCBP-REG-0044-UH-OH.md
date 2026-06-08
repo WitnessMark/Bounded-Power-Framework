@@ -128,6 +128,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): UH's public materials (integrated nonprofit academic health system; 18 hospitals, 50+ outpatient centers, 16 Northern Ohio counties; flagship UH Cleveland Medical Center 1,000+ beds; ~10.8M outpatient procedures and ~142,000 inpatient discharges/year); ORC Ch. 1702 (nonprofit corp, reorganized 1988, origins 1866), IRC 501(c)(3) (EIN 34-1567805), ODH licensure, CMS provider agreements, Joint Commission; affiliation with Case Western Reserve since 1895.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (admit/treat/discharge; binding clinical determinations incl. during incapacity; billing/collection/litigation; involuntary psychiatric emergency hospitalization under Ohio law pending probate review; employment/credentialing; research) and the "direct" classification verified against UH's materials and the governing framework. Scale figures are UH's own published counts (the record notes hospital counts vary across sources). (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify "both" given the indirect channels (records propagation, collection referral); the record keeps "direct" and records those channels in §3.5/§6.8/§9.5.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 2.1 — Affected party categories (select all that apply):
@@ -164,6 +183,25 @@ anti_weaponization_acknowledged: false
       [X] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — surrogate-consent and guardianship law applies.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Patients across the 16-county service area, the workforce, and research subjects; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is patients across the system's service area plus its workforce and research subjects; patients under binding clinical determination - especially during incapacity or an involuntary hold - are the most acutely non-consenting. The figure anchors the §10.7 threshold range. (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish voluntary patients from those under involuntary hold or incapacity; the record uses the patient population with that gradient noted.
+```
 
 ---
 
@@ -228,6 +266,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): UH's clinical, financial, and custodial powers (admit/treat/discharge and binding clinical determinations incl. during incapacity; billing, collection, litigation, and post-judgment remedies; involuntary psychiatric emergency hospitalization under ORC Ch. 5122 pending probate review; credentialing; research on identifiable specimens/data); bounded by EMTALA, informed-consent law, 501(r) collection limits, and CMS/accreditation standards.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling spans clinical compulsion (binding determinations, involuntary holds under ORC Ch. 5122 with probate review), financial coercion (collection, litigation, post-judgment remedies), credentialing, and research authority - bounded by EMTALA, consent law, the 501(r) collection limits, and CMS/accreditation standards. Involuntary psychiatric hospitalization is among its most acute coercive acts. (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the involuntary-hold and during-incapacity determinations as the gravest ceiling; the record records the clinical, financial, and research powers together.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION (whole section, third-party): every threshold below is a reconstructed candidate, not a commitment the authority has made. For a healthcare authority the correct framing targets *excess* harm — rates exceeding peer benchmarks or preventable harm — not the normal expected adverse effects of authorized medical treatment. Thresholds are anchored to public benchmark systems (CMS, CDC/NHSN, The Joint Commission) where they exist.
@@ -277,6 +334,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Excess/preventable harm vs public benchmarks (CDC/NHSN infection ratios >1.0; CMS Care Compare mortality/readmission "worse than national"; Joint Commission sentinel/never-events); collection-litigation share vs peer median, charity-care denial, HIPAA access timeliness; indefinite retention of identifiable genetic/biospecimen material implicating non-consenting relatives; non-disparagement/confidentiality settlement terms; medical-debt-driven care avoidance; the documented 2018 UH Fertility Center cryo-tank failure (~4,000 eggs/embryos lost, ~950 families; the remote alarm was off; UH took responsibility; ~66+ lawsuits settled).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess and preventable harm, anchored to public benchmark systems (CMS, CDC/NHSN, Joint Commission) and to documented matters - bodily (benchmark exceedances), agency impairment (collection/charity-care/HIPAA), generational binding (indefinite biospecimen retention), communicative suppression and informational sovereignty, and medical-debt care avoidance. The 2018 fertility-center failure - an irreversible custodial loss - is the documented calibration basis for the custodial/communicative concerns (the settlements' confidentiality terms are not public). (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the fertility loss as a discrete past event rather than a standing threshold; the record records it as the §4.5/§8.5 calibration basis.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION (third-party): the stop paths below are reconstructed from the external authorities that demonstrably can halt the authority's operations. They are not commitments declared by the authority.
@@ -318,6 +394,25 @@ STOP PATH 3
       ANNOTATION (third-party): left unchecked — only the authority can make this acknowledgment about itself.
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): CMS (Conditions of Participation) and The Joint Commission (accreditation/deemed status); ODH licensure; the courts (malpractice; the fertility litigation); the probate court (involuntary-hold review under ORC 5122); HHS Office for Civil Rights (HIPAA); the IRS (501(r)); the Ohio Attorney General (charitable oversight); the IRB (research).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from CMS/Joint Commission, ODH licensure, the courts, the probate court's involuntary-hold review, HHS OCR (HIPAA), the IRS, the Ohio AG, and the IRB - a dense set of clinical, judicial, and charitable-oversight checks. (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the probate court's role is the specific external check on involuntary holds; the record records it alongside the clinical regulators.
+```
 
 ---
 
@@ -369,6 +464,25 @@ STOP PATH 3
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Medicare/Medicaid and commercial payers; CMS/Joint Commission/ODH status (to operate); the clinical workforce and credentialed medical staff; Case Western Reserve (academic affiliation); third-party vendors (e.g., the alarm-monitoring vendor implicated in 2018); the courts (for collection/commitment).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: payer revenue, CMS/accreditation/licensure status to operate, the clinical workforce, the academic affiliation, third-party vendors (a documented risk surface in the 2018 incident), and the courts for collection and commitment. (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground the vendor dependency given its role in the 2018 failure; the record records it among the dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 7.1 — Declared metrics:
@@ -391,6 +505,25 @@ STOP PATH 3
       [X] Cannot commit — explain: third-party record; the authority has not made an R79/R80 outcome-versus-declaration commitment through this record.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): CMS Care Compare and CDC/NHSN quality data; Joint Commission findings; Form 990/Schedule H (community benefit); collection and charity-care data; sentinel-event and state adverse-event reporting.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are CMS and CDC/NHSN quality data, accreditation findings, Form 990 community-benefit reporting, collection/charity-care data, and adverse-event reporting - clinical-quality and financial data are substantially public. (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note some adverse events surface only through litigation (as in 2018); the record records the public benchmark data as the routine signal.
+```
 
 ---
 
@@ -424,6 +557,25 @@ STOP PATH 3
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): CMS, The Joint Commission, and ODH; the probate court (holds); HHS Office for Civil Rights (HIPAA); the Ohio Attorney General; the IRS; the courts; the press (the documented fertility-incident coverage).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from CMS/Joint Commission/ODH, the probate court, HHS OCR, the Ohio AG, the IRS, the courts, and investigative press - a dense regulatory and accreditation oversight environment, with litigation and press surfacing specific failures. (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the 2018 failure surfaced chiefly through litigation and press; the record records that alongside routine regulatory oversight.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 9.1 — Estimated dismantling time:
@@ -454,6 +606,25 @@ STOP PATH 3
       No public evidence that the authority has rehearsed dismantling or simulated shutdown. Under R43 the §9.1 timeline is therefore treated as estimated, not verified.
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 1702 (an Ohio nonprofit corporation; origins 1866, reorganized 1988); merger/affiliation or board action as change levers; IRS revocation of tax-exempt status for cause; facility/service-line closures as sub-entity changes; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The system does not "end" in the ordinary sense; it persists as an Ohio nonprofit corporation, changing through merger/affiliation or board action, with tax-exempt status revocable by the IRS for cause and facility/service-line closures the operative sub-entity changes. (Sources are UH's public materials and 990, the nonprofit-hospital and Ohio civil-commitment framework, and documented public reporting incl. the 2018 fertility-center failure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a major affiliation/merger or loss of exempt status as the realistic structural-change levers.
+```
 
 ---
 

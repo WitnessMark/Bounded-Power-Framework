@@ -158,6 +158,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Ohio Constitution (the AG as the State's chief legal officer; four-year term, two-term limit); the statutory framework - civil representation of the State and criminal appeals; the Bureau of Criminal Investigation (BCI: sworn peace officers executing warrants, seizing evidence, making arrests; state crime labs; criminal-history/fingerprint/DNA databases; ~350 staff, Supt. Pijanowski); Consumer Sales Practices Act enforcement (ORC Ch. 1345 - CIDs, injunctions, civil penalties, restitution); charitable-trust oversight (ORC 109.23-109.33, Ch. 1716); charitable-gaming regulation.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "both" classification verified against the Ohio Constitution and statute; direct = BCI law-enforcement acts and consumer/charity enforcement, indirect = force the office operationalizes through the courts and other agencies (R58). On the current officeholder: following AG Dave Yost's resignation effective June 7, 2026 (he was term-limited), the office is held by interim appointee Andy Wilson; the record is framed on the constitutional office, not the holder. (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the AG direct-only (BCI/consumer enforcement); the record keeps "both" because much of its force is operationalized through the courts.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -213,6 +232,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The State and its agencies the office represents; criminal suspects/defendants reached by BCI; consumers and charities it regulates; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans the State it represents, those reached by BCI law enforcement, and the consumers/charities it regulates; the figure anchors the §10.7 threshold range. (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to those subject to a specific BCI action or enforcement matter; the record uses the combined reach.
+```
 
 ---
 
@@ -326,6 +364,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The AG's statutory ceiling - represent the State in civil and criminal-appellate litigation; investigate and arrest through BCI; issue CIDs and seek injunctions/penalties/restitution under the consumer statutes; oversee and enforce charitable trusts; regulate charitable gaming - and the limit that it does not adjudicate (courts decide) or set rates/permits (other agencies).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is to advocate and investigate - litigation, BCI law enforcement, consumer and charitable enforcement - but not to adjudicate or to permit/rate-set, which are assigned to the courts and other agencies. (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank BCI's arrest/use-of-force power as the heaviest direct edge; the record records it within the broader legal-officer ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: All thresholds below are reconstructed candidate thresholds (`produced_by: ai`), not values the office has declared. They are stated as measurable conditions so a self-filing by the office could adopt, revise, or replace them.
@@ -412,6 +469,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: death/serious injury from a BCI operation, arrest, or use of force; mishandled consumer/charitable complaints above a benchmark; the ecological prong is None (the office holds no permitting authority - that lies with Ohio EPA/ODNR). The office's documented HB 6 role was as a stop-path actor (recovering tens of millions for ratepayers and bringing state charges against Householder), not a harm source.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - BCI use-of-force and consumer/charitable-enforcement error - with the ecological prong correctly None because permitting authority is statutorily assigned elsewhere. The HB 6 work is recorded as a stop-path function, not a harm. (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight BCI use-of-force as the heaviest direct harm; the record records it alongside the enforcement-error rate.
+```
 
 ---
 
@@ -503,6 +579,25 @@ STOP PATH 4 — Impeachment and removal
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The courts (the AG litigates but courts decide; the Ohio Supreme Court reviews); the electorate (the AG is elected; two-term limit); the General Assembly (statutory authority and appropriation); federal courts; internal professional-conduct rules.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the courts (which decide what the AG advocates), the electorate (election and the two-term limit), the legislature, and professional-conduct rules - the recent term-limited turnover (Yost to interim Wilson) illustrates the electoral/term check. (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note an elected AG's enforcement priorities are themselves an electoral question; the record records the election as a structural check.
+```
 
 ---
 
@@ -611,6 +706,25 @@ STOP PATH 4 — Impeachment and removal
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The General Assembly (statutory authority, appropriation); the courts (to grant the relief it seeks); BCI's sworn-officer status and laboratories; the electorate (the mandate); cooperating local law enforcement and agencies.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: legislative authority and appropriation, the courts that grant relief, BCI's officer status and labs, the electoral mandate, and cooperating local agencies. (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the AG depends on courts to convert advocacy into binding outcomes; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -652,6 +766,25 @@ STOP PATH 4 — Impeachment and removal
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Filed cases and settlements; BCI casework and lab data; consumer-complaint and charitable-registration data; published opinions.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are filed cases and settlements, BCI casework and lab data, and consumer/charitable data - much of the litigation record is public. (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note enforcement-discretion choices are themselves a signal; the record records the public case record.
+```
 
 ---
 
@@ -711,6 +844,25 @@ STOP PATH 4 — Impeachment and removal
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The courts; the electorate; the General Assembly; the press; the bar (professional conduct).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the courts, the electorate, the legislature, the press, and the bar - litigation outcomes provide a recurring public check. (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note judicial losses are a direct external check on the office's positions; the record records the courts among the watchers.
+```
 
 ---
 
@@ -776,6 +928,25 @@ STOP PATH 4 — Impeachment and removal
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The Ohio Constitution (the office persists; four-year term, two-term limit; gubernatorial appointment fills a mid-term vacancy, as with the June 2026 interim appointment); elections; legislative change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office does not "end" in the ordinary sense; the officeholder is term-bounded and re-authorized by election, with gubernatorial appointment filling a mid-term vacancy (the June 2026 interim appointment). (Sources are the Ohio Constitution and the AG's statutory framework (incl. ORC Ch. 1345 and 109, and the BCI authorities) plus public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the term limit, election, and vacancy-appointment as the operative turnover levers.
+```
 
 ---
 

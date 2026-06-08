@@ -95,6 +95,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 3321 (compulsory attendance, ages 6-18; attendance officers; §3321.13 court/BMV notification and license suspension; §3321.19 intervention duties); §2151.011 ("habitual truant"); HB 410 (2017 - recodified truancy in hours, mandated absence-intervention teams and the 60-day precondition, prohibited exclusion solely for absence); §3313.668 (no suspension/expulsion solely for unexcused absence); §2919.24 (parent liability, first-degree misdemeanor); Cuyahoga County Juvenile Court (2151/2152); CMSD governance (mayoral board, CEO Warren Morgan under the 2012 Cleveland Plan).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "both" classification verified against the ORC; direct = counting/designating/intervening/referring, indirect = the designation and complaint shape the juvenile court (adjudication) and BMV (license suspension). HB 410 is a documented limit - it bars exclusion based solely on absence and requires intervention before court referral. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify truancy enforcement indirect-only (the liberty/license force is the court's and BMV's); the record keeps "both" because the designation and complaint are themselves binding administrative acts.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -114,6 +133,25 @@ anti_weaponization_acknowledged: false
 ANNOTATION: HB 410's design intent was to make court referral a last resort behind a mandatory intervention process; whether CMSD's practice keeps referral as a genuine last resort is not determinable from public sources and is marked UNKNOWN below.
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Compulsory-age enrolled CMSD students and their parents/guardians; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is compulsory-age enrolled students and their parents/guardians; attendance is compulsory, so the relationship is non-consenting. The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to students reaching the habitual-truant thresholds; the record uses the enrolled compulsory-age population.
+```
 
 ---
 
@@ -152,6 +190,25 @@ In each, the affected family experiences a court/BMV consequence whose factual p
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 3321 / §2151.011 (count unexcused hours; designate habitual truancy at 30+ consecutive / 42+ in a month / 72+ in a year; impose an absence-intervention plan; file a juvenile-court complaint on day 61 leading to an "unruly" adjudication; refer to the BMV for license suspension at 60+ consecutive hours in a month or 90+ in a year; refer a parent for a first-degree-misdemeanor charge); the §3313.668 limit barring suspension/expulsion solely for unexcused absence.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is administrative - counting, designating, intervening, and referring - with the liberty/license force exercised by the court and BMV on referral, and an explicit statutory bar on excluding a student solely for absence. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the license suspension and parental criminal exposure as the heaviest edges; the record records them as referral consequences.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 *All thresholds are reconstructed candidates (produced_by: ai), not authority commitments.*
@@ -179,6 +236,25 @@ In each, the affected family experiences a court/BMV consequence whose factual p
 - [x] Not applicable in a third-party record — no authority commitment exists; box left unchecked.
 
 *Rules addressed: R07, R08, R21, R22.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: court referrals/adjudications and license suspensions issued in error or disproportion (the criminalization-of-absence pathway); parental criminal exposure; disparate enforcement across student groups. HB 410 was itself a documented corrective - it ended exclusion-for-absence and front-loaded intervention.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting erroneous or disproportionate referral consequences and disparate enforcement, with HB 410's reforms as the documented corrective context. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the court/BMV consequences as the heaviest (handed to those records); the record records CMSD's referral role as the trigger.
+```
 
 ---
 
@@ -219,6 +295,25 @@ In each, the affected family experiences a court/BMV consequence whose factual p
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): HB 410's mandatory intervention sequence (the 61-day precondition); the juvenile court (which adjudicates and can decline); the BMV appeal/reinstatement process; §3313.668 (the exclusion bar); the board-resolution requirement for license referral; the courts.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the mandatory intervention precondition, the juvenile court's adjudicative discretion, the BMV appeal process, the statutory exclusion bar, and the courts. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the intervention requirement's effectiveness depends on staffing and fidelity; the record records it as the front-line statutory stop.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 **6.1 — Type 1 dependencies (operational extensions, R64):**
@@ -250,6 +345,25 @@ In each, the affected family experiences a court/BMV consequence whose factual p
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): ORC Ch. 3321 authority; the absence-intervention teams; the Cuyahoga County Juvenile Court and the BMV (to operationalize referrals); attendance data systems; the CMSD board/CEO.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: statutory authority, the intervention teams, the court and BMV that operationalize referrals, the attendance data systems, and district governance. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the function cannot itself impose the liberty/license consequence - it depends on the court and BMV; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:** Reconstructed; publication status as observed.
@@ -265,6 +379,25 @@ In each, the affected family experiences a court/BMV consequence whose factual p
 - [ ] Committed — left unchecked (third-party record). A complete record would test whether referral outcomes and their subgroup distribution are explained by the declared metric set and the absence-coding practice.
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Attendance and absence-hour data; habitual-truancy designations; intervention-plan completion; court-referral and license-suspension counts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are absence-hour data, habitual-truancy designations, intervention-plan completion, and referral/suspension counts - largely internal but reported to the state. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note disaggregated enforcement data would reveal disparity patterns; the record records the available counts.
+```
 
 ---
 
@@ -289,6 +422,25 @@ In each, the affected family experiences a court/BMV consequence whose factual p
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The juvenile court (which sees the referrals); the Ohio Department of Education (attendance reporting and HB 410 compliance); the board; the press and advocacy groups.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the juvenile court, the state education agency's attendance/HB 410 compliance reporting, the board, and the press/advocates. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note HB 410 compliance is itself a reporting obligation; the record records the state oversight role.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:** A practice wind-down (ending license-suspension and parent-criminal referrals, narrowing court referral to a genuine last resort) is achievable on a policy timeline of one school year by Board/CEO action. The *compulsory-attendance mandate and the truancy-referral powers* are state-created and cannot be retired by the district. **Structural finding under R28/R61 (see §10.3).**
@@ -310,6 +462,25 @@ In each, the affected family experiences a court/BMV consequence whose factual p
 **9.7 — Reversibility verification (R43):** No public-source evidence of rehearsed or simulated wind-down. §9.1 is estimated, not verified.
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The function persists under ORC Ch. 3321; it changes by statute (as HB 410 reshaped it); a student exits at the compulsory-age ceiling or graduation; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The function does not "end" in the ordinary sense; it is reshaped by statute (HB 410 the recent example), and an individual ages out at the compulsory-age ceiling or graduation. (Sources are ORC Ch. 3321, §2151.011, HB 410, and the related juvenile-court/BMV framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat statutory reform as the realistic structural-change lever, as HB 410 demonstrated.
+```
 
 ---
 

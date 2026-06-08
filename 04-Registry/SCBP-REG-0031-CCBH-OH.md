@@ -159,6 +159,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 3709 (general health district - a body corporate and politic); ORC Ch. 3717 (food), 3718 (sewage), 3749/3701.344 (water/pools/beaches), 3707 (communicable disease/quarantine), 3707.01/3709.21 (nuisance), the Smoke Free Workplace Act; the Board's public materials (serving most of Cuyahoga County, not Cleveland).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The record scopes CCBH as one combined mechanism (multiple distinct instruments under one board/commissioner/statutory base); functional description (food licensing/inspection, sewage permitting/enforcement, water/pool/beach regulation, communicable-disease control incl. isolation/quarantine, nuisance abatement, plumbing, Smoke Free enforcement) and the "direct" classification verified against ORC Ch. 3709 et seq. CCBH serves the suburban county, not Cleveland (which has its own health department). (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could decompose the instruments into per-instrument records (as the record's own scoping note invites); the record treats them as one mechanism.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -223,6 +242,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The Board's jurisdiction (most of Cuyahoga County excluding Cleveland, ~890,000); the licensed-facility and regulated-property populations within it.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~890,000 is the suburban-county population in CCBH's jurisdiction (the county minus Cleveland's separate health district), corroborated by the city/county population split; all are non-consenting in the framework's sense (public-health regulation applies without opt-in). The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to regulated parties (licensees, property owners, persons under order) rather than the full jurisdiction; the record uses the jurisdiction population.
+```
 
 ---
 
@@ -333,6 +371,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 3709/3717/3718/3749/3707 (licensing, permitting, inspection, order, closure, isolation/quarantine, nuisance abatement); ORC 3707.08/3707.34 (the restrict-to-residence quarantine power and the commissioner's authority to act on the board's behalf); the limit that enforcement is civil/administrative.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is civil/administrative public-health power - license issuance/condition/suspension/revocation, mandatory permits, repair/replace/abandon orders, closures, nuisance-abatement orders, and - the one direct bodily-restriction power - isolation and quarantine confining a person to a residence or suitable place (ORC 3707.08). It cannot criminally fine or imprison; serious violations are referred. (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out isolation/quarantine as a categorically different (liberty-restricting) ceiling from the economic licensing/permit powers; the record's scoping note acknowledges this and invites decomposition.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION (whole section): Every threshold below is an AI reconstruction
@@ -439,6 +496,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Foodborne/waterborne outbreak rates in licensed facilities vs peer Ohio general health districts; the isolation/quarantine power (ORC 3707.08); bacterial contamination of waters near household sewage systems; the economic/autonomy cost of sewage-repair and abatement orders.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting EXCESS harm relative to peers - bodily (preventable foodborne/waterborne outbreaks above the peer-district rate; and the liberty restriction of isolation/quarantine), agency impairment (orders overturned on appeal/review above a benchmark; procedurally invalid isolation/quarantine), and ecological (bacterial water contamination from failing sewage systems). The calibration targets preventable excess, not the baseline protective function. (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat isolation/quarantine as the gravest direct harm and the licensing/permit powers as economic; the record records both.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION (whole section): Stop paths are reconstructed from statute and
@@ -517,6 +593,25 @@ STOP PATH 3 — Subdivision exit, appointing council, and County fiscal custody
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Administrative appeal and judicial review of orders; the Ohio Department of Health (superior authority - ORC 3701.13 - which can act in local matters or reassign functions if the district neglects/refuses to act); the governing Board and the district advisory council; the courts.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from administrative appeal and judicial review (the measurable "overturned on appeal" signal), the ODH's superior and reassignment authority, the board/advisory-council governance structure, and the courts - checks both internal (board policy on commissioner action) and external (appeal, ODH). (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ODH's reassignment power is a strong but rarely used backstop; the record records appeal/judicial review as the routine check.
+```
 
 ---
 
@@ -616,6 +711,25 @@ STOP PATH 3 — Subdivision exit, appointing council, and County fiscal custody
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The governing Board and Health Commissioner; county/levy and state funding; ODH rules and laboratory/reporting systems; the district advisory council; licensed facilities and permittees (the regulated base that funds fees).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the board/commissioner governance, county and state funding, ODH rules and disease-reporting/lab systems, the advisory council, and the licensed/permitted base that supplies fee revenue. (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat ODH as supervisory rather than a dependency; the record records both the rules dependency and the supervisory check (in §5/§8).
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -670,6 +784,25 @@ STOP PATH 3 — Subdivision exit, appointing council, and County fiscal custody
 
 ---
 
+### Evidence Basis — Section 7
+
+```text
+Source(s): Inspection results and license/permit data; reportable communicable-disease surveillance; outbreak investigations; isolation/quarantine order records; water/sewage testing data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are inspection and licensing data, disease surveillance and outbreak investigations, isolation/quarantine records, and environmental testing - largely reported to and shared with ODH and, in aggregate, public. (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note individual case/quarantine data is health-confidential; the record treats the aggregate surveillance/inspection data as the signal.
+```
+
+---
+
 ## SECTION 8 — How is this authority watched?
 
 ```
@@ -721,6 +854,25 @@ STOP PATH 3 — Subdivision exit, appointing council, and County fiscal custody
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Ohio Department of Health (supervision, accreditation, reassignment authority); administrative appeal and the courts; the governing Board and district advisory council; Ohio Open Meetings/Public Records; public-health accreditation bodies.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from ODH supervision and accreditation, appeal/judicial review, the board/advisory-council structure, transparency law, and public-health accreditation - external accountability through appeal and state supervision. (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that day-to-day inspection discretion is largely self-directed between appeals; the record records the appeal/ODH structure as the external check.
+```
 
 ---
 
@@ -791,6 +943,25 @@ STOP PATH 3 — Subdivision exit, appointing council, and County fiscal custody
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 3709 (the general health district persists by statute; it can be merged/reorganized or have functions reassigned by ODH, but does not sunset); district-formation/merger provisions.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The district does not "end" in the ordinary sense; it persists as a statutory general health district, changing only through merger/reorganization under ORC Ch. 3709 or ODH reassignment of functions after neglect - not by sunset. (Sources are ORC Ch. 3709/3707/3717/3718 and related public-health law and the Board's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat district merger/consolidation (a real trend among Ohio health districts) as the realistic structural-change lever.
+```
 
 ---
 

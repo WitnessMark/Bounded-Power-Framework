@@ -157,6 +157,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City of Cleveland Charter and Codified Ordinances (CPP as a Division of the Department of Public Utilities; founded 1906 as "Muny Light," rebranded 1983); Cleveland City Council rate ordinances; CPP public reporting (~74,000 customer accounts; streetlights/municipal load).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (supply/decline service, bill at Council-set rates, disconnect for nonpayment, condition reconnection) and the "direct" classification verified against CPP's public reporting; founding 1906 noted (some sources say 1907 - immaterial). The record records as UNKNOWN whether CPP can lien for electric balances (unlike water under §743.04); disconnection is the documented coercive action. (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could fold CPP into a city-utilities record; the record keeps it separate as a distinct essential-service mechanism.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -221,6 +240,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): CPP public reporting (~74,000 customer accounts within the City of Cleveland); the record's non-consenting estimate (~64,000).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~74,000 customer accounts is CPP's stated footprint; ~64,000 non-consenting reflects that electricity is an essential service while, in parts of the city, customers can choose between CPP and the investor-owned utility (so the captive set is set below the total). The figure anchors the §10.7 threshold range. (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Because parts of Cleveland can choose between CPP and the investor-owned utility, a reviewer could treat the captive (no-choice) set as smaller; the record's ~64,000 reflects that partial choice.
+```
 
 ---
 
@@ -290,6 +328,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): Cleveland City Council rate ordinances; the disconnection-after-notice and reconnection-conditioning process; the essential nature of electricity.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = supply/decline service, set rates (via Council), disconnect for nonpayment after notice, and condition reconnection on payment/arrangement; whether CPP can certify an electric lien against property is UNKNOWN (recorded as such rather than asserted). The practical effect of disconnection is loss of heating/cooling, refrigeration, and powered medical equipment. (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could investigate the lien question; the record declines to assert a power it could not confirm.
+```
 
 ---
 
@@ -387,6 +444,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): The disconnection process and any winter/extreme-cold or medical-certification protections; powered-medical-equipment dependency; CPP's power-supply mix (Prairie State coal generation via joint-action arrangements; R82).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily (indirect: disconnection during an extreme-cold event or to a medical-equipment-dependent premises), agency-impairment (disconnections without process), and ecological (CPP's coal-heavy power-supply contribution, e.g., Prairie State, which under R82 may not be priced or offset to justify crossing a climate threshold). (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat disconnection as a routine collection tool; the record frames cold-weather and medical-dependency disconnection as the bodily-harm pathway.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > Stop paths below are reconstructed from CPP's governance structure. The
@@ -466,6 +542,25 @@ STOP PATH 3 — Municipal electorate (charter initiative / referendum)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Cleveland City Council (rate and governance authority); the courts; the fact that municipal electric utilities in Ohio are not rate-regulated by the PUCO as investor-owned utilities are.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from Council oversight and the courts; as a municipal utility, CPP is not subject to PUCO rate regulation, so the external regulatory stop available against investor-owned utilities does not apply, leaving Council and the courts as the available checks. (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could view the absence of PUCO oversight as a weaker external stop than for investor-owned utilities; the record records that gap.
+```
 
 ---
 
@@ -571,6 +666,25 @@ STOP PATH 3 — Municipal electorate (charter initiative / referendum)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Wholesale power-supply arrangements (joint-action / take-or-pay, including Prairie State); the distribution grid and interconnections; Cleveland City Council (rate/funding); the investor-owned utility (interconnection/competition).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: wholesale power procurement (joint-action/take-or-pay contracts, e.g., Prairie State), the distribution infrastructure and interconnections, and Council rate/governance. (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the take-or-pay supply contracts as a generational-binding concern (recorded at §4.4) as well as a dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -613,6 +727,25 @@ STOP PATH 3 — Municipal electorate (charter initiative / referendum)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Metered consumption and billing records; disconnection records; power-supply cost and rate filings (Council); CPP public reporting.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are metered usage/billing, disconnection data, and power-supply costs reflected in Council-set rates; no proprietary scoring layer. (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note household-level disconnection data is less publicly visible than aggregate rate/supply data.
+```
 
 ---
 
@@ -671,6 +804,25 @@ STOP PATH 3 — Municipal electorate (charter initiative / referendum)
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Cleveland City Council (oversight of the municipal utility); the courts; the Ohio Public Records Act; the absence of PUCO oversight.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Council, public-records access, and the courts; unlike investor-owned utilities, CPP is not overseen by the PUCO, so external rate/consumer oversight is comparatively limited. (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the municipal-utility model substitutes electoral/Council accountability for regulatory oversight.
+```
 
 ---
 
@@ -736,6 +888,25 @@ STOP PATH 3 — Municipal electorate (charter initiative / referendum)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter/ordinance (CPP exists as a City division; no sunset); the option of sale/privatization (historically contested - the "Muny Light" sale fight).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The utility does not "end" in the ordinary sense; it persists as a City division and would change only through City action (sale/privatization has been politically contested historically); take-or-pay supply obligations may outlast governance changes. (Sources are the cited charter/ORC provisions and Cleveland Public Power's public reporting; the electric-lien question is recorded as UNKNOWN; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat sale/privatization as the realistic structural-change lever, constrained by existing supply contracts.
+```
 
 ---
 

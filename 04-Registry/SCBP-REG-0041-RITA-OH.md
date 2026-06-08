@@ -140,6 +140,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 718 (municipal income tax); RITA, operated by the Regional Council of Governments (RCOG), formed 1971, headquartered in Brecksville; serves ~360+ member municipalities (~45-50% of Ohio's income-tax municipalities), collecting/distributing >$1.5B annually; the Board of Trustees administers each member's tax laws (members retain concurrent enforcement).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (registration, filing, withholding, audit under ORC 718.36/718.23; binding assessments and refund denial under 718.11/718.12; statutorily capped interest/penalties under 718.27; civil collection under 718.12; revenue distribution) and the "direct" classification verified against ORC Ch. 718 and RITA's materials. Scale and member count verified against public sources. (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat RITA as the members' agent rather than an independent authority; the record records its direct assessment/collection power exercised on each member's behalf.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -207,6 +226,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Taxpayers and employers across the ~360+ member municipalities statewide (millions of persons); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is taxpayers and employers in the member municipalities (a statewide reach, not only Cuyahoga County); all are non-consenting (municipal income tax applies by residence/employment). The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note RITA's reach is statewide; the record's population figure should be read against the member-municipality taxpayer base.
+```
 
 ---
 
@@ -330,6 +368,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 718 (require registration/filing/withholding; audit; issue binding assessments and deny refunds; impose statutorily capped interest and penalties under 718.27; pursue civil collection under 718.12); the limits that it cannot itself imprison (incarceration arises only via a court on contempt) and that each member retains concurrent enforcement.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is civil tax administration - registration/filing/withholding mandates, audit, binding assessments, refund denial, capped interest/penalties, and civil collection - bounded by ORC Ch. 718's statutory caps and appeal rights; it does not adjudicate or imprison. (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the practical coercion (liens, garnishment via court) is significant despite the civil ceiling; the record records the statutory bounds.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -433,6 +490,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Erroneous assessment as the agency-impairment pathway (a candidate trigger if more than 10% of RITA assessments appealed to Local Boards of Tax Review under ORC 718.11 are reversed or modified, signaling assessment-accuracy/notice problems); accessibility of the Local Board appeal process (communicative-suppression concern); the economic burden of penalties/interest (capped by 718.27).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess error - erroneous assessments (measured by the appeal reversal/modification rate), the accessibility of the appeal process, and the penalty/interest burden (statutorily capped). There is no direct bodily or ecological pathway. (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note appeal-reversal rate is an indirect proxy for assessment accuracy; the record records it as the observable signal.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -521,6 +597,25 @@ STOP PATH 3 — Ohio General Assembly (statutory)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Local Boards of Tax Review (ORC 718.11); the Ohio Board of Tax Appeals and the courts (assessment appeals); ORC Ch. 718's statutory penalty caps and notice/appeal requirements; the member municipalities (which can withdraw from the RCOG) and the RCOG board.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the Local Boards of Tax Review, the Board of Tax Appeals and the courts, ORC Ch. 718's caps and notice/appeal rights, and the member municipalities' ability to withdraw - checks both adjudicative (appeal) and structural (member withdrawal). (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the statutory penalty caps and appeal rights as the routine constraints and member withdrawal as the structural one; the record records both.
+```
 
 ---
 
@@ -631,6 +726,25 @@ STOP PATH 3 — Ohio General Assembly (statutory)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The member municipalities (which delegate collection and can withdraw) and their tax ordinances; the RCOG governance; employer withholding; state law (ORC 718); federal tax information received under agreement.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the member municipalities and their ordinances (the source of RITA's authority), the RCOG governance, employer withholding, ORC Ch. 718, and the federal tax information RITA is authorized to receive. (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note RITA's authority is entirely derivative of its members' ordinances; the record records that delegation dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -693,6 +807,25 @@ STOP PATH 3 — Ohio General Assembly (statutory)
 
 ---
 
+### Evidence Basis — Section 7
+
+```text
+Source(s): Filing/compliance and collection data; assessment and appeal-reversal rates; refund-denial data; revenue-distribution reports to members.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are filing/compliance and collection data, assessment and appeal-reversal rates, refund-denial data, and the distribution reports to members; assessment and appeal outcomes are the principal auditability signal. (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note individual assessment criteria are less visible than aggregate appeal outcomes; the record treats the appeal data as the signal.
+```
+
+---
+
 ## SECTION 8 — How is this authority watched?
 
 ```
@@ -748,6 +881,25 @@ STOP PATH 3 — Ohio General Assembly (statutory)
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Local Boards of Tax Review and the Ohio Board of Tax Appeals; the courts; the member municipalities and the RCOG board; the Ohio Auditor; public-records law.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the appeal bodies (Local Boards, Board of Tax Appeals) and courts, the member municipalities and RCOG board, state audit, and public-records access - appeal and audit structures provide the external accountability. (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note member municipalities both govern and are served by RITA, a dual role the record records.
+```
 
 ---
 
@@ -817,6 +969,25 @@ STOP PATH 3 — Ohio General Assembly (statutory)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): RITA persists as an RCOG agency (formed 1971; no sunset); a member municipality can withdraw from the RCOG, and the agency changes only by RCOG/member action - not ordinary termination.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The agency does not "end" in the ordinary sense; it persists as an RCOG agency, and the operative change levers are member withdrawal and RCOG action rather than dissolution. (Sources are ORC Ch. 718 and the RCOG/RITA public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat member withdrawal as the realistic structural-change lever for the agency's scope.
+```
 
 ---
 

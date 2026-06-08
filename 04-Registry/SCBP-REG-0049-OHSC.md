@@ -150,6 +150,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Ohio Constitution Art. IV (judicial power; §2 jurisdiction; §2(B)(1) attorney/judicial discipline); the Court as Ohio's court of last resort (7 justices, six-year elected terms; Chief Justice Sharon Kennedy); its powers - final binding judgments on Ohio law/constitution (reviewable only by the U.S. Supreme Court on federal questions); review of the 12 district courts of appeals plus the Board of Tax Appeals and PUCO; mandatory death-penalty direct appeals; extraordinary writs; admit/suspend/disbar attorneys and discipline judges; promulgate court rules binding statewide (procedural rules effective unless both houses disapprove).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "both" classification verified against Art. IV; direct = binding judgments and attorney/judicial discipline, indirect = binding precedent and statewide rules that shape every Ohio court (R58). Composition and Chief Justice verified against public sources. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the Court direct-only; the record keeps "both" because its precedent and rules govern all lower courts.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -216,6 +235,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Parties before the Court; all Ohioans bound by its precedent and rules; the Ohio bar and judiciary it regulates; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is parties before the Court, all Ohioans bound by its precedent and statewide rules, and the bar/judiciary it regulates; capital appellants are the most acutely affected. The figure anchors the §10.7 threshold range. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish direct parties from those bound only by precedent; the record uses the combined reach.
+```
 
 ---
 
@@ -315,6 +353,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Ohio Constitution Art. IV (final binding Ohio-law judgments, decisive absent a federal question; affirm a death sentence on mandatory review; extraordinary writs; disbar attorneys and discipline judges; promulgate binding statewide court rules); the bounds set by the U.S. Supreme Court (federal questions), constitutional amendment, and the General Assembly's narrow rule-disapproval power.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is the apex of the Ohio judiciary - final Ohio-law judgments, affirmance of a death sentence on mandatory review, extraordinary writs, disbarment and judicial discipline, and binding statewide rules - bounded by U.S. Supreme Court review on federal questions, constitutional amendment, and the legislature's rule-disapproval power. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out the capital-affirmance power as categorically distinct (irreversible); the record records it within the apex judicial ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: All §4 thresholds below are a third-party reconstruction (`produced_by: ai`) — candidate measurable conditions a maintainer could adopt, not thresholds the Court has declared. Per the authorized-harm note, the criminal-justice function predictably involves authorized deprivation of liberty (incarceration) and, in capital cases, of life; thresholds target *excess* harm (preventable error), not the authorized function itself.
@@ -401,6 +458,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates targeting excess error (not the authorized adjudicative function): capital convictions/sentences vacated or reversed on federal habeas within a rolling window; appeal-disposition patterns; records sealed (communicative suppression); identifying-information exposure (informational sovereignty). The authorized deprivations (incarceration, and in capital cases life) are the function, with federal habeas review preceding any irreversible execution.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess and preventable error - especially capital convictions/sentences later vacated or reversed on federal habeas (the irreversible context), appeal-disposition patterns, sealing practices, and identifying-information exposure. The authorized deprivations are the function, not the threshold. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the death penalty itself as the gravest irreversibility; the record records the federal-habeas safeguard preceding execution and targets excess error.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths for a court of last resort are unusual: "stopping" means overruling its decisions, replacing its members, or altering its jurisdiction. The four reconstructed paths below are genuinely independent of the Court — each can operate without the Court's cooperation.
@@ -471,6 +547,25 @@ STOP PATH 4 — Legislative control of jurisdiction and appropriations
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The U.S. Supreme Court (federal questions); constitutional amendment; the General Assembly (concurrent resolution disapproving procedural rules; proposing amendments); federal habeas corpus; the electorate (justices are elected).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from U.S. Supreme Court review on federal questions, constitutional amendment, the legislature's rule-disapproval and amendment-proposal powers, federal habeas, and judicial elections - the apex court is bounded but not unchecked. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note federal review reaches only federal questions, leaving Ohio-law interpretation final; the record records the constitutional-amendment and electoral checks alongside it.
+```
 
 ---
 
@@ -563,6 +658,25 @@ STOP PATH 4 — Legislative control of jurisdiction and appropriations
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The lower courts (which generate the cases/appeals); the General Assembly (jurisdiction/funding; rule disapproval); the executive (to enforce judgments); the electorate (the mandate); the Ohio Constitution.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the lower courts that generate appeals, the legislature for jurisdiction/funding, the executive to enforce judgments, the electoral mandate, and the constitutional order. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Court depends on the executive to enforce its judgments; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -601,6 +715,25 @@ STOP PATH 4 — Legislative control of jurisdiction and appropriations
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Published opinions and the docket; disciplinary decisions; rule promulgations; case-disposition data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are published opinions, disciplinary decisions, rule promulgations, and case-disposition data - the Court's work is substantially public. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note dissents and concurrences make the Court's reasoning unusually transparent; the record records the public opinion record as the signal.
+```
 
 ---
 
@@ -656,6 +789,25 @@ STOP PATH 4 — Legislative control of jurisdiction and appropriations
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The U.S. Supreme Court (federal review); the electorate (judicial elections); the bar and academy (precedent critique); the General Assembly (rule disapproval); the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from U.S. Supreme Court review, judicial elections, scholarly/bar critique of precedent, the legislature's rule-disapproval power, and the press - apex but not unchecked. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note Ohio Supreme Court justices face partisan-primary elections, an unusual accountability mode; the record records it among the checks.
+```
 
 ---
 
@@ -718,6 +870,25 @@ STOP PATH 4 — Legislative control of jurisdiction and appropriations
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The Ohio Constitution (the Court persists; justices are term-bounded - six-year elected - and re-authorized by election); constitutional amendment for structural change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Court does not "end" in the ordinary sense; justices are term-bounded (six-year elected terms) and re-authorized by election, and structural change requires constitutional amendment. (Sources are the Ohio Constitution (esp. Art. IV) and the court's jurisdictional framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat judicial elections as the operative turnover lever for individual justices.
+```
 
 ---
 

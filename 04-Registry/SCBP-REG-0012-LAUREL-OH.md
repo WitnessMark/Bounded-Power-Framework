@@ -142,6 +142,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Laurel School public materials (founded 1896 by Jennie Prentiss; all-girls K-12 plus coed Early Childhood; two campuses, Shaker Heights and Novelty); ISACS accreditation; Ohio chartered-nonpublic-school recognition (Ohio Department of Education and Workforce); OHSAA; Ohio nonprofit corporation status.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Founding, two-campus structure, and accreditation/recognition verified against the school's public materials and ISACS; the "both" classification reflects direct authority over students/employees plus indirect influence via transcripts/recommendations that shape college admission (R58). The exact incorporation instrument and charter-cycle dates were not confirmed from public sources. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify Laurel direct-only; the record keeps "both" because credential/transcript outputs are operationalized by other institutions.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -198,6 +217,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): School public materials (enrollment ~578, 2023-24; faculty/staff; tuition-paying families); the K-12 student body is substantially minors.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~750 affected approximates students plus faculty/staff plus contracting families; ~575 non-consenting approximates the enrolled student body (minors who did not choose enrollment), mapping to the verified ~578 enrollment. Families contract voluntarily; minors do not. §II band. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting only students yields ~578; counting the full community is larger, both within the §II band.
+```
 
 ---
 
@@ -294,6 +332,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): School enrollment contract and conduct code; Ohio at-will employment law and anti-discrimination statutes; ordinary civil collection for unpaid tuition.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = admission/enrollment decisions, discipline up to dismissal/non-renewal, control of grades/credit/diploma, control of records/transcripts, employment actions, and civil collection of tuition; it holds no governmental coercive power (no detention, governmental fine, corporal punishment, or compelled enrollment). The most durable lever is control of the academic record/credential. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat credential control as a heavier lever than discipline; the record records both at §3.2/§4.6.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION (whole section): In a `third_party` record, every threshold below is a
@@ -365,6 +422,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): School discipline and records policies; ISACS standards; Ohio mandatory-reporter law (standing law, not reconstructed); athletic and transportation safety (two-campus busing); Ohio chartered-nonpublic minimum standards.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily (athletic-injury/concussion and transportation benchmarks), agency-impairment (discipline without a consistent process/appeal or denial of record access), and informational sovereignty (indefinite disciplinary-record retention or unauthorized release) - except the mandatory-reporter threshold, which is grounded in standing Ohio law. Private K-12 schools are generally not FERPA-bound, so record handling is framed against the school's own policy and state standards, not a FERPA obligation. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat record handling under the school's policy as sufficient; the record frames retention/appeal gaps as candidate triggers.
+```
 
 ---
 
@@ -445,6 +521,25 @@ STOP PATH 3
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio Department of Education and Workforce (chartered-nonpublic status - a government body outside the school's governance and funding); ISACS accreditation review; the courts (contract, employment, tort); the Board of Trustees.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the state's chartered-nonpublic recognition (suspendable for non-compliance), ISACS accreditation review, the courts, and trustee governance; the first two are independent of school management. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note accreditation/recognition rarely intervene in individual disciplinary cases; the record distinguishes systemic from case-level stops.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 ```
@@ -520,6 +615,25 @@ STOP PATH 3
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Tuition revenue and families (funding); the Board of Trustees (governance); ISACS/ODEW status; downstream colleges and employers that read transcripts/recommendations (R60).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: tuition/enrollment (Type 1), trustee governance and accreditation/recognition status (Type 2), and the downstream institutions that operationalize the school's credential outputs (R60). (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the downstream colleges as effects rather than dependencies; the record records them as the indirect-authority channel.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -565,6 +679,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): School records (grades, transcripts, disciplinary findings, recommendations); the published policies/handbook; ISACS reporting; OHSAA eligibility.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping records are grades, transcripts, disciplinary findings, and recommendations; the methodology is the published academic/conduct policy. Records are private (not publicly posted), shared with the family and, on authorization, downstream institutions. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note record privacy limits external auditability (the §8 concern); the record treats the handbook/policy as the disclosed methodology.
+```
 
 ---
 
@@ -622,6 +755,25 @@ STOP PATH 3
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): ISACS accreditation (periodic external review); Ohio Department of Education and Workforce (chartered-nonpublic compliance); the courts; the Board of Trustees; family grievance processes.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from ISACS external review, state chartered-nonpublic compliance, the courts, trustee governance, and family grievance routes; there is no public regulator of day-to-day decisions as there is for public schools. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat ISACS accreditation as substantive oversight; the record distinguishes periodic accreditation from case-level review.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -675,6 +827,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Ohio nonprofit corporation law (the school exists as a chartered nonprofit governed by the Board of Trustees under charter/bylaws); no sunset; annually renewable enrollment.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The school does not "end" in the ordinary sense; it persists as a nonprofit corporation and would dissolve only by trustee/charter action under Ohio nonprofit law; enrollment is annually renewable, so an individual's relationship is not a permanent binding. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat closure/merger as the realistic institutional-ending lever, governed by the trustees and Ohio nonprofit law.
+```
 
 ---
 

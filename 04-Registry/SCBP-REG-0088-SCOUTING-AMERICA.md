@@ -106,6 +106,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Scouting America (formerly the Boy Scouts of America; renamed 2025; a federally chartered youth-development organization operating through local councils, chartered units, and a national charter structure); it sets youth-program standards, membership/leadership requirements, youth-protection policies, and advancement criteria; charters and oversees local units; trains and screens adult volunteers; and operates camps and national programs - exercising authority over membership/leadership eligibility, the conduct standards for adults working with youth, and the custodial setting in which minors participate.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "direct" classification verified against the organization's charter and youth-protection framework; its membership, leadership, and conduct standards are binding on participants. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note enforcement is largely delegated to local councils/chartered units; the record records the national standard-setting as the direct authority.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -141,6 +160,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Its youth members (minors in its custodial programs - a vulnerable population), the adult volunteers/leaders it screens and governs, and the local councils/chartered units; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the youth members (minors in custodial programs), the screened adult volunteers, and the councils/units; the figure anchors the §10.7 threshold range. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to active members; the record records the minors in custodial care as the vulnerable population.
+```
 
 ---
 
@@ -186,6 +224,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The organization's authority (set and enforce binding membership, leadership, and youth-protection standards; charter/decharter local units; screen and bar adult volunteers; govern the custodial program setting); the bounds of its charter, secular law (criminal, civil-liability, mandatory-reporting), and the court-supervised settlement framework; the limit that it holds no police, taxing, or detention power.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is an organizational/custodial power - membership/leadership/protection standards, chartering, volunteer screening, and program control - bounded by its charter, secular law, and the settlement framework; its authority over minors is custodial/programmatic. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note volunteer-screening and the custodial setting are the framework-salient edges; the record records them within the organizational ceiling.
+```
 
 ---
 
@@ -244,6 +301,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates anchored to a documented record: child sexual abuse within its programs and its institutional handling - the abuse crisis produced a 2020 Chapter 11 bankruptcy and the ~$2.46 billion Scouting Settlement Trust resolving 82,000+ claims (the largest child-sex-abuse settlement in US history), with the organization's "Ineligible Volunteer" files reflecting decades of internal abuse records; the harm pathway is custodial access to minors plus historically inadequate screening and reporting.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to a documented record - child sexual abuse and its institutional handling, culminating in the 2020 bankruptcy and the $2.46B settlement trust (82,000+ claims) - via custodial access and historically inadequate screening. Handled at a sober, non-graphic level. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the abuse as historical (now under the settlement and reformed protection rules); the record records both the documented record and the post-bankruptcy reforms.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -290,6 +366,25 @@ STOP PATH 3 — Member/donor/charter-partner exit
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Secular law (criminal prosecution, civil litigation, mandatory reporting); the court-supervised bankruptcy and the Settlement Trust (the operative mass accountability mechanism, administered by a retired judge); and the post-bankruptcy youth-protection reforms (universal background checks, mandatory youth-protection training, and a ban on one-on-one adult-child contact). The settlement's third-party releases (protecting councils/insurers/chartered orgs) have been challenged by some survivors; the organization itself funded under 10% of the trust.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from secular criminal/civil/reporting law, the court-supervised bankruptcy and Settlement Trust (the operative accountability mechanism), and the post-bankruptcy protection reforms - with the documented notes that third-party releases were challenged and the organization funded under 10% of the trust. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the reforms postdate the harm and survivors received partial compensation; the record records both the accountability mechanism and its limits.
+```
 
 ---
 
@@ -342,6 +437,25 @@ STOP PATH 3 — Member/donor/charter-partner exit
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Its youth members and adult volunteers; the local councils and chartered organizations; its federal charter and reputation; donations and program revenue; and the insurance/settlement framework.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: members and volunteers, the councils/chartered organizations, the federal charter and reputation, donations/program revenue, and the insurance/settlement framework. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note reputational damage from the abuse crisis is a continuing dependency risk; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -366,6 +480,25 @@ STOP PATH 3 — Member/donor/charter-partner exit
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Membership numbers; youth-protection compliance data; abuse-claim and settlement-trust data; and background-check/training records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are membership numbers, youth-protection compliance data, abuse-claim/settlement-trust data, and background-check/training records - the settlement-trust reporting is public. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the settlement-trust claim data is the most rigorous external signal of the harm's scale; the record records it.
+```
 
 ---
 
@@ -412,6 +545,25 @@ STOP PATH 3 — Member/donor/charter-partner exit
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The courts and the Settlement Trust; secular prosecutors; survivor advocates and the press; the chartered organizations; and parents.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the courts and the Settlement Trust, prosecutors, survivor advocates and the press, the chartered organizations, and parents - the bankruptcy proceeding brought unprecedented external scrutiny. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the bankruptcy court, not internal processes, drove the accountability; the record records it.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -449,6 +601,25 @@ STOP PATH 3 — Member/donor/charter-partner exit
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The organization persists post-bankruptcy under its federal charter and reformed protections; the Settlement Trust continues distributing through its claims process; structural failure would come via loss of charter, membership collapse, or renewed mass liability; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The organization persists post-bankruptcy under its charter and reformed protections, with the Settlement Trust still distributing; structural failure would come via loss of charter, membership collapse, or renewed mass liability. (Sources are Scouting America's federal charter and youth-protection framework and the documented 2020 bankruptcy / settlement-trust record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the rename and reforms are an attempt at institutional survival/renewal; the record records the post-bankruptcy persistence.
+```
 
 ---
 

@@ -176,6 +176,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Ohio Constitution Art. III §5 (supreme executive power) and §6 (executive orders/written information); Art. II §16 (veto/line-item veto, override by 3/5 of each chamber); the office's direct acts - sign/veto legislation, propose the biennial executive budget, appoint department heads/boards (Senate advice-and-consent for some), issue executive orders, grant clemency (reprieves/commutations/pardons, except impeachment); the directed executive branch.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect under the coordinating-layer convention (R58): the office's own direct acts are executive/governance (veto, budget, appointment, executive orders, clemency) while physical coercion is exercised by directed bodies (National Guard, Highway Patrol, corrections, regulatory agencies). Framed by the Ohio Constitution. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both," counting clemency and emergency executive orders as direct coercion; the record keeps "indirect" with those recorded as the office's direct outputs.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -234,6 +253,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The Ohio Constitution (the office's statewide executive reach); all Ohioans subject to its policy, appointment, and budget decisions; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office's policy, appointment, and budget decisions reach all Ohioans; all are non-consenting in the framework's sense. The figure anchors the §10.7 threshold range. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to those reached by a specific executive act (e.g., clemency recipients, emergency-order subjects); the record uses the statewide population.
+```
 
 ---
 
@@ -348,6 +386,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Ohio Constitution Art. II/III (the office's direct ceiling - veto/line-item veto subject to 3/5 override, budget proposal, appointment/removal, executive orders, and clemency, incl. emergency powers under a declared emergency); the operationalized coercive ceiling handed off to the directed per-department records.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office's own direct ceiling is executive/governance - veto/line-item veto (override 3/5), budget proposal, appointment/removal, executive orders, and clemency (incl. emergency orders restricting movement/assembly under a declared emergency); the operationalized coercive ceiling (force, detention, penalty) is handed off to the directed per-department records. It does not legislate, adjudicate, or itself apply force. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could emphasize the emergency-powers and clemency ceilings as direct; the record records them as the office's direct outputs while handing off agency force.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: At the coordinating-layer scope, harms applied through physical force, detention, citation, regulatory penalty, and individual data indexing are produced by directed bodies, and their measurable thresholds belong in the per-department records (§6.1), not here. The categories below declare thresholds only for harms the office can produce through its own direct outputs. All declared thresholds are third-party reconstructions (CANDIDATE), not the authority's commitments.
@@ -445,6 +502,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): The office's own-output thresholds (emergency executive orders restricting movement/assembly; clemency decisions; budget/appointment choices that accumulate toward irreversible outcomes, e.g., the Lake Erie watershed via DNR/EPA appointments); force/detention harms produced by directed bodies (National Guard, Highway Patrol, corrections) and handed off to those records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds at the coordinating layer are AI-reconstructed candidates limited to the office's own outputs (emergency orders, clemency, budget/appointment effects); force and detention harms belong to the directed bodies and resolve to the per-department records rather than being fabricated upward. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attach more accountability to the executive that appoints and funds the coercive agencies; the record records the appointment/budget link as the indirect pathway.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths below are declared against the office itself (the coordinating layer). They are reconstructed from public structure (third-party record). Stop paths for the directed coercive instruments live in their per-department records.
@@ -528,6 +604,25 @@ STOP PATH 3 — The electorate
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The General Assembly (veto override by 3/5, impeachment, appropriation); the Ohio Supreme Court (judicial review of executive action); the electorate (election; the two-consecutive-term limit); the Ohio Constitution; the federal Constitution and courts.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the legislature (override, impeachment, appropriation), the Ohio Supreme Court, the electorate (incl. the two-consecutive-term limit), and the constitutional order - inter-branch and electoral checks external to the office. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the current officeholder is term-limited; the record records the electoral term limit as a structural check.
+```
 
 ---
 
@@ -642,6 +737,25 @@ STOP PATH 3 — The electorate
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The General Assembly (appropriations, statutory authority); the directed agencies as Type 1 extensions; the electorate (the mandate); federal funding/cooperation; the Ohio Constitution.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: legislative appropriation and statutory authority, the directed Type 1 agencies through which the office acts, the electoral mandate, federal funding/cooperation, and the constitutional order. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the office's power depends heavily on legislative appropriation and the agencies it directs; the record records both.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -687,6 +801,25 @@ STOP PATH 3 — The electorate
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The executive budget, executive orders, appointments, clemency decisions, and agency directives - published through the official record; agency-level operational metrics handed off to the per-department records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are the executive budget, executive orders, appointments, clemency, and agency directives, published through the official record; operational metrics live at the agency level. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note executive influence is hard to measure separately from the agencies it directs; the record records the office's own published outputs.
+```
 
 ---
 
@@ -751,6 +884,25 @@ STOP PATH 3 — The electorate
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The General Assembly; the Ohio Supreme Court; the electorate; the press; the Ohio Inspector General and Auditor (executive-branch oversight).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the legislature, the Ohio Supreme Court, the electorate, the press, and the executive-branch Inspector General/Auditor - a mix of inter-branch and electoral oversight. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note inter-branch checks are intermittent while elections are periodic; the record records both.
+```
 
 ---
 
@@ -825,6 +977,25 @@ STOP PATH 3 — The electorate
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The Ohio Constitution (the office persists; the officeholder serves a four-year term with a two-consecutive-term limit); elections; constitutional amendment for structural change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office does not "end" in the ordinary sense; the officeholder's authority is term-bounded (four-year term, two-consecutive-term limit) and re-authorized by election, and the office changes only by constitutional amendment. (Sources are the Ohio Constitution (esp. Art. III) and statute; coercion by directed agencies is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the term limit and election as the operative turnover levers for the officeholder.
+```
 
 ---
 

@@ -133,6 +133,25 @@ ANNOTATION: The named target — "Navajo Nation" — is a whole sovereign govern
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Navajo Nation Executive Branch - the Office of the President and Vice President (OPVP; President Buu Nygren since Jan 10, 2023; VP Richelle Montoya), the executive coordinating layer created in the 1991 governmental restructuring (constituting instruments: the Navajo Nation Code, 2 N.N.C. 1001-1006, and the Treaty of 1868); its direct acts - appoint/remove Division directors and executive officers, propose and execute the Comprehensive Budget and exercise the line-item veto, sign or veto Council legislation, issue executive orders/proclamations/emergency declarations (e.g., fire restrictions, drought emergencies), and represent the Nation; it directs the ten executive Divisions but does not itself wield their coercive instruments.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "indirect" (R58) classification verified against Title 2 and the executive's public record; the coordinating layer's own acts are appointment/budget/veto/direction, while the coercion people experience (policing, taxation, resource/grazing, child-welfare) is exercised by the Divisions, which are scoped to their own records. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope the whole Nation as one authority; the record follows the composite/whole-government rule and scopes to the coordinating layer, pointing to the Divisions.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -213,6 +232,25 @@ ANNOTATION: The named target — "Navajo Nation" — is a whole sovereign govern
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Directly, the executive officers and Divisions the President appoints/directs and the budget recipients; indirectly, all members and residents of the Navajo Nation reached through the Divisions' operations; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the executive officers/Divisions and budget recipients directly, and the Nation's members/residents indirectly via the Divisions; the figure anchors the §10.7 threshold range. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to the directly-directed executive officers; the record records the indirect population reached through the Divisions.
+```
 
 ---
 
@@ -335,6 +373,25 @@ ANNOTATION: The named target — "Navajo Nation" — is a whole sovereign govern
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The executive's coordinating powers (appoint/remove Division leadership; execute the budget and exercise the line-item veto; sign/veto Council legislation; issue executive orders and emergency declarations directing executive operations; represent the Nation); the bounds of the Navajo Nation Council (legislation, appropriations, veto override), the Judicial Branch, the Navajo Nation Code, and the four-year, two-term electoral limit; the fact that it does not itself police, tax, or adjudicate.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a coordinating/executive power - appointment, budget/veto, direction, and emergency declaration - bounded by the Council, the Judicial Branch, Title 2, and the electoral limit; policing/taxation/adjudication are Division/branch functions. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the emergency-declaration and budget powers are the sharpest direct edges; the record records them within the coordinating ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ANNOTATION: At the coordinating-layer scope, bodily-harm and detention thresholds resolve to the Division of Public Safety record and are not fabricated here. The thresholds below are reconstructed candidates for harms attributable to executive-level acts (budget, appointments, directives, records, public communication, resource direction), not commitments the authority has declared.
@@ -428,6 +485,25 @@ ANNOTATION: At the coordinating-layer scope, bodily-harm and detention threshold
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): At the coordinating layer, the directly attributable harms are appointment/budget/veto and direction decisions (e.g., misallocation, politicized removals, or directives that misdirect the Divisions); the coercive harms (policing, taxation, resource/grazing enforcement, child-welfare action) are properly assessed in the excluded Division records, to which this record points. The instrument-level coercive harm is UNKNOWN at the executive level by design.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds at the coordinating layer are direction/allocation decisions; the coercive instrument harms resolve to UNKNOWN at the executive level and are pointed to the Division records per the scoping rule. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attribute Division harms to the executive that directs them; the record keeps them at the Division level per the scoping rule, with the executive's direction as the indirect channel.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ANNOTATION: The stop paths below are reconstructed from the Navajo Nation's separation-of-powers structure and federal law; they are candidates, not the authority's declarations.
@@ -508,6 +584,25 @@ STOP PATH 4 (federal)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Navajo Nation Council (legislative check: appropriations, veto override, lawmaking); the Judicial Branch (courts); the Navajo electorate (four-year term, two-term limit); the Navajo Nation Code; and the federal-tribal relationship. The 1989-91 restructuring that created this three-branch system was itself a structural correction following the concentration of power under the prior chairman model - a bounded-power reform embedded in the Nation's governance.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the Council, the Judicial Branch, the electorate (term/two-term limit), Title 2, and the federal-tribal relation - with the 1989-91 three-branch restructuring noted as a structural correction to prior power concentration. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the three-branch separation is the core internal stop; the record records it, with the electorate as the ultimate check.
+```
 
 ---
 
@@ -604,6 +699,25 @@ STOP PATH 4 (federal)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Navajo Nation Code and the three-branch structure; the Council's appropriations; the Divisions and executive workforce that carry out direction; the federal funding and trust relationship; and the electorate's mandate.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: Title 2 and the three-branch structure, Council appropriations, the Divisions/workforce that execute direction, the federal funding/trust relationship, and the electoral mandate. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note federal funding dependence shapes executive capacity; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -646,6 +760,25 @@ STOP PATH 4 (federal)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The Comprehensive Budget and its execution; executive orders/proclamations; appointment decisions; and the State of the Navajo Nation address.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are the Comprehensive Budget and its execution, executive orders/proclamations, appointments, and the State of the Nation address - the executive's directives are public. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the budget is the executive's principal lever over the Divisions; the record records it.
+```
 
 ---
 
@@ -700,6 +833,25 @@ STOP PATH 4 (federal)
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Navajo Nation Council; the Judicial Branch; the Navajo electorate and press; and (in the federal-tribal relation) federal oversight of funded programs.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the Council (the primary internal watcher), the Judicial Branch, the electorate/press, and federal oversight of funded programs. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Council is the primary internal watcher; the record records it.
+```
 
 ---
 
@@ -759,6 +911,25 @@ STOP PATH 4 (federal)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The office persists under the Navajo Nation Code; the President's term ends by election (four years, two-term limit); structural change requires Council/constitutional action; no sunset of the executive branch.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office does not "end" in the ordinary sense; the President's term ends by election under the two-term limit, and structural change requires Council/constitutional action. (Sources are the Navajo Nation Code (Title 2) and the executive branch's public record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the two-term limit is itself a bounded-power feature; the record records it.
+```
 
 ---
 

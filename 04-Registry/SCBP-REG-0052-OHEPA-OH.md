@@ -147,6 +147,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 3745 and Ohio EPA's framework; the Director's Office (Director Anne Vogel) - appoints/supervises the five regulatory divisions (DAPC air, DSW surface water, DDAGW drinking/ground water, DMWM materials/waste, DERR remediation) and four district offices; proposes the biennial budget; adopts/approves OAC Ch. 3745 rules (JCARR review, APA procedures); issues final agency orders, settles civil cases, signs consent decrees/findings-and-orders, exercises prosecutorial discretion over referrals to the AG; maintains federal primacy delegations from U.S. EPA (Clean Air Act, Clean Water Act, SDWA, RCRA).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect under the coordinating-layer convention; the Director's Office sets policy, budget, appointments, and rules, while the coercive instruments (permits, penalties, enforcement orders) are wielded by the divisions and resolve to per-division records. Framed by ORC Ch. 3745 and the federal delegations. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both," counting the Director's final orders and consent decrees as direct coercion; the record keeps "indirect" with those recorded as the office's direct outputs.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -214,6 +233,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): All Ohioans within the agency's environmental jurisdiction (statewide) and the regulated entities it permits; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the statewide population within the agency's environmental jurisdiction plus the regulated entities; the figure anchors the §10.7 threshold range. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to those affected by a specific division's permit or order; the record uses the statewide reach at the coordinating layer.
+```
 
 ---
 
@@ -345,6 +383,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 3745 (the Director's direct ceiling - appointment/supervision of divisions, budget, rule adoption/approval, final agency orders, consent decrees/findings-and-orders, enforcement-referral discretion, and primacy maintenance); the operationalized coercive ceiling (permits, civil penalties, enforcement orders) handed off to the per-division records.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Director's own direct ceiling is executive/governance - appointments, budget, rules, final orders, consent decrees, referral discretion, and primacy - while most permits and penalties are issued by the divisions and resolve to their records. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could emphasize the Director's final-order and consent-decree power as direct coercion; the record records it as an own-output while handing off division permitting/penalties.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ANNOTATION: at the coordinating-layer scope, harm thresholds resolve to `UNKNOWN at the executive level` for each R21 category, with a pointer to the per-division Mechanism Record where the threshold lives. This is per the bundle's coordinating-layer rule — fabricating single executive-level thresholds across air, water, waste, and remediation would produce a false record. The per-division records below carry the threshold detail.
@@ -455,6 +512,25 @@ ANNOTATION: at the coordinating-layer scope, harm thresholds resolve to `UNKNOWN
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with pointers to the per-division records (DAPC air-quality, DSW/DDAGW water, DMWM waste, DERR remediation), which carry the substantive thresholds; the office's own-output threshold is the accessibility of its rulemaking and permit-comment processes (reviewable by the Ohio Court of Claims or via AG referral).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds resolve to UNKNOWN at the executive level with per-division pointers, per the coordinating-layer rule; fabricating single executive-level thresholds across air, water, and waste would produce a false record. The office's own threshold is rulemaking/permit-process accessibility. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attach more accountability to the Director who appoints the division chiefs and signs consent decrees; the record records the appointment/rule/settlement link as the indirect pathway.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ANNOTATION: stop paths below are the drafter's reconstruction from public sources. They identify three structurally independent paths capable of stopping the Director's Office from continuing to direct the agency in a given posture. Stakeholders may file Challenge-class triggers under SCBP-08 contesting independence.
@@ -562,6 +638,25 @@ STOP PATH 3 — Ohio Environmental Review Appeals Commission
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): JCARR (legislative rule review); the U.S. EPA (primacy oversight and withdrawal); the Ohio Attorney General (the office's enforcement runs through AG referral) and the courts; the Ohio Court of Claims; the General Assembly (ORC amendment, appropriation); the Governor (who appoints/removes the Director).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from JCARR rule review, U.S. EPA primacy oversight, AG referral and the courts, the Court of Claims, the legislature, and gubernatorial appointment/removal - a mix of legislative, federal, judicial, and executive checks. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note U.S. EPA primacy withdrawal is a rarely used but significant federal check; the record records it among the stops.
+```
 
 ---
 
@@ -777,6 +872,25 @@ STOP PATH 3 — Ohio Environmental Review Appeals Commission
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Governor (appointment); the General Assembly (ORC authority, appropriation); the U.S. EPA (primacy delegations and funding); the AG (to litigate referrals); the divisions and district offices as Type 1 operational extensions.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: gubernatorial appointment, legislative authority/appropriation, U.S. EPA delegations and funding, the AG for litigation, and the divisions through which the office acts. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the federal-primacy dependency means U.S. EPA standards bound the agency's floor; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -841,6 +955,25 @@ STOP PATH 3 — Ohio Environmental Review Appeals Commission
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The budget request; adopted rules; final orders and consent decrees; primacy-program reports; division-level permitting/enforcement metrics handed off to the per-division records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are the budget request, adopted rules, final orders and consent decrees, and primacy reports; operational metrics live at the division level. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the coordinating layer's signals are policy-level rather than operational; the record records the division hand-off.
+```
 
 ---
 
@@ -926,6 +1059,25 @@ STOP PATH 3 — Ohio Environmental Review Appeals Commission
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): JCARR and the General Assembly; the U.S. EPA; the AG and the courts; the press; the public-comment process.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from JCARR/the legislature, the U.S. EPA, the AG and courts, the press, and public comment - the 2023 East Palestine response drew intense external scrutiny of the agency's leadership. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note federal primacy oversight is a distinctive check on a delegated state environmental agency; the record records it.
+```
 
 ---
 
@@ -1021,6 +1173,25 @@ STOP PATH 3 — Ohio Environmental Review Appeals Commission
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 3745 (the agency persists; the Director serves at the Governor's pleasure, appointment-based); legislative change for structural reform; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The agency does not "end" in the ordinary sense; the Director serves at the Governor's pleasure and the agency changes only by legislative action. (Sources are ORC Ch. 3745 and Ohio EPA's framework plus its federal primacy delegations; division-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat gubernatorial appointment/removal as the operative leadership-turnover lever.
+```
 
 ---
 

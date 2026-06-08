@@ -138,6 +138,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The VCF's authorizing statutes - Title IV of the Air Transportation Safety and System Stabilization Act (P.L. 107-42, 2001; original VCF administered by Special Master Kenneth Feinberg); the James Zadroga 9/11 Health and Compensation Act of 2010 (reactivated the VCF, opened Oct 2011); the 2015 Reauthorization (caps on noneconomic loss; WTC Health Program to 2090); and the 2019 "Never Forget the Heroes" Permanent Authorization Act (P.L. 116-34; full funding; claim deadline Oct 1, 2090); administered by DOJ via a Special Master.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the indirect/administrative classification verified against the statutes and DOJ materials; the VCF is a compensation authority - it determines eligibility (a covered-site presence plus a WTC Health Program-certified condition) and amount (capped economic plus noneconomic loss, minus collateral offsets; no punitive damages), and requires a tort waiver as a condition of filing. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the VCF as purely beneficial (not an "authority" that harms); the record records its real bounded-power dimensions - the litigation waiver and the eligibility/amount determinations that can deny or reduce.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 > ANNOTATION: The VCF is opt-in: it acts upon persons who *elect* to file. The framework-relevant population is therefore "voluntary-but-bound" — once a claimant files, the determination and the waiver bind them, with no judicial recourse. The §2.3 figure reflects that bound-once-elected population, not a coerced one.
@@ -188,6 +207,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Eligible 9/11 responders, survivors, and the representatives of the deceased who file claims; the record's affected estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is eligible responders, survivors, and representatives of the deceased; filing is voluntary, but the tort waiver conditions it. The figure anchors the §10.7 threshold range. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the universe expands over time as latent illnesses are certified; the record uses the eligible-claimant population.
+```
 
 ---
 
@@ -262,6 +300,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The authorizing statutes (determine eligibility and compensation amount; reduce awards by collateral offsets and statutory caps; require, as a condition of any award, a waiver of the right to sue for 9/11-related damages); the bounds of the statute, the Special Master's published procedures, and an appeal process; the limits that it cannot award punitive damages or compensate outside the statutory criteria.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is an administrative benefit-granting power - eligibility and amount determinations, with statutory caps and a required tort waiver - bounded by the statute, the Special Master's procedures, and appeal. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the tort waiver as the key bounded-power feature (a rights-for-compensation trade); the record records it as a condition of filing.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: A repair authority's harms are not coercive injuries; they are the harms of *exercising the power to repair* — defining harm too narrowly, valuing it unequally, foreclosing recourse, or holding sensitive data. Thresholds below are third-party reconstructions, stated as candidate measurable conditions. Three of the six core categories are marked Not applicable rather than fitted with invented thresholds.
@@ -333,6 +390,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates, in the administrative register: erroneous eligibility denials or under-compensation; the tort-waiver tradeoff (a claimant surrenders the right to sue to receive compensation); and funding-driven award reductions - documented in Feb 2019, when a funding shortfall forced announced cuts of 50% (pending) and 70% (future) before the 2019 Act restored full funding. No bodily/liberty harm; the harm register is economic/procedural.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates in the economic/procedural register - denial/under-compensation, the waiver tradeoff, and funding-contingent award cuts (the documented 2019 shortfall) - with no bodily or liberty harm available to this authority. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the VCF as purely remedial; the record records the waiver condition and the funding-contingency as its bounded-power features.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: The framework-defining finding here is at the individual level: because judicial review of VCF determinations is precluded by statute, a single claimant has **no independent stop path** — only an internal appeal to a VCF-appointed hearing officer. The genuinely independent checks are systemic (Congress; audit bodies). Independence and the individual-level gap are recorded separately.
@@ -391,6 +467,25 @@ STOP PATH 3 — Internal appeal and amendment (claimant-level)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The authorizing statutes and Congress (which set the criteria and the funding - the 2019 Act being the decisive example); the Special Master's published procedures and the claim-appeal process; judicial review (limited); the WTC Health Program's independent medical certification (a gatekeeping check on eligibility).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from Congress (criteria and funding), the Special Master's procedures and appeals, limited judicial review, and the independent WTC Health Program certification - the 2019 funding restoration being the decisive instance. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the 2019 funding fix shows Congress is the ultimate stop on award adequacy; the record records it.
+```
 
 ---
 
@@ -460,6 +555,25 @@ STOP PATH 3 — Internal appeal and amendment (claimant-level)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Congressional authorization and funding; DOJ administration and the Special Master; the WTC Health Program (medical certification); claimant documentation; the Treasury.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: Congressional authorization/funding, DOJ administration, the WTC Health Program's certification, claimant documentation, and the Treasury. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note eligibility depends on the separate WTC Health Program's certification; the record records that gatekeeping dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -491,6 +605,25 @@ STOP PATH 3 — Internal appeal and amendment (claimant-level)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The VCF's published policies and procedures; award and claim-volume data; the Special Master's reports; administrative-cost ratios.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the published policies, award/claim data, Special Master reports, and administrative-cost ratios - the program's reporting is public. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the published award data makes the program unusually transparent; the record records it.
+```
 
 ---
 
@@ -535,6 +668,25 @@ STOP PATH 3 — Internal appeal and amendment (claimant-level)
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Congress (which reauthorizes and funds); the DOJ; the Special Master's transparency reporting; advocates and the press; the courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Congress, the DOJ, the Special Master's reporting, advocates/press, and the courts - the 2019 funding fight a prominent instance of public/Congressional oversight. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note responder/survivor advocacy was decisive in the 2019 reauthorization; the record records it.
+```
 
 ---
 
@@ -584,6 +736,25 @@ STOP PATH 3 — Internal appeal and amendment (claimant-level)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The VCF is permanently authorized with claims accepted through Oct 1, 2090; it would "end" only by that sunset or by Congressional action; no near-term sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Fund does not "end" in the near term; it is permanently authorized through the Oct 1, 2090 claim deadline and would change only by Congressional action. (Sources are the VCF's authorizing statutes (the 2001 Act, the 2010/2015 Zadroga Acts, and the 2019 Permanent Authorization Act) and DOJ program materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the 2090 horizon functions as a long sunset; the record records the permanent authorization.
+```
 
 ---
 

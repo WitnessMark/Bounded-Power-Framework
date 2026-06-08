@@ -165,6 +165,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC ss.3735.27-3735.50 (metropolitan housing authority; a political subdivision of Ohio); the federal public-housing and Housing Choice Voucher framework (24 CFR Parts 966/982) administered for HUD; CMHA serves Cuyahoga County (excluding Chagrin Falls Township) - ~6,500 public-housing units (HUD OIG figure) / >10,500 affordable units plus ~15,500 vouchers, ~55,000 residents; founded 1933 as the nation's first PHA.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (allocate scarce subsidized housing via waiting lists; set/enforce leases and voucher rules; HQS/NSPIRE inspections and HAP withholding; terminate tenancy/voucher for cause under 24 CFR 966/982 and pursue eviction) and the "direct" classification verified against ORC Ch. 3735 and the federal framework. Scale and first-PHA status verified against public sources. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note CMHA allocates a benefit applicants seek (semi-voluntary entry); the record keeps "direct" because termination/eviction is binding coercion.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -257,6 +276,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The ~55,000 residents served (public housing plus vouchers) and the applicants on its waiting lists; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the ~55,000 residents in public housing and the voucher program plus waiting-list applicants; entry is sought, but the coercive edge - termination of tenancy or voucher, and eviction - is non-consensual. The figure anchors the §10.7 threshold range. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish current residents from waiting-list applicants; the record uses the served-resident population as the anchor.
+```
 
 ---
 
@@ -395,6 +433,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 3735 and the federal framework (admit/deny from waiting lists; set/enforce lease and voucher terms; HQS/NSPIRE inspection and HAP withholding; terminate tenancy/voucher for cause under 24 CFR 966/982); the limit that the eviction itself is a court judgment.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is allocation and withdrawal of subsidized housing - admit or deny, set/enforce terms, inspect and withhold payment, and terminate tenancy or voucher for cause (then pursue eviction through the courts). Loss of housing or subsidy is among the most consequential civil deprivations, though the eviction order is the court's. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could separate the allocation power from the termination/eviction power; the record records both as the housing-authority ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION (third-party reconstruction): every threshold below is a candidate reconstruction by the AI from public sources, not a threshold the authority has declared or committed to. They are stated as measurable conditions so that a human reviewer or the authority can adopt, revise, or replace them.
@@ -514,6 +571,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): The July 16, 2024 HUD Office of Inspector General audit (CMHA did not adequately oversee lead-based paint in its public housing - it failed to report 10 confirmed cases of children with elevated blood lead levels (and 4 unverified) to HUD, did not follow up on the source in 6, and in some cases painted over deteriorated lead paint, compromising the investigation; sample of 77 units, 67 with lead-based paint); life-safety inspection (NSPIRE/HQS) failures; termination/eviction without the offered grievance hearing (24 CFR 966) or informal hearing (24 CFR 982).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to documented findings - bodily (the documented lead-paint child-exposure oversight failure, with children under 6 at increased risk per the HUD OIG audit), agency impairment (termination without the due-process hearing), and the displacement harm of eviction. These are documented public matters. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the lead-paint failure as a remediable management problem rather than a standing threshold; the record records it as the documented bodily-harm calibration basis.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION (third-party reconstruction): the stop paths below are reconstructed from the authority's actual oversight and legal environment. Their definitions of "stopped" and review timelines are candidates for a human reviewer or the authority to confirm.
@@ -613,6 +689,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): HUD (oversight, the OIG audit, funding conditions, the Lead Safe Housing Rule); the grievance hearing (24 CFR 966) and voucher informal hearing (24 CFR 982); the courts (eviction due process); the CMHA board.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from HUD oversight (incl. the documented OIG audit and the Lead Safe Housing Rule), the tenant/voucher due-process hearings, the courts, and the board - federal oversight and the hearing rights are the primary external checks. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the grievance/informal hearings are CMHA-administered while HUD and the courts are external; the record records both layers.
+```
 
 ---
 
@@ -757,6 +852,25 @@ STOP PATH 3
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): HUD funding (Capital Fund, operating subsidy, Housing Assistance Payments) and rules; the CMHA board; private landlords (for the voucher program); the courts (for eviction); the outside firm conducting HQS inspections.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: HUD funding and rules (CMHA is HUD-funded), the board, the private-landlord market the voucher program relies on, the courts for eviction, and the contracted inspection function. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground HUD funding as the existential dependency; the record records it among the structural dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -818,6 +932,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Waiting-list and admission data; inspection (NSPIRE/HQS) results; termination and eviction counts; HUD/REAC scores; the HUD OIG audit findings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are waiting-list/admission data, inspection results, termination/eviction counts, HUD performance scores, and the OIG audit findings; HUD-reported, with the OIG audit a key external signal. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that the documented oversight gaps surfaced through a HUD OIG audit rather than routine reporting; the record records that.
+```
 
 ---
 
@@ -901,6 +1034,25 @@ STOP PATH 3
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): HUD and its Office of Inspector General (the documented July 2024 audit); the courts; the grievance/informal-hearing process; the CMHA board; the Ohio Auditor; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from HUD and its OIG, the courts, the tenant/voucher hearing process, the board, state audit, and the press - federal oversight is the primary external check, as the documented audit illustrates. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note federal oversight is periodic/risk-based rather than continuous; the record records the audit as a key instance.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -979,6 +1131,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 3735 (an Ohio political subdivision; persists by statute); HUD receivership for substantial default as the intervention path; no ordinary sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The authority does not "end" in the ordinary sense; it persists as an Ohio political subdivision, with HUD able to intervene (up to receivership) for substantial default; the operative changes are HUD intervention/reform, not dissolution. (Sources are ORC ss.3735.27-3735.50, the federal public-housing/voucher framework (24 CFR Parts 966/982), and the July 2024 HUD OIG audit, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat HUD receivership/intervention as the realistic existential lever rather than any dissolution.
+```
 
 ---
 

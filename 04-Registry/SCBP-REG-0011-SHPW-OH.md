@@ -154,6 +154,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Shaker Heights Codified Ordinances Ch. 123 (service charges/sewer; §§123.05/123.06/123.08); City Charter/Administrative Code (the DPW); Cuyahoga County Fiscal Officer (assessment certification); Cleveland Division of Water and NEORSD (services the DPW does NOT provide).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (mandatory refuse, street/right-of-way maintenance, sewer connection, owner-billed work, certification of charges as county liens, snow/forestry/parks/fleet/animal control) and the "direct" classification verified against Ch. 123 and the city DPW page; drinking water (Cleveland) and regional wastewater (NEORSD) are explicitly outside its scope. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both" for the lien-certification channel; the record keeps "direct" and records the County operationalization as an external-system relationship.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -206,6 +225,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (29,439 residents); Ch. 123 (mandatory municipal collection and sewer connection bind all residents/owners).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: 29,439 resident anchor; mandatory refuse and sewer-connection models make residents/owners non-consenting (no opt-in). §II 1,000-100,000 band. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting non-resident owners would raise the figure slightly but stay in the same §II band.
+```
 
 ---
 
@@ -317,6 +355,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Ch. 123.05 (mandatory connection), 123.06/123.08 (service charges, owner-billed work); certification of unpaid charges to the Cuyahoga County Fiscal Officer (liens collected as taxes; tax-foreclosure if unpaid); the DPW does not arrest, detain, criminally fine, or search.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = mandatory service/connection, owner-billed corrective work, and certification of unpaid charges as property-tax liens enforceable through County tax-foreclosure; it exercises no police power. Budget/FTE UNKNOWN. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could read the lien-to-foreclosure pathway as the heaviest practical lever; the record notes the County, not the DPW, executes foreclosure.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: Every threshold below is a third-party reconstruction (`produced_by: ai`), stated as a candidate measurable condition. The DPW has not declared these thresholds. Candidates are written as observable conditions so they could be adopted or contested; they are not commitments by the authority.
@@ -404,6 +461,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): NEORSD / Ohio EPA (sewer-backup and SSO/NPDES data; Doan Brook watershed and consent-decree programs); Ch. 123 assessment process; Cuyahoga County tax-foreclosure data; address-level service/inspection records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates: bodily (sewer backups into occupied structures), ecological (reportable SSO/permit exceedance in the Doan Brook/Shaker Lakes watershed under NEORSD/NPDES), agency-impairment (assessments certified without process), informational (indefinite retention of address-level records/lateral footage), and a tax-foreclosure-volume benchmark. Specific peer rates UNKNOWN from public sources. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat SSO/permit compliance as wholly NEORSD/Ohio EPA's domain; the record frames the City's collection-system performance as the contributing lever.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths below are reconstructed by a third party from the City's governance structure and Ohio law. Independence is assessed against that structure.
@@ -478,6 +554,25 @@ STOP PATH 3 — State/regional environmental regulator
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): ORC Ch. 2506 (appeal of assessments/orders to the Court of Common Pleas); Cuyahoga County (assessment/foreclosure process); Ohio EPA / NEORSD (permit enforcement); City Council; the courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the R.C. 2506 assessment-appeal route, Ohio EPA/NEORSD permit enforcement, the County process, and Council oversight, all independent of the DPW. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight Ohio EPA/NEORSD enforcement above the assessment appeal; the record records both.
+```
 
 ---
 
@@ -584,6 +679,25 @@ STOP PATH 3 — State/regional environmental regulator
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City funding (Council appropriation plus service charges); Cuyahoga County Fiscal Officer (lien operationalization, R60); NEORSD (regional wastewater) and Cleveland Division of Water (coordinated with, not controlled); the ORC/Ohio EPA permit framework.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: city appropriation plus fee revenue, the County for lien collection (R60), and the regional water/wastewater authorities the DPW coordinates with but does not control. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify NEORSD/Cleveland Water as independent authorities rather than dependencies; the record records the coordination boundary.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -631,6 +745,25 @@ STOP PATH 3 — State/regional environmental regulator
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Ch. 123 service/assessment records; address-level service and sewer-lateral inspection records; County assessment/foreclosure records; the Ohio Public Records Act.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping records are service/assessment records and inspection findings, subject to the Ohio Public Records Act; County assessment and foreclosure data are the downstream signals. No proprietary scoring layer. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note address-level record retention is the §4.6 concern; the record treats the public-records framework as the transparency signal.
+```
 
 ---
 
@@ -686,6 +819,25 @@ STOP PATH 3 — State/regional environmental regulator
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Auditor of State audit; ORC 2506 judicial review; Ohio EPA/NEORSD permit oversight; City Council; the Ohio Public Records Act.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the mandatory state audit, judicial review, environmental-permit oversight, Council, and public-records access, all external to the DPW. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note available oversight is not the same as exercised oversight for routine service operations.
+```
 
 ---
 
@@ -750,6 +902,25 @@ STOP PATH 3 — State/regional environmental regulator
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter/Administrative Code (the DPW exists by ordinance, not by sunset); Ch. 123; lien release on payment.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The DPW does not "end" in the ordinary sense; it persists by ordinance and changes through Council restructuring; its charges and liens release on payment rather than binding indefinitely. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat Council restructuring or regionalization of services as the realistic structural-change lever.
+```
 
 ---
 

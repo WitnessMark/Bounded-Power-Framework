@@ -118,6 +118,25 @@ This record scopes the specific structural coercion mechanism operated by Pacifi
 
 ***
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Pacific Gas & Electric Company (an investor-owned utility regulated by the California Public Utilities Commission under the Public Utilities Code; ~16 million Northern California customers); its monopoly gas/electric distribution functions - compel payment via CPUC-approved tariffs; terminate service; require easements and vegetation removal; and impose Public Safety Power Shutoffs (PSPS / de-energization); plus the indirect channel (wildfire-risk models and mitigation plans shaping municipal emergency management, insurability, and regulatory allocations).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "both" classification verified against the CPUC framework; the direct coercive instruments (tariffs, termination, easements, PSPS) bind customers and landowners, while the risk models shape others' decisions (R58). PG&E's documented record is severe - it pleaded guilty to 84 counts of involuntary manslaughter for the 2018 Camp Fire (the deadliest California wildfire; 85 deaths) and earlier to felonies for the 2010 San Bruno gas explosion (8 deaths), and entered Chapter 11 twice (2019), emerging in 2020 under the AB 1054 state wildfire fund. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): The record's §1 annotation frames PG&E in unusually critical terms; this Evidence Basis grounds the underlying functions and history in verified public sources and keeps the characterization neutral.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -157,6 +176,25 @@ This record scopes the specific structural coercion mechanism operated by Pacifi
 ```
 
 ***
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): PG&E's ~16 million Northern California customers and the landowners and communities in its service territory; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the ~16 million customers plus landowners and communities in the monopoly service territory; the relationship is non-consenting. The figure anchors the §10.7 threshold range. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish ratepayers from non-customer landowners affected by easements/vegetation/PSPS; the record uses the combined territorial reach.
+```
+
+---
 
 ## SECTION 3 — What can it do, and what can it not do?
 
@@ -202,6 +240,25 @@ This record scopes the specific structural coercion mechanism operated by Pacifi
 
 ***
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The CPUC framework (set and collect CPUC-approved tariffs; terminate service; compel easements and vegetation removal; impose PSPS de-energization); the bounds of the CPUC, the Public Utilities Code, and the courts (and, post-2018, criminal liability and the AB 1054 framework); the limits that it does not set its own rates unilaterally or escape liability for negligence.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a state-sanctioned monopoly's service-and-land power - tariffs, termination, easements/vegetation, and PSPS - bounded by the CPUC, the Public Utilities Code, the courts, and post-2018 criminal/AB 1054 accountability. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out PSPS de-energization as a novel mass-coercion power; the record records it within the regulated-monopoly ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -242,6 +299,25 @@ This record scopes the specific structural coercion mechanism operated by Pacifi
 ```
 
 ***
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates anchored to a severe documented record: catastrophic wildfire (the 2018 Camp Fire - 85 deaths, ~19,000 buildings, PG&E equipment, guilty plea to 84 manslaughter counts; the 2017 North Bay, 2019 Kincade, 2020 Zogg, 2021 Dixie fires); the 2010 San Bruno gas explosion (8 deaths); service termination affecting life-sustaining power; and the public-health/economic effects of mass PSPS de-energization (medically vulnerable customers, spoiled food/medicine).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to a severe, documented record - mass-casualty wildfire and gas-explosion deaths, service termination, and the effects of mass de-energization - the wildfire fatalities being the gravest. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight wildfire fatality as categorically distinct; the record records it as the gravest, with PSPS a harm created by the mitigation of that very risk.
+```
+
+---
 
 ## SECTION 5 — What stops it?
 
@@ -284,6 +360,25 @@ STOP PATH 3
 
 ***
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): The CPUC (rate, safety, and PSPS regulation; it can fine, condition, or restructure); the courts and criminal-justice system (the Camp Fire and San Bruno convictions; federal probation under Judge Alsup); the California legislature (AB 1054 and the wildfire fund); bankruptcy court (the reorganization); and customer/wildfire-victim litigation and settlements (>$25.5B).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the CPUC, the criminal-justice system (the convictions and federal probation), the legislature (AB 1054), bankruptcy court, and victim litigation - yet despite mass-casualty convictions PG&E retained its monopoly and no executives were jailed, a documented gap between accountability and the authority's persistence. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the criminal accountability fell on the corporation, not individuals, and the monopoly survived; the record records both the stops and that accountability gap.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 ```
@@ -321,6 +416,25 @@ STOP PATH 3
 
 ***
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The CPUC franchise and rate approvals; ratepayers and capital markets (and the AB 1054 fund); the physical grid and gas system; vegetation-management and safety operations; the courts and bankruptcy process.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the CPUC franchise and rate approvals, ratepayer/capital financing and the AB 1054 fund, the physical systems, safety operations, and the courts/bankruptcy process. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the AB 1054 fund makes the State a backstop for PG&E's wildfire liability; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -343,6 +457,25 @@ STOP PATH 3
 ```
 
 ***
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): CPUC filings and safety metrics; wildfire-ignition and PSPS data; the wildfire-mitigation plan; outage and reliability data; financial/bankruptcy disclosures.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are CPUC filings and safety metrics, ignition/PSPS data, the wildfire-mitigation plan, reliability data, and financial disclosures - CPUC proceedings are the primary public window. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ignition and PSPS data are the safety-critical signals; the record records them.
+```
+
+---
 
 ## SECTION 8 — How is this authority watched?
 
@@ -372,6 +505,25 @@ STOP PATH 3
 ```
 
 ***
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The CPUC; the federal monitor/court (San Bruno probation); CAL FIRE (ignition investigations); the California legislature; wildfire-victim attorneys and the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the CPUC, the federal probation monitor, CAL FIRE, the legislature, and victim attorneys/press - PG&E draws unusually intense multi-forum scrutiny. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the federal criminal monitor (Judge Alsup) was an unusually active external check; the record records it among the watchers.
+```
+
+---
 
 ## SECTION 9 — How does it end?
 
@@ -404,6 +556,25 @@ STOP PATH 3
 ```
 
 ***
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The utility persists under its CPUC franchise (it survived two bankruptcies and mass-casualty convictions without losing its monopoly); structural change would come via CPUC action, legislative restructuring, or a failed bankruptcy emergence (which would have forced a sale); no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The utility does not "end" in the ordinary sense; it survived two bankruptcies and mass-casualty convictions with its monopoly intact, and structural change would come via CPUC/legislative action or a failed bankruptcy emergence. (Sources are the California Public Utilities Code / CPUC framework, the documented wildfire-liability and criminal record, and AB 1054, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the persistence of the monopoly through catastrophic failure is itself the central bounded-power observation; the record records it.
+```
+
+---
 
 ## SECTION 10 — Authorization, renewal, and trigger declarations
 

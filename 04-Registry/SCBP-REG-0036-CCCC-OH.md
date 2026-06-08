@@ -106,6 +106,25 @@ The mechanism takes physical custody of, and confines, adults pursuant to lawful
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 341 (county jails; the sheriff has charge of the jail and its prisoners); OAC 5120:1-8 (Minimum Standards for Jails in Ohio, administered by ODRC's Bureau of Adult Detention); the County Charter (appointed sheriff); the constitutional floor (U.S. Const. amends. VIII/XIV, enforceable via 42 U.S.C. §1983 and habeas); PREA standards.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (book/confine; classify/house; restrict movement, phone, visitation, mail, association; use force/restraints under policy; restrictive/disciplinary housing; strip searches; control medical/mental-health/food/sanitation/out-of-cell access; >26,000 admissions/year; ~70% with a mental-illness diagnosis) and the "direct" classification verified against ORC Ch. 341 and the OAC standards; coercion is applied by the facility itself. (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could fold the facility into the Sheriff record (0032); the record scopes it as a distinct custodial mechanism per R04.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 2.1 — Affected party categories (select all that apply):
@@ -137,6 +156,25 @@ Effectively the entire detained population. Detention is non-consensual by defin
      [X] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — persons in acute mental-health crisis, intoxication, or withdrawal at intake.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Persons booked into the facility (anyone arrested in, or committed by a court sitting in, Cuyahoga County, plus Cleveland detainees under the consolidation); the >26,000 annual admissions; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is persons booked/confined (>26,000 admissions/year), all wholly non-consenting; the ~70% with a mental-illness diagnosis marks an especially vulnerable subset. The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish average daily population from annual admissions; the record uses admissions as the throughput anchor.
+```
 
 ---
 
@@ -186,6 +224,25 @@ Candidate (reconstructed): the facility should not achieve punitive segregation 
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 341 and OAC 5120:1-8 (the custodial powers and their standards); the limit that the facility does not adjudicate guilt, set sentence, or set bail (court functions).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is direct physical custody and control - confinement, housing/classification, restriction of movement/communication/association, force and mechanical restraints under policy, restrictive housing, strip searches, and control of access to medical care, food, sanitation, and out-of-cell time - among the most total coercive ceilings in the registry, bounded by the OAC jail standards, PREA, and the constitutional floor. (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could separate the routine custodial restrictions from the acute powers (force, restrictive housing, control of medical access); the record records both as the custodial ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 `ANNOTATION: Every threshold in this section is a third-party reconstruction (candidate), not a value the authority has declared. They are stated as measurable conditions so that a self-filing or a Challenge could test them. The harms below distinguish normal, expected features of lawful confinement (loss of liberty, ordinary restriction) from excess harm (preventable death, untreated medical/withdrawal emergencies, force used outside policy, denial of basic needs).`
@@ -230,6 +287,25 @@ Candidate (reconstructed): the facility should not achieve punitive segregation 
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): The documented in-custody-death record - a Marshall Project-Cleveland analysis (Feb 2026) reporting at least 20 deaths since 2020 (medical neglect, poor monitoring, and botched intake screening contributing to at least half; state-cited failures in at least 10), and a broader count of at least 24 deaths since 2018; the 2018 U.S. Marshals Service report (inhumane conditions, inadequate care, 27+ hour lockdowns); the 2020 state inspection (84 violations leading to monthly inspections); the Michael Papp case (2024, 20 hours in custody, missed in cell checks); over-detention past a lawful release order.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to documented findings, distinguishing lawful confinement from excess harm - bodily (preventable in-custody death; the >=20-deaths-since-2020 record, the Papp case, the 2018 U.S. Marshals findings), agency impairment (lockdowns beyond 24 hours absent a declared emergency; denial of attorney/court access; grievance backlog), communicative suppression (public-records denials on deaths/force/inspections - the county declined a 2026 tour/interview, citing legal advice), informational sovereignty (indefinite booking/mugshot retention propagating to background screening), and over-detention. These are documented public matters. (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attribute some deaths to the contracted medical provider (MetroHealth) rather than the custodial mechanism; the record records the facility's monitoring/screening role, which the documented findings center on.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 `ANNOTATION: Stop paths below are reconstructed from public structure. Their existence is real; their practical strength varies and is annotated honestly. None is a commitment by the authority.`
@@ -267,6 +343,25 @@ Additional candidate stop paths (beyond the required three): criminal prosecutio
       [ ] Acknowledged — not marked: this is a third-party record; the authority has not acknowledged the civic-trigger commitment. Available on self-filing.
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): ODRC's Bureau of Adult Detention (jail-standards inspection - the documented 84-violation citation and reopened reviews); the U.S. Marshals Service (federal-detainee standards); the courts (§1983 conditions litigation, wrongful-death suits, habeas); the Ohio Public Records Act; PREA audits; the County Council/Executive governance chain.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from state jail-standards inspection (which cited the documented violations), federal-detainee review, the courts, PREA audit, public-records access, and the county governance chain - though, as the documented deaths show, several of these surfaced problems only after harm occurred and after reporting/litigation pressure. (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note state inspection found violations repeatedly without preventing recurrence; the record distinguishes detection from correction.
+```
 
 ---
 
@@ -313,6 +408,25 @@ The "regionalization" model — housing detainees committed by multiple municipa
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): MetroHealth (contracted jail medical/mental-health care - central given the medical-neglect findings); the sheriff and county (operational charge and funding); the courts and committing jurisdictions (which supply detainees, incl. Cleveland); ODRC standards; staffing levels.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the contracted medical provider (MetroHealth) whose performance bears directly on the documented bodily-harm pathway, county funding and the sheriff's operational charge, the committing courts/jurisdictions that supply the population, and adequate custodial staffing (a recurring failure point in the death reviews). (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground the medical-provider dependency as the one most tied to the documented deaths; the record records it among the dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 7.1 — Declared metrics (name; source; role; publication status — Aggregate / Individual / Methodology):
@@ -336,6 +450,25 @@ Chronic understaffing and overcrowding (cited repeatedly in 2018–2020 reportin
       [X] Cannot commit — third-party record; the authority has made no R79/R80 outcome-reconciliation commitment here. Available on self-filing.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): In-custody death and serious-incident records; ODRC inspection reports and violation citations; use-of-force and grievance data; intake-screening records; lockdown logs; the new-facility planning data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are death/incident records, ODRC inspection findings, use-of-force and grievance data, and intake-screening records - much of which, per the documented reporting, emerged only through litigation, public-records fights (e.g., a 133-day delay for body-camera footage in one case), and external investigation rather than routine disclosure (a transparency gap). (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the auditability gap is itself a §4.5 concern; the record records both the data and the access difficulty.
+```
 
 ---
 
@@ -365,6 +498,25 @@ Documented in public sources: incomplete or non-clinician intake medical screeni
 - R67 floor: the minimum auditability floor (scope, harm thresholds, dependencies, reversibility, stop capability) is **not fully met** for an external party today — use-of-force and current operational data are not externally available — which is itself a structural finding under R67.
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): ODRC's Bureau of Adult Detention; the U.S. Marshals Service; the courts; PREA auditors; the County Inspector General and Council; the press (the Marshall Project-Cleveland/News 5 investigation); the Ohio Public Records Act.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from state and federal inspection, the courts, PREA audit, county oversight, investigative press, and public-records access - a comparatively intense but largely reactive oversight environment, with sustained investigative journalism a significant external check. (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note press and litigation have driven more disclosure than routine oversight; the record records that dynamic.
+```
 
 ---
 
@@ -398,6 +550,25 @@ The detention function cannot be dissolved without destabilizing court operation
 Not rehearsed or simulated from public knowledge. The §9.1 timeline is therefore **estimated, not verified** (R43).
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 341 (the jail function persists by statute under the sheriff's charge; no sunset); the planned replacement facility in Garfield Heights (Gilbane builder, ~$894M guaranteed maximum price, ~$900M bond financing backed by a 40-year 0.25% sales-tax extension, Council vote April 2026, amid a process dispute and the prosecutor's state-audit request) as an entrenchment factor (§9.3).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The custodial function does not "end"; it persists by statute and is being entrenched, not retired, by the replacement facility - a ~$900M bond and 40-year sales-tax pledge (a coordinating-layer County act, scoped to the County records, surfaced here only as the §9.3 entrenchment factor). The "change" is relocation/expansion, not termination. (Sources are ORC Ch. 341 and the OAC jail standards, the constitutional/PREA floor, and documented public reporting on the facility's conditions and deaths, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the new facility as an opportunity to alter custodial practice rather than merely relocate it; the record records the financial entrenchment the long bond/tax pledge creates.
+```
 
 ---
 

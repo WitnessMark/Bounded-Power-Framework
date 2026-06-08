@@ -158,6 +158,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 6117 (county sewer districts; the county sanitary engineer/department - 6117.01) and Ch. 6103 (county water supply); the Sanitary Engineering Division of the Cuyahoga County Department of Public Works; serves ~39 contracting communities (publicly reported 1,500+ mi sanitary sewer, 1,100+ mi storm sewer, 65 pumping stations); powers - fix/collect rates and tap-in charges (6117.02), special assessments (6117.012/6117.06, <=15 yr, <=10% interest), certify unpaid amounts to the County Auditor as a tax-list lien (6117.02/6117.012), require connection, and regulate discharges.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against ORC Ch. 6103/6117; treatment and final discharge are NEORSD's function (separately scoped), not this collection authority's. The statutory powers are verified; the service-footprint figures are the agency's published numbers. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could decompose the water and sewer functions; the record treats the division as one mechanism.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -234,6 +253,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Property owners and ratepayers in the ~39 contracting communities and county service districts; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is property owners and ratepayers in the served districts; all are non-consenting (subject to rates, assessments, liens, and mandatory connection). The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to ratepayers actually subject to an assessment or lien; the record uses the served-district population.
+```
 
 ---
 
@@ -329,6 +367,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 6103/6117 (fix/collect rates and tap-in charges under 6117.02; levy special assessments under 6117.012/6117.06, <=15 yr and <=10% interest; certify unpaid amounts to the Auditor as a property-tax-list lien collected as taxes; require connection to available public sewer; regulate/permit discharges); the limit that it does not treat or finally discharge wastewater (NEORSD does).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is utility-administrative: set/collect rates and tap-in charges, levy special assessments, certify unpaid amounts as a property-tax-list lien (collected as taxes), require connection to available public sewer, and regulate discharges. The coercive edges are the property lien and mandatory connection; treatment/final discharge is NEORSD's, not this authority's. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out the tax-list lien and mandatory connection as the heaviest edges; the record records both within the utility ceiling.
+```
 
 ---
 
@@ -436,6 +493,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Bodily: sanitary sewer overflow (SSO)/basement-backup events exposing residents to raw sewage per maintenance failure; agency impairment: water disconnection or lien certification lacking documented process/notice; ecological: SSO/wet-weather discharge above the Ohio EPA NPDES-permit-implied baseline (treatment/final discharge being NEORSD's, with the Ohio EPA NPDES/consent-decree apparatus as the stop).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess - bodily (SSO/basement-backup events from maintenance failure), agency impairment (disconnection/lien without documented process), and ecological (SSO/wet-weather discharge above the NPDES baseline). Final treatment and discharge are scoped to NEORSD, not pulled into this collection record. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the line between collection (this authority) and treatment (NEORSD) determines harm attribution; the record draws it explicitly.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -519,6 +595,25 @@ STOP PATH 4 — Contracting municipalities (contractual exit)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio EPA (NPDES permits, consent decrees); the courts and the ORC 6117.20 assessment-appeal process; the County (the board/council, via the charter); documented notice/process requirements for disconnection and lien certification.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from Ohio EPA (NPDES/consent-decree apparatus), the courts and the statutory assessment-appeal process, county governance, and the notice/process requirements on disconnection and lien certification - checks both environmental and procedural. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the Ohio EPA NPDES/consent-decree apparatus as the primary check on the ecological pathway; the record records it alongside the appeal process.
+```
 
 ---
 
@@ -631,6 +726,25 @@ STOP PATH 4 — Contracting municipalities (contractual exit)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): NEORSD (treatment/final discharge of collected wastewater); the contracting communities (service contracts); county funding and the County Auditor (lien collection); Ohio EPA permits; the physical collection infrastructure.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: NEORSD for treatment/final discharge of what this authority collects, the contracting communities it serves by agreement, county funding and the Auditor for lien collection, Ohio EPA permits, and the aging collection infrastructure itself. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground the NEORSD dependency, which separates collection from treatment; the record records it explicitly.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -672,6 +786,25 @@ STOP PATH 4 — Contracting municipalities (contractual exit)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): SSO and basement-backup event data; NPDES compliance/monitoring; rate/assessment and delinquency data; infrastructure condition.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are SSO/backup event data, NPDES compliance and monitoring, rate/assessment and delinquency data, and infrastructure-condition assessments; NPDES and overflow data are the primary external signals. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note overflow events are the most direct public signal of maintenance adequacy; the record records them alongside compliance data.
+```
 
 ---
 
@@ -726,6 +859,25 @@ STOP PATH 4 — Contracting municipalities (contractual exit)
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio EPA (NPDES/consent decree); the courts and the assessment-appeal process; the County; the Ohio Auditor; public-records law.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Ohio EPA (NPDES/consent-decree), the courts and appeal process, county governance, state audit, and public-records access - environmental-permit oversight is the primary external check. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note environmental oversight is continuous (permit-based) while assessment review is case-by-case; the record records both.
+```
 
 ---
 
@@ -794,6 +946,25 @@ STOP PATH 4 — Contracting municipalities (contractual exit)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 6103/6117 (a county function persisting by statute); districts can be reorganized; the operative changes are district/contract reorganization, not dissolution; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The authority does not "end" in the ordinary sense; it persists as a statutory county function, with districts and service contracts the units that can be reorganized; there is no sunset. (Sources are ORC Ch. 6103/6117 and the agency's public operational figures, with treatment/discharge scoped to NEORSD, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat district reorganization or a community's shift to another provider as the realistic structural-change lever.
+```
 
 ---
 

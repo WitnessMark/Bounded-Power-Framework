@@ -166,6 +166,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City of Cleveland Charter (vests executive/administrative powers in the Mayor; strong-mayor form; most appointments without Council confirmation; Board of Control; veto subject to override); City budget (2026 operating ~$902M; total ~$2.3B); public record (Justin Bibb, 58th mayor, second term began Jan 2026).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect under the coordinating-layer convention (R58): direct acts are administrative (appointments, budget proposal, executive orders, veto, Board-of-Control contract award) while coercive force runs through directed departments. Strong-mayor form and incumbent verified against the charter and public sources. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both," counting appointments and contract award as direct; the record keeps "indirect" because coercion runs through departments.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -243,6 +262,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (Cleveland 372,624 residents); City Charter (residents and city employees subject to executive/personnel authority).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: 372,624 resident anchor; non-resident workers/visitors affected through directed departments are UNKNOWN at the executive level. Residents treated as non-consenting; the figure anchors the §10.7 threshold range. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting the daily non-resident population would raise the number within the same band.
+```
 
 ---
 
@@ -363,6 +401,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): City Charter (mayoral powers: appointment/removal, budget proposal, veto subject to override, executive orders, Board-of-Control contract award; no appropriation, legislation, or adjudication); City budget (2026 operating ~$902M / total ~$2.3B).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling is UNKNOWN at the executive level and handed off to per-department records; the office's own ceiling is administrative. Budget magnitude taken from the 2026 city budget. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could pull department ceilings upward; the coordinating-layer rule hands them off to avoid upward fabrication.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: At the coordinating-layer scope, the physically-coercive
@@ -464,6 +521,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): City Charter and Ohio public-records law; per-department harm pathways (Police, Water, Building, Fire, Correction) handed off to their own records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Direct harms are Not applicable at the executive level; indirect pathways run through directed departments and are handed off. Thresholds are AI-reconstructed candidates, not office commitments. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attach some harm accountability to the directing executive; the record keeps harms at the department level per the coordinating-layer convention.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths below are reconstructed at the coordinating-layer
@@ -546,6 +622,25 @@ STOP PATH 3 — The judiciary (injunction / mandamus / review)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio Const. Art. II (initiative/referendum/recall) and the City Charter; Cuyahoga County Board of Elections; City Council (veto override, appropriation); the courts; the four-year elected term.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the electorate (election/recall/referendum), Council (override/appropriation), and the courts, all external to the office, which is term-limited by election (R28). (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight Council's purse power as the strongest practical check rather than the ballot.
+```
 
 ---
 
@@ -693,6 +788,25 @@ STOP PATH 3 — The judiciary (injunction / mandamus / review)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City Charter (directed departments as Type 1 executive extensions); City Council (appropriation dependency); City budget.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the directed departments are Type 1 extensions (each warranting its own record), Council appropriation is upstream, and data systems sit at the department level. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat Council as a Type 2 independent authority rather than a dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -737,6 +851,25 @@ STOP PATH 3 — The judiciary (injunction / mandamus / review)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): City budget and the published legislative/contract record (Ohio Open Meetings, ORC 121.22); executive orders; department-level metrics handed off.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office's decision-shaping outputs are the proposed budget, appointments, executive orders, and Board-of-Control contract awards, published through budget documents and the legislative/contract record; operational metrics live at the department level. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the office's influence is hard to measure separately from the departments it directs.
+```
 
 ---
 
@@ -800,6 +933,25 @@ STOP PATH 3 — The judiciary (injunction / mandamus / review)
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Open Meetings (ORC 121.22) and Public Records (149.43); Ohio Auditor of State audit; City Council oversight; elections.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Ohio transparency law, the mandatory state audit, Council scrutiny, and elections, all external to the office. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note formal transparency does not guarantee substantive review of executive direction.
+```
 
 ---
 
@@ -880,6 +1032,25 @@ STOP PATH 3 — The judiciary (injunction / mandamus / review)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter (four-year elected term; office persists by charter, not by sunset); Ohio election law; the charter-amendment process.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office does not "end" in the ordinary sense; the officeholder's authority is term-bounded and re-authorized only by the electorate (R28), while the office persists by charter. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat electoral defeat as the realistic "ending" lever for an officeholder rather than dissolution of the office.
+```
 
 ---
 

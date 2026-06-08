@@ -178,6 +178,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): KeyCorp FY2025 Form 10-K (BHC under the BHCA; ~$184.4B total assets at 12/31/2025; KeyBank N.A. principal subsidiary; 940 branches + 1,120 ATMs across 15 states; 17,883 employees; Consumer Bank + Commercial Bank; SEC CIK 0000091576; NYSE: KEY); the FCRA (adverse-data reporting).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (deposit administration, credit extension/servicing, account holds/closures/offset, fees, FCRA reporting, collections, foreclosure/repossession, force-placed insurance) and the "both" classification verified against the 10-K and the consumer-finance framework; the indirect channel is FCRA reporting that shapes third-party credit/housing/employment decisions for up to seven years. (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the bank direct-only; the record keeps "both" because its FCRA reporting is operationalized by other decision-makers (R58).
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -256,6 +275,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): FY2025 10-K (retail and commercial clients across 15 states; ~$147.8B deposits, ~$107.7B loans per recent reporting); the record's affected/non-consenting estimates (~3M / ~1.5M).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans deposit and credit customers across 15 states; the ~3M affected / ~1.5M non-consenting figures approximate the customer base and the subset subject to adverse actions (holds, denials, FCRA reporting, foreclosure) plus third parties whose data appears in the bank's reporting. Account-holders contract voluntarily, but adverse FCRA reporting reaches them and others non-consensually. The figure anchors the §10.7 threshold range. (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer with KeyCorp's exact customer count could refine these; the record uses order-of-magnitude estimates pending that figure.
+```
 
 ---
 
@@ -377,6 +415,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): FY2025 10-K and account agreements/fee schedules; the FCRA (7-year adverse-data persistence); state foreclosure/repossession law; force-placed-insurance authority.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling is economic/contractual: freeze/offset/close accounts, deny credit, impose fees, report adverse data to the nationwide CRAs (persisting up to seven years under the FCRA), pursue collections and deficiency judgments, foreclose on mortgaged real property, repossess collateral, and place force-placed insurance - all per contract and applicable law, not state coercion. (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank foreclosure and FCRA reporting as the heaviest practical levers (loss of home; durable credit damage); the record records both.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ANNOTATION: All thresholds below are third-party candidate
@@ -468,6 +525,25 @@ adopt or revise them.
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): Foreclosure-linked health/displacement effects (indirect bodily pathway); FCRA 7-year retention and reporting accuracy; the 2022 Overby-Seawell vendor data breach (exposed personal data incl. SSNs; a related class action settled for $6M paid by the vendor, no admission); CFPB / FDCPA fee and collection rules.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily (indirect: foreclosure-linked displacement/health effects), agency impairment (account closures/credit denials without an accessible cure path), and informational sovereignty (a reportable data breach - the 2022 Overby-Seawell vendor incident is the documented example - or adverse data retained beyond the FCRA's seven-year limit). A financed-emissions ecological pathway exists via commercial lending but is not established as a threshold from public data. (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the vendor breach as the vendor's liability (the $6M settlement was vendor-paid); the record records it as a dependency-borne informational-sovereignty exposure.
+```
 
 ---
 
@@ -566,6 +642,25 @@ STOP PATH 4 (additional) — Board of Governors of the Federal Reserve
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Office of the Comptroller of the Currency (KeyBank N.A.'s primary regulator); the Federal Reserve (BHC supervision); the CFPB (consumer-financial protection; FCRA/FDCPA/UDAAP); the FDIC (deposit insurance); the courts; SEC reporting; shareholders.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the federal banking regulators (OCC, Federal Reserve, CFPB, FDIC), the courts, SEC oversight, and shareholder governance, all external to the bank; consumer-finance statutes (FCRA, FDCPA, RESPA) provide individual remedies. (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note regulatory intensity varies with the political environment (e.g., CFPB enforcement posture); the record records the regulators as available stops.
+```
 
 ---
 
@@ -681,6 +776,25 @@ STOP PATH 4 (additional) — Board of Governors of the Federal Reserve
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Depositors and capital markets (funding); the Federal Reserve / payment systems and the nationwide CRAs (operational infrastructure); the OCC/Fed charter and license to operate; third-party vendors (e.g., the 2022 breach vendor).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: deposit funding and capital markets, the federal charter and deposit-insurance license, payment and credit-reporting infrastructure, and third-party vendors (a documented data-handling risk surface). (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the CRAs as a downstream channel rather than a dependency; the record records the bank both as a furnisher to and a user of the CRA system.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -731,6 +845,25 @@ STOP PATH 4 (additional) — Board of Governors of the Federal Reserve
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): SEC filings (10-K/10-Q; capital ratios, loan/deposit data); regulatory call reports; the CFPB complaint database; fee schedules and account agreements; FCRA furnishing data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the audited financials and capital ratios, regulatory call reports, the public CFPB complaint database, and the bank's credit and fee decisions; the underwriting/scoring models themselves are proprietary and not public. (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that proprietary underwriting models limit external visibility into individual credit decisions; the record records the public regulatory/complaint data as the available signal.
+```
 
 ---
 
@@ -814,6 +947,25 @@ STOP PATH 4 (additional) — Board of Governors of the Federal Reserve
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The OCC, Federal Reserve, CFPB, and FDIC (prudential and consumer-protection supervision, incl. CRA performance evaluations); the SEC; external auditors; the courts; the CFPB complaint database.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from multi-regulator banking supervision, SEC disclosure, external audit, the courts, and the public complaint database, a comparatively dense external-oversight environment. (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the depth of consumer-protection oversight (CFPB) is sensitive to the federal enforcement posture; the record records the structure while noting that variability.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -881,6 +1033,25 @@ STOP PATH 4 (additional) — Board of Governors of the Federal Reserve
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The OCC / Federal Reserve charter (the bank persists under its charter; FDIC resolution/receivership on failure); Ohio corporate law (KeyCorp the holding company); merger/acquisition.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The bank does not "end" in the ordinary sense; it persists under its federal charter and would change only through merger, acquisition, or - on failure - FDIC resolution/receivership; obligations to customers transfer to a successor or the FDIC. (Sources are the cited FY2025 10-K and the federal banking / consumer-finance regulatory framework (OCC, Federal Reserve, CFPB, FDIC, FCRA), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat acquisition or FDIC resolution as the realistic structural-change levers, with customer obligations transferring.
+```
 
 ---
 

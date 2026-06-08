@@ -179,6 +179,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Cleveland-Cliffs FY2025 Form 10-K (largest flat-rolled steel and iron-ore-pellet producer in North America; vertically integrated; SEC CIK 0000764065; NYSE: CLF; founded 1847; formerly Cliffs Natural Resources 2008-2017); the Nov 2024 Stelco acquisition; ~25,000 employees (~20,000 hourly, >90% USW/UAW/IAM-represented).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Corporate scale, vertical integration, market position, and the Stelco acquisition verified against the FY2025 10-K; "both" reflects direct authority (employer; unilateral idle/close decisions; regulated emitter) plus indirect market power over steel/iron-ore supply and pricing. NOTE: the ~25,000-employee figure predates the 2025 workforce reductions (~3,500 laid off amid idlings/closures), so the current count is lower - a reviewer should update against the latest 10-K. (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the company direct-only; the record keeps "both" because its supply/pricing scale shapes downstream (esp. automotive) markets.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -256,6 +275,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): FY2025 10-K (~25,000 employees pre-2025-reductions; communities built around its mills/mines - Steelton, PA since 1866, the Minnesota Iron Range); host-community populations near emitting facilities.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans ~25,000 employees (now fewer after 2025 layoffs), the communities dependent on its facilities for economic continuity, and the host-community populations exposed to regulated emissions. The ~1.5M non-consenting figure approximates residents of airsheds/watersheds near its facilities who did not enter a relationship with the company. The figure anchors the §10.7 threshold range. (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope the non-consenting set to documented EJSCREEN-flagged emission areas; the record uses the broader host-community population.
+```
 
 ---
 
@@ -375,6 +413,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): FY2025 10-K (employer authority over ~25,000; unilateral facility idle/close decisions; market position - largest flat-rolled producer and largest supplier to N.A. automotive); environmental permits (Clean Air Act Title V, Clean Water Act NPDES); the 2025 idlings/closures and ~3,500 layoffs.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The "ceiling" is economic/market/employment: set employment terms for ~25,000, unilaterally idle or close mills/mines (determining community economic continuity), emit regulated pollutants within (and at times beyond) permit limits, and allocate steel/iron-ore supply and pricing at market-shaping scale; bounded by labor, environmental, and securities law, not state coercion. The 2025 idlings/closures exemplify the facility-closure power. (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the market-allocation power as the most distinctive ceiling (dominant automotive-steel supplier); the record records both employment and market power.
+```
 
 ---
 
@@ -539,6 +596,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): OSHA/MSHA occupational fatality/injury data and BLS metal-mining peer rates; a documented incident involving manganese and lead emissions in an EPA EJSCREEN-flagged area (an OSHA investigation was requested by Rep. Debbie Dingell); NLRB/labor-practice findings; Clean Air Act (Title V), Clean Water Act (NPDES), and state-permit limits; a N.D. Indiana case requiring reimbursement of EPA/Indiana response costs; the company's 2035/2050 GHG targets; R78/R82.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to documented matters - bodily (occupational fatality/serious-injury rates vs MSHA/BLS peers; the manganese/lead-emissions incident), agency impairment (mass facility-status or labor decisions found unlawful by the NLRB or a court), and ecological (Title V / NPDES / state-permit exceedances; opacity/PM/lead/manganese; the Indiana response-cost case), with GHG emissions as a climate-floor concern under R78/R82. (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat emissions within permit limits as the authorized cost of steelmaking; the record targets exceedances and unpermitted releases, not permitted operation.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: A private corporation's stop paths are weaker than a
@@ -636,6 +712,25 @@ STOP PATH 3 — Private/citizen litigation and collective labor action
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): U.S. EPA / state environmental agencies (Clean Air/Water Act, permits, CERCLA response costs); OSHA / MSHA (worker safety); the NLRB and the courts (labor practices); the unions (USW/UAW/IAM, via collective bargaining); SEC reporting; shareholders.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from environmental and worker-safety regulators, the NLRB and courts, the organized workforce (>90% unionized - collective bargaining is a substantial check), SEC oversight, and shareholders, all external to management. (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the strong unionization as the most active day-to-day check on employment/facility decisions; the record records the unions alongside the regulators.
+```
 
 ---
 
@@ -760,6 +855,25 @@ STOP PATH 3 — Private/citizen litigation and collective labor action
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Iron-ore and scrap feedstock and energy inputs; capital markets and shareholders (NYSE; SEC reporting); the automotive and industrial customer base; environmental permits (license to operate); Section 232 steel tariffs (a policy dependency affecting pricing).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: raw-material and energy inputs, capital markets and shareholders, the (concentrated, automotive-heavy) customer base, environmental permits, and trade policy (the 50% Section 232 steel tariffs materially supported its 2025 pricing). (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat tariff dependence as a policy-risk exposure rather than a dependency; the record records it as a material price-supporting factor disclosed in the 10-K.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -810,6 +924,25 @@ STOP PATH 3 — Private/citizen litigation and collective labor action
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): SEC filings (10-K/10-Q; revenue, shipments, pricing - 2025 average HRC $851/ton; liquidity); environmental permit-monitoring and TRI data; OSHA/MSHA injury data; production/shipment volumes.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the audited financials and operating metrics (shipment volumes, steel pricing, liquidity), environmental release/permit data, and worker-safety records; financial and material-risk data are publicly disclosed via SEC filings. (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note facility-level emissions data are less consolidated than financial data; the record treats SEC disclosure as the primary channel.
+```
 
 ---
 
@@ -882,6 +1015,25 @@ STOP PATH 3 — Private/citizen litigation and collective labor action
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The SEC; U.S. EPA / state agencies and OSHA/MSHA; the NLRB and courts; external financial auditors; the unions; institutional shareholders.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from SEC disclosure, environmental and worker-safety enforcement, the NLRB/courts, external audit, union representation, and shareholder governance, a dense external-oversight environment, with the organized workforce providing continuous internal scrutiny. (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note community/environmental-justice oversight is more episodic (enforcement- and incident-driven) than financial oversight; the record distinguishes them.
+```
 
 ---
 
@@ -959,6 +1111,25 @@ STOP PATH 3 — Private/citizen litigation and collective labor action
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Corporate law (the company persists as a corporation; dissolves, merges, or is acquired only by corporate action); no sunset; the 2025 idlings/closures and asset sales as facility-level "endings"; legacy environmental/CERCLA liabilities.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The company does not "end" in the ordinary sense; it persists as a corporation and changes through merger, acquisition, or bankruptcy; at the facility level, idlings and closures (as in 2025) are the operative "endings" for affected communities, and legacy environmental liabilities (CERCLA) can outlast corporate changes. (Sources are the cited FY2025 10-K and EPA/OSHA/MSHA/NLRB enforcement and environmental-permit records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat facility closure (community-level) and corporate dissolution/acquisition (entity-level) as two distinct "ending" scales; the record records both.
+```
 
 ---
 

@@ -139,6 +139,25 @@ ANNOTATION: Authority classification (§1.3). Classified as **both**. The Counci
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City of Cleveland Charter (legislative power vested in Council; 15 ward members on four-year terms; two-thirds veto override; ward redistricting); Ohio Const. Art. XVIII (home rule); ORC general municipal law and Ch. 718 (municipal income tax).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classification is "both": ordinances are binding directives (direct), while coercive force is exercised by executive departments operationalizing Council legislation/appropriations (R58). The 15-member ward structure (reduced from 17 after the 2020 census) verified against public sources. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify Council purely indirect; the record keeps "both" because ordinances are themselves binding law.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -187,6 +206,25 @@ ANNOTATION: Authority classification (§1.3). Classified as **both**. The Counci
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (372,624 residents); City Charter (ordinances bind all within city limits).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: 372,624 resident anchor; a daily non-resident population subject to traffic/conduct ordinances is acknowledged but not precisely quantified. Residents treated as non-consenting; the figure anchors the §10.7 threshold range. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Including transient non-residents would raise the count within the same band.
+```
 
 ---
 
@@ -287,6 +325,25 @@ ANNOTATION: Authority classification (§1.3). Classified as **both**. The Counci
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): City Charter (legislative/fiscal powers); ORC home-rule misdemeanor ceiling (up to first-degree misdemeanor; no felonies); ORC Ch. 718 (municipal income tax); the appropriation (budget) ordinance (Mayor proposes ~$902M operating for 2026; Council adopts); legislative subpoena; two-thirds veto override.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Council's direct ceiling is legislative/fiscal: ordinances up to first-degree misdemeanor, taxation within state limits, appropriation and contract authorization, legislative subpoena, veto override, and ward redistricting. Operational coercive ceilings are handed off to department records. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could pull department coercive ceilings into this record; the coordinating-layer rule hands them off.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ANNOTATION: in this third-party record, every threshold below is a reconstructed candidate — a measurable condition a reviewer could adopt — not a threshold the Council has declared or committed to. Several harms run through the indirect channel (the executive departments that operationalize Council enactments); thresholds are framed at the legislative act, not the downstream enforcement.
@@ -371,6 +428,25 @@ ANNOTATION: in this third-party record, every threshold below is a reconstructed
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Ohio Open Meetings (ORC 121.22) and Public Records (149.43); the appropriation ordinance and tax structure; the executive departments the Council funds (harm pathways handed off).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on participation/transparency (Open-Meetings/Public-Records compliance), fiscal/distributional burden (tax and fines-and-fees share), and oversight of funded departments; department-level harms are handed off. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat fiscal figures as ordinary rather than a chronic-asymmetry threshold.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ANNOTATION: the stop paths below are reconstructed from the Charter, the Ohio Constitution, and state election law. They are independent of the Council in the framework's sense; for a representative legislative body these paths are comparatively strong. They are not commitments declared by the Council.
@@ -447,6 +523,25 @@ STOP PATH 3 — Judicial review
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio Const. Art. II §1f and the City Charter (initiative, referendum, recall); Cuyahoga County Board of Elections; the courts; voter charter amendments (e.g., Issue 24, 2021).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop architecture reconstructed from Ohio charter/home-rule law: referendum, initiative, and recall sit with the electorate (administered by the county board of elections), independent of Council; voter charter amendments (Issue 24 created the Community Police Commission in 2021) show the mechanism functioning here. Courts provide judicial review. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight courts above the ballot as practical checks.
+```
 
 ---
 
@@ -531,6 +626,25 @@ STOP PATH 3 — Judicial review
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City Charter (executive departments as Type 2 dependencies the Council funds/empowers); the Mayor/administration (operationalization); the courts (adjudication).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the executive departments operationalize Council law (Type 2), the administration executes appropriations, and the courts adjudicate ordinances. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the departments as extensions rather than independent dependencies; the record records them as Type 2.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -567,6 +681,25 @@ STOP PATH 3 — Judicial review
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The appropriation ordinance and published ordinances/agendas/minutes (Ohio Open Meetings); legislative-oversight hearings; Cuyahoga County (tax/assessment records).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are ordinances, the budget ordinance, ward maps, and tax rates, published through codified ordinances and the legislative record. No proprietary scoring layer. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Council is measured by inputs (budgets/ordinances) rather than outcome metrics.
+```
 
 ---
 
@@ -633,6 +766,25 @@ STOP PATH 3 — Judicial review
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Open Meetings/Public Records; Ohio Auditor of State audit; ward elections; published agendas/minutes; the Council's legislative-oversight and subpoena powers.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Ohio transparency law, the mandatory state audit, elections, and the Council's own oversight/subpoena powers, with external accountability via elections and audit. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note strong formal transparency does not guarantee substantive review.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ANNOTATION: a charter-created legislative body is not "dismantled" the way an operational program is; it is reconstituted, reduced, or abolished through Charter amendment, which requires voter approval. Reduction has been demonstrated in practice (see §9.7).
@@ -691,6 +843,25 @@ ANNOTATION: a charter-created legislative body is not "dismantled" the way an op
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter and Ohio Const. Art. XVIII (charter amendment, recall); the election cycle; the electorate's initiative/referendum power.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: A legislative body does not "end" in the ordinary sense; members are term-bounded and re-authorized by election, and the Council's structure changes only through charter amendment (the 2020-census-driven reduction from 17 to 15 wards is an example) or recall (R28/R61). (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat charter amendment by the electorate as the realistic structural-change lever rather than dissolution.
+```
 
 ---
 

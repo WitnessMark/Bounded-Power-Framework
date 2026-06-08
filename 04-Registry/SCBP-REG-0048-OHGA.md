@@ -157,6 +157,25 @@ ANNOTATION: Authority classification (§1.3). Classified as **both**. The Assemb
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Ohio Constitution Art. II (legislative power); the bicameral structure (Ohio Senate 33, four-year staggered; Ohio House 99, two-year; 132 total); its powers - enact/amend/repeal statute (ORC), set criminal penalties up to felony, adopt the biennial budget, conduct oversight, issue subpoenas, override a veto (3/5), impeach (House)/try (Senate), advice-and-consent, propose constitutional amendments, member discipline/expulsion.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "both" classification verified against Art. II; direct = binding statute/budget/tax/subpoena/override, indirect = enactments that authorize and shape the coercion of executive agencies and courts (R58; those agencies are Type 2 dependencies). The felony-defining power is the principal escalation over a municipal council. (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the Assembly indirect-only (it does not itself enforce); the record keeps "both" because its statutes are themselves binding state law.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -209,6 +228,25 @@ ANNOTATION: Authority classification (§1.3). Classified as **both**. The Assemb
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): All residents, businesses, employees, property owners, and visitors statewide bound by the Ohio Revised Code; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is everyone within the State bound by state statute; all are non-consenting (state law applies without opt-in). The figure anchors the §10.7 threshold range. (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to those reached by a specific statute; the record uses the statewide population.
+```
 
 ---
 
@@ -320,6 +358,25 @@ ANNOTATION: Authority classification (§1.3). Classified as **both**. The Assemb
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Ohio Constitution Art. II (enact binding statute incl. felony criminal law and penalty ranges; adopt the biennial budget; levy/structure state taxes; issue legislative subpoenas; override a veto by 3/5; impeach and try officers; advice-and-consent; propose constitutional amendments); the limit that it does not charge, prosecute, sentence, incarcerate, or itself enforce.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is to enact binding statute (incl. felonies and their penalty ranges), adopt the budget, structure taxes, subpoena, override a veto, impeach/try, and propose amendments - it sets these ceilings but does not enforce them (executive/judicial action). The felony-defining power exceeds a municipal council's first-degree-misdemeanor cap. (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the felony-defining and budget powers as the heaviest; the record records the full legislative ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ANNOTATION: in this third-party record, every threshold below is a reconstructed candidate — a measurable condition a reviewer could adopt — not a threshold the Assembly has declared or committed to. Several harms run through the indirect channel (the executive agencies that operationalize the Assembly's enactments); thresholds are framed at the legislative act, not the downstream enforcement.
@@ -416,6 +473,25 @@ ANNOTATION: in this third-party record, every threshold below is a reconstructed
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates framed at the legislative act (harm runs through the executive agencies that operationalize statutes): bills enacted under suspension of the three-considerations rule (Art. II) above a baseline; multi-year revenue pledges or ballot-referred amendments without sunset (generational binding); and - the gravest - impeding the citizen referendum/initiative stop paths by enacted procedure or funded interference. The documented HB 6 episode included funded sabotage of the citizen referendum drive to repeal the law.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates framed at the legislative act - rushed enactment (suspension of deliberation), irreversible multi-year bindings, and interference with the citizen referendum/initiative stop paths, with the documented HB 6 referendum-sabotage recorded as the gravest communicative-suppression harm (interference with a stop path). (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat ordinary legislation as the authorized function, not harm; the record targets process failures and stop-path interference, not the legislative function itself.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ANNOTATION: the stop paths below are reconstructed from the Ohio Constitution, state election law, and the rules of the chambers. They are independent of the Assembly in the framework's sense; for a representative legislative body these paths are comparatively strong. They are not commitments declared by the Assembly. NOTE: Ohio does not provide for recall of state legislators, so the primary independent paths are referendum, initiative, and judicial review.
@@ -496,6 +572,25 @@ STOP PATH 3 — Judicial review
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Governor's veto; the Ohio Supreme Court (constitutional review); the electorate (citizen initiative, referendum, and recall; elections); the Ohio Constitution; the federal Constitution and courts (supremacy).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the gubernatorial veto, the Ohio Supreme Court, the electorate (the citizen initiative/referendum being the direct check - and its sabotage in HB 6 the §4.5 concern), and the constitutional/federal order. (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the citizen referendum/initiative as the most direct popular check; the record records its protection as critical.
+```
 
 ---
 
@@ -588,6 +683,25 @@ STOP PATH 3 — Judicial review
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The electorate (the mandate); the executive agencies (Type 2) that operationalize statute; the courts (adjudication); the Ohio Constitution; state revenue.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the electoral mandate, the executive agencies and courts that operationalize and adjudicate its enactments, the constitutional order, and state revenue. (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Assembly depends on the executive to enforce what it enacts; the record records that Type 2 dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -629,6 +743,25 @@ STOP PATH 3 — Judicial review
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Enacted statutes and the budget; recorded votes; committee records; fiscal analyses; the legislative record (Ohio Open Meetings/Sunshine laws).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are enacted statutes, the budget, recorded votes, committee records, and fiscal analyses - the legislative record is public under Ohio's open-government laws. (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note lawmaking process (e.g., suspension of deliberation) is itself a measurable signal; the record records it in §4.
+```
 
 ---
 
@@ -705,6 +838,25 @@ STOP PATH 3 — Judicial review
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Governor; the Ohio Supreme Court; the electorate (and the citizen initiative/referendum); the press; the Ohio Auditor.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the Governor, the Ohio Supreme Court, the electorate and direct-democracy mechanisms, the press, and state audit - inter-branch and direct-democracy checks. (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note direct democracy (initiative/referendum) is the citizens' distinctive check on the legislature; the record records it.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ANNOTATION: a constitution-created legislature is not "dismantled" the way an operational program is; it is reconstituted, reduced, or redefined through constitutional amendment, which requires voter approval. Restructuring of its authority has been demonstrated in practice (see §9.7).
@@ -769,6 +921,25 @@ ANNOTATION: a constitution-created legislature is not "dismantled" the way an op
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The Ohio Constitution (a legislature persists; members are term-bounded - House two-year, Senate four-year - and re-authorized by election); constitutional amendment for structural change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: A legislature does not "end" in the ordinary sense; members are term-bounded and re-authorized by election, and structural change requires constitutional amendment. (Sources are the Ohio Constitution (esp. Art. II) and the legislative framework; agency-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat elections as the operative turnover lever and constitutional amendment as the structural one.
+```
 
 ---
 

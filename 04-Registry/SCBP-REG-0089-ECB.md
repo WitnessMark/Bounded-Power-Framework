@@ -107,6 +107,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The European Central Bank (the central bank of the euro area; President Christine Lagarde since Nov 2019; the Eurosystem = ECB + euro-area national central banks, 20 member states); framework - the TFEU (Art. 127(1) price-stability mandate; Art. 128 euro issuance; Art. 130 independence; Art. 123 monetary-financing prohibition), the Statute of the ESCB/ECB (Protocol No. 4), and the SSM Regulation (banking supervision since Nov 2014); functionally it sets monetary policy (rates, asset purchases, liquidity), issues the euro, and supervises significant banks under the SSM (authorize, examine, sanction, and - with national authorities - withdraw licenses).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against the TFEU/Statute/SSM framework; direct over the banks it supervises, indirect (R58) over the price level, credit conditions, and financial stability of the euro area. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could split monetary policy from banking supervision into separate records; the record keeps the central-bank-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -137,6 +156,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Directly, the significant banks it supervises under the SSM; indirectly, the ~350 million people of the euro area whose currency, prices, and credit conditions its policy shapes; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the SSM-supervised banks directly and the euro area's population indirectly - the top aggregate bracket. The figure anchors the §10.7 threshold range. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to the supervised banks; the record records the population whose monetary conditions it shapes.
+```
 
 ---
 
@@ -186,6 +224,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The ECB's powers (set policy interest rates, conduct asset purchases and liquidity operations, authorize euro issuance, and supervise/sanction/license significant banks); the bounds of the TFEU price-stability mandate, the monetary-financing prohibition (Art. 123), the Treaty/Statute framework, the Court of Justice of the EU, and accountability to the European Parliament; the fact that it cannot tax, legislate, or conduct fiscal policy.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a monetary and supervisory power shaping the euro area's economic conditions, bounded by the price-stability mandate, the monetary-financing prohibition, the Treaty/Statute, the CJEU, and EP accountability - with no fiscal, taxing, or legislative power. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank bank license-withdrawal as the sharpest direct edge; the record records it within the monetary/supervisory ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -232,6 +289,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07, R08, R21, R22, R78, R82.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates, in the monetary/supervisory register: monetary-policy errors with broad economic consequences (inflation or recession from mis-set rates); distributional effects of asset purchases; and supervisory decisions affecting banks and depositors (including license withdrawal). The register is economic/structural, not bodily coercion; and its independence means democratic correction is indirect.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates in the monetary/supervisory register - policy errors, asset-purchase distributional effects, and supervisory/license decisions - economic rather than bodily, with democratic correction indirect given its independence. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note monetary-policy outcomes are heavily contested and multi-causal; the record records the decision-power, not attribution of any specific outcome.
+```
 
 ---
 
@@ -290,6 +366,25 @@ STOP PATH 3 — Internal/administrative review + transparency-driven
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): The TFEU price-stability mandate and the monetary-financing prohibition (legal limits on its action); the Treaty/Statute framework (amendable only by unanimous treaty change); the Court of Justice of the EU (judicial review - with a documented tension where the German Constitutional Court's 2020 PSPP ruling challenged an ECB programme); and accountability to the European Parliament (annual report, ECON dialogues, appointment opinions). Its Treaty-guaranteed independence (Art. 130) is itself a bounded-power design - insulation from political instruction in exchange for a narrow mandate and parliamentary accountability.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the mandate and monetary-financing prohibition, the Treaty/Statute (unanimity to amend), the CJEU (with the documented German Constitutional Court tension), and EP accountability - the independence-for-mandate trade noted as a bounded-power design. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could debate whether independence weakens democratic accountability; the record records the independence-for-mandate trade and the EP accountability channel evenhandedly.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 ```
@@ -341,6 +436,25 @@ STOP PATH 3 — Internal/administrative review + transparency-driven
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Treaty framework and member-state participation in the euro; the national central banks (the Eurosystem) and national supervisors (the SSM); the credibility of its commitment to price stability; and the functioning of the banking/payment system.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the Treaty framework and euro participation, the Eurosystem national central banks and SSM supervisors, the credibility of its price-stability commitment, and the banking/payment system. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note credibility/expectations are themselves a dependency of monetary policy; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -365,6 +479,25 @@ STOP PATH 3 — Internal/administrative review + transparency-driven
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Inflation and the price-stability target; monetary aggregates and financial-stability indicators; supervisory data on banks; and its published decisions/projections.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are inflation and the price-stability target, monetary/financial-stability indicators, supervisory bank data, and its published decisions/projections - the ECB publishes extensively. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the inflation target is the dominant decision input; the record records it among the signals.
+```
 
 ---
 
@@ -410,6 +543,25 @@ STOP PATH 3 — Internal/administrative review + transparency-driven
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The European Parliament (ECON); the Court of Justice of the EU (and, in tension, national constitutional courts); markets and the press; the European Court of Auditors; and the academic/economic community.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the European Parliament (ECON), the CJEU (and national constitutional courts in tension), markets/press, the European Court of Auditors, and the economic community. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the EP accountability is dialogue-based rather than directive (given independence); the record records it.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -446,6 +598,25 @@ STOP PATH 3 — Internal/administrative review + transparency-driven
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The ECB persists under the Treaties; structural change requires treaty amendment (member-state unanimity), making it highly durable; a member leaving the euro has no formal mechanism; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ECB does not "end" in the ordinary sense; it persists under the Treaties, structural change requires unanimous treaty amendment, and euro exit has no formal mechanism - making it highly durable. (Sources are the TFEU and the Statute of the ESCB/ECB and the SSM Regulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note treaty-amendment unanimity makes the ECB among the most durable authorities in the registry; the record records it.
+```
 
 ---
 

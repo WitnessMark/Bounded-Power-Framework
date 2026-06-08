@@ -167,6 +167,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Hathaway Brown public materials (founded 1876, Anne Hathaway Brown; all-girls K-12 plus coed early childhood; 16-acre Shaker Heights campus, relocated 1927); IRS 501(c)(3), EIN 34-0714426; ISACS accreditation; Ohio nonprofit corporation; ~800 students, ~503 staff, 11 interscholastic sports.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Founding, campus, tax-exempt status (EIN 34-0714426), accreditation, and ~800-student enrollment verified against the school's public materials, IRS/GuideStar, and ISACS; the "both" classification reflects direct authority over students/employees plus indirect influence via transcripts/recommendations and the diploma credential (R58). (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify HB direct-only; the record keeps "both" because credential outputs are operationalized by colleges/employers.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -235,6 +254,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): School public materials (~800 students preschool-12; ~503 staff; families from ~70 communities); custody of ~800 minors during the school day.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~2,300 affected approximates students plus ~503 staff plus enrolling families; ~800 non-consenting approximates the minor student body (verified ~749-811 across sources), who did not choose enrollment. Families contract voluntarily. §II band. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting only students yields ~800; the full community is larger, both within the §II band.
+```
 
 ---
 
@@ -354,6 +392,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Enrollment contract and conduct rules (including defined off-campus/online conduct); Ohio at-will employment; ordinary debt collection for tuition; physical custody of ~800 minors during the day.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = admission/re-enrollment decisions, discipline up to expulsion, control of grades/credit/diploma, records/transcripts/recommendations, employment actions, and tuition/contract enforcement; it cannot detain, impose governmental fines or criminal penalties, and holds no police power. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the day-custody of ~800 minors as a distinct duty-of-care surface; the record records athletic/custodial risk at §4.1.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 `ANNOTATION: Every threshold below is a third-party reconstruction — a candidate measurable condition the framework would expect, not a threshold the authority has adopted or committed to. Authorized, normal educational effects (ordinary academic stress, routine discipline, expected athletic-injury rates) are the cost of operation; the thresholds target excess.`
@@ -450,6 +507,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): School discipline/records policies; ISACS standards; Ohio mandatory-reporter law; athletic-injury benchmarks; enrollment-contract withdrawal terms; the school's stated commitment to logging threshold modifications (§4.8).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily (athletic-injury rates; custody of ~800 minors), agency-impairment (discipline without an available appeal), informational sovereignty (retention of non-transcript personal data beyond educational necessity; transcripts are permanent by design), and a contract-exit fairness threshold (mid-year-withdrawal financial obligation). Private K-12 schools are generally not FERPA-bound. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat record handling under school policy as sufficient; the record frames retention/appeal/exit terms as candidate triggers.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 `ANNOTATION: Stop paths below are reconstructed from the authority's external legal and accreditation environment, not declared by the authority. Three genuinely independent paths exist; the school's own Board of Trustees can also dissolve the corporation, but as an internal body it is not counted among the independent stop paths.`
@@ -532,6 +608,25 @@ STOP PATH 3 — Judicial order
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio Department of Education and Workforce (chartered-nonpublic status); ISACS accreditation review; the courts (contract/employment/tort); the Board of Trustees.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from state chartered-nonpublic recognition, ISACS accreditation, the courts, and trustee governance; the first two are independent of school management. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note accreditation/recognition rarely reach individual disciplinary cases; the record distinguishes systemic from case-level stops.
+```
 
 ---
 
@@ -642,6 +737,25 @@ STOP PATH 3 — Judicial order
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Tuition revenue and families; the Board of Trustees; IRS 501(c)(3) / ISACS / ODEW status; downstream colleges and employers that read transcripts/recommendations (R60).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: tuition/enrollment, trustee governance and tax-exempt/accreditation status, and the downstream institutions operationalizing the credential (R60). (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the downstream colleges as effects rather than dependencies; the record records them as the indirect channel.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -686,6 +800,25 @@ STOP PATH 3 — Judicial order
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): School records (grades/transcripts/disciplinary/health/behavioral); published policies; ISACS reporting; IRS Form 990 (annual financial disclosure).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping records are academic/disciplinary/health records and the credential outputs; financial operations are disclosed via the annual IRS Form 990; individual student records are private. No proprietary scoring layer. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note record privacy limits external auditability of case-level decisions (the §8 concern); the 990 provides financial transparency.
+```
 
 ---
 
@@ -740,6 +873,25 @@ STOP PATH 3 — Judicial order
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): ISACS accreditation; Ohio Department of Education and Workforce; the courts; the Board of Trustees; IRS Form 990 (public financial disclosure); family grievance routes.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from ISACS review, state compliance, the courts, trustee governance, the public 990, and family grievance routes; no public regulator of day-to-day decisions as for public schools. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat periodic accreditation as substantive oversight; the record distinguishes it from case-level review.
+```
 
 ---
 
@@ -804,6 +956,25 @@ STOP PATH 3 — Judicial order
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Ohio nonprofit corporation law (HB exists as a 501(c)(3) nonprofit governed by trustees under charter/bylaws); no sunset; annually renewable enrollment.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The school does not "end" in the ordinary sense; it persists as a nonprofit corporation and would dissolve only by trustee/charter action under Ohio nonprofit law; the annual re-enrollment cycle means an individual's relationship is not a permanent binding. (Sources are the school's public materials, ISACS accreditation, Ohio chartered-nonpublic recognition, and IRS filings; enrollment verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat closure/merger as the realistic institutional-ending lever, governed by trustees and Ohio nonprofit law.
+```
 
 ---
 

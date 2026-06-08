@@ -128,6 +128,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City of Cleveland Charter and Codified Ordinances (Division of Fire within the Department of Public Safety; established 1863-04-19); ORC municipal fire-service provisions and the Ohio State Fire Marshal; Ohio's 2022 prohibition on PFAS-AFFF in firefighter training; U.S. EPA PFAS actions (PFOA/PFOS CERCLA designation effective July 8, 2024; drinking-water MCL of 4 ppt, 2024).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The record is scoped narrowly to the Class B / AFFF (PFAS) firefighting-foam instrument - the Division's storage, discharge, stockpiling, and disposal of PFAS-containing foam; "direct" because the environmental/bodily loading is produced by the Division's own discharge. Division founding, Ohio's 2022 training prohibition, and the federal PFAS framework verified against public sources. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could fold this instrument into a whole-of-Division fire record; the record isolates the PFAS instrument because its persistent-contamination harm profile is distinct from ordinary fire/EMS operations.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -190,6 +209,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (Cleveland 372,624 residents); the dispersal pathways of discharged PFAS (soil, surface water, storm/sanitary sewers, groundwater) and exposure of personnel who apply the foam.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The directly-affected set is framed as the city population potentially exposed through environmental dispersal plus the firefighters who apply the agent; because PFAS migrates through water and soil, the affected set is not cleanly bounded by city limits. Non-consenting (the public does not opt in to environmental PFAS loading); the figure anchors the §10.7 threshold range. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope the affected set to documented contamination zones; the record uses the city population as the broad non-consenting anchor.
+```
 
 ---
 
@@ -260,6 +298,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Division's operational authority to store/deploy/discharge AFFF (Charter/ORC); Ohio's 2022 prohibition on PFAS-AFFF in training; the persistence of PFAS (cannot be fully recovered once discharged).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The "ceiling" is the quantity of persistent PFAS the instrument can introduce per use plus the held stockpile and its disposal pathway; unlike a recoverable action, discharged PFAS cannot be retrieved. Training use is now prohibited in Ohio (2022); emergency use on flammable-liquid fires remains. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the availability of fluorine-free foam (F3) as effectively capping future PFAS loading; the record records F3 substitution as the reversal pathway in §4.
+```
 
 ---
 
@@ -361,6 +418,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): U.S. EPA drinking-water MCL of 4 ppt for PFOA and PFOS (2024, retained Sept 2025 with compliance extended to 2031); EPA PFOA/PFOS CERCLA hazardous-substance designation (effective July 2024, retained Sept 2025); Ohio EPA screening/action levels; published PFAS health and persistence science; fluorine-free-foam (F3) substitution.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily (AFFF-attributable acute exposure / personnel serum-PFAS biomonitoring), ecological (PFAS detected above an Ohio EPA or U.S. EPA screening/action level, referencing the 4 ppt PFOA/PFOS MCL), and generational binding (PFAS soil/groundwater loading requiring multi-year monitoring/cleanup that binds future municipal budgets). The federal PFOA/PFOS limits and CERCLA designation are retained as of 2026 (compliance extended to 2031); the 2025-2026 EPA rescission proposals target other PFAS, not PFOA/PFOS. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat ordinary emergency AFFF use as the unavoidable cost of fighting flammable-liquid fires; the record targets uncontained discharge and excess loading, not necessary fire suppression.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -426,6 +502,25 @@ STOP PATH 3 — Cuyahoga County Court of Common Pleas / Ohio courts
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): U.S. EPA / Ohio EPA (CERCLA and drinking-water enforcement; site characterization/cleanup obligations); the Ohio State Fire Marshal; the courts (CERCLA cost-recovery and tort/contamination claims, including the AFFF multidistrict litigation); fluorine-free-foam substitution.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from environmental-regulatory enforcement (EPA/Ohio EPA), the substitution of fluorine-free foam (eliminating the PFAS input), and the courts (CERCLA liability and contamination litigation), all external to the Division. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight F3 substitution as the most effective practical stop (removing the input) over after-the-fact enforcement; the record records both.
+```
 
 ---
 
@@ -513,6 +608,25 @@ STOP PATH 3 — Cuyahoga County Court of Common Pleas / Ohio courts
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): AFFF manufacturers and the held stockpile; the PFAS-disposal pathway (incineration/landfill, itself regulated); fluorine-free-foam suppliers; city funding for any required monitoring/cleanup.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the AFFF supply/stockpile, the (regulated and contested) PFAS-disposal pathway, F3 alternatives, and the city budget exposure for characterization and cleanup. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the disposal pathway as a separate downstream harm surface; the record records it as a dependency of the instrument.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -549,6 +663,25 @@ STOP PATH 3 — Cuyahoga County Court of Common Pleas / Ohio courts
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): AFFF inventory and discharge/use records; any PFAS environmental sampling (soil/water/sewer) and personnel biomonitoring; Ohio EPA / U.S. EPA monitoring data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are AFFF use/inventory records and environmental/biomonitoring sampling; the record notes such data may be incomplete (a §8 auditability concern), since legacy discharges predate systematic PFAS monitoring. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the absence of systematic legacy sampling limits the available signal; the record treats environmental and biomonitoring data as the relevant metric where it exists.
+```
 
 ---
 
@@ -605,6 +738,25 @@ STOP PATH 3 — Cuyahoga County Court of Common Pleas / Ohio courts
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): U.S. EPA / Ohio EPA (environmental monitoring and reporting); the Ohio State Fire Marshal; the Ohio Public Records Act; City Council; the courts (litigation discovery).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from environmental-agency monitoring, public-records access, Council, and litigation discovery; the record flags that PFAS data-availability gaps are an auditability limitation. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note environmental oversight focuses on drinking-water systems rather than firefighting-foam discharge specifically; the record distinguishes the two.
+```
 
 ---
 
@@ -667,6 +819,25 @@ STOP PATH 3 — Cuyahoga County Court of Common Pleas / Ohio courts
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Fluorine-free-foam (F3) substitution (ending new PFAS input); Ohio's 2022 training prohibition; depletion/disposal of the AFFF stockpile; the persistence of already-discharged PFAS.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The instrument "ends" when PFAS-containing AFFF is fully substituted by fluorine-free foam and the stockpile is disposed of; however, PFAS already discharged persists in the environment indefinitely, so the contamination legacy does not end with the instrument. (Sources are the cited charter/ORC provisions, the EPA/Ohio EPA regulatory record, and published PFAS science, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish ending the input (achievable via F3) from ending the harm (not achievable for already-released PFAS); the record records both.
+```
 
 ---
 

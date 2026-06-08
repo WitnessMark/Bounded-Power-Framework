@@ -163,6 +163,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): CEI's PUCO certification as the electric distribution utility for a defined NE Ohio territory (a FirstEnergy operating subsidiary); the delivery network (~11,000 mi underground wire, poles, transformers, substations); ~745,000 metered accounts; the PUCO tariff (distribution charges plus the Standard Service Offer as provider of last resort; deposits/reconnection; disconnection for nonpayment after >=14 days under OAC 4901:1-18-06).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against CEI's PUCO tariff and the Ohio Adm. Code; within its certified territory CEI is the sole lawful distribution provider (a regulated monopoly) - a customer cannot choose an alternative wires company. Scale and territory verified against public sources. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note generation is competitive (CEI is distribution-only); the record records the monopoly distribution function as the bounded mechanism.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -231,6 +250,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The ~745,000 metered accounts and the premises/occupants they serve within the certified territory; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the ~745,000 metered accounts and the premises they serve; all are non-consenting in the framework's sense (no alternative distribution provider exists in the certified territory). The figure anchors the §10.7 threshold range. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish accounts from the larger number of occupants behind them; the record uses the metered-account count as the anchor.
+```
 
 ---
 
@@ -346,6 +384,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The PUCO tariff and Ohio Adm. Code (connect/meter/deliver; bill PUCO-approved distribution charges and the SSO generation price as provider of last resort; require deposits/reconnection charges; disconnect for nonpayment after >=14 days under OAC 4901:1-18-06); the limit that it cannot set its own rates unilaterally (PUCO approves).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a regulated monopoly's service control - connect/meter/deliver, bill PUCO-approved charges, require deposits/reconnection charges, and disconnect for nonpayment - bounded by the PUCO tariff and the Ohio Adm. Code (incl. winter-reconnection and medical-certification protections). Rates are PUCO-approved, not unilateral. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight disconnection (loss of an essential service) as the heaviest edge; the record records it within the regulated service-control ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: In this third-party record, every threshold below is a
@@ -441,6 +498,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Bodily: electrical-contact fatality and disconnection-linked harm (esp. medically-certified accounts, winter); agency impairment: residential disconnections for nonpayment above a benchmark; informational: interval-usage data enabling occupancy indexing; generational binding: non-bypassable multi-year ratepayer charges; the DOCUMENTED HB 6 matter - CEI was one of the three FirstEnergy Ohio utilities whose customer-funded charges PUCO found "contributed to the conduct giving rise to" the $60M bribery scheme (Householder convicted, 20-yr sentence; FirstEnergy's $230M deferred prosecution; PUCO ordered ~$250M+ in refunds/forfeitures, Nov 2025/Jan 2026).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to documented matters - bodily (electrical-contact and disconnection-linked harm), agency impairment (excess disconnections), informational (usage-data occupancy indexing), generational binding (non-bypassable multi-year charges), and the regulatory-capture/corruption pathway documented in the HB 6 scandal, in which CEI's customer charges were the conduit PUCO penalized. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the HB 6 conduct was the parent's (FirstEnergy) and aimed at a generation bailout, with CEI as the rate-collection vehicle; the record records CEI's role as the customer-charge conduit PUCO penalized.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths below are reconstructed from the public
@@ -525,6 +601,25 @@ STOP PATH 3 — Legislative and municipal structural exit
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): PUCO (rate/tariff regulation, disconnection rules, and - as the HB 6 orders show - restitution/penalty enforcement); the Ohio Consumers' Counsel (residential ratepayer advocate); the courts and federal prosecutors (the HB 6 prosecutions); FERC (transmission); the OAC disconnection protections (winter, medical certification).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from PUCO (rate regulation, disconnection rules, and the HB 6 restitution/penalty orders), the Ohio Consumers' Counsel, the courts and federal prosecutors, FERC, and the OAC's disconnection protections. The HB 6 scandal shows PUCO was itself compromised (its chair implicated) before becoming the enforcement stop - a documented capture-then-correction dynamic. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the primary regulator was itself captured during HB 6; the record records both the capture and the eventual enforcement.
+```
 
 ---
 
@@ -646,6 +741,25 @@ STOP PATH 3 — Legislative and municipal structural exit
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): PUCO certification/tariff (the franchise to operate); FirstEnergy (parent) capital and shared services; the transmission grid (FERC/PJM); generation suppliers (for the Standard Service Offer); the physical distribution network.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the PUCO franchise, parent capital and shared services, the FERC/PJM transmission grid, generation suppliers for the SSO, and the physical network. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the parent-company dependency was the channel through which the HB 6 conduct reached CEI's customers; the record records it among the dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -691,6 +805,25 @@ STOP PATH 3 — Legislative and municipal structural exit
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): PUCO filings and rate cases; reliability/outage metrics (SAIDI/SAIFI); disconnection data; the HB 6 audit and restitution record.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are PUCO filings and rate cases, reliability/outage metrics, disconnection data, and the HB 6 audit/restitution record; PUCO proceedings are the primary public window. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the HB 6 audits revealed cost-allocation that routine filings had not surfaced; the record records both.
+```
 
 ---
 
@@ -785,6 +918,25 @@ STOP PATH 3 — Legislative and municipal structural exit
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): PUCO; the Ohio Consumers' Counsel; FERC; the courts and federal prosecutors (HB 6); the SEC (FirstEnergy's $100M settlement); the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from PUCO, the Ohio Consumers' Counsel, FERC, the courts/prosecutors, the SEC, and the press - the HB 6 scandal drew unusually intense multi-forum scrutiny that routine utility oversight had not. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the HB 6 oversight was largely after-the-fact (prosecution and restitution); the record records the regulatory and criminal-justice forums together.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -848,6 +1000,25 @@ STOP PATH 3 — Legislative and municipal structural exit
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): PUCO certification (a regulated franchise that does not lapse ordinarily); structural change via PUCO/legislative action or corporate restructuring of FirstEnergy; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The utility does not "end" in the ordinary sense; it persists by PUCO certification, with structural change coming via PUCO/legislative action or corporate restructuring of the parent - not sunset. (Sources are CEI's PUCO tariff/regulatory framework, the documented HB 6 record and PUCO orders, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a PUCO franchise modification or FirstEnergy restructuring as the realistic structural-change levers.
+```
 
 ---
 

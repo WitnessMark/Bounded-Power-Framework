@@ -117,6 +117,25 @@ The district operates seven to eight schools (sources vary; PK–12, including t
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Shaker Heights CSD Annual Comprehensive Financial Report (Ohio Auditor of State, FY2023: four-star state report card; FY2024 enrollment 4,377; ~7.5 sq mi covering all of Shaker Heights and the Shaker Square portion of Cleveland; five-member board elected at large to overlapping four-year terms under ORC §3301.07(D)); Ohio School Report Cards (district 044750).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "both" classification verified against the district's audited ACFR and Ohio statute: the district directly governs enrollment, discipline, and instruction (direct) and shapes long-run outcomes for students and community (indirect). (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify a public school district as purely "direct"; the record keeps "both" for the indirect, long-horizon effects on students' later opportunities.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories (select all that apply):**
@@ -150,6 +169,25 @@ Approximately 30,000 (effectively the full affected population). Enrolled studen
 Protective measures evident from public sources: IDEA/ORC 3323 procedural safeguards and IEP/due-process rights; §504 and ADA protections; McKinney-Vento liaison and a designated Foster Care Liaison; statutory discipline notice/hearing/appeal rights (ORC 3313.66(E)); collective-bargaining protections for employees.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Ohio Auditor ACFR (FY2024 enrollment 4,377 students; boundaries = City of Shaker Heights plus the Shaker Square portion of Cleveland); U.S. Census population of Shaker Heights (~29,000) as the resident anchor.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ~30,000 figure is the resident population the district serves, not enrollment (~4,377 students). Residents are non-consenting in that the district's taxing and educational authority applies regardless of whether a household has children enrolled. The figure sits in the SCBP-09 §II 1,000–100,000 band. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): Counting only enrolled students and their families would yield a smaller number but the same §II band.
+```
 
 ---
 
@@ -197,6 +235,25 @@ ANNOTATION: as a third-party record these are reconstructed structural commitmen
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Ohio Revised Code Title 33 (school-district powers; ORC §3301.07); Shaker Heights CSD ACFR (FY2023 operating figures); district treasurer "School Funding 101" (majority local property-tax levies); November 2025 9.9-mill operating-levy materials.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Authority and exclusions are bounded by Ohio statute; the district cannot act outside ORC-granted educational powers. Resource ceiling reconstructed from audited financials; the district relies primarily on voter-approved property-tax levies (last operating levy 2014; a 9.9-mill levy was on the November 2025 ballot). (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat compulsory attendance and discipline as a more coercive ceiling than framed; the record bounds it to statutory educational authority.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ANNOTATION (whole section): every threshold below is a third-party reconstruction — a candidate condition the framework would expect a district to monitor — not a threshold the authority has declared or committed to. Thresholds target *excess* harm beyond the normal, expected operation of compulsory schooling.
@@ -234,6 +291,25 @@ Candidate threshold: a sustained gap (e.g., persisting across two or more consec
 ANNOTATION: left unmarked. This is a first-person authority commitment (R08). As a third-party PUBLIC SOURCES record, the producer does not assert it on the authority's behalf.
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): Ohio School Report Cards (achievement, progress, gap-closing, graduation components, district 044750); Ohio Auditor ACFR; district Strategic Plan and equity materials (shaker.org).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are reconstructed candidates centered on discipline disparities, special-education service gaps, and achievement/graduation gaps surfaced in the report card's gap-closing and graduation components. No adjudicated harm finding is asserted. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat report-card gap metrics as performance measures rather than "harm"; the record frames persistent gaps as a candidate agency-impairment threshold.
+```
 
 ---
 
@@ -278,6 +354,25 @@ ANNOTATION: left unmarked (first-person assertion). Observable structure: Ohio l
 ANNOTATION: left unmarked. This is a first-person acknowledgment the authority itself would make; not asserted in a third-party record.
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio Department of Education & Workforce oversight; Ohio Auditor of State (mandatory annual audit/ACFR); Ohio courts; the five-member elected board and the levy ballot (voter approval/rejection); Ohio Attorney General.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from Ohio's public-education oversight structure: state-agency supervision, mandatory state audit, courts, elected-board accountability, and the voters' levy power are all external to district administration and independently activatable. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight levy rejection as a blunt stop (it cuts budgets rather than targeting conduct); the record records it as a real but coarse lever.
+```
 
 ---
 
@@ -330,6 +425,25 @@ ANNOTATION: left unmarked (first-person assertion not made in a third-party reco
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): District treasurer "School Funding 101" and November 2025 levy materials (majority local property-tax funding; Ohio Fair School Funding Plan; state and federal grants); Ohio Auditor ACFR (fund structure).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Funding dependencies reconstructed from district financial materials: a majority comes from local property-tax levies, with state Fair-School-Funding and federal-grant components; the auditor/ACFR relationship is the Type 3 audit dependency. Concentration by individual source is not separately broken out. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the state funding formula as a Type 2 independent-authority dependency rather than operational; the record notes both the local-levy and state-formula channels.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics (observable from public sources):**
@@ -353,6 +467,25 @@ Staff judgment in disciplinary referral, in gifted/advanced and IB course placem
 ANNOTATION: left unmarked (first-person commitment). Observable: ODEW's annual report card and the Auditor of State's annual financial audits provide a recurring external outcome-versus-declaration comparison, though neither is a framework R79/R80 commitment by the district.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Ohio School Report Cards (achievement, progress, gap-closing, graduation, early-literacy components, district 044750); Ohio Auditor ACFR (enrollment and financial metrics); board budget and levy disclosures.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping metrics are the publicly published state report-card measures plus audited enrollment and financial figures; report-card methodology is published by ODEW. No proprietary scoring layer is involved. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could note report-card methodology is set by the state, not the district, limiting district control over the metric; the record treats the metrics as inputs the district is measured against.
+```
 
 ---
 
@@ -385,6 +518,25 @@ HB 920 revenue erosion producing recurring fiscal cliffs and dependence on new o
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Auditor of State annual audit/ACFR; Ohio Department of Education & Workforce report card; Ohio Open Meetings ("Sunshine") and public-records law (published board agendas and minutes, BoardDocs); at-large board elections.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Ohio's public-body transparency regime: mandatory state audit, the state report card, open-meeting/public-records obligations, and at-large board elections. Auditability is comparatively high for a public body. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that strong formal transparency does not guarantee substantive review of equity gaps; the record distinguishes available oversight from exercised oversight.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:**
@@ -412,6 +564,25 @@ Ohio law permits territory transfer or consolidation into a successor district, 
 - [x] **Not verified.** No public evidence that the district has rehearsed or simulated dissolution; the §9.1 timeline is treated as estimated, not verified (R43).
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Ohio Revised Code on school-district territory, consolidation, and dissolution; Ohio Auditor fiscal-caution/fiscal-emergency framework; district levy history (levy failure produces budget reductions, not dissolution).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: A school district does not "end" in the ordinary sense: it persists by statute and changes only through consolidation/merger or state intervention (fiscal caution/emergency). Levy failure forces budget cuts rather than dissolution. Reversibility of educational outcomes for affected cohorts is partial. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a state fiscal-emergency takeover as the realistic "ending"-adjacent lever rather than dissolution; both are external and statute-driven.
+```
 
 ---
 

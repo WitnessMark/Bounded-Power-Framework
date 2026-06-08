@@ -111,6 +111,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Meta Platforms, Inc. (Facebook, Instagram, WhatsApp; ~3 billion+ users; CEO Mark Zuckerberg); it operates communication, advertising/behavioral-targeting, identity/account, recommendation/ranking, and content-moderation systems; functionally it can amplify, suppress, prioritize, demote, remove, label, restrict, or recommend information flows reaching global populations, and suspend/terminate accounts and pages.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against public reporting and the regulatory record; direct over account holders/advertisers/partners (binding ToS; account/content actions), indirect (R58) over the information flows it ranks and amplifies for billions. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could split Meta into per-system records (ads vs moderation vs ranking); the record keeps the platform-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -140,6 +159,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Its ~3 billion+ users and the advertisers/publishers it contracts with - and, indirectly, the global public whose information environment its ranking shapes; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the ~3 billion+ users and contracted advertisers/publishers, plus the broader public whose information environment its ranking shapes - the top aggregate bracket. The figure anchors the §10.7 threshold range. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to active account holders; the record records the broader information-environment reach.
+```
 
 ---
 
@@ -184,6 +222,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): Meta's platform control (set binding terms; amplify/suppress/rank/remove/label content; target advertising; suspend/terminate accounts and pages); the bounds of its own policies, the FTC consent order, the EU DSA/DMA, other national law, and the self-created Oversight Board; the fact that it is not a state and holds no police power, though its reach exceeds most states'.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is quasi-governmental control over the information environment of billions - ranking, removal, ad targeting, and account termination - bounded by its policies, the FTC order, the EU DSA/DMA, national law, and the Oversight Board, though it holds no state police power. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the ranking/amplification power is the most consequential and least visible edge; the record records it within the platform ceiling.
+```
 
 ---
 
@@ -237,6 +294,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates anchored to a documented record: amplification of hate speech contributing to mass violence (the UN found Facebook played a "determining role" in the 2017 Rohingya genocide, ~10,000 killed; a $150B class action followed); mass privacy harm (Cambridge Analytica, ~87M users, leading to the FTC $5B penalty); algorithmic harms to vulnerable users (the 2021 Haugen disclosures); over- and under-moderation (the Oversight Board's Palestinian over-moderation and other findings); and the unilateral power to change the rules of the information commons (the Jan 2025 shift from third-party fact-checking to Community Notes).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to a documented record - the Rohingya amplification, the Cambridge Analytica privacy harm, algorithmic harms, moderation failures, and the unilateral rule-change power - the Rohingya case being the gravest documented. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the Rohingya amplification as the gravest documented harm; the record records it alongside the privacy and moderation harms.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -282,6 +358,25 @@ STOP PATH 3 — Market exit and substitution
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The FTC (the $5B penalty and 20-year privacy order); the EU (the DSA, the DMA gatekeeper designation, the disinformation code now under DSA audit); other national regulators and courts (incl. the Rohingya litigation); and the self-created Oversight Board (a binding check on individual moderation decisions, though limited in scope).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the FTC order, the EU DSA/DMA regime, national regulators/courts, and the self-created Oversight Board - the last an unusual self-imposed external check on the CEO's historically final say. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Oversight Board's jurisdiction is narrow and Meta-funded; the record records it as a genuine but bounded check.
+```
 
 ---
 
@@ -333,6 +428,25 @@ STOP PATH 3 — Market exit and substitution
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Its users and their attention/data; advertisers (the revenue base); the network effects that lock in users; its infrastructure and AI/ranking systems; and the legal/regulatory environment it operates within.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: users' attention/data, advertiser revenue, network-effect lock-in, the infrastructure/ranking systems, and the regulatory environment. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note network effects are both a dependency and a source of its durability; the record records the dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -357,6 +471,25 @@ STOP PATH 3 — Market exit and substitution
 ```
 
 *Rules addressed: R58, R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Engagement and ad metrics (the core decision inputs); transparency and DSA-audit reports; Oversight Board decisions; regulatory filings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are engagement/ad metrics (the core inputs), transparency/DSA-audit reports, Oversight Board decisions, and regulatory filings - though the ranking logic is proprietary and not externally visible. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the proprietary ranking systems are the key un-observable; the record records that visibility limit.
+```
 
 ---
 
@@ -400,6 +533,25 @@ STOP PATH 3 — Market exit and substitution
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The FTC and EU regulators; the courts; the Oversight Board; researchers and journalists (the Haugen disclosures); civil society.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the FTC and EU regulators, the courts, the Oversight Board, researchers/journalists, and civil society - dense, though the proprietary ranking systems limit visibility. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note whistleblower disclosures (Haugen) were pivotal to external visibility; the record records them.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -435,6 +587,25 @@ STOP PATH 3 — Market exit and substitution
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): As a private corporation it persists at will; it would be curtailed by regulation (DSA/DMA, antitrust - the FTC's monopoly case), loss of users/advertisers, or a forced structural break-up; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Meta does not "end" in the ordinary sense; it would be curtailed by regulation, antitrust (the FTC monopoly case), loss of users/advertisers, or a forced break-up. (Sources are public reporting, regulatory and litigation records (the FTC settlement, the EU DSA/DMA, the Rohingya findings), and the Oversight Board's published decisions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the FTC antitrust case is the most direct structural-change lever; the record records the regulatory and market paths.
+```
 
 ---
 

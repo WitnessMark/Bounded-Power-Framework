@@ -146,6 +146,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 2152 (delinquency - detention, probation, residential placement, ODYS commitment to age 21, Serious Youthful Offender blended disposition, bindover of children 14+ under R.C. 2152.10/2152.12); ORC Ch. 2151 (abuse/neglect/dependency - emergency removal, temporary/legal/permanent custody and TPR under R.C. 2151.413/2151.414; parentage/support/contempt); the Division operates CCJDC (180-bed) plus shelter/home detention.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The record scopes the Juvenile Division as one combined direct mechanism spanning three separable instruments (delinquency; abuse/neglect/dependency; parentage/support); functional description and the "direct" classification verified against ORC Ch. 2151/2152. The court issues binding directives (detention, commitment, removal, custody, contempt) directly. (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): The record's own scoping note invites per-instrument decomposition (delinquency / dependency / support); the record proceeds on the combined reading.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -210,6 +229,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Persons under 18 and their families within Cuyahoga County subject to the Division's delinquency, dependency, and parentage/support jurisdiction; the record's affected/non-consenting estimates.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is children under 18 and their families within the county's juvenile jurisdiction; children subject to detention/commitment/removal are wholly non-consenting, and as minors are an especially vulnerable population. The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope separately to delinquency respondents, dependency families, and support obligors; the record uses the combined population.
+```
 
 ---
 
@@ -317,6 +355,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 2151/2152 (the Division's powers - secure detention, ODYS commitment to 21, SYO blended disposition, bindover to adult court, emergency removal, permanent custody/TPR, and contempt incarceration in support matters); juvenile due process (In re Gault); the limit that commitments/detention are executed by ODYS / the detention center.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is uniquely broad - adjudicate and order secure juvenile detention, ODYS commitment to age 21, an SYO blended (juvenile plus stayed adult) disposition, bindover transferring a child to adult prosecution, emergency removal and permanent custody/TPR, and contempt incarceration - reaching both children's liberty and family integrity; bounded by ORC, juvenile due process, and appellate review. (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank bindover and TPR as the gravest (irreversible) ceilings; the record records the full span across its three instruments.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 *Filer note: in this third-party record, every threshold below is a reconstructed candidate, not a commitment by the authority. Authorized juvenile-justice functions predictably involve some restriction of liberty; the thresholds target* excess *harm — preventable injury, due-process failure, or effects beyond statutory authority — not the ordinary cost of authorized operation.*
@@ -406,6 +463,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Secure detention of children (developmental-harm concern; room-confinement limits under OAC 5139-37 at the CCJDC it operates, where 611 incidents of violence were recorded Jan 2020-June 2021 amid staffing shortages); bindover (an irreversible shift to adult prosecution; R63/R78); permanent custody/TPR (irreversible family severance); contempt incarceration; documented racial-disparity concerns.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess - detention of children (calibrated to the documented CCJDC violence/room-confinement record), bindover to adult court and permanent custody/TPR as irreversible bindings, and contempt incarceration - with racial disparity in detention/bindover/TPR and reversal rates as candidate triggers. The CCJDC conditions record is the calibration basis for the detention-harm pathway. (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat bindover and TPR as categorically distinct irreversible harms from routine detention; the record records all three.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 *Filer note: these stop paths are a third-party reconstruction of the structurally independent mechanisms that can halt or reverse the authority's acts. Four are declared; the floor is three.*
@@ -492,6 +568,25 @@ STOP PATH 4 — Electoral non-retention and statutory removal
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Appellate review (the Ohio Eighth District Court of Appeals; the Supreme Court of Ohio); juvenile due-process guarantees (In re Gault - notice, counsel, confrontation); ODYS standards for detention; the guardian ad litem and counsel for the child; judicial-conduct discipline; the electorate (judges are elected).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from appellate review, the constitutional juvenile due-process guarantees, ODYS detention standards, the GAL/child-counsel role, judicial-conduct discipline, and judicial elections - checks both procedural (Gault) and structural (appeal, ODYS, election). (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note In re Gault establishes the procedural floor that distinguishes juvenile from earlier informal practice; the record records it as a primary check.
+```
 
 ---
 
@@ -622,6 +717,25 @@ STOP PATH 4 — Electoral non-retention and statutory removal
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): ODYS and the detention center (to execute commitments/detention); county and state funding; the placement-provider network (incl. the private centers the court uses); counsel/GAL availability; the appellate structure.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: ODYS and the detention facilities to execute its orders, county/state funding, the placement-provider network (the court sent ~230 children to private centers 2019-2023), the availability of counsel/GALs, and the appellate structure above it. (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground the private-placement dependency and its documented compliance issues; the record records it among the dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -669,6 +783,25 @@ STOP PATH 4 — Electoral non-retention and statutory removal
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Docket/disposition data; detention average daily population; bindover and TPR counts; racial-disparity data; ODYS and detention inspection findings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are docket/disposition data, detention ADP, bindover/TPR counts, racial-disparity data, and inspection findings; juvenile records are largely confidential, limiting external visibility into individual cases. (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note confidentiality limits transparency into individual juvenile dispositions; the record records the aggregate measures as the available signal.
+```
 
 ---
 
@@ -739,6 +872,25 @@ STOP PATH 4 — Electoral non-retention and statutory removal
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Appellate review; ODYS oversight of the detention center; judicial-conduct discipline; the press (the Marshall Project's juvenile-justice reporting); the electorate.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from appellate review, ODYS oversight of the operated facility, judicial-conduct discipline, investigative press, and elections; juvenile confidentiality limits routine transparency, with press reporting a significant external check. (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note confidentiality and elected-judge status together shape an unusual oversight mix; the record records both.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 *ANNOTATION: for a constitutional/statutory court the operative reversibility question is order-level (appeal, sealing/expungement, reunification reversing removal), not institutional dismantling. Institutional wind-down would require action by the Ohio General Assembly reassigning the Division's jurisdiction. Both are addressed below.*
@@ -797,6 +949,25 @@ STOP PATH 4 — Electoral non-retention and statutory removal
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Ohio law (the juvenile division of Common Pleas persists by statute; judges serve six-year elected terms; no sunset); elections; legislative change.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The court does not "end" in the ordinary sense; it persists by statute as the Juvenile Division, with judges on six-year elected terms; structural change requires state legislative action. (Sources are ORC Ch. 2151/2152 and the juvenile due-process framework (In re Gault), with the Division's structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat judicial elections as the operative turnover lever for individual judges rather than any dissolution of the Division.
+```
 
 ---
 

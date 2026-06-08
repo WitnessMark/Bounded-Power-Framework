@@ -115,6 +115,25 @@ The authority is a corporation founded in Cleveland in 1866 and **incorporated i
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): SHW FY2025 Form 10-K (net sales $23.57B; net income $2.57B; 64,249 employees at 12/31/2025; three segments - Paint Stores, Consumer Brands, Performance Coatings; SEC CIK 0000089800; NYSE: SHW); Ohio General Corporation Law (Title 17); founded Cleveland 1866, incorporated Ohio 1884; environmental/safety statutes (Clean Air/Water Act, RCRA, TSCA, CERCLA, OSHA).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Corporate scale and structure (revenue, employees, segments, incorporation) verified against the FY2025 10-K; the "direct" classification reflects binding directives as employer, manufacturer/emitter, and price-setter, plus a legacy adjudicated lead-pigment liability. The dominant channel of effect on non-customers is the physical effect of products/emissions. (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could add an indirect/market-power dimension; the record keeps "direct" centered on employment, emissions, and the adjudicated liability.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories (select all that apply):**
@@ -150,6 +169,25 @@ ASSUMPTION: on the order of **1,000,000–10,000,000 in the United States alone*
 - [X] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — *young children exposed to lead, who cannot self-protect; protective measures are external/regulatory and remedial as above*
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): FY2025 10-K (64,249 employees; operations in 120+ countries); the affected non-customer population (communities near facilities; occupants of lead-paint-affected pre-1951/pre-1978 housing in the abatement jurisdictions).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The directly-affected set spans ~64,000 employees, customers, and - most significantly for non-consenting exposure - occupants of housing affected by historical lead pigment and communities near manufacturing/Superfund sites. The ~5,000,000 non-consenting figure approximates the residential population in the lead-paint abatement jurisdictions, who did not enter a market relationship with the company. The figure anchors the §10.7 threshold range. (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope the non-consenting set to documented exposure rather than the broad abatement-jurisdiction population; the record uses the broader exposed population.
+```
 
 ---
 
@@ -201,6 +239,25 @@ No proxy declaration is available from public sources. As a reconstruction: the 
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): FY2025 10-K (employer authority over ~64,000; pricing power as the world's largest coatings company - 2025 price increases); product/emission authority under Clean Air/Water Act, RCRA, TSCA, CERCLA, OSHA; the adjudicated lead-pigment liability; the 1978 federal residential lead-paint ban (CPSC).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The "ceiling" is market/economic, not state coercion: employment terms for ~64,000, price/supply decisions across global coatings markets, and the production/emission of regulated chemicals - bounded by environmental, safety, and consumer-product law. It cannot detain, fine in the governmental sense, or compel. (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat market dominance (largest coatings company) as a quasi-coercive pricing ceiling; the record records pricing power without asserting market abuse.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: All thresholds below are **candidate reconstructions** by this record's author, not commitments by the authority (`produced_by: ai`, `filed_by: third_party`). They are reconstructed from documented public findings and from the external regulatory limits the company operates under.
@@ -246,6 +303,25 @@ Candidate threshold (reconstructed): the continued presence of company-origin le
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): People v. ConAgra Grocery Products Co. (Santa Clara County, 2014 trial; 6th Dist. Court of Appeal 2017 affirmed, limited to pre-1951 homes; CA Supreme Court No. S246102 and U.S. Supreme Court denied review; 2019 combined $305M settlement, six-year payment, SHW one of three co-defendants, per-defendant allocation UNKNOWN); OSHA lead/solvent limits; the Nov 2025 U.S. EPA RCRA settlement ($306,436 penalty, Commerce, CA resin facility - xylene/toluene/butanol); the Sherwin-Williams/Hilliards Creek (Gibbsboro, NJ) CERCLA Superfund site; R78/R82.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to documented findings - bodily (childhood lead poisoning from company-origin pigment; OSHA exposure exceedances), ecological (permit/TRI exceedances; persistent lead and former-site contamination, e.g., the Gibbsboro Superfund site; the Nov 2025 EPA RCRA settlement), generational binding (lead remaining in occupied pre-1978 housing; unremediated sites), and occupational/applicator exposure. The lead-pigment matter is an adjudicated liability resolved by the 2019 $305M settlement (SHW as one of three co-defendants), not an open court-ordered program. (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the resolved litigation as historical rather than a live threshold; the record records the persistent lead-in-housing exposure as the continuing generational concern (§4.4).
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: For a private corporation the framework's stop paths are not internal off-switches but the external mechanisms that can halt or constrain its conduct. All three below are reconstructions by this record's author. Per the Step 7 calibration note, the honest finding is that a global corporation's stop paths against the public are weaker and slower than the stop paths against a governmental authority: none halts operations immediately, and most operate only after harm has occurred and been proven.
@@ -282,6 +358,25 @@ Candidate threshold (reconstructed): the continued presence of company-origin le
 - [ ] Acknowledged — *Not acknowledged: a third party cannot acknowledge on the authority's behalf. Recorded as not-acknowledged consistent with the third-party convention.*
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): U.S. EPA / state environmental agencies (Clean Air/Water Act, RCRA, CERCLA enforcement); OSHA; the Consumer Product Safety Commission; the courts (the lead-pigment litigation and any future suits); SEC reporting/securities law; shareholders (annual director election).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from environmental and workplace-safety regulators, consumer-product regulation, the courts (which produced the adjudicated lead-pigment liability), SEC oversight, and shareholder governance, all external to management. (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that for a company of this scale, penalties (e.g., the $306,436 RCRA settlement) are small relative to revenue; the record records the regulators as stops while noting proportionality is a separate question.
+```
 
 ---
 
@@ -329,6 +424,25 @@ No specific external decision-system that the company operationalizes as its own
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Capital markets and shareholders (NYSE-listed; SEC reporting); customers and suppliers; the regulatory license to operate (environmental/safety permits); the global manufacturing/store footprint.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: capital markets and shareholder governance, customer/supplier relationships, the regulatory permits that license its chemical operations, and its manufacturing/distribution footprint. (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat regulatory permits as a constraint rather than a dependency; the record records them as both (the license to operate).
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -351,6 +465,25 @@ Internal prioritization, pricing strategy, and operational targets materially in
 - [X] **Cannot commit** — explain: third-party record; the authority has made no R79/R80 outcome-versus-declaration commitment.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): SEC filings (10-K/10-Q financials and risk factors, incl. lead-pigment and environmental liability); Toxics Release Inventory and permit-monitoring data; OSHA injury/exposure records; product safety-data sheets.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the audited financial disclosures and risk factors, environmental release/permit data (TRI), and occupational-exposure records; financial and material-risk data are publicly disclosed via SEC filings. (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note facility-level emission and exposure data are less consolidated than financial data; the record treats SEC disclosure as the primary transparency channel.
+```
 
 ---
 
@@ -385,6 +518,25 @@ Partially. An external party can evaluate the authority's financial scope, store
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The SEC (securities-disclosure oversight); U.S. EPA / state agencies and OSHA (environmental/safety enforcement); the courts; external financial auditors; institutional shareholders.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from SEC disclosure regulation, environmental/safety enforcement, the courts, external audit, and shareholder governance, all external to management; §8.5 records the historical lead-pigment promotion as an adjudicated structural failure mode. (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note market/financial oversight is robust while community/environmental oversight is more episodic (enforcement-driven); the record distinguishes the two.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 > ANNOTATION: R28's expiration-default does not map onto a perpetual corporate charter: the company has no statutory expiration date (§10.3). Under R28/R61 a standing authority with no expiration and deep economic and physical entrenchment is itself a structural finding, recorded here rather than papered over. The "dismantling" analysis below is therefore reconstructed as a wind-down/dissolution scenario, not a declared plan.
@@ -410,6 +562,25 @@ The market function (paint and coatings supply) is replaceable — competitors e
 - [X] **Not attempted / not verified.** No rehearsal or simulation of dismantling is documented; §9.1 is therefore an estimate, not a verified timeline (R43).
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Ohio General Corporation Law (the company persists as an Ohio corporation; dissolves, merges, or is acquired only by corporate action); no sunset; the persistence of legacy liabilities (lead, Superfund) beyond corporate changes.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The company does not "end" in the ordinary sense; it persists as an Ohio corporation and would change only through merger, acquisition, dissolution, or bankruptcy; its legacy environmental and lead-pigment liabilities can outlast such changes (CERCLA successor liability). (Sources are the cited FY2025 10-K, the court record of the California lead-pigment litigation and its $305M settlement, and U.S. EPA/OSHA enforcement records, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat acquisition/merger as the realistic structural-change lever; legacy liabilities typically transfer to the successor.
+```
 
 ---
 
@@ -510,7 +681,7 @@ Not required (30 days is the default and is not longer than 30).
 ## SECTION 13 — Submitter
 
 ```
-Submitted by (full name): Bounded Power Project — registry custodian (third-party filing)
+Submitted by (full name): WitnessMark — registry custodian (third-party filing)
 Role / position within or relationship to the authority: Third party; no relationship to the
    authority. Structural analysis produced from public sources; record content produced by AI
    per 00-Reading/06-AI-Registration-Bundle.md (produced_by: ai).

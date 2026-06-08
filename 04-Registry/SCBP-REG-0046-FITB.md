@@ -149,6 +149,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Fifth Third Bank, N.A. (Fifth Third Bancorp, Nasdaq: FITB; HQ Cincinnati; founded 1858); a federally chartered national association; ~$294B assets post-Comerica (16th-largest U.S. depository; the ~$10.9B Comerica acquisition closed early 2026), ~1,500 branches; account/credit/foreclosure/FCRA powers; the auto collateral-protection-insurance program shut down in 2019.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (hold/freeze/close accounts and fees; extend/deny/price/service credit; foreclosure/repossession; force-placed insurance; collection; FCRA furnishing) and the "both" classification verified against the bank's disclosures and the consumer-finance framework; direct = adverse actions against customers, indirect = FCRA reporting read by other lenders/landlords/employers (R58). Scale and the Comerica acquisition verified against public sources. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the bank direct-only; the record keeps "both" because its FCRA furnishing is operationalized by other decision-makers.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -208,6 +227,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Its deposit and credit customers nationally (the post-Comerica footprint) plus third parties whose data it furnishes; the record's affected/non-consenting estimates.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the bank's deposit/credit customers and third parties whose data appears in its FCRA furnishing; account-holders contract voluntarily, but adverse FCRA reporting reaches them and others non-consensually. The figure anchors the §10.7 threshold range. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer with the bank's exact customer count could refine these; the record uses order-of-magnitude estimates.
+```
 
 ---
 
@@ -298,6 +336,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The bank's account/credit powers and account agreements; the FCRA (7-year adverse-data persistence); state foreclosure/repossession law; force-placed-insurance authority.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The coercive ceiling is economic/contractual: freeze/offset/close accounts and impose fees, deny/price credit, foreclose on mortgaged property, repossess collateral, place force-placed insurance, pursue collection, and furnish adverse data to the nationwide CRAs (persisting up to seven years under the FCRA) - per contract and applicable law, not state coercion. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank foreclosure and FCRA reporting as the heaviest practical levers; the record records both.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > *In a third-party record the thresholds below are reconstructed candidates, not the authority's declared thresholds (per bundle step 6.5). They are stated as measurable conditions so a maintainer can adopt or revise them.*
@@ -382,6 +439,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Indirect bodily (foreclosure/repossession/financial-distress-linked health effects); agency impairment (account closure cutting off direct deposit/bill payment; FCRA furnishing errors above a peer benchmark); informational sovereignty (beyond-FCRA retention/furnishing); the DOCUMENTED July 2024 CFPB settlement resolving (a) unauthorized-account sales practices (2010-2016) and (b) the auto collateral-protection-insurance program shut down in 2019; the financed-emissions ecological prong handed off to a separate commercial-lending record.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to documented matters - indirect bodily (financial-distress pathways), agency impairment (account closure and FCRA-furnishing error), and informational sovereignty (beyond-FCRA retention), with the unauthorized-accounts and CPI matters resolved in the 2024 CFPB settlement as the calibration basis. The financed-emissions pathway is scoped to a separate commercial-lending record. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the unauthorized-accounts matter as resolved/historical; the record records it as the §8.5 calibration basis for the agency-impairment threshold.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > *Reconstructed stop paths. Independence is assessed against the bank, not asserted by it.*
@@ -460,6 +536,25 @@ STOP PATH 4 — FDIC and the Federal Reserve (supplemental)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The OCC (primary regulator of the national bank); the Federal Reserve (BHC); the CFPB (the documented settlement; FCRA/FDCPA/UDAAP); the FDIC (deposit insurance); the courts; consumer-finance statutes (FCRA, FDCPA, RESPA) providing individual remedies.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the federal banking regulators (OCC, Federal Reserve, CFPB, FDIC), the courts, and the consumer-finance statutes - the 2024 CFPB settlement is a documented instance of the consumer-protection check operating. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note CFPB enforcement intensity varies with the political environment; the record records the regulators as available stops.
+```
 
 ---
 
@@ -544,6 +639,25 @@ STOP PATH 4 — FDIC and the Federal Reserve (supplemental)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Depositors and capital markets (funding); the federal charter and deposit-insurance license; payment systems and the nationwide CRAs; third-party vendors (incl. the discontinued CPI vendor); the courts (foreclosure/collection).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: deposit funding and capital markets, the federal charter/deposit-insurance license, payment and credit-reporting infrastructure, third-party vendors, and the courts for foreclosure/collection. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the CRAs as a downstream channel rather than a dependency; the record records the bank both as a furnisher to and a user of the CRA system.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -587,6 +701,25 @@ STOP PATH 4 — FDIC and the Federal Reserve (supplemental)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): SEC/10-K and regulatory call-report data; capital ratios; the CFPB complaint database; fee schedules and account agreements; FCRA furnishing data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the audited financials and capital ratios, regulatory call reports, the public CFPB complaint database, and fee/credit decisions; proprietary underwriting models limit external visibility into individual credit decisions. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note proprietary models limit visibility; the record records the public regulatory/complaint data as the available signal.
+```
 
 ---
 
@@ -652,6 +785,25 @@ STOP PATH 4 — FDIC and the Federal Reserve (supplemental)
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The OCC, Federal Reserve, CFPB, and FDIC; the SEC; external auditors; the courts; the CFPB complaint database.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from multi-regulator banking supervision (incl. the CRA evaluations and the documented CFPB action), SEC disclosure, external audit, the courts, and the public complaint database - a comparatively dense external-oversight environment. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note consumer-protection oversight depth is sensitive to the federal enforcement posture; the record records the structure while noting that variability.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -702,6 +854,25 @@ STOP PATH 4 — FDIC and the Federal Reserve (supplemental)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The bank persists under its federal charter; changes through merger/acquisition (as it just expanded via Comerica) or, on failure, FDIC resolution/receivership; customer obligations transfer to a successor or the FDIC; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The bank does not "end" in the ordinary sense; it persists under its federal charter and would change through merger/acquisition (the recent Comerica expansion) or, on failure, FDIC resolution/receivership, with customer obligations transferring to a successor or the FDIC. (Sources are Fifth Third's public disclosures, the federal banking / consumer-finance framework, and the documented 2024 CFPB settlement, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat acquisition or FDIC resolution as the realistic structural-change levers.
+```
 
 ---
 

@@ -106,6 +106,25 @@ ANNOTATION: Scoping decision. BOP is a single federal authority that wields seve
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): 18 U.S.C. ch. 303 (§4042 duties; §3621 designation; §3624 release/earned-time; §3582(c)(1)(A) compassionate release); the First Step Act (2018); the Federal Prison Oversight Act (2024, DOJ OIG inspection + Federal Prison Ombudsman); CRIPA; PREA (28 C.F.R. Part 115); 28 C.F.R. Parts 500-599; BOP's scale - ~160,000 in custody across ~121 facilities, ~36,000 staff, ~$8B+ budget; Director William K. Marshall III (sworn April 2025).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against 18 U.S.C. ch. 303 and BOP regulations; BOP's custody, classification, and disciplinary determinations bind the person without an intermediary. Scale and leadership verified against public sources. (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could decompose BOP into per-instrument records (designation, restrictive housing, healthcare, RRC contracting); the record keeps the agency-level custody scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -135,6 +154,25 @@ ANNOTATION: Scoping decision. BOP is a single federal authority that wields seve
 [X] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — Mental Health Care Level 3 and 4 designations identify persons with serious mental illness; OIG documented inadequate Mental Health Care Level assignments and inadequate suicide risk assessments in a 2024 review of 344 inmate deaths.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The ~160,000 federally sentenced and pretrial persons in BOP custody (and, indirectly, their families and communities); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the people in BOP custody and, indirectly, their families and communities - among the most acutely affected populations in the registry. The figure anchors the §10.7 threshold range. (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could include those in RRC/home confinement and supervised release; the record uses the in-custody count as the anchor.
+```
 
 ---
 
@@ -182,6 +220,25 @@ ANNOTATION: Below are exclusions derivable from statute, regulation, and court d
 **3.6 — Anti-proxy declaration:** ANNOTATION: A third-party record cannot bind the authority to anti-proxy commitments. Candidate proxy concerns reconstructed from public sources: (a) using disciplinary segregation as de facto mental health housing in the absence of treatment capacity; (b) using interstate transfer as a sanction without disciplinary process; (c) using PATTERN risk scores as a proxy for race-correlated variables that PATTERN itself was reformed to remove (per First Step Act Independent Review Committee findings, 2021–2024). Each of these is a structural finding for authority confirmation.
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): 18 U.S.C. ch. 303 / BOP regulations (confine and designate; set/enforce conditions of confinement; impose discipline - good-time loss, segregation, higher-security transfer; provide/contract in-custody healthcare; compute sentences and First Step Act earned-time; place in RRC/home confinement; and use force, incl. lethal force, to prevent escape or maintain security); the bounds of the federal constitutional/PREA/CRIPA floor; the limits that it does not impose the sentence (the courts) or legislate (Congress).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is among the most physically coercive in the registry - custody, conditions, discipline, healthcare, sentence computation, and use of force incl. lethal force - bounded by 18 U.S.C. ch. 303, BOP regulations, and the federal constitutional/PREA/CRIPA floor. (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out lethal force and prolonged restrictive housing as the heaviest edges; the record records them within the custodial ceiling.
+```
 
 ---
 
@@ -243,6 +300,25 @@ Candidate threshold (reconstructed): Triggers stop review for:
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates targeting EXCESS harm above the level inherent in lawful custody: non-natural in-custody deaths; use-of-force injury; substantiated PREA staff-on-inmate abuse against the audit baseline; prolonged restrictive housing; discipline without the due-process floor; and healthcare denial/delay. The DOJ Inspector General has repeatedly documented systemic BOP dysfunction (staffing shortages, deteriorating facilities, misconduct), and the 2024 Federal Prison Oversight Act was enacted in response.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates following the framework's convention of targeting excess/preventable harm - measured against PREA audits and the due-process floor - not the authorized deprivation of liberty; the documented OIG findings of systemic dysfunction and the 2024 Oversight Act are the calibration context. (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the entire custodial function as the harm; the record targets excess/preventable harm above the irreducible level inherent in lawful custody.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 **STOP PATH 1 — Federal habeas corpus (28 U.S.C. § 2241)**
@@ -287,6 +363,25 @@ ANNOTATION: A fifth stop path — congressional appropriations oversight (annual
 [ ] Not asserted — a third-party record cannot bind the authority. The authority's commitment under SCBP-08 would be made only in a self-filed record.
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Federal civil-rights and habeas review (Bivens-limited §1983-analog claims, §2241 habeas; ADA/Rehabilitation Act; DOJ CRIPA); the sentencing courts and compassionate-release motions (§3582(c)(1)(A)); the DOJ Office of Inspector General and the new Federal Prison Ombudsman (Federal Prison Oversight Act, 2024); Congress; the federal constitutional floor.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from federal civil-rights/habeas review, the sentencing courts and compassionate release, the DOJ OIG and the new Federal Prison Ombudsman, Congress, and the constitutional floor. (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the 2024 Oversight Act's inspection regime is newly operational and its independence is still being tested; the record records it as a strengthened stop/watch path.
+```
 
 ---
 
@@ -348,6 +443,25 @@ ANNOTATION: These coordination arrangements may, taken together, function as a s
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Congress (18 U.S.C. authority and appropriation); the DOJ (parent) and the U.S. Marshals/courts (which commit the population); contracted healthcare and RRC providers; staffing (a documented strain - pay cuts and a hiring freeze in 2025); the federal constitutional floor.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: congressional authority/appropriation, DOJ and the Marshals/courts that commit the population, contracted health/RRC providers, and staffing (a documented 2025 strain). (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note staffing instability directly affects safety and conditions; the record records it as a current dependency strain.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -376,6 +490,25 @@ ANNOTATION: These coordination arrangements may, taken together, function as a s
 ANNOTATION: The First Step Act §610 (P.L. 115-391) requires BJS to publish annual statistics on a defined list of measures (deaths, assaults, time-credit reductions, healthcare access, etc.). This is a statutorily mandated outcome-versus-declaration check, partially satisfying the R79 requirement at the system level. Facility-level reporting is incomplete (as OIG has documented). The 2024 OIG report noted BOP was unable to produce documentation required by its own policy for 43% of inmate deaths in the OIG's review scope.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Population and capacity data; use-of-force and disciplinary data; PREA audits; in-custody mortality data; First Step Act credit computations; OIG inspection reports.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are population/capacity, use-of-force and disciplinary data, PREA audits, mortality data, First Step Act credits, and OIG inspections - BOP data and OIG reports are substantially public. (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note First Step Act credit computation has itself been a contested data process; the record records it among the signals.
+```
 
 ---
 
@@ -423,6 +556,25 @@ An external party with no insider access can evaluate, from public sources alone
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The DOJ OIG (and now the Federal Prison Ombudsman); Congress (Judiciary oversight); the federal courts; advocacy organizations; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the DOJ OIG and the new Federal Prison Ombudsman, congressional Judiciary oversight, the courts, advocacy organizations, and the press - the 2024 Oversight Act notably strengthened the independent-inspection structure (a contrast to the state-level loss of Ohio's CIIC, REG-0055). (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the strengthened federal oversight contrasts with the contemporaneous weakening of state prison oversight in Ohio; the record records both.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:**
@@ -455,6 +607,25 @@ ANNOTATION: Replacement is constrained by the federal sentencing system. Alterna
 No public evidence that BOP has rehearsed full dismantling. Partial precedents: 2022 private-prison contract phase-out (executive direction, ~24 months); historical facility closures (FCI Dublin 2024); these demonstrate reversibility at the facility and contracting tier but not at the agency tier. §9.1 estimate would therefore be classified as estimated, not verified, under R43.
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): BOP persists under 18 U.S.C. ch. 303; the director turns over by appointment (a pending bill would require Senate confirmation); an individual's custody ends by sentence completion, earned-time/compassionate release, or judicial relief; congressional action for structural change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The bureau does not "end" in the ordinary sense; an individual's custody ends by sentence completion, earned-time/compassionate release, or judicial relief, while the bureau changes only by congressional action. (Sources are 18 U.S.C. ch. 303 and BOP regulations, the federal constitutional/PREA/CRIPA floor, the First Step Act and the Federal Prison Oversight Act of 2024, and DOJ OIG reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the pending bill to make the directorship a Senate-confirmed position; the record records the current AG-appointment structure.
+```
 
 ---
 

@@ -139,6 +139,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Constitution of Kenya (2010) - Art. 243 (establishing the NPS), Art. 49 (arrested person before a court within 24 hours), Arts. 244-245, and the Bill of Rights (Ch. 4, incl. Art. 37 assembly and Art. 31 privacy); the National Police Service Act No. 11A of 2011 (and its Sixth Schedule on use of force - proportionate; firearms only when strictly necessary to protect life); the Nairobi Regional Command of the Kenya Police Service - arrest/detain, use force incl. firearms, search/seize/stop, run roadblocks, police assemblies (tear gas, water cannon, batons, less-lethal munitions), and operate the Nairobi "Safe City" CCTV network feeding the national command centre.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against the Constitution of Kenya (2010) and the National Police Service Act 2011; the command's coercive acts bind persons directly. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to a single instrument (protest policing, custody, surveillance); the record keeps the command-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 > ANNOTATION: A police command acts upon everyone within its territory. No one opts into being policed, so substantially the entire resident and transient population of Nairobi is the non-consenting population under §2.3 — the heightened-protection class under R26.
@@ -184,6 +203,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The residents of and visitors to Nairobi City County (and, via surveillance, the broader public in monitored areas); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the people of Nairobi City County and those in monitored areas; the relationship is non-consenting. The figure anchors the §10.7 threshold range. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to those subject to a specific operation; the record uses the county-wide reach.
+```
 
 ---
 
@@ -264,6 +302,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Constitution and the NPS Act (arrest and detain, subject to the 24-hour rule; use force including firearms within the Sixth Schedule limits; search, seize, stop, and run roadblocks; police assemblies with crowd-control means; operate the Safe City surveillance network); the bounds of the Bill of Rights, the NPS Act and its Sixth Schedule, and the courts; the limit that it may not use force disproportionately or detain beyond constitutional limits.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is ordinary policing power - arrest, force incl. firearms, search/seizure, assembly policing, and surveillance - bounded by the Bill of Rights, the NPS Act's Sixth Schedule, and the courts. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out firearms use and assembly policing as the heaviest edges; the record records them within the policing ceiling.
+```
 
 ---
 
@@ -364,6 +421,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates targeting EXCESS harm above lawful policing: deaths or serious injuries from use of force, especially firearms (the Sixth Schedule's "strictly necessary to protect life" being the floor); deaths in custody; excessive force in protest policing (a documented concern in Kenya, investigated by IPOA and the KNCHR); arbitrary or beyond-24-hour detention; and surveillance overreach via the Safe City network (Art. 31 privacy). These are measured against the constitutional/statutory floor and IPOA's caseload, not the authorized policing function.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates following the framework's convention of targeting excess harm - use-of-force deaths, custody deaths, protest-policing force, arbitrary detention, and surveillance overreach - measured against the constitutional/Sixth-Schedule floor and IPOA's caseload. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight protest-policing deaths and deaths in custody as the gravest; the record records them as the excess-harm thresholds the oversight bodies track.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Kenya has a genuinely independent and constitutionally entrenched oversight architecture; the stop paths below are real and structurally independent. The accompanying, honest finding is that their *effectiveness* is contested — documented killings have largely gone uninvestigated or unprosecuted, and one oversight body has not pursued the disappearance allegations. Independence (which the framework requires) and effectiveness (which it also probes) are recorded separately.
@@ -428,6 +504,25 @@ STOP PATH 3 — The Director of Public Prosecutions and the National Police Serv
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): IPOA (the Independent Policing Oversight Authority, est. by the IPOA Act 2011 - independent civilian oversight; investigates deaths/serious injuries from police action; recommends prosecution/discipline; inspects detention facilities; can take over from the internal unit); the courts (the 24-hour rule, habeas, criminal liability for excess force); the NPS Internal Affairs Unit and the National Police Service Commission; the KNCHR; Parliament; the Bill of Rights.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from IPOA (independent civilian oversight), the courts, the Internal Affairs Unit and NPSC, the KNCHR, Parliament, and the Bill of Rights - IPOA being the central independent investigative check. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note IPOA's recommendations depend on prosecutorial follow-through; the record records IPOA as the central independent stop while noting that dependency.
+```
 
 ---
 
@@ -496,6 +591,25 @@ STOP PATH 3 — The Director of Public Prosecutions and the National Police Serv
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Constitution and the NPS Act (authority); the Inspector-General's command and the national government (funding, direction); the courts (to try those it charges); the Safe City / Huawei surveillance infrastructure; public cooperation and legitimacy.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: constitutional/statutory authority, the Inspector-General's command and government funding, the courts, the surveillance infrastructure, and public legitimacy. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the dependence on public cooperation is itself a constraint on policing by consent; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -527,6 +641,25 @@ STOP PATH 3 — The Director of Public Prosecutions and the National Police Serv
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): IPOA investigation and inspection reports; crime and use-of-force data; complaint records; court outcomes; KNCHR reports.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are IPOA investigation/inspection reports, use-of-force and complaint data, court outcomes, and KNCHR reports - IPOA's published reports being a key external signal. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note independent IPOA/KNCHR data is more reliable than internal figures; the record records both.
+```
 
 ---
 
@@ -569,6 +702,25 @@ STOP PATH 3 — The Director of Public Prosecutions and the National Police Serv
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): IPOA (independent civilian oversight); the courts; the KNCHR; the NPSC and Internal Affairs Unit; Parliament; the press and civil society.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from IPOA, the courts, the KNCHR, the NPSC/Internal Affairs Unit, Parliament, and the press/civil society - protest-policing episodes have drawn intense IPOA, KNCHR, and media scrutiny. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note civil society and the press have been pivotal in surfacing abuses; the record records them among the watchers.
+```
 
 ---
 
@@ -620,6 +772,25 @@ STOP PATH 3 — The Director of Public Prosecutions and the National Police Serv
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The command persists under the Constitution and NPS Act; its officers are subject to discipline/removal via the NPSC and IPOA-recommended prosecution; structural change requires constitutional/statutory action; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The command does not "end" in the ordinary sense; individual officers are subject to discipline/removal and prosecution, while structural change requires constitutional/statutory action. (Sources are the Constitution of Kenya (2010), the National Police Service Act 2011 and its Sixth Schedule, and the IPOA framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the 2011 constitutional reorganization itself shows the structure is reformable; the record records that statutory/constitutional lever.
+```
 
 ---
 

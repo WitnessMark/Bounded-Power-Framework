@@ -157,6 +157,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 306 (regional transit authority); GCRTA's five-mode system (bus, paratransit, heavy rail/Red Line, light rail/Blue & Green Lines, BRT/HealthLine); ~35 million annual users; the Transit Police (created 1977; OPOTC-certified statutory peace officers, ~125 officers, the 4th-largest department in the county); fare enforcement.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description ((a) service allocation, (b) Transit-Police coercive enforcement and fare enforcement, (c) indirect access-shaping) and the "both" classification verified against ORC Ch. 306 and the agency's materials; direct = service allocation plus peace-officer enforcement, indirect = the access effects of service decisions (R58). (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the agency as primarily a service provider rather than a coercive authority; the record records the Transit-Police enforcement power as the direct coercive edge.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -223,6 +242,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The county population and the ~35M annual users, with the transit-dependent (carless) subset most acutely affected by service decisions; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is county riders and the broader population reachable by transit; the transit-dependent subset is most acutely affected by service allocation, and persons subject to Transit-Police enforcement are non-consenting. The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope narrowly to riders subject to enforcement; the record uses the broader ridership/transit-dependent population.
+```
 
 ---
 
@@ -337,6 +375,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 306 and the OPOTC framework (service-allocation power; Transit-Police arrest/force/exclusion within peace-officer limits; fare-enforcement proof-of-payment violations referred to municipal court under state law); the limits that it cannot tax (it is sales-tax funded) or adjudicate.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is twofold: allocate or eliminate routes and service (an access/economic power over a transit-dependent population), and exercise peace-officer coercion (detain, arrest, use force within limits, exclude) plus fare enforcement that can reach municipal-court criminal exposure under state law. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the service-allocation power (mobility access) above the policing power in practical reach; the record records both ceilings.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > All thresholds below are **CANDIDATE reconstructions** (`produced_by: ai`), not values GCRTA has declared or committed to. They identify measurable conditions a reviewer could adopt; a defender and a critic should both find the underlying facts accurate.
@@ -426,6 +483,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Transit-Police use of force; fare-enforcement disparity (the 2017 Cleveland Municipal Court decision, Judge Emanuella Groves, struck down RTA's fare-enforcement policy as unconstitutional; advocates note criminal exposure over a ~$2.50 fare); service cuts dropping a population below an access threshold; rider-PII retention (fare-card/CCTV/violation/incident records, with retention windows UNKNOWN); ORC 149.43 public-records denial.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess - Transit-Police use of force, fare-enforcement disparity (calibrated to the documented 2017 Groves ruling), service reductions that drop access below a threshold, rider-data retention beyond a purpose-bound window, and public-records denial. The Groves decision is the documented calibration point for fare-enforcement harm. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat fare enforcement as a minor function (citations are low relative to ridership); the record records the constitutional ruling and the disparate-impact concern.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > Stop paths below are reconstructions of the structurally independent levers that exist over GCRTA under public law. GCRTA's own Board of Trustees is the authority's governing layer and is therefore **not counted** among the independent stop paths (a self-stop is one path with several names); it is noted at the end for completeness.
@@ -510,6 +586,25 @@ STOP PATH 3 — Authorizing and funding governments (Cuyahoga County; City of
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The courts (the 2017 Groves ruling); the GCRTA board; ORC 306 and the OPOTC framework for its police; the FTA and ODOT (federal/state funding conditions, incl. Title VI service-equity review); ORC 149.43 public-records law; the electorate (the county sales tax funding RTA is voter-approved).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the courts (which struck down the fare-enforcement policy), the board, the peace-officer training/standards framework, FTA/ODOT funding conditions and Title VI equity review, public-records law, and the voter-approved tax base - checks both judicial and federal-funding. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight FTA Title VI service-equity review as the most systematic external check on service cuts; the record records it alongside the courts.
+```
 
 ---
 
@@ -616,6 +711,25 @@ STOP PATH 3 — Authorizing and funding governments (Cuyahoga County; City of
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The voter-approved county sales tax (primary funding); FTA and ODOT grants; the GCRTA board; fuel/energy and the vehicle fleet; the municipal courts (to prosecute fare violations).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the voter-approved sales-tax base, federal/state grants, the board, the energy/fleet inputs, and the municipal courts that adjudicate referred fare violations. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground the sales-tax dependency, which makes service levels sensitive to the local economy; the record records it among the dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -667,6 +781,25 @@ STOP PATH 3 — Authorizing and funding governments (Cuyahoga County; City of
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Ridership and service data; Transit-Police use-of-force and fare-citation data; FTA Title VI service-equity analyses; on-time and safety metrics.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are ridership/service data, Transit-Police force and fare-citation data, Title VI equity analyses, and safety metrics - much of which is public, though rider-data retention windows are unclear (a §4.6 concern). (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note rider-data governance is the least transparent area; the record records the retention-window gap.
+```
 
 ---
 
@@ -741,6 +874,25 @@ STOP PATH 3 — Authorizing and funding governments (Cuyahoga County; City of
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The GCRTA board; the courts; FTA and ODOT (incl. Title VI); the press and advocates (Clevelanders for Public Transit); ORC 149.43 public records; the electorate.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the board, the courts, federal/state funders (incl. Title VI), investigative press and rider advocates, public records, and the electorate - a mix of federal-funding oversight and active local advocacy. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note rider advocacy has driven more scrutiny of fare enforcement than routine oversight; the record records that dynamic.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -802,6 +954,25 @@ STOP PATH 3 — Authorizing and funding governments (Cuyahoga County; City of
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 306 (the authority persists by statute); the voter-approved sales tax subject to renewal; service (not the authority) is what is added or cut; dissolution would require state/voter action.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The authority does not "end" in the ordinary sense; it persists by statute, funded by a renewable voter-approved tax; what is added or eliminated is service, not the authority. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the periodic sales-tax renewal as the realistic existential lever; the record records service change as the routine variable.
+```
 
 ---
 

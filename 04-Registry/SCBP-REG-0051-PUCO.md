@@ -139,6 +139,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Title 49 of the Ohio Revised Code; PUCO as a five-member commission (governor-appointed via a Nominating Council with Senate advice-and-consent; staggered five-year terms; Chair Jenifer French, who also chairs the Ohio Power Siting Board); its binding powers - set/approve/suspend/disapprove utility rates and tariffs and order refunds; order service-quality/facility changes; grant/deny/condition/revoke certificates and operating authority (utilities and intrastate motor carriers); enforce intrastate rail/crossing/hazmat safety; adjudicate consumer and inter-utility complaints (exclusive jurisdiction over rate/billing/shutoff/service disputes); adopt OAC rules; assess forfeitures.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against Title 49; PUCO issues binding orders directly. The HB 6 / Randazzo capture history is documented (see §4-§5). Composition and chair verified against public sources. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note PUCO's deregulated-market limits (it cannot set competitive generation prices); the record records the regulated-monopoly ceiling.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -191,6 +210,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The customers of every investor-owned utility and regulated carrier in Ohio (millions of accounts), plus the utilities and carriers themselves; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the statewide customer base of the regulated utilities and carriers plus those entities; all customers are non-consenting in the framework's sense. The figure anchors the §10.7 threshold range. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to a specific utility's customers in a given case; the record uses the statewide regulated base.
+```
 
 ---
 
@@ -272,6 +310,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): Title 49 (bind utilities and carriers by order: rates/tariffs and refunds, service and facility requirements, certificates and operating authority, safety enforcement, complaint adjudication with exclusive jurisdiction over rate/billing/shutoff disputes, rulemaking, and forfeitures); the bounds set by Title 49 and Ohio Supreme Court review; the limit that it does not set competitive generation prices or operate utilities.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a direct regulatory power over monopoly and regulated providers - rates, service, certificates, safety, adjudication, rules, and forfeitures - bounded by Title 49 and Supreme Court review, and excluding competitive generation pricing. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out rate-setting and certificate revocation as the heaviest edges; the record records the full Title 49 ceiling.
+```
 
 ---
 
@@ -358,6 +415,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: utility-safety incidents in a rolling window; residential complaints closed without resolution above a benchmark; approving environmental impact above a permitted level (siting/permitting independent of PUCO; orders reviewable by the Ohio Supreme Court); and - most consequentially - approving riders/securitization/cost-recovery that bind ratepayers across years (generational binding). The documented HB 6 scandal is the realized form of this harm and of capture: then-chair Randazzo was implicated and resigned after an FBI raid while the HB 6 rider extracted a ratepayer-funded bailout; PUCO later ordered FirstEnergy's Ohio utilities (incl. CEI, REG-0045) to pay ~$250M+ in refunds/forfeitures (Nov 2025/Jan 2026).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - safety incidents, unresolved complaints, environmental approvals, and (most consequentially) multi-year ratepayer bindings - with the documented HB 6 episode as the realized generational-binding harm and a documented instance of regulator capture. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the rate-setting function as authorized and target only capture/process failure; the record records the HB 6 episode as both the generational-binding harm and the §5 correction.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 *Stop paths reconstructed from public sources; independence assessed structurally.*
@@ -436,6 +512,25 @@ STOP PATH 4 — Federal preemption (FERC / STB / FMCSA / PHMSA)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Ohio Supreme Court (direct appeal of PUCO orders - Stop Path 2); the Office of the Ohio Consumers' Counsel (residential advocate); the General Assembly (Title 49 amendment, appropriation); the Nominating Council and Governor (appointment/qualification); federal regulators (FERC for wholesale/transmission).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from direct Ohio Supreme Court appeal, the Consumers' Counsel, the legislature, the appointment process, and the FERC jurisdictional boundary. The HB 6 record shows PUCO can be captured (its chair implicated) before the Supreme Court and post-scandal enforcement operate as the correction - a documented capture-then-correction dynamic. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the appointment process itself was the capture vector in HB 6; the record records both the capture and the judicial/enforcement correction.
+```
 
 ---
 
@@ -519,6 +614,25 @@ STOP PATH 4 — Federal preemption (FERC / STB / FMCSA / PHMSA)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Title 49 authority and appropriation; the Nominating Council/Governor (commissioner appointments); the utilities it regulates (for the data it rules on); the Ohio Supreme Court (review); FERC (jurisdictional boundary).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: statutory authority and appropriation, the appointment process, the regulated utilities' data, Supreme Court review, and the federal jurisdictional boundary. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note PUCO depends on the utilities themselves for much of the data it adjudicates - an information-asymmetry the HB 6 audits exposed; the record records the dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -558,6 +672,25 @@ STOP PATH 4 — Federal preemption (FERC / STB / FMCSA / PHMSA)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Rate-case filings and orders; complaint data; safety-incident reports; the HB 6 audit and restitution record.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are rate-case filings and orders, complaint and safety data, and the HB 6 audit/restitution record; PUCO proceedings are the primary public window, and the HB 6 audits surfaced cost allocation that routine filings had not. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note adjudicatory proceedings make PUCO's reasoning unusually documented; the record records the public docket as the signal.
+```
 
 ---
 
@@ -625,6 +758,25 @@ STOP PATH 4 — Federal preemption (FERC / STB / FMCSA / PHMSA)
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Ohio Supreme Court; the Ohio Consumers' Counsel; the General Assembly; federal prosecutors and the SEC (HB 6); the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the Supreme Court, the Consumers' Counsel, the legislature, federal prosecutors/SEC, and the press - the HB 6 scandal drew unusually intense scrutiny of the commission itself. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the HB 6 oversight reached the regulator, not just the regulated; the record records that distinctive feature.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -681,6 +833,25 @@ STOP PATH 4 — Federal preemption (FERC / STB / FMCSA / PHMSA)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Title 49 (PUCO persists; commissioners serve staggered five-year terms and are re-appointed); legislative change for structural reform; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The commission does not "end" in the ordinary sense; commissioners are term-bounded (five-year staggered terms) and re-appointed, and structural change requires legislative action. (Sources are Title 49 of the Ohio Revised Code and PUCO's regulatory framework, the documented HB 6 / Randazzo record, and PUCO's own orders, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the appointment/re-appointment cycle as the operative turnover lever - and, post-HB 6, a point of reform attention.
+```
 
 ---
 

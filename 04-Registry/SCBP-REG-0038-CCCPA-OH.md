@@ -157,6 +157,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 4582 (port authority; a body corporate and politic / independent political subdivision); the Cleveland-Cuyahoga County Port Authority (joint city-county, formed 1968; 9-member board - 6 city, 3 county appointees); its powers - port real property and leasing, rates/fees/tolls, revenue-bond conduit financing (Common Bond Fund; since 1993 >$5.4B for ~200 projects), a voter-approved 0.13-mill county levy (~$2.8-3.0M/yr), eminent domain (ORC 4582.31(17) via ORC 163), and maritime infrastructure/dredging.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "both" classification verified against ORC Ch. 4582 and the Port's disclosures; direct = property/rates/levy/eminent domain/dredging, indirect = the economic-development financing conduit (R58). The 1968 joint-board structure, the >$5.4B / ~200-project financing record, and the 0.13-mill levy verified against public sources. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the development-finance conduit (its dominant modern activity) as the defining function; the record records both the maritime and finance roles.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -222,6 +241,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): All taxable property in Cuyahoga County (the county-wide levy); port tenants and users; parties to eminent-domain appropriations; financing beneficiaries; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The county-wide 0.13-mill levy makes all county property owners affected; port tenants/users and parties to appropriations are also reached, with eminent-domain targets the most acutely affected (non-consensual). The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to direct port users and appropriation targets rather than all county property owners; the record uses the levy-payer population as the broad anchor.
+```
 
 ---
 
@@ -331,6 +369,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 4582 (own/lease port property; set rates/fees/tolls/rules; issue conduit revenue bonds (borrowers repay; limited-obligation); levy a voter-approved property tax; appropriate property by eminent domain under 4582.31(17) via ORC 163, conditioned on appraised-value funds; dredge and manage sediment).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is twofold: the governmental powers (a voter-approved property tax and eminent domain via the ORC 163 procedure) and the economic-development financing power (limited-obligation conduit bonds the borrowers repay). It does not adjudicate; its bond program does not pledge the Port's general credit. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish the eminent-domain/taxing ceiling from the (lower-coercion) conduit-finance ceiling; the record records both.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > Reconstructed thresholds below are **candidates** proposed from public sources, not values the authority has declared (`produced_by: ai`).
@@ -426,6 +483,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Eminent-domain displacement (the ORC 163 court process as the affected party's contest channel); dredging and dredged-sediment disposal with permit exceedances or unauthorized releases (Ohio EPA / U.S. EPA / U.S. Army Corps limits); pre-existing harbor-sediment contamination that predates and exceeds this authority.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess - eminent-domain appropriations that displace residents/businesses (contested via ORC 163) and dredging/disposal permit exceedances or water-quality monitoring results above the applicable EPA limit. The conduit financing is limited-obligation, bounding the Port's own financial-risk harm. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the harbor's legacy sediment contamination predates the authority; the record records the Port's own activities (dredging, disposal, appropriation) as the in-scope pathways.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > Reconstructed stop paths below are drawn from the Authority's external legal/structural environment, not from declarations by the Authority.
@@ -513,6 +589,25 @@ STOP PATH 4 (additional) — Auditor of State financial oversight
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The courts (ORC 163 appropriation review and the appraised-value condition); Ohio EPA / U.S. EPA / U.S. Army Corps (dredging and disposal permits); the board; the electorate (the periodic levy renewal); the capital markets and bond ratings (for the conduit program).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the courts (appropriation review), the environmental permitting agencies, the board, the voter-approved levy renewal, and the bond market/rating discipline on the conduit program - checks both governmental and market. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the levy renewal is the electorate's periodic check on the authority's existence; the record records it among the stops.
+```
 
 ---
 
@@ -622,6 +717,25 @@ STOP PATH 4 (additional) — Auditor of State financial oversight
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The voter-approved levy (~27% of the operating budget) and facility revenues; the capital markets (for the bond program); the U.S. Army Corps (federal channel dredging); the board; terminal operators and tenants.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the voter-approved levy and facility revenues, the capital markets the conduit program relies on, the Army Corps for federal channel dredging, the board, and the terminal operators/tenants who run the docks. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground the capital-markets dependency for the finance function and the Army Corps for the maritime function; the record records both.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -666,6 +780,25 @@ STOP PATH 4 (additional) — Auditor of State financial oversight
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Financing volume and project data; levy revenue; cargo tonnage and economic-impact figures (~13M tons/year, >23,000 jobs); environmental monitoring at disposal/harbor sites; bond-rating reports.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the financing/project pipeline, levy revenue, cargo tonnage and economic-impact figures, environmental monitoring data, and bond-rating reports - a mix of financial and operational metrics, largely public. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Port emphasizes economic-impact metrics; the record records the environmental monitoring data alongside them.
+```
 
 ---
 
@@ -732,6 +865,25 @@ STOP PATH 4 (additional) — Auditor of State financial oversight
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The board; the courts; Ohio EPA / U.S. EPA / U.S. Army Corps; the Ohio Auditor (single audit); the electorate; the bond market.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the board, the courts, the environmental agencies, state single audit, the electorate, and the bond market - a mix of environmental, financial, and electoral oversight. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the conduit-finance activity is watched chiefly by the market and auditors; the record records that alongside environmental oversight.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -794,6 +946,25 @@ STOP PATH 4 (additional) — Auditor of State financial oversight
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 4582 (the authority persists by statute); the voter-approved levy renewable every five years; dissolution would require state or joint city-county action; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The authority does not "end" in the ordinary sense; it persists by statute, with the levy renewable by voters every five years; dissolution would require state or joint city-county action. (Sources are ORC Ch. 4582, the Port's public financial/levy disclosures, and the environmental-permit framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a failed levy renewal as the realistic existential pressure; the record records the levy as the periodic re-authorization.
+```
 
 ---
 

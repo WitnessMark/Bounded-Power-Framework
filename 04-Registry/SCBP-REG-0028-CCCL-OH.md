@@ -186,6 +186,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Cuyahoga County Charter §3.09 (legislative power vested in the 11-member Council; co-equal with the Executive; created by the 2009 charter reform); the Cuyahoga County Code; Ohio home-rule county authority.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classification is "both": county ordinances are binding directives (direct) while coercion is exercised by executive departments and the courts operationalizing them (R58). The 11-member structure and post-2009 origin verified against public sources. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify Council purely indirect; the record keeps "both" because ordinances are themselves binding county law.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -254,6 +273,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (~1,264,817; the record uses ~1,240,000); the Charter (ordinances bind classes of persons within the county).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~1,240,000 county residents is the anchor; all are non-consenting (county ordinances and taxes apply without opt-in). The figure anchors the §10.7 threshold range. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting only those reached by specific ordinances would be narrower; the record uses the county population.
+```
 
 ---
 
@@ -396,6 +434,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): County Charter (legislative/fiscal powers - ordinances, budget adoption/reduction, taxation within Ohio law, levy placement on the ballot, veto override); the ~$1.94B all-funds / ~$634M general-fund budget; the Health & Human Services levies.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Council's direct ceiling is legislative/fiscal - enact county ordinances, adopt/reduce the budget (final appropriation authority), levy taxes/fees within Ohio law and place levies on the ballot, and override the Executive's veto. Operational coercion is handed off to department records. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could pull department ceilings in; the coordinating-layer rule hands them off.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION (third party): Every threshold in this section is a candidate reconstructed from public sources, not a value the Council has declared or committed to. Direct bodily-harm and informational-sovereignty thresholds for the coercive departments live in those departments' own records and are pointed to, not fabricated, here.
@@ -506,6 +563,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Ohio Open Meetings/Public Records; the Ohio Auditor; the budget and tax/levy structure; the coercive departments the Council funds (harm pathways handed off).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on participation/transparency and fiscal authority (e.g., acting against a court or Auditor finding, or restricting public participation); direct bodily harm attaches to the coercive departments (notably the Sheriff/jail) and is handed off. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat budget/levy decisions as ordinary rather than harm thresholds.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION (third party): Stop paths are reconstructed from the Charter, Ohio law, and the Ohio Constitution. Because the Council is a government legislative body, its stop paths are structurally stronger and more clearly independent than those of a private authority.
@@ -590,6 +666,25 @@ STOP PATH 3 — Charter amendment or repeal by the electorate
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The electorate (referendum, initiative, recall, charter amendment); the County Executive (veto); the courts; the Ohio Auditor; the County Inspector General.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the electorate (charter-based initiative/referendum/recall), the Executive's veto, the courts, state audit, and the Inspector General, all external to the Council. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the Executive's veto and the courts above the ballot as practical checks.
+```
 
 ---
 
@@ -705,6 +800,25 @@ STOP PATH 3 — Charter amendment or repeal by the electorate
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): County Charter (executive departments as Type 2 dependencies the Council funds/empowers); the Executive/administration (operationalization); the courts; voter-approved levies (funding dependency).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the executive departments operationalize Council law (Type 2), the administration executes appropriations, the courts adjudicate, and major programs depend on voter-approved levies. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the departments as extensions rather than dependencies; the record records them as Type 2.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -749,6 +863,25 @@ STOP PATH 3 — Charter amendment or repeal by the electorate
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The adopted budget and published ordinances/agendas/minutes (Ohio Open Meetings); the Cuyahoga County Code; legislative-oversight hearings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are county ordinances, the budget, levy placements, and tax/fee decisions, published through the County Code and the legislative record. No proprietary scoring layer. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Council is measured by inputs (budgets/ordinances) rather than outcome metrics.
+```
 
 ---
 
@@ -823,6 +956,25 @@ STOP PATH 3 — Charter amendment or repeal by the electorate
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Open Meetings/Public Records; the Ohio Auditor; the County Inspector General; elections; published agendas/minutes; the Council's oversight powers.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from transparency law, state audit, the Inspector General, elections, and the Council's own oversight, with external accountability via elections and audit. (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note formal transparency does not guarantee substantive review.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -890,6 +1042,25 @@ STOP PATH 3 — Charter amendment or repeal by the electorate
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): County Charter (charter amendment by voters; recall); the election cycle; the electorate's initiative/referendum power.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: A legislative body does not "end" in the ordinary sense; members are term-bounded and re-authorized by election, and the Council's structure changes only through voter-approved charter amendment (the body itself was created by the 2009 amendment) or recall (R28/R61). (Sources are the cited county charter and budget provisions, with the county's structure verified against public sources; department-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat charter amendment by the electorate as the realistic structural-change lever.
+```
 
 ---
 

@@ -157,6 +157,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Colorado Library Law (C.R.S. 24-90-101 et seq.); BPLD as a Colorado library district (a political subdivision of the state, operational since Jan 2, 2024, spun off from the City of Boulder), governed by an appointed Board of Trustees (the Boulder City Council and Boulder County Commissioners appoint up to seven trustees and may remove them); its powers - levy a voter-approved 3.5-mill property tax (~$17.5M/yr, collected via Boulder County); lend materials (no overdue fines) and bill replacement cost for unreturned items (after 21 days; processing fee; collections referral); suspend borrowing privileges for unresolved bills; and suspend library access for conduct.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against the Colorado Library Law and the District's formation/levy record; the levy was voter-approved (2022) with a TABOR override. Scale and formation verified against public sources. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note a library is among the least coercive government authorities; the record records its real edges - involuntary taxation, collections referral, and access exclusion.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 > ANNOTATION: The District's broadest non-consenting reach is its **taxing power**: every property owner within the District boundaries pays the mill levy whether or not they ever use the library, and no individual can opt out. Library *users* are voluntary; *taxpayers* are not. Both are recorded.
@@ -207,6 +226,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Taxable-property owners within the District boundaries (the levy) and library patrons (services, bills, access); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is district property owners (non-consenting as to the tax) and library patrons; the figure anchors the §10.7 threshold range. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish taxpayers from active patrons; the record uses the combined reach.
+```
 
 ---
 
@@ -300,6 +338,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Colorado Library Law (levy the voter-approved property tax; lend and price replacement of unreturned items; refer unpaid bills to collections; suspend borrowing privileges; exclude a person from the premises for conduct); the bounds of the voter-approval requirement (TABOR), the Board's public process, and the courts; the limit that it does not arrest, fine punitively, or act beyond library functions.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a modest direct power combining a special-district taxing authority with library-access and small-debt-collection edges, bounded by voter approval, the Board's public process, and the courts. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the involuntary property tax as the heaviest edge (it is the District's hard power); the record records it alongside the access/collections edges.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: Every threshold below is a third-party reconstruction (`produced_by: ai`), stated as a candidate measurable condition. The District has not declared these thresholds. Two categories (bodily harm, ecological damage) are marked Not applicable rather than fitted with invented thresholds, consistent with the §1 calibration note.
@@ -385,6 +442,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: the collections referral for unreturned-item bills (a credit-record/debt pathway, especially regressive for low-income patrons); access suspensions/bans applied in error or disproportion; the property-tax burden. The no-overdue-fines policy is a documented mitigation.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - the collections/debt pathway, access-exclusion error, and tax burden - modest but real, with the fine-free policy noted as a mitigation. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a library as effectively harmless; the record records the collections and access-exclusion pathways as the real, if modest, edges.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths below are reconstructed by a third party from the District's statutory basis and governance. Independence is assessed against that structure. The District is unusual among the registry's entries in that its trustees are appointed — and removable — by external elected bodies, and its tax authority is bounded by direct voter control under TABOR.
@@ -451,6 +527,25 @@ STOP PATH 3 — The Colorado Legislature / state library-law framework
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The voter-approval/TABOR requirement for taxes; the appointing bodies (City Council and County Commissioners, who appoint and can remove trustees); the Board's public meetings; the courts; library due-process/appeal for access suspensions.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the voter-approval/TABOR requirement, the appointing bodies' control over trustees, the Board's open process, the courts, and access-suspension due process. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the appointing-body control over trustees is the main governance check; the record records it.
+```
 
 ---
 
@@ -534,6 +629,25 @@ STOP PATH 3 — The Colorado Legislature / state library-law framework
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Colorado Library Law and voter approval; the Boulder County tax system (levy collection); the appointing jurisdictions (trustee appointments); patrons and the community; the collections agency (for unpaid bills).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: statutory authority and voter approval, the county tax system, the appointing jurisdictions, the community, and the collections agency. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the District depends on the county to collect its levy and on a contractor for collections; the record records both.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -571,6 +685,25 @@ STOP PATH 3 — The Colorado Legislature / state library-law framework
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The levy/budget; circulation and cardholder data; unreturned-item and collections data; access-suspension records; Board minutes.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the levy/budget, circulation/cardholder data, collections data, access-suspension records, and Board minutes - District finances are public. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note collections referrals are the most consequential patron-level signal; the record records the available data.
+```
 
 ---
 
@@ -618,6 +751,25 @@ STOP PATH 3 — The Colorado Legislature / state library-law framework
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The appointing City Council and County Commissioners; the Colorado State Library; the Board's public process; patrons; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the appointing bodies, the State Library, the Board's public process, patrons, and the press. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note voter control over the levy is the ultimate fiscal check; the record records the appointing-body and electoral oversight.
+```
 
 ---
 
@@ -677,6 +829,25 @@ STOP PATH 3 — The Colorado Legislature / state library-law framework
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The District persists under the Colorado Library Law; trustees turn over by appointment (initial five-year term caps); dissolution would require the statutory process; the levy continues at the voter-approved rate; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The District does not "end" in the ordinary sense; trustees turn over by appointment and dissolution would follow the statutory process, with the levy continuing at the voter-approved rate. (Sources are the Colorado Library Law (C.R.S. 24-90) and the District's formation/levy record, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note a future vote could lower or end the levy; the record records the statutory persistence.
+```
 
 ---
 

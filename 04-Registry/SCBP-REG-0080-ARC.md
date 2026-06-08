@@ -128,6 +128,25 @@ Source notes: Public sources consulted include official ARC governance, charter,
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The American National Red Cross (a federally chartered nonprofit humanitarian corporation, 36 U.S.C. ch. 3001; the US national society of the International Red Cross/Red Crescent Movement); functions - disaster relief, blood collection/distribution (more than 40% of the US blood supply), training/certification, service to the armed forces, and international humanitarian work; it can allocate disaster assistance/shelter/supplies, determine donor eligibility and blood-product collection/distribution, issue health-and-safety credentials, and govern its own volunteer/employment participation.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against the charter and program record; direct over its own programs/donors/volunteers/credentials, indirect over hospital blood availability, disaster-resource routing, preparedness practices, and credential recognition (R58). It holds no police, taxing, licensing, or detention power. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could split ARC into per-instrument records (blood vs disaster vs training); the record keeps the national coordinating scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 2.1 — Affected party categories (select all that apply):
@@ -165,6 +184,25 @@ ASSUMPTION: 1,000,000. This is a conservative structural estimate for non-consen
       [x] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — Disaster survivors, patients needing blood products, and displaced persons may have limited practical exit options. Protective measures are partially public but program-specific details are UNKNOWN.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Disaster-affected populations it assists; blood donors and the patients/hospitals dependent on its supply; trainees/credential-holders; and its volunteers/employees; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans disaster-aid recipients, blood donors and the patients/hospitals dependent on its supply, credential-holders, and its own volunteers/staff; the figure anchors the §10.7 threshold range. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to a single program's population; the record records the combined reach.
+```
 
 ---
 
@@ -230,6 +268,25 @@ ARC's strongest direct actions are exclusionary, allocative, operational, and in
 Third-party reconstruction: ARC should not use local chapters, partner nonprofits, government emergency-management agencies, blood-drive hosts, training customers, contractors, health-screening algorithms, call centers, or data systems to accomplish exclusions or restrictions that ARC could not directly impose under its own legal and program authority. Specific public ARC anti-proxy commitments are UNKNOWN.
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The charter and program framework (allocate disaster assistance and shelter; accept/defer blood donors and collect/distribute blood products; issue/withhold health-and-safety credentials; coordinate with government emergency response; govern its own participation); the bounds of FDA regulation of its blood operations, its charter, donor/grant conditions, and the blood consent-decree history; the limits that it cannot compel, tax, license, or detain.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a humanitarian service-and-allocation power - aid, blood, credentials, coordination - bounded by FDA regulation of its blood operations, its charter, and donor/grant conditions, with no power to compel, tax, license, or detain. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the blood-supply control (a near-monopoly with direct patient stakes) as the heaviest edge; the record records it within the service/allocation ceiling.
+```
 
 ---
 
@@ -306,6 +363,25 @@ Third-party candidate threshold: Review is triggered if ARC retains donor, healt
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates anchored to a documented record: blood-safety failures (ARC's blood services operated under an FDA consent decree from 1993, amended 2003 to permit fines, with $45M+ in cumulative penalties for persistent violations before reaching "sustained compliance") - the gravest, given the product is transfused into patients; disaster-relief allocation failures and donor-fund controversies (documented across 9/11, Katrina, Haiti, and Sandy); and blood-supply concentration risk (>40% of national supply).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to the documented record - the decades-long FDA blood-safety consent decree and fines (the gravest, given transfusion stakes), disaster-relief allocation/fund controversies, and supply-concentration risk. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ARC achieved decree-free compliance and reformed its disaster practices; the record records the documented failures as the calibration basis and notes the corrections.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 STOP PATH 1
@@ -350,6 +426,25 @@ STOP PATH 3
       [ ] Acknowledged
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The FDA (biologics regulation of blood; the consent decree and fines were the operative check); its congressional charter and chartered oversight (it reports to Congress; the GAO has audited it); donor, grant, and public scrutiny (charity watchdogs and press investigations); its board governance (reformed by the 2007 act); and the broader Red Cross/Red Crescent Movement standards.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from FDA biologics regulation (the consent decree the operative check), the congressional charter and GAO audits, donor/charity-watchdog scrutiny, reformed board governance, and Movement standards. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ARC's federal charter gives it quasi-official standing with limited routine government control; the record records FDA regulation as the strongest binding stop.
+```
 
 ---
 
@@ -453,6 +548,25 @@ Yes. ARC coordinates with federal, state, local, healthcare, military, and inter
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Blood donors and the volunteer base (the core inputs it cannot manufacture); donations and grants; the FDA license to operate blood services; the hospitals that buy its blood; government coordination in disasters; its charter.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: donors and volunteers it cannot manufacture, donations/grants, FDA licensure of blood services, the hospitals that buy its blood, government coordination, and its charter. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ARC's dependence on volunteer donors makes supply inherently variable; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 7.1 — Declared metrics:
@@ -497,6 +611,25 @@ Yes. Staff and volunteer judgment, urgency of incidents, donor availability, loc
       [x] Cannot commit — explain: Third-party record. ARC has public reporting, governance, ethics, financial, and regulatory processes, but no public framework-level R79/R80 commitment was located.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): FDA inspection findings and recalls; blood-supply and disaster-response data; financial/charity-rating disclosures; GAO audits.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are FDA inspection findings/recalls, blood-supply and disaster data, financial/charity-rating disclosures, and GAO audits - blood-safety enforcement is publicly documented. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note FDA inspection findings are the most rigorous external signal; the record records them.
+```
 
 ---
 
@@ -565,6 +698,25 @@ Known or structurally foreseeable failure modes include: blood-supply shortage; 
 Restricted categories likely include donor health data, blood-product traceability, client-assistance records, personnel/volunteer records, vendor systems, security-sensitive response information, legal/audit communications, and protected health or personal data. Sources include federal/state privacy laws, FDA and healthcare-related requirements, vendor contracts, security concerns, employment law, and legal privilege. Auditability mitigation includes public aggregate reporting, regulator oversight, audited financials, Form 990, and governance materials. ARC has not made a public R67 commitment; therefore R67 commitment is UNKNOWN in this third-party record.
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The FDA (intensively, via the consent decree); Congress and the GAO; charity watchdogs and investigative journalists; donors; the Red Cross/Red Crescent Movement.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the FDA (intensively), Congress/GAO, charity watchdogs and journalists, donors, and the Movement. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note charity watchdogs and the press surfaced the disaster-fund controversies; the record records them among the watchers.
+```
 
 ---
 
@@ -642,6 +794,25 @@ Not immediately. ARC's blood-supply, disaster-response, volunteer, training, and
 UNKNOWN. Public sources reviewed do not show a national ARC dismantling rehearsal or full replacement simulation. The timeline in §9.1 is estimated, not verified.
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ARC persists under its congressional charter (which Congress could amend or revoke); its blood services depend on continued FDA licensure; its disaster role depends on public trust and donations; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ARC does not "end" in the ordinary sense; it persists under its congressional charter (amendable/revocable by Congress), with its blood services contingent on FDA licensure and its disaster role on public trust. (Sources are the American Red Cross's congressional charter (36 U.S.C. ch. 3001), the FDA blood-safety regulatory/consent-decree record, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note loss of FDA licensure or public trust is the realistic existential lever; the record records the charter basis.
+```
 
 ---
 

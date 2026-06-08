@@ -115,6 +115,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Unique Identification Authority of India (a statutory body under the Aadhaar Act 2016, within MeitY) issuing and operating Aadhaar - a 12-digit ID linked to biometric (fingerprint, iris, photo) and demographic data in the Central Identities Data Repository (CIDR); it enrolls residents and provides authentication used by government and (within legal limits) private entities to gate subsidies, benefits, and services; it is the world's largest biometric identity system (~1.3-1.4 billion enrolled).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against the Aadhaar Act and the Supreme Court record; direct over enrollees and their data, indirect (R58) over access to the subsidies/benefits/services that authentication gates. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify it indirect-only (an identity utility); the record keeps "both" because enrollment and biometric storage are direct acts on the individual.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -153,6 +172,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Nearly all residents of India (~1.3-1.4 billion enrolled), with the dependent population being those whose access to rations, pensions, and services is gated by Aadhaar authentication; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is nearly all residents of India, with the dependent population being those whose essential benefits are gated by authentication - the top aggregate bracket. The figure anchors the §10.7 threshold range. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to active authentication users; the record records the near-universal enrollment base.
+```
 
 ---
 
@@ -200,6 +238,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Aadhaar Act framework (enroll residents and store their biometric/demographic data; operate authentication that gates access to subsidies/benefits/services; set authentication rules for requesting entities); the bounds of the Act and, decisively, the Supreme Court's 2018 Puttaswamy judgment, which upheld Aadhaar under a proportionality test but read down Section 57 (barring most private-entity authentication), struck down mandatory bank/SIM linking, and limited data retention; the fact that it does not itself grant the benefits - it gates them.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is an identity-infrastructure power - enrollment, biometric storage, and access-gating authentication - bounded decisively by the 2018 Puttaswamy proportionality judgment (private-use limits, no mandatory linking, retention limits); it gates benefits rather than granting them. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the gating function is what converts an ID into a coercive bottleneck; the record records it within the constrained ceiling.
+```
 
 ---
 
@@ -260,6 +317,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates anchored to a documented record: exclusion by authentication failure - documented denials of rations, pensions, and medical services, and reported starvation deaths linked to ration-card/Aadhaar delinking (e.g., the 2017 Jharkhand/Simdega case); privacy and surveillance concerns; and data-security breaches (a reported 2018 exposure of over a billion records). The gravest is exclusion-by-failure denying essential, life-sustaining benefits.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to a documented record - exclusion by authentication failure (the gravest, denying life-sustaining benefits), privacy/surveillance concerns, and data breaches - consistent with the documented exclusion cases. Handled at a sober level. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight privacy as the central concern; the record records exclusion-by-authentication-failure as the gravest documented harm, consistent with Justice Chandrachud's dissent that Aadhaar "led to exclusion."
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -307,6 +383,25 @@ STOP PATH 3 — Executive oversight + grievance/forensic mechanisms
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Supreme Court of India (the 2018 Puttaswamy proportionality framework - the operative external check, which constrained private use, mandatory linking, and data retention); the Aadhaar Act's (limited) safeguards; Parliament; and the courts/grievance mechanisms. A documented weakness (per the Chandrachud dissent) is the lack of an independent monitoring/redress authority and robust data-protection principles - the accountability gap most relevant to the exclusion harm.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the Supreme Court (the decisive 2018 proportionality framework), the Act's limited safeguards, Parliament, and grievance mechanisms - with the documented weakness, per the Chandrachud dissent, of an absent independent monitoring/redress authority. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the proportionality limits are court-imposed rather than built-in; the record records the SC framework as the decisive bound and the redress gap as the weakness.
+```
 
 ---
 
@@ -362,6 +457,25 @@ STOP PATH 3 — Executive oversight + grievance/forensic mechanisms
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The enrollment base and the CIDR; the authentication infrastructure and its reliability (the failure mode that drives exclusion); the Aadhaar Act and Supreme Court constraints; the government schemes that rely on it; and public trust in the system.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the enrollment base and CIDR, the authentication infrastructure (whose failure mode drives exclusion), the legal constraints, the reliant government schemes, and public trust. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note authentication reliability is both a dependency and the direct cause of the exclusion harm; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -387,6 +501,25 @@ STOP PATH 3 — Executive oversight + grievance/forensic mechanisms
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Enrollment and authentication-success/failure data; breach reports; grievance data; and audit/court findings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are enrollment and authentication-success/failure data, breach reports, grievance data, and audit/court findings - authentication-failure rates are the signal most tied to the exclusion harm. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note failure-rate transparency is itself contested; the record records the signals.
+```
 
 ---
 
@@ -431,6 +564,25 @@ STOP PATH 3 — Executive oversight + grievance/forensic mechanisms
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Supreme Court and courts; Parliament; the Comptroller and Auditor General; privacy and civil-society organizations and journalists; and (as the Supreme Court noted, inadequately) internal redress.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the Supreme Court and courts, Parliament, the CAG, privacy/civil-society organizations and journalists, and (noted as inadequate) internal redress - judicial review has been the most consequential watcher. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note judicial review, not internal mechanisms, has driven the binding limits; the record records that.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -467,6 +619,25 @@ STOP PATH 3 — Executive oversight + grievance/forensic mechanisms
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): UIDAI persists as a statutory body under the Aadhaar Act; structural change comes via Parliament or further Supreme Court rulings; an individual cannot readily exit a near-universal system on which benefits depend; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: UIDAI does not "end" in the ordinary sense; structural change comes via Parliament or further Supreme Court rulings, and individuals cannot readily exit a near-universal benefits-gating system. (Sources are the Aadhaar Act 2016, the Supreme Court of India's Puttaswamy/2018 judgments, and documented reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the practical impossibility of individual exit is itself a bounded-power feature; the record records it.
+```
 
 ---
 

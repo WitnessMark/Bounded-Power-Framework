@@ -145,6 +145,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Shaker Heights City Charter (adopted 1931, effective 1932; rev. 1974/1986/1999), §IV-3; Ohio Constitution Art. XVIII (Municipal Home Rule); City of Shaker Heights government pages (Mayor + seven at-large Council; Chief Administrative Officer).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect under the coordinating-layer convention (R58): the office's direct acts are administrative (budget proposal, appointments, contract execution, ordinance return) while coercive force is exercised by directed departments. Charter form and the §IV-3 mayoral judicial power (in practice heard by the Municipal Court) verified against the charter and city sources. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the office "both," counting appointments and contract execution as direct acts; the record keeps "indirect" because coercion experienced by people runs through departments.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -203,6 +222,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (Shaker Heights 29,439 residents); City Charter (residents and city employees subject to executive/personnel authority); Ohio public-employment and collective-bargaining law.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The 29,439 anchor is the 2020 census resident count; non-resident workers/owners/travelers affected through directed departments are UNKNOWN at the executive level. Residents are treated as non-consenting (no opt-in). Figure sits in the §II 1,000-100,000 band. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting the daily non-resident population would raise the number but not change the §II band.
+```
 
 ---
 
@@ -318,6 +356,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): City Charter (mayoral powers: budget proposal, appointment, contract execution, ordinance return subject to Council override; no appropriation/legislation/vote); City budget books (2013 general fund ~$41M); Ohio home-rule limits.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling is UNKNOWN at the executive level and handed off to per-department records; the office's own ceiling is administrative. Budget magnitude (tens of millions; 2013 ~$41M) is an order-of-magnitude anchor; the precise current figure is in the city budget books. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could pull department ceilings upward into this record; the coordinating-layer rule deliberately hands them off to avoid upward fabrication.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION (coordinating-layer hand-off): Four of the six R21 categories — bodily harm, ecological damage, generational binding, and informational sovereignty — arise (if at all) from the operations of directed departments, not from the office's own acts. Per the coordinating-layer methodology, those categories resolve to `UNKNOWN at the executive level` with a pointer to the per-department records, rather than being populated with department specifics pulled upward. The structural floor for this dimension is met at the executive level by the two categories below, which attach directly to the office's own conduct.
@@ -395,6 +452,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): City Charter and Ohio public-records/retention law; per-department harm pathways (Police, Fire, Building & Housing) handed off to their own records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Direct harms are Not applicable at the executive level; indirect bodily/agency pathways run through directed departments and are handed off. Thresholds are AI-reconstructed candidates, not office commitments. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could argue some harm accountability should attach to the executive that directs the departments; the record keeps harms at the department level per the coordinating-layer convention.
+```
 
 ---
 
@@ -476,6 +552,25 @@ STOP PATH 3 — Judicial restraint of unlawful executive action
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio Const. Art. II §1f and Art. XVIII §9 / ORC 705.92 (initiative, referendum, recall); Cuyahoga County Board of Elections; City Council (override, appropriation, confirmation); the four-year elected term.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from Ohio charter/home-rule law: the electorate (election, recall, referendum), Council (override/appropriation/confirmation), and courts are external to the office, which is term-limited by election (R28). (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight Council's purse power as the strongest practical check rather than the ballot; the record records both.
+```
 
 ---
 
@@ -609,6 +704,25 @@ STOP PATH 3 — Judicial restraint of unlawful executive action
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City Charter (directed departments as Type 1 executive extensions; Chief Administrative Officer); City Council (appropriation dependency); City budget books.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the directed departments are Type 1 operational extensions (each warranting its own record), Council appropriation is an upstream dependency, and city data systems sit at the department level. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat Council as a Type 2 independent authority rather than a dependency; the record notes the appropriation relationship runs both ways.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -656,6 +770,25 @@ STOP PATH 3 — Judicial restraint of unlawful executive action
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): City budget books and published agendas/minutes (Ohio Open Meetings, ORC 121.22); the Mayor's Report; department-level metrics handed off.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office's decision-shaping outputs are the proposed budget, appointments, and executive direction, published through budget books and the public legislative record; operational metrics live at the department level. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the office's influence is hard to measure separately from the departments it directs; the record treats budget and appointments as the measurable executive outputs.
+```
 
 ---
 
@@ -708,6 +841,25 @@ STOP PATH 3 — Judicial restraint of unlawful executive action
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Open Meetings (ORC 121.22) and Public Records (ORC 149.43); Ohio Auditor of State audit of the City; at-large elections; City Council oversight.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Ohio transparency law, mandatory state audit, Council scrutiny, and elections, all external to the office; auditability is comparatively high for an elected executive. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note formal transparency does not guarantee substantive review of executive direction; the record distinguishes available from exercised oversight.
+```
 
 ---
 
@@ -775,6 +927,25 @@ STOP PATH 3 — Judicial restraint of unlawful executive action
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter (four-year elected term; office continues by charter, not by sunset); Ohio election law; Council and charter-amendment processes.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office does not "end" in the ordinary sense; the officeholder's authority is term-bounded and re-authorized only by the electorate (R28), while the office itself persists by charter and changes only through charter amendment. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat electoral defeat as the realistic "ending" lever for an officeholder rather than dissolution of the office; both are external and charter/election-driven.
+```
 
 ---
 

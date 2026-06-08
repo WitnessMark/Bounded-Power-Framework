@@ -160,6 +160,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Cuyahoga County Charter (the Sheriff is appointed by the Executive, Council-confirmed since 2019); ORC sheriff duties (jail operations, courthouse security, prisoner transport, civil process, sheriff's sales); the two County Jail facilities at the Justice Center (Jail I 1215 W 3rd, Jail II 1300 Ontario); the assumption of City of Cleveland jail operations.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (custody/confinement, arrest-warrant execution, civil process, foreclosure/tax-lien sheriff's sales, eviction/writs of restitution, property seizure, court/Justice-Center security, prisoner transport, electronic home monitoring) and the "direct" classification verified against the charter, ORC, and public reporting; the facilities now also house Cleveland detainees (per the 2018 consolidation, see REG-0020). (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could fold civil-process and law-enforcement functions into separate records; the record keeps the Sheriff's custody and enforcement functions together.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -238,6 +257,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (~1,240,000 county residents potentially subject to the Sheriff's process/security); the record's non-consenting estimate (~40,000) of persons taken into custody/detained.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The broad affected set is the ~1.24M county population subject to the Sheriff's process and security functions; the ~40,000 non-consenting figure approximates the persons taken into custody/detained (the most acute coercion). Confined persons are wholly non-consenting. The figure anchors the §10.7 threshold range. (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could use the annual jail-booking count to refine the ~40,000; the record uses it as the custodial-population anchor.
+```
 
 ---
 
@@ -335,6 +373,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC sheriff/jail authority; misdemeanor jail terms up to 180 days (ORC 2929.24); the custody, civil-process, sheriff's-sale, eviction, and seizure powers; the two Justice Center jail facilities.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = physical custody/confinement (pre-trial, short-term, felony-pending), execution of arrest warrants, court-ordered evictions and property seizures, and foreclosure/tax-lien sheriff's sales; it does not adjudicate or sentence (the courts do). The Sheriff holds among the most direct coercive ceilings in the registry (physical detention). (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could separate the custodial ceiling from the civil-enforcement (eviction/sale) ceiling; the record records both as binding directives.
+```
 
 ---
 
@@ -458,6 +515,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): The documented jail-conditions record - the Ohio Attorney General's 2018 investigation; thirteen deaths in the county jails since June 2018 (per Dec 2020 reporting; suicides and accidental overdoses); the U.S. Marshals Service review finding "inhumane" conditions; multiple wrongful-death settlements (e.g., $950,000 to one estate); "red zone" lockdowns impairing access to counsel/courts/grievance.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to documented findings - bodily (in-custody death rate vs a national peer benchmark; the documented 2018+ deaths and the U.S. Marshals "inhumane" finding) and agency impairment (lockdowns impairing access to counsel/courts/grievance). These are documented public matters, not hypotheticals. (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the documented conditions largely predate current management and the planned new jail; the record records the historical findings as the calibration basis.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -533,6 +609,25 @@ STOP PATH 3 — County Council (removal for cause and appropriation)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The courts (wrongful-death and conditions litigation; habeas); the Ohio Department of Rehabilitation and Correction (state jail inspection/standards); the U.S. Marshals Service (federal-detainee standards); the Ohio Attorney General; County Council (oversight/budget) and the County Executive (appoints/can remove the Sheriff).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the courts (which produced the wrongful-death settlements), state jail inspection (ODRC), the U.S. Marshals' federal-detainee standards, the AG, and the Council/Executive governance chain; the courts and state/federal inspectors are independent of the Sheriff. (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the appointment chain (the Executive appoints the Sheriff) is an internal check whose independence is limited and currently contested (the Executive-Sheriff overtime feud).
+```
 
 ---
 
@@ -641,6 +736,25 @@ STOP PATH 3 — County Council (removal for cause and appropriation)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The County Executive (appointment) and Council (budget/confirmation); MetroHealth (jail medical/mental-health care); the courts (which commit detainees); the intergovernmental contract housing City of Cleveland detainees; the planned new jail.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: county appropriation and the appointment/confirmation chain, MetroHealth for detainee healthcare (a documented care dependency given the in-custody deaths), the courts that commit detainees, and the contractual housing of Cleveland detainees (R60, linking to REG-0020). (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat MetroHealth's role as a contracted dependency whose performance bears directly on the §4 bodily-harm pathway.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -685,6 +799,25 @@ STOP PATH 3 — County Council (removal for cause and appropriation)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Jail population/booking data; in-custody incident and death records (reported to ODRC, the AG, and via litigation); ODRC inspection reports; the U.S. Marshals review; overtime/staffing data (the subject of the 2026 Executive-Sheriff dispute).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are jail population/booking data, in-custody incident/death records, state inspection findings, and staffing/overtime data; some surfaced only through litigation, the AG, and the U.S. Marshals review rather than routine publication (an auditability gap). (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that key conditions data emerged via external investigation rather than self-reporting, a transparency limitation.
+```
 
 ---
 
@@ -735,6 +868,25 @@ STOP PATH 3 — County Council (removal for cause and appropriation)
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Ohio Department of Rehabilitation and Correction (jail inspections); the U.S. Marshals Service; the courts; the County Inspector General; County Council oversight; the Ohio Public Records Act.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from state jail inspection, federal-detainee review, the courts, the County Inspector General, Council, and public-records access, all external to the Sheriff; the 2018+ findings show oversight surfacing serious problems, though after harm occurred. (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note oversight intensified only after the deaths and the U.S. Marshals report; the record distinguishes reactive from preventive oversight.
+```
 
 ---
 
@@ -799,6 +951,25 @@ STOP PATH 3 — County Council (removal for cause and appropriation)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The Charter/ORC (the office persists by statute/charter; the Sheriff is appointed/removable); the planned new jail (a facility-level change); the calls to restore an elected sheriff (a governance-change debate).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office does not "end" in the ordinary sense; it persists by charter/ORC, with the Sheriff appointed and removable by the Executive (Council-confirmed); the operative near-term changes are the planned new jail facility and the active debate over returning to an elected sheriff. (Sources are the cited charter/ORC provisions, the documented jail-conditions record (Ohio AG, U.S. Marshals, wrongful-death settlements), and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the new-jail transition and a possible return to an elected sheriff as the realistic structural changes rather than any dissolution of the office.
+```
 
 ---
 

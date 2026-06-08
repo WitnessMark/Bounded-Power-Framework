@@ -98,6 +98,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 5120 and OAC Ch. 5120-9 (the director's custody, classification, transfer, use-of-force, discipline, restrictive-housing, and execution authorities); the federal floor (8th/14th Amendments, CRIPA, PLRA, PREA, ADA Title II); ODRC's scale - ~26 institutions, ~45,833 incarcerated (Dec 2025), 11,627 employees, ~$2.55B FY2026 budget, ~18,000 released/year; interim Director Edward Banks III (succeeding Annette Chambers-Smith, who left for the Governor's office in March 2026).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against ORC Ch. 5120 / OAC Ch. 5120-9 and the federal floor; ODRC's directives take effect on the person without an intermediary. Scale and leadership verified against public sources. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could decompose ODRC into per-instrument records (use of force, restrictive housing, capital execution); the record keeps the custodial-incarceration scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -119,6 +138,25 @@ anti_weaponization_acknowledged: false
 ANNOTATION: Protective measures present in public sources are statutory and regulatory — OAC 5120-9-05 limits on restraints; OAC 5120-9-10/-11 procedural protections for restrictive housing placements; ORC 5120.171 standards for seriously mentally ill inmates; PREA audit standards; ADA Title II. Whether ODRC's operational practice meets these floors is not determinable from public sources and is marked UNKNOWN where relevant below.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The ~45,833 adults in ODRC custody (and, indirectly, their families and communities); the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the people in ODRC custody and, indirectly, their families and communities; this is among the most acutely affected populations in the registry. The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could include released persons under supervision; the record uses the in-custody count as the anchor.
+```
 
 ---
 
@@ -161,6 +199,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a department pledge not to place p
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 5120 / OAC Ch. 5120-9 (confine, classify, transfer, control movement; authorize use of force and restraints; impose discipline; place in restrictive housing or lockdown; control mail/visitation/phone/media/grooming; and execute a death sentence where imposed, OAC 5120-9-12) - bounded by the federal constitutional/PREA/CRIPA/ADA floor. The capital-execution power exists in law but is dormant in practice - Ohio's last execution was July 2018, under a de facto gubernatorial moratorium tied to lethal-injection drug unavailability.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is the most physically coercive in the registry - confinement, force, discipline, restrictive housing, and (in law) execution - bounded by ORC Ch. 5120, OAC Ch. 5120-9, and the federal floor. The execution power is documented as dormant since 2018 under a de facto moratorium. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the dormant execution power as effectively suspended; the record records it as existing in law but unexercised, since the moratorium is an executive practice that could change.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 *All thresholds below are reconstructed candidates (produced_by: ai). They are not thresholds the authority has declared or committed to. They are stated as measurable conditions so that a reviewer or the authority can adopt, revise, or reject them.*
@@ -190,6 +247,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a department pledge not to place p
 - [x] Not applicable in a third-party record — the authority has not adopted the framework, so it has made no change-log commitment. This box is left unchecked per the third-party convention.
 
 *Rules addressed: R07, R08, R21, R22.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates explicitly targeting EXCESS harm above the level inherent in lawful custody: non-natural in-custody deaths against the BJS national median; use-of-force injuries requiring outside hospitalization; substantiated PREA staff-on-inmate abuse against ODRC's audit baseline (the 2024 PREA report figures are illustrative); restrictive housing beyond the Mandela Rules' 15-day threshold (or any duration for serious mental illness, ORC 5120.171); discipline without the Wolff/Sandin procedural floor; mail/media/counsel restrictions outside the rules; and the ORC 5120.21(E) records exemption as a standing visibility gap.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates that follow the framework's convention of targeting excess and preventable harm - measured against external baselines (BJS mortality, the Mandela Rules, PREA audits, the Wolff/Sandin floor) - not the authorized deprivation of liberty itself. The records exemption is flagged as a standing visibility gap. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the entire custodial function as the harm; the record targets excess/preventable harm above the irreducible level inherent in lawful custody.
+```
 
 ---
 
@@ -229,6 +305,25 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a department pledge not to place p
 - [ ] Acknowledged — left unchecked (third-party record; the authority has not acknowledged SCBP-08).
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Federal civil-rights and habeas review (42 U.S.C. §1983, §2254; ADA/Rehabilitation Act; DOJ CRIPA pattern-or-practice; Disability Rights Ohio under the federal P&A statute); the state courts; the Ohio Supreme Court (mandatory capital review); the Governor (clemency, and the de facto execution moratorium); the federal constitutional floor.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from federal civil-rights/habeas review, DOJ CRIPA authority, the disability P&A statute, the state and supreme courts, and gubernatorial clemency/moratorium. On watchability: Ohio's independent legislative prison-oversight body (the CIIC, est. 1977) was defunded and abolished in June 2025 with its duties moved to the Attorney General - a documented reduction in independent oversight that weakens one historically counted-on path. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the abolition of the CIIC narrowed the independent-oversight path; the record records both the remaining federal/judicial stops and that recent loss.
+```
 
 ---
 
@@ -278,6 +373,25 @@ The affected party's ability to distinguish department decisions from these exte
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): ORC Ch. 5120 authority and appropriation (~$2.55B); the Governor (who appoints the director); the courts (which commit the population); contracted medical and mental-health providers; the General Assembly; staffing (a documented strain, per the pending "Andy's Law" / HB 338 reform).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: statutory authority and appropriation, gubernatorial appointment, the committing courts, contracted health providers, the legislature, and staffing - the last a documented strain driving the pending HB 338 reform. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the staffing dependency is central to the current reform debate; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:** Reconstructed; publication status as observed.
@@ -298,6 +412,25 @@ The affected party's ability to distinguish department decisions from these exte
 - [ ] Committed — left unchecked (third-party record). ANNOTATION: a complete record would compare observed custodial outcomes (e.g., racial disproportionality in restrictive housing, facility-level mortality variance, PREA substantiation rates) against the declared metric set; that comparison is the substance of R79 and is not a commitment a third party can make for the authority.
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The inmate count and capacity (22% overcapacity); use-of-force and disciplinary data; PREA audit results; in-custody mortality data; grievance dispositions.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are population/capacity, use-of-force and disciplinary data, PREA audits, mortality data, and grievance dispositions; the ORC 5120.21(E) records exemption limits external visibility into individual records. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the records exemption makes the published aggregate data the main external signal; the record records that limit.
+```
 
 ---
 
@@ -322,6 +455,25 @@ The affected party's ability to distinguish department decisions from these exte
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Federal courts and the DOJ (CRIPA); the Ohio Supreme Court (capital); Disability Rights Ohio; the press; and the General Assembly. NOTE the recent loss of the independent CIIC (June 2025), which moved inspection duties to the Attorney General - a structural narrowing of independent oversight.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from federal courts/DOJ, the Ohio Supreme Court, the disability P&A organization, the press, and the legislature - with the documented June 2025 abolition of the independent CIIC narrowing the independent-inspection path and moving it into the executive branch. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the CIIC's loss as a significant reduction in routine independent monitoring; the record records it as a structural change in oversight.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:** Not separable as a standalone wind-down — the custodial-incarceration authority is a statutory power of an Ohio cabinet department, created by the 109th General Assembly in 1972 and ending only if the legislature removes it or restructures the state corrections system. A change in *practice* (closing or consolidating specific facilities, ending the use of restrictive housing for defined populations, ending private-contractor operations) is achievable on a budget-cycle timeline of one to two years. Full removal of the statutory power: indefinite absent legislative action. **This is a structural finding under R28/R61 (see §10.3).**
@@ -343,6 +495,25 @@ The affected party's ability to distinguish department decisions from these exte
 **9.7 — Reversibility verification (R43):** No public-source evidence that any system-level dismantling, simulated shutdown, or wind-down rehearsal has been undertaken. The §9.1 estimate is therefore estimated, not verified.
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ODRC persists under ORC Ch. 5120; the director serves at the Governor's pleasure; an individual's confinement ends by sentence completion, judicial relief, parole/release, or (in capital cases) execution - currently dormant under the moratorium; structural change requires legislative action; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The department does not "end" in the ordinary sense; an individual's custody ends by sentence completion, judicial relief, release, or (in capital cases) execution - the last dormant under the moratorium - while the department changes only by legislative action. (Sources are ORC Ch. 5120, OAC Ch. 5120-9, the federal constitutional/PREA/CRIPA floor, and ODRC's own public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the practical end-point for most is release/reentry (~18,000/year); the record records the individual exit paths and the dormant capital path.
+```
 
 ---
 

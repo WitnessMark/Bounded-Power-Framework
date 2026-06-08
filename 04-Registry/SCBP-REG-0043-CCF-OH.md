@@ -163,6 +163,25 @@ Per the coordinating-layer scoping rule, the instrument-level coercive ceiling (
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Clinic's public disclosures (founded 1921; nonprofit academic medical center plus global system; ~$16B revenue in 2024; ~83,000 employees; 6,725 beds / 23 hospitals / 300 outpatient sites; $1.46B community benefit in 2023); ORC Ch. 1702 (nonprofit corp), IRC 501(c)(3), ODH licensure, CMS, and Joint Commission; the coordinating-layer scoping (Board of Directors/Governors, CEO administration).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The record scopes the Clinic to its coordinating/governing layer, classified indirect under R58: its own direct acts are governance (appointment, budget/capital, contracts, facility/service-line decisions, system-wide policy incl. billing/financial-assistance/collections), while proximate coercion is exercised by directed instruments - the Cleveland Clinic Police Department (direct physical coercion) and Patient Financial Services / medical-debt enforcement (direct financial coercion) - each warranting its own record. Scale verified against public disclosures. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the Clinic "both," counting its policy acts as direct coercion; the record keeps "indirect" and points instrument coercion to per-instrument records.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -241,6 +260,25 @@ Per the coordinating-layer scoping rule, the instrument-level coercive ceiling (
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The system's patients, ~83,000 employees, and the communities it serves; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The coordinating layer's policy reaches all system patients and staff; the most acute coercion (clinical, police, debt) is exercised at the instrument level. The figure anchors the §10.7 threshold range. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to patients subject to a specific instrument (police or collections); the record uses the system-wide population at the coordinating layer.
+```
 
 ---
 
@@ -372,6 +410,25 @@ Per the coordinating-layer scoping rule, the instrument-level coercive ceiling (
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The coordinating layer's governance instruments (appoint/remove leadership; approve budget/capital and major contracts; decide facility openings/closures/service lines; issue system-wide policy); the instrument-level coercive ceiling resolving to the per-instrument records.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: At the coordinating layer the ceiling is governance - appointment, budget/capital, contracts, facility/service-line decisions, and system-wide policy; the instrument-level coercive ceiling (clinical compulsion, police detention/force, debt collection/litigation) is UNKNOWN at the executive level and resolves to the per-instrument records. The coordinating layer shapes coercion through policy/budget/appointment/contract, not direct application. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could argue the policy power (e.g., a system-wide collections or arbitration policy) is itself a direct ceiling; the record records it as a coordinating-layer act shaping instrument coercion.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 **ANNOTATION:** At the coordinating-layer scope, the instrument-level harm profiles resolve to "UNKNOWN at the executive level" plus a pointer to the per-instrument records, rather than being fabricated upward. The thresholds declared below are those that genuinely sit at the coordinating layer; they are **reconstructed candidates** (`produced_by: ai`), not commitments the authority has made.
@@ -478,6 +535,25 @@ Per the coordinating-layer scoping rule, the instrument-level coercive ceiling (
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Genuinely executive-level policy thresholds (e.g., extending pre-dispute mandatory arbitration; financial-assistance/collections policy; facility-closure decisions that remove access); instrument harms (clinical, police use-of-force, the documented medical-debt/billing concerns) pointing to the per-instrument records and to CMS/accreditation clinical-quality reporting.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds at the coordinating layer are AI-reconstructed candidates centered on policy choices (mandatory arbitration, financial-assistance/collections policy, facility closures that remove access); instrument-level harms (clinical, police force, medical-debt) resolve to the per-instrument records rather than being fabricated upward. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could pull instrument harms upward into this record; the scoping rule points them out instead, to avoid fabricating instrument-level thresholds at the executive layer.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 **ANNOTATION:** Stop paths in a third-party record are reconstructed from the external mechanisms that public law makes available against the institution. They are candidates, not the authority's declarations. For an institution of this scale, the independence of stop paths is real but their *practical reach* is constrained by entrenchment (see §9.3), which is itself a structural finding under R61.
@@ -567,6 +643,25 @@ STOP PATH 3 — Ohio Attorney General oversight (charitable organizations +
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Board (self-governance); CMS and The Joint Commission (Conditions of Participation; accreditation/deemed status); the Ohio Attorney General (charitable-organization oversight); the IRS (501(c)(3)/501(r) financial-assistance and collection limits); ODH licensure; the courts.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the board, CMS and Joint Commission accreditation, the Ohio AG's charitable oversight, the IRS (incl. the 501(r) limits on collection), ODH licensure, and the courts - external accountability via regulation, accreditation, and charitable oversight. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note board self-governance is internal while CMS/AG/IRS are external; the record records both layers.
+```
 
 ---
 
@@ -702,6 +797,25 @@ STOP PATH 3 — Ohio Attorney General oversight (charitable organizations +
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Medicare/Medicaid and commercial payers (revenue); CMS and Joint Commission status (to operate); the directed instruments (clinical operations, the police department, patient-financial-services) as Type 1 extensions; philanthropy; the clinical workforce.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: payer revenue, CMS/accreditation status to operate, the directed Type 1 instruments through which it acts, philanthropy, and the clinical workforce. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground payer revenue and CMS status as the existential dependencies; the record records them among the structural dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -753,6 +867,25 @@ STOP PATH 3 — Ohio Attorney General oversight (charitable organizations +
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): System financial statements and Form 990 (incl. Schedule H community benefit); CMS quality / Care Compare data; accreditation findings; board governance reporting.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the system financials and Form 990 (incl. Schedule H community benefit), CMS quality data, accreditation findings, and board reporting - financial and community-benefit data are publicly disclosed. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note instrument-level metrics (police, collections) are less consolidated at the coordinating layer; the record points to the per-instrument records.
+```
 
 ---
 
@@ -820,6 +953,25 @@ STOP PATH 3 — Ohio Attorney General oversight (charitable organizations +
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): CMS and The Joint Commission; the Ohio Attorney General (charitable oversight); the IRS; ODH; the board; the press (the documented medical-debt reporting).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from CMS/accreditation, the Ohio AG, the IRS, ODH, the board, and investigative press - a mix of regulatory, accreditation, and charitable-oversight scrutiny. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note charitable-purpose oversight (AG/IRS) is the check most specific to a nonprofit's coordinating layer; the record records it alongside clinical regulation.
+```
 
 ---
 
@@ -892,6 +1044,25 @@ STOP PATH 3 — Ohio Attorney General oversight (charitable organizations +
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 1702 (an Ohio nonprofit corporation persisting by charter); merger/affiliation or board action as the change levers; IRS revocation of tax-exempt status for cause; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Clinic does not "end" in the ordinary sense; it persists as an Ohio nonprofit corporation, changing through merger/affiliation or board action, with tax-exempt status revocable by the IRS for cause. (Sources are the Clinic's public financial/990 disclosures and the nonprofit-hospital governance framework; instrument-level coercion (police, medical-debt) is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat loss of tax-exempt status or a major affiliation as the realistic structural-change levers.
+```
 
 ---
 

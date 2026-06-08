@@ -180,6 +180,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Article III and Title 28 (the court as one of 94 federal district courts, in the Sixth Circuit; 12 authorized judgeships; courthouses in Cleveland, Akron, Toledo, Youngstown; Chief Judge Sara Lioi); its powers - try federal criminal cases (sentences to LWOP and the federal death penalty where the underlying statute authorizes it, regardless of state law); adjudicate federal civil disputes and enter binding judgments (damages, declaratory/equitable relief, class actions binding absent members); issue TROs/injunctions; and coordinate multidistrict litigation (the national opioid MDL, MDL 2804, In re National Prescription Opiate Litigation, is assigned here before Judge Dan Polster).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against Article III / Title 28; the court's judgments bind without an intermediary. Composition, chief judge, and the opioid MDL assignment verified against public sources. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the court's judgments are appealable as of right to the Sixth Circuit; the record records the trial-court ceiling with that review as the §5 stop.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -286,6 +305,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Parties before the court (criminal defendants, civil litigants) and, through class actions and the opioid MDL, absent class members and thousands of governmental and private plaintiffs nationwide; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans the parties before the court and, via class actions and the nationwide opioid MDL, far broader populations; the figure anchors the §10.7 threshold range. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to direct parties only; the record records the MDL/class reach as part of the court's effective span.
+```
 
 ---
 
@@ -456,6 +494,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Article III / Title 28 (try and sentence federal crimes - to LWOP, and the federal death penalty where authorized; enter binding civil and class/MDL judgments; issue injunctions; coordinate nationwide MDL proceedings); the bounds of appellate review, the jury-trial right, and the Federal Rules; the limits that it does not make law (Congress) or hear its own appeals.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is an Article III trial court's full power - criminal trial and sentencing, binding civil/class/MDL judgments, and injunctive relief - bounded by appellate review, the jury, and the Federal Rules. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out the federal death penalty and nationwide injunctive/MDL power as the heaviest edges; the record records them within the trial-court ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -590,6 +647,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: the federal death penalty (statutorily available regardless of state law - distinct from Ohio's state moratorium) as the gravest irreversibility, with executions following exhaustion of appeals; restraint/use-of-force injury in the court's custody; erroneous judgments (targeting excess/preventable error, not the authorized adjudicative function). The court can enjoin or permit activity affecting ecological thresholds, with such judgments themselves appealable.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess/preventable harm - the federal death penalty (the gravest irreversibility, following appellate exhaustion), custodial use-of-force injury, and erroneous judgments - not the authorized adjudicative function itself. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the federal death penalty as categorically distinct; the record records the appellate exhaustion preceding any execution and targets excess error elsewhere.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -695,6 +771,25 @@ STOP PATH 4 — Mandamus and supervisory writs from the Sixth Circuit
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The U.S. Court of Appeals for the Sixth Circuit (appeal as of right); the U.S. Supreme Court (certiorari); the jury (fact-finding); the Federal Rules and recusal; impeachment by Congress (the only removal of an Article III judge).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from appellate review (Sixth Circuit as of right, Supreme Court on certiorari), the jury, the Federal Rules/recusal, and congressional impeachment - appellate review is the front-line check on any single judgment. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note impeachment is exceedingly rare, leaving appellate review as the practical check; the record records both.
+```
 
 ---
 
@@ -842,6 +937,25 @@ STOP PATH 4 — Mandamus and supervisory writs from the Sixth Circuit
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Congress (jurisdiction, judgeships, appropriation under Article I / Title 28); the executive (the U.S. Marshals and DOJ to enforce judgments and prosecute); the Sixth Circuit / Supreme Court (review); the jury pool; the bar.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: congressional jurisdiction/judgeships/appropriation, the executive to enforce judgments and prosecute, the appellate courts, the jury pool, and the bar. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the court depends on the executive (Marshals/DOJ) to enforce its orders; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -912,6 +1026,25 @@ STOP PATH 4 — Mandamus and supervisory writs from the Sixth Circuit
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The public docket; published opinions and sentencing data; the MDL record.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are the public docket, published opinions and sentencing data, and the MDL record; federal proceedings are substantially public (PACER), though sealed matters and grand-jury material are not. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note published opinions make the court's reasoning unusually transparent; the record records the public docket as the signal.
+```
 
 ---
 
@@ -998,6 +1131,25 @@ STOP PATH 4 — Mandamus and supervisory writs from the Sixth Circuit
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Sixth Circuit and Supreme Court (appellate review); Congress (impeachment, oversight); the press and bar; the Judicial Conference / circuit council (judicial-conduct complaints).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from appellate review, congressional impeachment/oversight, the press and bar, and the judicial-conduct complaint process - layered appellate and structural oversight. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note judicial-conduct review is internal to the judiciary; the record records it alongside the external appellate and congressional checks.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -1081,6 +1233,25 @@ STOP PATH 4 — Mandamus and supervisory writs from the Sixth Circuit
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Article III / Title 28 (the court persists; individual judges hold life tenure, ending by death, retirement, senior status, or impeachment); congressional action for structural change (judgeships, jurisdiction); no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The court does not "end" in the ordinary sense; individual judges hold life tenure and structural change (judgeships, jurisdiction) requires congressional action. (Sources are the federal judicial framework (Article III; Title 28; the Federal Rules) and the court's own docket, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat senior status and new appointments as the operative turnover mechanism; the record records the Article III tenure structure.
+```
 
 ---
 
@@ -1254,7 +1425,7 @@ Role / position within or relationship to the authority:
 Date: 2026-05-27
 Contact for follow-up (email or other): via the Bounded Power Framework
                           repository
-                          (https://github.com/WitnessMark/Frameworks).
+                          (https://github.com/WitnessMark/Bounded-Power-Framework).
 ```
 
 ---

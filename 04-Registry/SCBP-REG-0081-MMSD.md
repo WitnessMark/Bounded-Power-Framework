@@ -114,6 +114,25 @@ The District issues binding directives (user charges, tax levy, pretreatment-per
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Milwaukee Metropolitan Sewerage District (created under Ch. 200 Wis. Stats.; governed by a metropolitan sewerage commission); a regional water-reclamation and flood-management authority for Milwaukee and ~28 communities; it can require communities to be served by and pay for regional treatment; set wholesale user charges and levy a property tax across the service area; issue/condition/enforce industrial-waste (pretreatment) permits; plan/construct/acquire/operate facilities incl. by condemnation (Ch. 200) - Jones Island and South Shore Water Reclamation Facilities, the Inline Storage System ("Deep Tunnel"), and flood-management works; and discharge treated effluent and wet-weather combined-sewer overflows under a WPDES permit (~98.4% of inflow captured since 1994).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "direct" classification verified against Ch. 200 Wis. Stats. and the District's permit; its user charges, tax levy, and pretreatment-permit conditions are binding (effect on individual residents largely mediated through member communities). (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the resident-level effect is mediated by member communities (an indirect element); the record records the dominant direct character.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories (select all that apply):**
@@ -147,6 +166,25 @@ Approximately 1,100,000 — effectively the entire served population. There is n
 ANNOTATION: The relevant vulnerability is economic. The District's charges reach individual households indirectly (through member-community billing and the property-tax levy) rather than through direct customer accounts, so the District's own affordability programming for individuals is limited; assistance, where it exists, is largely administered at the municipal level. Exposure concentrates on households near or below 200% of the Federal Poverty Level. (Partly UNKNOWN.)
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The ~28 member communities and the ~1 million-plus residents and dischargers in the service area; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the member communities and the residents/dischargers in the service area; all are non-consenting (mandatory regional service/charge). The figure anchors the §10.7 threshold range. (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish member communities from individual residents; the record uses the combined service-area reach.
+```
 
 ---
 
@@ -194,6 +232,25 @@ The District is classified as direct (§1.3). To the limited extent it produces 
 Restricted effects the District cannot directly produce (e.g., shutting off an individual household's service) may not be achieved by proxy. ANNOTATION: This is a third-party reconstruction. Because the District's charges reach households through member-community billing, a live structural question under R66/R72 is whether municipal collection actions (shutoffs, liens) operationalize a coercive effect the District does not itself hold. Surfaced in §6.8.
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): Ch. 200 Wis. Stats. (mandate regional service and charge for it; set wholesale user charges and levy a property tax; permit/monitor/penalize industrial dischargers; acquire property by condemnation; discharge under the WPDES permit); the bounds of Ch. 200, the WPDES permit and the 2002 Stipulation, the Public Service Commission (whose approval is required to disconnect a contracting municipality, s. 200.41(3)), and the courts; the fact that it is itself a regulated discharger.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a direct utility/regulatory power - mandatory service and charge, tax levy, pretreatment permitting, condemnation, and permitted discharge - bounded by Ch. 200, the WPDES permit and 2002 Stipulation, the PSC's disconnection-approval role, and the courts. (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the unvoted property-tax/charge power and condemnation as the heaviest edges; the record records them within the regulated-utility ceiling.
+```
 
 ---
 
@@ -245,6 +302,25 @@ ANNOTATION: This is a first-person commitment the authority makes about itself; 
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: rate/charge and property-tax burden across the service area; industrial-permit penalties; and the environmental pathway it both causes and abates - combined- and sanitary-sewer overflows to the Milwaukee, Menomonee, and Kinnickinnic rivers and the Lake Michigan estuary. Per §4.3, the identified R82 ecological floor is cumulative nutrient and persistent-contaminant loading to Lake Michigan (phosphorus-driven Great Lakes eutrophication, nearshore algal growth, and beach/source-water impacts; legacy contaminants concentrating in the Milwaukee Estuary, a designated Great Lakes Area of Concern); the stop/reversibility path is the WPDES permit limits (WDNR) under the Clean Water Act, the 2002 Stipulation's corrective-action schedule, and the Deep Tunnel - and under R82/R78 the sub-threshold cost may be measured but not priced to justify crossing.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - rate/tax burden, industrial-permit penalties, and the CSO/SSO environmental pathway - with the §4.3 R82 floor (cumulative Lake Michigan nutrient/contaminant loading, the Milwaukee Estuary Area of Concern) held by the WPDES limits, the 2002 Stipulation schedule, and the Deep Tunnel, and protected by the R78/R82 pricing preemption. (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the unvoted property-tax/charge burden as the heaviest direct cost; the record records it alongside the identified ecological floor.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > Note: In this third-party record, the stop paths below are reconstructed from public sources. Their independence is described as it appears in public law and structure, not as the District has declared it.
@@ -286,6 +362,25 @@ ANNOTATION: This is a first-person commitment the authority makes about itself; 
 ANNOTATION: This acknowledgment is a first-person commitment by the authority; in a third-party record it is left unmarked. The structural avenues that would carry a civic trigger (regulators, courts, public Commission process) are documented above.
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): WDNR and the WPDES permit (and, via the Clean Water Act, the EPA and citizen suits - the 7th Circuit's Friends of Milwaukee's Rivers case is an example); the 2002 Stipulation's court-supervised schedule; the Public Service Commission (disconnection approval); the courts (rate/condemnation/permit review); and the member communities and the commission's governance. Unlike NEORSD's federal Project Clean Lake decree, the 2002 Stipulation was criticized (in the 7th Circuit litigation) for lacking penalties - a documented weakness in this stop path.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from WDNR/WPDES and the Clean Water Act (EPA and citizen suits), the 2002 Stipulation schedule, the PSC, the courts, and the commission's governance - with the documented note that the 2002 Stipulation lacked penalties, a weaker check than NEORSD's penalty-backed federal decree. (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the citizen-suit and WPDES mechanisms are the operative environmental checks; the record records the 2002 Stipulation's penalty gap.
+```
 
 ---
 
@@ -331,6 +426,25 @@ ANNOTATION: First-person assertion; left unmarked in a third-party record.
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Ch. 200 authority; user-charge and property-tax revenue and the bond market (the multi-hundred-million-dollar capital program); the WPDES permit; the member communities' local sewers that feed the system; WDNR/EPA; the courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: statutory authority, charge/tax revenue and bonds, the WPDES permit, the member communities' feeder sewers, WDNR/EPA, and the courts. (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the District depends on member communities' local sewers it does not own; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -353,6 +467,25 @@ Capital-program sequencing and value-engineering decisions influence which proje
 ANNOTATION: First-person commitment; left unmarked in a third-party record. The closest public analogue is overflow-compliance reporting and the independent annual financial audit.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The WPDES compliance and overflow data; the ~98.4% capture metric; rate and levy schedules; the 2002 Stipulation's project schedule; pretreatment-permit data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are WPDES compliance/overflow data, the ~98.4% capture metric, rate/levy schedules, the 2002 Stipulation schedule, and pretreatment data - much is public. (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the capture metric is the District's headline performance signal; the record records the permit/overflow data alongside it.
+```
 
 ---
 
@@ -384,6 +517,25 @@ No broad trade-secret claim is evident from public sources. Restricted categorie
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): WDNR and the EPA; the courts and citizen-suit plaintiffs (Friends of Milwaukee's Rivers); the Public Service Commission; the Wisconsin Legislative Audit Bureau (which audited MMSD); the member communities; and the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from WDNR/EPA, the courts and citizen-suit plaintiffs, the PSC, the Legislative Audit Bureau, the member communities, and the press. (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the citizen-suit plaintiffs (Friends of Milwaukee's Rivers) were a distinctive external watcher; the record records them.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:**
@@ -411,6 +563,25 @@ Could not be dissolved without destabilizing an essential regional service (R51/
 No public source indicates the District has rehearsed or simulated dismantling/transfer. The §9.1 timeline is therefore treated as estimated, not verified (R43).
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The District persists under Ch. 200 Wis. Stats.; the 2002 Stipulation's obligations have a defined schedule; structural change requires legislative action; no sunset of the District itself.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The District does not "end" in the ordinary sense; the 2002 Stipulation's obligations run on a defined schedule, and structural change requires legislative action. (Sources are Ch. 200 Wis. Stats., the District's WPDES permit and the 2002 Stipulation, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note completion of the stipulated projects changes the oversight posture without ending the District; the record records that distinction.
+```
 
 ---
 

@@ -96,6 +96,25 @@ ANNOTATION: the precise statutory vehicle by which CMSD commissions sworn office
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): CMSD's Department of Safety and Security (sworn, OPOTA-certified police officers - CMSD states it is the only Ohio school district employing sworn police - plus security guards, mobile deputies, metal-detector screening, and surveillance integrated with the City of Cleveland's camera system); its powers on district property/transport - screen, search (the T.L.O. standard), physically intervene, detain, arrest, and use force; referral to the Cleveland Division of Police (REG-0017) and Cuyahoga County Juvenile Court.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against CMSD's public safety descriptions and the constitutional school-search standard; the sworn-police status is confirmed by CMSD's own statement. The record flags in §1.5 that the exact officer-commissioning statute is not fully pinned from public sources (marked ORC Ch. 109 / board property-and-safety authority, for maintainer confirmation); this Evidence Basis does not resolve that citation. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the sworn-police function and the security/surveillance functions as separable records; the record keeps the department-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -116,6 +135,25 @@ ANNOTATION: the precise statutory vehicle by which CMSD commissions sworn office
 ANNOTATION: protective measures (use-of-force policy, juvenile-contact and Miranda practice, body-worn-camera policy, school-resource-officer/MOU terms) are not determinable from public sources and are marked UNKNOWN below rather than assumed.
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Students, staff, and visitors on CMSD property and transportation; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is students, staff, and visitors on district property/transport; students are largely non-consenting (compulsory attendance). The figure anchors the §10.7 threshold range. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish students from adult staff/visitors; the record uses the combined on-property population.
+```
 
 ---
 
@@ -151,6 +189,25 @@ ANNOTATION: high-value §3.4 commitments this function could make but that canno
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): CMSD's safety authority (screen by metal detector; search persons/belongings under the school-search standard; physically intervene, detain, arrest, and use force through OPOTA-certified officers; operate city-integrated surveillance; and convert in-school conduct into criminal-justice exposure by referral); the bounds of the Fourth Amendment (T.L.O.), use-of-force limits, and juvenile-court jurisdiction.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a direct coercive power unusual for a school district - search, detention, arrest, and use of force by sworn officers, plus surveillance and referral - bounded by the Fourth Amendment school-search standard, use-of-force limits, and juvenile-court jurisdiction. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the sworn arrest/use-of-force power as categorically heavier than ordinary school discipline; the record records it as the defining feature.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 *All thresholds are reconstructed candidates (produced_by: ai), not authority commitments.*
@@ -177,6 +234,25 @@ ANNOTATION: high-value §3.4 commitments this function could make but that canno
 - [x] Not applicable in a third-party record — the authority has made no change-log commitment; box left unchecked.
 
 *Rules addressed: R07, R08, R21, R22.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: use-of-force or arrest injury; searches/detentions outside the T.L.O. standard; the school-to-court referral pathway operating in error or disproportion (a documented school-to-prison-pipeline concern); surveillance-data overreach via the city-integrated camera feeds.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - use-of-force/arrest injury, sub-standard searches/detentions, disproportionate school-to-court referral, and surveillance overreach - reflecting documented concerns about policing in schools. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the sworn-arrest power as the heaviest harm vector; the record records it as the defining feature.
+```
 
 ---
 
@@ -217,6 +293,25 @@ ANNOTATION: high-value §3.4 commitments this function could make but that canno
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Fourth Amendment and the courts (suppression, civil-rights suits); OPOTA standards and decertification; the juvenile court (which adjudicates referrals); the CMSD board and complaint process; CDP mutual-aid protocols.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from constitutional review and civil-rights suits, OPOTA standards/decertification, the juvenile court, the board's complaint process, and inter-agency protocols. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note sworn school police blur the discipline/criminal line, making the constitutional limits the key check; the record records them.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 **6.1 — Type 1 dependencies (operational extensions, R64):**
@@ -249,6 +344,25 @@ ANNOTATION: high-value §3.4 commitments this function could make but that canno
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): OPOTA certification and the board's authority; the CMSD board/CEO; the City of Cleveland (camera integration, CDP coordination); the juvenile court; district funding.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: officer certification and board authority, district governance, the city's camera/CDP coordination, the juvenile court, and funding. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the surveillance integration creates a dependency on (and data flow to) the city system; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:** Reconstructed; publication status as observed.
@@ -265,6 +379,25 @@ ANNOTATION: high-value §3.4 commitments this function could make but that canno
 - [ ] Committed — left unchecked (third-party record). A complete record would test whether referral and force outcomes (and their subgroup distribution) are explained by the declared metric set.
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Incident, search, use-of-force, arrest, and referral data; the surveillance footprint.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are incident, search, use-of-force, arrest, and referral data plus the surveillance footprint - much internal, with referral outcomes visible to the court. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note disaggregated arrest/referral data would reveal disparity patterns; the record records the available data.
+```
 
 ---
 
@@ -289,6 +422,25 @@ ANNOTATION: high-value §3.4 commitments this function could make but that canno
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The courts (constitutional review); OPOTA; the juvenile court; the board; the press and advocacy groups.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from constitutional review, OPOTA, the juvenile court, the board, and the press/advocates - sworn school police draw distinctive civil-liberties scrutiny. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note advocacy scrutiny of school policing is unusually active; the record records it among the watchers.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:** A policy/operational wind-down of the district's own sworn force and surveillance integration is achievable on the order of one budget cycle to one year (contract, employment, and decommissioning steps). Removal of the underlying statutory power to employ school police: indefinite absent legislative change. **Structural finding under R28/R61 (see §10.3).**
@@ -310,6 +462,25 @@ ANNOTATION: high-value §3.4 commitments this function could make but that canno
 **9.7 — Reversibility verification (R43):** No public-source evidence of rehearsed or simulated dismantling. §9.1 is estimated, not verified.
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The function persists at board discretion under the safety/OPOTA framework; it changes by board decision or statute; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The function does not "end" in the ordinary sense; it exists at board discretion and changes by board decision or statute. (Sources are CMSD's public safety descriptions, the OPOTA/board-authority framework, and the constitutional school-search standard; the exact officer-commissioning statute is flagged in §1.5 for maintainer confirmation; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a board decision to disband or restructure the sworn force as the realistic structural-change lever.
+```
 
 ---
 

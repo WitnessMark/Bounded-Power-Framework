@@ -117,6 +117,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Roman Catholic Diocese of Cleveland (a territorial diocese under its bishop - Edward C. Malesic since 2020 - covering eight NE Ohio counties: Ashland, Cuyahoga, Geauga, Lake, Lorain, Medina, Summit, Wayne; Cathedral of St. John the Evangelist); it governs clergy assignments/faculties, employs clergy and lay staff, operates/accredits Catholic schools and youth programs, administers parish life, and holds/manages institutional property and canonical/personnel records.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description verified against the diocese's public record and canonical structure; it exercises direct hiring/assignment authority over clergy/employees, custodial/educational authority over minors in its schools and programs, and control over personnel and canonical records. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope narrowly to employment; the record records the custodial authority over minors as the framework-salient power.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -153,6 +172,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The clergy and lay employees it assigns/employs; the minors in its schools, parishes, and youth programs (a vulnerable population in its custodial care); and the parishioners; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans the clergy/employees it assigns, the minors in its custodial/educational care, and the parishioners; the figure anchors the §10.7 threshold range. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to clergy/employees; the record records the minors in custodial care as the vulnerable population.
+```
 
 ---
 
@@ -199,6 +237,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The diocese's ecclesial governance (assign/reassign and grant or withdraw clergy faculties; hire/discipline employees; operate schools and youth programs with custodial authority over minors; control canonical and personnel records); the bounds of secular law (employment, mandatory-reporting, criminal, and civil-liability law) and canon law; the limit that it holds no police, taxing, or detention power.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is ecclesial governance - clergy assignment, employment, custodial operation of schools/programs, and records control - bounded by secular law and canon law, with no police, taxing, or detention power; its authority over minors is custodial/educational, not coercive in the state sense. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note records control is the framework-salient lever (it enabled concealment); the record records it within the governance ceiling.
+```
 
 ---
 
@@ -259,6 +316,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates anchored to a documented record: clergy sexual abuse of minors and its institutional concealment - the diocese has, since 2002, published a list of (currently ~51) diocesan clerics with "substantiated" allegations, while advocates (BishopAccountability.org, SNAP) document ~50-145 additional credibly-accused clerics it has not named (e.g., the Parmadale orphanage and St. Ignatius cases) and call its disclosure among the least transparent; the harm pathway is custodial access to minors plus records-control concealment and reassignment.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to a documented record - clergy sexual abuse of minors and its concealment via custodial access and records control - with the diocese's published list and advocates' larger compilations as the calibration sources. Handled at a sober, non-graphic level. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the abuse as historical; the record records both the documented cases and the continuing disclosure dispute as the relevant thresholds.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -308,6 +384,25 @@ STOP PATH 3 — Member/donor exit and external ecclesial review
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Secular law and institutions: criminal prosecution, civil litigation, and mandatory-reporting requirements; the Ohio Attorney General and county prosecutors; and public/advocate pressure (BishopAccountability, SNAP). A documented weakness is Ohio's statute of limitations, which bars most institutional suits after the victim reaches age 30 - a structural limit advocates identify as shielding the diocese; the canonical system is largely self-governing and resistant to external review.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from secular criminal/civil/reporting law, the AG and prosecutors, and advocate/press pressure - with the documented weakness that Ohio's age-30 statute of limitations bars most institutional suits, and that the canonical system is largely self-governing. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the secular stops have tightened since 2002 (reporting, background checks); the record records both the reforms and the SOL weakness.
+```
 
 ---
 
@@ -365,6 +460,25 @@ STOP PATH 3 — Member/donor exit and external ecclesial review
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Its parishioners and their donations; the clergy and lay workforce; its canonical authority (recognition by the wider Church); its property and institutions; and its standing under secular law.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: parishioners and donations, the clergy/lay workforce, canonical recognition by the wider Church, its property/institutions, and its secular-law standing. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note donation and attendance dependence is a practical constraint on the diocese; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -390,6 +504,25 @@ STOP PATH 3 — Member/donor exit and external ecclesial review
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The published list of accused clergy; canonical/personnel records (largely internal); litigation filings; and advocate databases.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the published list of accused clergy, the (largely internal) canonical/personnel records, litigation filings, and advocate databases - the record is contested between the diocese's disclosures and advocates' compilations. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the internal records are the key un-disclosed signal; the record records the disclosure dispute.
+```
 
 ---
 
@@ -440,6 +573,25 @@ STOP PATH 3 — Member/donor exit and external ecclesial review
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Secular prosecutors and courts; the Attorney General; victim-advocate organizations (BishopAccountability, SNAP) and investigative journalists; the wider Church; and parishioners.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from secular prosecutors/courts, the AG, victim-advocate organizations and journalists, the wider Church, and parishioners - external advocacy and the press have been the most active watchers of disclosure. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note advocacy groups, not the Church's internal processes, drove most disclosure; the record records them.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -478,6 +630,25 @@ STOP PATH 3 — Member/donor exit and external ecclesial review
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The diocese persists as an ecclesial structure under Church governance; bishops turn over by appointment; its secular exposure ends or persists with the statute of limitations and litigation; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The diocese does not "end" in the ordinary sense; bishops turn over by appointment, and its secular exposure tracks the statute of limitations and litigation. (Sources are the diocese's public record and canonical structure and documented abuse-and-disclosure reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note statute-of-limitations reform is the lever most likely to change its secular exposure; the record records it.
+```
 
 ---
 

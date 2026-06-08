@@ -162,6 +162,25 @@ per-department sub-records.
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Shaker Heights Codified Ordinances Part Thirteen (Building Code) and Part Fourteen (Housing Code), incl. Ch. 1303, 1409, 1413, 1415; City Charter/Administrative Code (Director of Building & Housing); Ohio Board of Building Standards / Ohio Building & Residential Codes.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (permits, inspections, POS certificates, rental licensing, violation orders/placards, prosecution referral, Land Bank) and the "direct" classification verified against the cited ordinances and the city's Building & Housing pages. The POS-certificate channel read by lenders/title flows from a clearance the Department itself requires, not a discretionary score, so the classification is direct, not "both." (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify "both" given the POS-certificate channel read by lenders; the record keeps "direct" because that channel flows from a clearance the Department itself requires.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -221,6 +240,25 @@ per-department sub-records.
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (29,439 residents; ~14,200 housing units); City demographic data (~18% age 65+, ~8.5% below poverty); Housing Code Ch. 1411/1413/1415 (owners, occupants, landlords, buyers/sellers subject to the code).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~30,000 affected approximates residents plus non-resident owners/landlords and the annual buyer/seller pool; ~29,000 non-consenting reflects that owning, occupying, or transacting property in the city subjects a person to the code without opt-in. Vulnerable-population figures from city demographics. §II 1,000-100,000 band. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A narrower count (only current owner-occupants) would still fall in the same §II band.
+```
 
 ---
 
@@ -323,6 +361,25 @@ per-department sub-records.
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Building/Housing Code Ch. 1303, 1409, 1415 (stop-work, placarding, escrow, cost recovery); §1409.99 (first-degree misdemeanor, each day a separate offense); Ohio R.C. 2929.24/2929.28 (misdemeanor max $1,000 / 180 days); City statements (150% POS escrow); CitizenServe platform.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling verified against the cited ordinances and Ohio penalty statutes: the Department conditions transfers (correction or 150% escrow), issues orders/placards, and refers for prosecution, but does not itself adjudicate or sentence (the Municipal Court does). Budget/FTE/data-volume UNKNOWN from public sources. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could read the daily-separate-offense exposure as a heavier ceiling than a single $1,000 max; the record notes accrued exposure is a judicial determination outside the Department's ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -413,6 +470,25 @@ revise, or reject them.
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Housing Code §§1409.03/1409.06/1409.09 (notice, placarding, appeal-rights, enforcement suspension on appeal); Ohio Public Records Act; City statement (>70% of POS cases corrected before transfer); city demographics (elderly/low-income owners).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates: agency-impairment (defective notice/appeal-rights), informational-sovereignty (indefinite indexing of cured violations, R22), and indirect housing-stability harm via condemnation displacement or escrow-path concentration among lower-income/elderly owners. The >70% pre-transfer-correction figure is the city's stated calibration point; the per-income/age breakdown was not in public sources. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the escrow path as ordinary code administration rather than a displacement-harm pathway; the record frames disproportionate escrow-path concentration as a candidate review trigger.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -493,6 +569,25 @@ STOP PATH 3 — Board of Appeals, with administrative appeal to Common Pleas
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Shaker Heights Board of Appeals (appeals of Department orders); Shaker Heights Municipal Court (Ohio R.C. Ch. 1901; adjudicates referred prosecutions); Ohio R.C. Ch. 2506 (administrative appeal to the Court of Common Pleas); Ohio Board of Building Standards (sets the standards).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths verified against the cited statutes and the separation of functions: the Board of Appeals hears order appeals, the Municipal Court adjudicates referred cases, and R.C. 2506 provides judicial review in Common Pleas, all independent of the Department. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the Board of Appeals (a city body) as less independent than the courts; the record records the R.C. 2506 Common Pleas route as the structurally independent backstop.
+```
 
 ---
 
@@ -600,6 +695,25 @@ STOP PATH 3 — Board of Appeals, with administrative appeal to Common Pleas
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Ohio Board of Building Standards / Ohio Building & Residential Codes (the standards the Department enforces, R72); City general fund plus permit/license/POS/escrow fees; CitizenServe platform; Shaker Heights Municipal Court (adjudication dependency).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the Department operationalizes state-set building standards (R72 external operationalization), depends on city funding plus fee revenue, on the CitizenServe records platform (Type 3), and on the Municipal Court for adjudication (Type 2). (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat fee-funded enforcement as a capture surface (revenue tied to permits/escrow); the record notes the funding mix without asserting a capture finding.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -643,6 +757,25 @@ STOP PATH 3 — Board of Appeals, with administrative appeal to Common Pleas
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Building/Housing Code (permit, license, POS, and violation records); CitizenServe platform; Ohio Public Records Act; City statement (>70% POS pre-transfer correction).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The decision-shaping records are permits, licenses, POS certificates, and violation/placard records held in CitizenServe and subject to the Ohio Public Records Act; no proprietary scoring layer. The aggregate POS-correction rate is publicly stated; per-record data is property-level. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that property-level violation records, while public, can persist and affect owners; that retention concern is captured at §4.6.
+```
 
 ---
 
@@ -695,6 +828,25 @@ STOP PATH 3 — Board of Appeals, with administrative appeal to Common Pleas
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Shaker Heights Board of Appeals; Ohio R.C. Ch. 2506 (judicial review); Ohio Public Records Act (inspection records); Ohio Auditor of State audit of the City; City Council oversight of the Department's budget.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the appeal/judicial-review routes, public-records access to inspection records, the mandatory state audit, and Council budget oversight, all external to the Department. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that routine code enforcement receives less external scrutiny than its volume warrants; the record distinguishes available from exercised oversight.
+```
 
 ---
 
@@ -764,6 +916,25 @@ STOP PATH 3 — Board of Appeals, with administrative appeal to Common Pleas
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter/Administrative Code (the Department exists by ordinance, not by sunset); escrow-release and lien-release provisions (Ch. 1409/1415); Ohio Public Records retention law.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Department does not "end" in the ordinary sense; it persists by city ordinance and would change only through Council action or restructuring. Its property-specific holds (escrow, cost-recovery liens) release on repair or payment rather than binding indefinitely, so generational binding is N/A. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a Council decision to restructure or merge building/housing functions as the realistic "ending" lever; that is an external legislative action.
+```
 
 ---
 

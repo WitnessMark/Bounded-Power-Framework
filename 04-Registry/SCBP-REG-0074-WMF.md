@@ -140,6 +140,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Wikimedia Foundation (a US 501(c)(3), founded 2003) hosting Wikipedia and sister projects (Commons, Wikidata, Wiktionary, Wikisource, MediaWiki); it owns the servers/domains/software but delegates editorial control to volunteer communities under project self-governance and largely defers; its direct acts - set/amend the binding Terms of Use; remove/override content via Office Actions (incl. court-order compliance); block/event-ban/globally-ban users; remove administrator access; classify human/bot traffic and restrict automated access; conduct fundraising; operate Wikimedia Enterprise.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against the Terms of Use and the office-action/governance framework; direct as to Terms/Office Actions/bans/infrastructure, indirect as to article content (delegated to the communities, R58). The 2019 "Fram" controversy is a documented instance of the delegation tension - and of the community checking the Foundation. (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could emphasize that WMF's restraint is a choice it could reverse (it holds ultimate technical control); the record records both the delegation and the retained direct power.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -198,6 +217,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The volunteer editor/admin communities and individual users it can ban; the global readership; and (via Terms/infrastructure) everyone who uses the projects; the record's affected estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans the volunteer communities, bannable individual users, and the global readership reached via the infrastructure; the figure anchors the §10.7 threshold range. (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to the editor community specifically; the record records the broader readership too.
+```
 
 ---
 
@@ -293,6 +331,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): WMF's control (set the binding Terms of Use; take Office Actions - content removal, global/partial bans, admin removal - and comply with court orders; control the infrastructure via traffic classification and automated-access restriction; fundraise/operate Enterprise); the bounds of its own delegation policy, the community's self-governance, and community pushback; the fact that it delegates, and largely defers on, article content. After the 2019 Fram backlash, WMF withdrew the partial/temporary office-action-ban tool.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is ultimate technical and legal control of the platform, bounded by WMF's own delegation policy, community self-governance, and demonstrated community pushback (the Fram reversal). (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the retained power to override content/community is the sharpest latent edge; the record records it alongside the delegation.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: In a third-party record every threshold below is a reconstructed candidate (`produced_by: ai`), not a value the authority has declared or committed to.
@@ -372,6 +429,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: Office Action overreach into community self-governance (the Fram case - a partial/temporary ban without the usual extreme-case basis, later withdrawn as a tool); global bans without an appeal path; content removal/override; and the structural asymmetry that WMF could, in principle, override or deplatform the community it hosts. The register is communicative/governance, not bodily or economic-coercive.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates in the governance/communicative register - office-action overreach (the Fram episode), no-appeal global bans, content override, and the host's structural asymmetry over the community. (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note Office Actions are rare (a small fraction of T&S outreach) and mostly reserved for extreme cases; the record records the overreach risk that the Fram episode surfaced.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: reconstructed candidate stop paths derived from public structure; not commitments by the authority.
@@ -432,6 +508,25 @@ STOP PATH 3 — Donor defunding
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The volunteer community itself (the Fram revolt forced a reversal - a rare case of the governed checking the governor); ArbCom and project self-governance; the Board of Trustees; the Terms of Use and the legal framework (DMCA, Section 230, court orders); and reputational/donation dependence on community goodwill.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the volunteer community (which forced the Fram reversal), ArbCom/self-governance, the Board, the legal framework, and donation/reputational dependence on community goodwill. (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note community pushback worked only because WMF chose to listen; the record records it as a demonstrated but informal check.
+```
 
 ---
 
@@ -518,6 +613,25 @@ STOP PATH 3 — Donor defunding
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The volunteer communities (who create and govern the content - WMF cannot replace them); donations (the banner-funded model); the servers/software; the legal framework (Section 230, DMCA); reader trust.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the volunteer communities WMF cannot replace, donation funding, the infrastructure, the legal framework, and reader trust. (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note WMF's dependence on volunteer labor is the deepest constraint on its leverage; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -561,6 +675,25 @@ STOP PATH 3 — Donor defunding
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Office Action and ban statistics; T&S case data; fundraising/financial reports; traffic data; governance consultations.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are office-action/ban statistics, T&S case data, financials, traffic, and governance consultations - WMF publishes transparency reports. (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the T&S case-rate data (most outreach handled by the community) is the key signal of the delegation working; the record records it.
+```
 
 ---
 
@@ -622,6 +755,25 @@ STOP PATH 3 — Donor defunding
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The volunteer community (intensely); the Board of Trustees; donors and the press; the legal system.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the volunteer community (an unusually active watcher), the Board, donors/press, and the legal system. (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the community is a more active watcher of WMF than is typical for a platform's users; the record records it.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -678,6 +830,25 @@ STOP PATH 3 — Donor defunding
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): WMF persists as the host so long as the community and donors sustain it; the projects' content could in principle survive a WMF failure (the content is freely licensed and mirror-able) - a structural feature limiting WMF's leverage; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: WMF does not "end" in the ordinary sense; it persists while community and donors sustain it, and the freely-licensed content could survive a WMF failure - a structural limit on its leverage. (Sources are the Wikimedia Terms of Use / office-action and governance framework and public reporting on the community-governance relationship, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the forkability of the content is the ultimate check on the host; the record records it.
+```
 
 ---
 

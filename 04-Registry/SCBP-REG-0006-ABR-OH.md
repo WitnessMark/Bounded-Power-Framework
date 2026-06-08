@@ -150,6 +150,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Shaker Heights City Charter; Codified Ordinances Ch. 1309 (Architectural Board of Review: §§1309.01-.06 membership, qualifications, self-interest disqualification); City ABR page.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified "direct" per R04 functional effect: the Board's approval is a precondition to a building permit for exterior changes; it conditions/denies design but does not itself issue permits or penalties (building/housing does). Verified against Ch. 1309 and the city ABR page. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify "both" given the downstream permit channel; the record keeps "direct" because the determination directly restricts what may be built.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -209,6 +228,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census; ABR jurisdiction (owners/applicants proposing exterior changes within the city); ~14,200 housing units.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ~14,205 figure approximates the city's housing-unit/owner base subject to design review (vs the 29,439 resident population) - those who can trigger ABR review by altering exteriors. Non-consenting (no opt-in to design review). §II 1,000-100,000 band. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting only applicants in a given year would be smaller but fall in the same §II band.
+```
 
 ---
 
@@ -301,6 +339,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Codified Ordinances Ch. 1309 / Zoning Code design-review standards; City Charter; the building-permit authority (separate; holds permits and penalties).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is to approve, condition, or deny exterior design; the Board levies no fines, issues no permits, and detains no one. Exclusions reconstructed from the separation of design review and building enforcement. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could read design conditions as effectively coercive over owners; the record bounds it to a design precondition.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 *All thresholds below are third-party reconstructed candidates (produced_by: ai). They are not thresholds declared or adopted by the authority.*
@@ -380,6 +437,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): Ch. 1309 (incl. §1309.05 self-interest disqualification); design-review standards; Ohio Public Records Act.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on agency-impairment (inconsistent or arbitrary design denials without an accessible appeal); §1309.05 conflict-of-interest disqualification is the relevant safeguard. No direct bodily/ecological harm. No adjudicated harm asserted. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat design review as low-harm aesthetic regulation; the record frames inconsistent denial plus appeal access as the candidate threshold.
+```
 
 ---
 
@@ -464,6 +540,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Shaker Heights appeal route for design determinations; ORC Ch. 2506 (administrative appeal to the Court of Common Pleas); City Council (sets the standards).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from appeal of an ABR determination and R.C. 2506 judicial review in Common Pleas, independent of the Board. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight a city appeal body as less independent than the courts; the record records the R.C. 2506 route as the independent backstop.
+```
 
 ---
 
@@ -559,6 +654,25 @@ STOP PATH 3
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City planning/building administration (staff support; operational); the building-permit authority (downstream operationalizer of ABR approval, R60); Ch. 1309.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: planning staff (Type 1), the building-permit authority that operationalizes ABR approval (downstream/Type 2), and the published design standards. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the permit authority as purely downstream rather than a dependency; the record notes ABR approval is a precondition the permit authority relies on.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -600,6 +714,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Published ABR agendas, minutes, and decisions (Ohio Open Meetings); Ch. 1309 design-compatibility standards.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping records are the published design-review decisions and standards; the methodology is the design-compatibility criteria. No proprietary scoring layer. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note design judgments are inherently discretionary; the record treats the published standards/decisions as the signal.
+```
 
 ---
 
@@ -655,6 +788,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Open Meetings / Public Records; ORC 2506 judicial review; City Council oversight; Ohio Auditor audit; §1309.05 self-interest disqualification (internal safeguard).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from transparency law, judicial review, Council, and the state audit (external), with §1309.05 as the internal conflict safeguard. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note available oversight is not the same as exercised oversight for routine design review.
+```
 
 ---
 
@@ -715,6 +867,25 @@ STOP PATH 3
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter / Ch. 1309 (the Board exists by ordinance; members appointed and removable, §§1309.01-.02); ORC Ch. 713.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Board does not "end" in the ordinary sense; it persists by ordinance and changes only through Council action; its determinations are project-specific. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat Council restructuring of design review as the realistic structural-change lever.
+```
 
 ---
 

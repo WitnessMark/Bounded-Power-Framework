@@ -147,6 +147,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Title 35 (esp. 3501.06: a four-member county board appointed by the Secretary of State, two from each major party; 3501.11 director/deputy of opposite parties; SOS tie-break); HAVA; the Voting Rights Act; the Cuyahoga BOE's public materials.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (registration accept/reject/cancel and list maintenance, absentee/provisional ballot adjudication, candidate/ballot-question qualification, precinct/polling administration, canvass/certification, recounts/audits) and the "direct" classification verified against ORC Title 35; the binding actions are administrative, with no power to fine, detain, or use force. The bipartisan 2-2 structure and SOS appointment/tie-break are statutory. (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the board as an indirect arm of the Secretary of State (whose representatives the members are); the record keeps "direct" because its registration/ballot rulings bind individuals.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -209,6 +228,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Cuyahoga County registered-voter rolls (~900,000) and the eligible-elector population; the record's ~1,000,000 affected / ~900,000 non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the county's registered and eligible voters (~900,000 registered); all are non-consenting in the framework's sense (registration and ballot decisions apply without opt-in). The figure anchors the §10.7 threshold range. (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to voters actually subject to a contested ruling (rejected ballot, cancelled registration) rather than the full electorate; the record uses the electorate.
+```
 
 ---
 
@@ -294,6 +332,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Title 35 (the board's enumerated powers - registration, ballot validity, candidate/question qualification under R.C. 3501.39/3513.05/Ch. 3515, canvass/certification, recount/audit); the limit that it does not adjudicate, fine, detain, or use force.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is administrative-electoral: accept/reject/cancel registrations, accept/reject absentee and provisional ballots, qualify/disqualify candidates and questions, certify results, and conduct recounts/audits - each binding on the voter or candidate but bounded by statute, SOS directive, and judicial review. (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the disenfranchisement potential (erroneous cancellation/rejection) as the operative ceiling rather than the routine administrative one; the record records both.
+```
 
 ---
 
@@ -384,6 +441,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): The disenfranchisement pathways - erroneous registration cancellation (with the restoration/appeal process), wrongful absentee/provisional rejection, and materially wrong voter information (polling locations, deadlines, ballot status); HAVA's provisional-ballot safeguard.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on disenfranchisement - elevated provisional/absentee rejection rates, registration cancellations later found erroneous, and materially inaccurate voter information; the board has no bodily or ecological harm pathway. (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note individual disenfranchisement is hard to detect in aggregate certification data; the record records the rejection/cancellation rates as the measurable signal.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -453,6 +529,25 @@ STOP PATH 3 — The bipartisan board structure (internal adversarial check)
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32 (Independent Stop Authority), R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Ohio Secretary of State (directives, tie-break, removal of members/employees); the courts (election challenges, R.C. Ch. 3515 recounts, ballot-access litigation); the bipartisan 2-2 board structure itself; HAVA/VRA.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the Secretary of State (the members are the SOS's representatives, and the SOS breaks 2-2 deadlocks and can remove members), the courts, the deliberately bipartisan board structure, and federal voting law - checks both internal (bipartisan deadlock) and external (SOS, courts). (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the SOS tie-break makes the board ultimately answerable to a partisan statewide officer; the record records both the bipartisan and the SOS-supervisory checks.
+```
 
 ---
 
@@ -535,6 +630,25 @@ STOP PATH 3 — The bipartisan board structure (internal adversarial check)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Secretary of State (directives, certification, statewide systems); the statewide voter-registration database; County Council/Executive (county funding); poll workers and vendors (election infrastructure).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the SOS's directives and statewide systems, county appropriation, the statewide registration database, and the poll-worker/vendor infrastructure that executes each election. (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the SOS relationship as supervisory rather than a dependency; the record records both the directive and the systems dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -577,6 +691,25 @@ STOP PATH 3 — The bipartisan board structure (internal adversarial check)
 ```
 
 *Rules addressed: R58, R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Voter-registration and turnout data; provisional/absentee acceptance and rejection rates; recount and post-election audit results; the certified canvass.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are registration/turnout data, ballot acceptance/rejection rates, audit and recount outcomes, and the certified canvass - largely public election data. (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note individual ballot-adjudication reasons are less transparent than aggregate counts; the record treats the public election data as the signal.
+```
 
 ---
 
@@ -633,6 +766,25 @@ STOP PATH 3 — The bipartisan board structure (internal adversarial check)
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Secretary of State (oversight, directives, audits); the courts; the bipartisan board structure; party/public observers at the count; Ohio Public Records and Open Meetings law.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from SOS supervision and audit, the courts, the bipartisan structure, party/public observation of the count, and transparency law - a dense, adversarial-by-design oversight environment. (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note partisan contestation can both strengthen and politicize this oversight; the record records the bipartisan-observation structure.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -685,6 +837,25 @@ STOP PATH 3 — The bipartisan board structure (internal adversarial check)
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Title 35 (the board persists by statute; members serve four-year terms appointed/removable by the SOS); no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The board does not "end" in the ordinary sense; it persists by statute, with members on four-year SOS-appointed terms (removable by the SOS); structural change would require state legislative action. (Sources are ORC Title 35 (esp. 3501.06), the Secretary of State's directives, and the Cuyahoga BOE's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat member replacement/removal by the SOS as the realistic turnover lever rather than any dissolution of the board.
+```
 
 ---
 

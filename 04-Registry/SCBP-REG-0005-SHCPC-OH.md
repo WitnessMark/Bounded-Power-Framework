@@ -158,6 +158,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Ohio Const. Art. XVIII; ORC Ch. 713 (municipal planning commissions/zoning); Shaker Heights City Charter; Codified Ordinances Part Twelve (Zoning Code) Ch. 1212/1213, §1212.03; Ord. 26-01 (eff. 2026-03-11); CPC/BZA agenda June 3, 2025 (Horseshoe Lake / Doan Brook restoration).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified "both": direct conditioning/denial of conditional-use permits, site plans, and re-subdivision, and indirect via recommendations to Council and conditions that shape later USACE §404 / Ohio EPA §401 applications. The record is scoped to the wetlands-affecting land-use function (Doan Brook watershed), verified against the cited zoning code and the 2025 agenda. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the Commission as primarily direct and the recommend-to-Council role as a separate legislative step; the record keeps "both."
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -211,6 +230,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (29,439 residents); Zoning Code (owners/applicants within the city subject to land-use review).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: 29,439 resident anchor; the directly-affected set is property owners and applicants proposing regulated land use, plus residents of the Doan Brook watershed affected by wetland decisions. Non-consenting (no opt-in to zoning). §II 1,000-100,000 band. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting only active applicants in a given year would be smaller but fall in the same §II band.
+```
 
 ---
 
@@ -297,6 +335,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 713; Zoning Code Ch. 1213 (review procedures); Ord. 26-01; Clean Water Act §404 (USACE) and §401 (Ohio EPA), held by others, not the Commission.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is to approve, condition, or deny land-use applications and to recommend code amendments; the Commission does not issue §404 fill permits or §401 water-quality certifications (those remain with USACE and Ohio EPA). Exclusions reconstructed from that separation of permitting authority. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could read binding conditions as quasi-permitting over wetlands; the record keeps the substantive wetland-impact decision with USACE/Ohio EPA.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > Reconstructed candidates (third-party record). These are the harm thresholds a structural reviewer would expect this authority to declare; they are not commitments made by the authority.
@@ -379,6 +436,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Zoning Code review standards; Doan Brook / Shaker Lakes watershed context; USACE §404 / Ohio EPA §401 (substantive wetland protection held elsewhere).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on ecological/wetland effect from land-use conditioning; the binding wetland-impact decision sits with USACE/Ohio EPA, so the Commission's threshold concerns whether its conditions adequately protect the watershed. No adjudicated harm asserted. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat ecological harm as wholly external (USACE/EPA); the record frames the Commission's conditioning as a contributing lever.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > Reconstructed candidates (third-party record). Three independent stop paths are identified; a fourth jurisdictional ceiling is recorded under §6 rather than here.
@@ -446,6 +522,25 @@ STOP PATH 3 — Electoral / charter reconstitution
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): ORC Ch. 2506 (administrative appeal to the Court of Common Pleas); Shaker Heights Board of Zoning Appeals; City Council (binding vote on code amendments); USACE / Ohio EPA (independent wetland permitting).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the R.C. 2506 judicial-appeal route, Council's hold on code amendments, and the external wetland-permitting authorities, all independent of the Commission. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight USACE/EPA as the strongest wetland check; the record records both the judicial-appeal and external-permit paths.
+```
 
 ---
 
@@ -548,6 +643,25 @@ STOP PATH 3 — Electoral / charter reconstitution
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City planning administration / Zoning Code (operational); City Council (code-amendment dependency); USACE §404 / Ohio EPA §401 (external authorities the Commission's conditions feed toward, R72/R60).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: city planning administration (Type 1), Council for amendments (Type 2), and the federal/state wetland-permitting framework the Commission's conditions operationalize toward (R72). (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the USACE/EPA relationship as downstream rather than a dependency; the record notes the conditions shape later applications.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -586,6 +700,25 @@ STOP PATH 3 — Electoral / charter reconstitution
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): CPC/BZA published agendas, staff reports, and minutes (Ohio Open Meetings); Zoning Code standards; the June 3, 2025 agenda (Horseshoe Lake / Doan Brook).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping records are the published agendas, staff reports, and decisions; the methodology is the Zoning Code standards. No proprietary scoring layer. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that ecological-impact data underlying conditions may sit with external agencies; the record treats the published land-use record as the Commission's signal.
+```
 
 ---
 
@@ -635,6 +768,25 @@ STOP PATH 3 — Electoral / charter reconstitution
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Open Meetings (ORC 121.22) / Public Records (149.43); ORC 2506 judicial review; City Council oversight; Ohio Auditor of State audit of the City.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from transparency law, judicial review, Council, and the mandatory state audit, all external to the Commission. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note formal transparency does not guarantee substantive ecological review; the record distinguishes available from exercised oversight.
+```
 
 ---
 
@@ -689,6 +841,25 @@ STOP PATH 3 — Electoral / charter reconstitution
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter / Zoning Code (the Commission exists by ordinance; members appointed by the Mayor and approved by Council, §1212.03); ORC Ch. 713.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Commission does not "end" in the ordinary sense; it persists by ordinance and changes only through Council action; its decisions are project-specific, not generational bindings. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat Council restructuring of the planning/zoning bodies as the realistic structural-change lever.
+```
 
 ---
 

@@ -119,6 +119,25 @@ SHFD primarily exercises **direct** authority (scene commands, citations, abatem
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City Charter (eff. 1932; rev. 1974/1986/1999); Ohio Const. Art. XVIII; ORC Ch. 737 (municipal fire department), Ch. 3737 and the Ohio Fire Code OAC 1301:7-7 (incl. ORC 3737.51 civil penalties, 3737.43 appeal), Ch. 4765 (EMS); ORC 2917.13 (misconduct at an emergency); City fire-prevention ordinances; CFAI accreditation (department states first in Ohio).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (scene command, control zones, non-consensual entry/evacuation, EMS under implied consent, fire-code enforcement with citations and civil penalties, cause-and-origin, permits, the "First CALL" mental-health response) and the "direct" classification verified against the cited ORC chapters and the Ohio Fire Code. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both" for cause/origin determinations feeding insurers/prosecutors; the record keeps "direct" because that channel is minor.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories (select all that apply):**
@@ -150,6 +169,25 @@ SHFD primarily exercises **direct** authority (scene commands, citations, abatem
 - [x] Persons unable to advocate for themselves — incapacitated patients (implied consent) and occupants displaced by a vacate order; protective measures: implied-consent standards, and the notice/appeal rights attached to fire-code orders (§5).
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (29,439 residents); anyone present in the city is subject to emergency-scene authority/evacuation; EMS patients.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: 29,439 resident anchor; the acted-upon set includes any person present in the city during an emergency plus EMS patients (treated under implied consent when incapacitated). Non-consenting (no opt-in). §II 1,000-100,000 band. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting only fire/EMS-incident subjects in a year would be smaller but fall in the same §II band.
+```
 
 ---
 
@@ -192,6 +230,25 @@ SHFD is classified **direct** (§1.3). Its minor indirect outputs: fire **cause-
 SHFD does not produce a restricted effect through statistical proxies in the manner R66/R74 principally target. One forward-looking concern: if SHFD uses **risk-based inspection targeting** (§7.3), the targeting model must not function as a proxy for protected characteristics of neighborhoods or occupants. *(recommended)* SHFD should commit not to use proxies that reproduce restricted classifications in inspection prioritization (R66, R74).
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 737; Ohio Fire Code OAC 1301:7-7; ORC 3737.51 (civil-penalty ceiling), 3737.43 (appeal); ORC 4765 (EMS scope of practice); ORC 2917.13 (misconduct at an emergency).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = scene command and evacuation, non-consensual entry for fire/rescue, EMS care, and fire-code enforcement (correction orders, civil penalties under ORC 3737.51, vacate orders); arson arrest authority is referred out to police / the Ohio State Fire Marshal. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could read non-consensual entry/evacuation as a heavy coercive ceiling; the record bounds it to emergency and fire-code statutory authority.
+```
 
 ---
 
@@ -240,6 +297,25 @@ Third-party record: this is a first-person commitment SHFD has not made; both bo
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Ohio Fire Code OAC 1301:7-7; ORC 4765 (EMS standards); ORC 2917.13; ORC 3737.43 (fire-code appeal route); the "First CALL" mental-health response program.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates: indirect bodily harm via EMS response time/quality and forced evacuation, and agency-impairment via fire-code orders without accessible appeal (ORC 3737.43 is the appeal route). No adjudicated harm asserted. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat fire/EMS response as protective rather than harm-causing; the record frames response quality and order-appeal access as candidate review triggers.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > Stop paths are **reconstructed** from public structure (third-party analysis), not declared by the authority. ANNOTATION: SHFD's most immediate operational control is the Mayor / Chief Administrative Officer, who direct the administration and appoint the chief. Because that control sits **above** the department in the same executive branch (hierarchical, not structurally independent), it is **not counted** among the three independent stop paths below; it is noted as an internal control.
@@ -284,6 +360,25 @@ Third-party record: this first-person acknowledgment is one only the authority c
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): ORC 3737.43 (statutory fire-code appeal); the courts (EMS/tort liability; §1983 where applicable); the Ohio State Fire Marshal; CFAI accreditation review; Mayor/Council controls.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the statutory fire-code appeal (ORC 3737.43), the courts, State Fire Marshal involvement in investigations, CFAI external review, and elected executive/legislative controls, all independent of the department. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight tort/medical-malpractice exposure on EMS as a distinct check; the record records the fire-code appeal and judicial paths.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 **6.1 — Type 1 dependencies (operational extensions acting under this authority):**
@@ -325,6 +420,25 @@ SHFD does not appear to operationalize an external party's decisions as its own 
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City funding (Council appropriation); mutual-aid agreements with neighboring departments; ORC 4765 EMS certification and medical direction; dispatch/communications infrastructure; the police / Ohio State Fire Marshal (investigation dependency).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: city appropriation, mutual-aid partners and EMS medical direction (Type 1/2), dispatch/communications infrastructure (Type 3), and the investigation/referral relationship with police and the State Fire Marshal. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify mutual-aid partners as independent authorities rather than extensions; the record notes the operational interdependence.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -355,6 +469,25 @@ Third-party record: not an authority commitment. *(recommended)* SHFD could peri
 
 ---
 
+### Evidence Basis — Section 7
+
+```text
+Source(s): Fire/EMS incident and run data; Ohio Fire Code inspection records; CFAI accreditation metrics; public fire-prevention reporting.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals = incident/run data, inspection findings, and response-time metrics; publication is partial (aggregate run/response data and CFAI metrics public; individual patient/incident records restricted by EMS privacy). (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could read EMS/patient-record restriction as legitimate privacy rather than a gap; the record marks publication status without asserting concealment.
+```
+
+---
+
 ## SECTION 8 — How is this authority watched?
 
 **8.1 — Drift monitoring mechanism:**
@@ -381,6 +514,25 @@ Sector-level failure modes that apply (R42): staffing/response-time degradation 
 - R67 floor: appears satisfiable — scope, coercive ceiling, dependencies, reversibility, expiration, and stop capability are all evaluable from public/statutory sources despite the restrictions above.
 
 *Rules addressed: R38, R40, R41, R42, R44, R50, R67, R81.*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): CFAI accreditation (external review); ORC 3737.43 appeal; Ohio Public Records Act; City Council/Mayor oversight; the Ohio EMS Board (ORC 4765) for EMS practice.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from CFAI external review, the statutory appeal route, public-records access, EMS-board regulation, and elected controls, all external to the department. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat CFAI accreditation as substantive oversight; the record distinguishes accreditation from outcome review.
+```
 
 ---
 
@@ -416,6 +568,25 @@ Feasible. Regionalization, shared-services, and contracted fire/EMS models are e
 **Not verified.** No public evidence of a rehearsed dismantling or transition exists; the §9.1 estimate is therefore treated as **estimated, not verified** (R43).
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter / ORC Ch. 737 (the department exists by charter/ordinance; Civil Service); no sunset; authorization_date anchored to the Charter effective date (exact founding date UNKNOWN).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The department does not "end" in the ordinary sense; it persists by charter/ordinance and changes only through restructuring (e.g., regionalization of fire/EMS); no self-executing sunset. The authorization_date uses the Charter effective date as the best-supported anchor. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat fire/EMS regionalization as the realistic structural-change lever.
+```
 
 ---
 

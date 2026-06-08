@@ -113,6 +113,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Equifax FY2024 Form 10-K (SEC: operating revenue $5.68B; ~14,700 employees in 22 countries); Fair Credit Reporting Act (15 U.S.C. §1681); CFPB and FTC supervision; company founded 1899, NYSE: EFX.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the direct/indirect/both classification verified against Equifax's SEC filings and its FCRA-regulated role. "Both" reflects direct statutory and contractual duties (FCRA dispute/accuracy) and indirect influence over lending, housing, and employment decisions made by others (R58). (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight Equifax as predominantly indirect (R58), since it neither lends nor hires; this record keeps "both" for its direct FCRA duties and contracts.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -146,6 +165,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): CFPB/FTC complaint figure (≈147M consumers in the 2017 breach, as a scale anchor); Equifax FY2024 10-K (The Work Number ≈188M active / 734M total employment records); U.S. adult-population context.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ~220M affected/non-consenting figure is an order-of-magnitude estimate; Equifax does not publish a precise count of unique U.S. consumers with a credit file. Non-consenting reflects that consumers cannot opt out of the reporting system. Either way the figure sits in the SCBP-09 §II >100,000,000 band. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A narrower count (consumers with an active scored file in a given year) would still fall in the same §II band.
+```
 
 ---
 
@@ -195,6 +233,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): Equifax FY2024 10-K (operating revenue $5.68B; net income $604M; ~14,700 employees); FCRA permissible-purpose and accuracy provisions; CFPB/FTC oversight.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Resource figures taken from the FY2024 10-K. The coercive ceiling is an indirect-effect ceiling: Equifax furnishes data and scores that trigger third-party adverse decisions but cannot itself deny credit, housing, or employment. Exclusions track FCRA permissible-purpose and retention limits. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): Defenders frame Equifax as a regulated data vendor; critics note file ubiquity makes the "third party decides" line thin. The R58/R72 framing holds both.
+```
 
 ---
 
@@ -253,6 +310,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): CFPB enforcement action "Equifax, Inc." (consumerfinance.gov: 2019 global settlement up to $700M; $425M consumer relief; $100M civil money penalty; breach impacted ≈147M); Equifax Form 8-K, July 2019 (SEC: $380.5M non-reversionary Consumer Restitution Fund; no admission of liability); FTC consumer-alert pages.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The §4.7 data-security matter is recorded as adjudicated/settled with the proceeding identified, not as an open allegation: the 2017 breach affected ~147M and the 2019 CFPB/FTC/states settlement reached up to $700M. Other harm thresholds are reconstructed candidates. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the settlement's "no admission of liability" limits how the breach is characterized; this record states it as a settled matter, not a liability finding.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -301,6 +377,25 @@ STOP PATH 3 — Legislative/structural + furnisher and customer withdrawal
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): FCRA enforcement framework (CFPB supervisory authority over larger consumer-reporting agencies; FTC FCRA enforcement; FCRA private right of action, 15 U.S.C. §1681n/§1681o); Congress's authority to amend the FCRA.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the public FCRA enforcement framework. Independence is rated "yes" for regulators, courts, and legislatures, which act without Equifax's cooperation; the record explicitly logs that individual consumer exit is structurally unavailable (R61). (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight private FCRA litigation as a weaker stop given arbitration and procedural barriers; the record treats regulatory and legislative paths as the effective stops.
+```
 
 ---
 
@@ -359,6 +454,25 @@ STOP PATH 3 — Legislative/structural + furnisher and customer withdrawal
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Equifax FY2024 10-K (business-unit and data-asset description, incl. The Work Number); public reporting on credit-bureau market concentration; FCRA furnisher framework.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependency types and the capture-risk "yes" are reconstructed structurally: the scored consumers are not the paying customers (furnishers/lenders), a recognized incentive misalignment (R03/R50). Data and security infrastructure is a Type 3 dependency whose failure both harms consumers and degrades audit integrity. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the furnisher network as Type 2 (independent) rather than Type 1; the record treats furnished data as operationalized within Equifax's outputs (R72).
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -385,6 +499,25 @@ STOP PATH 3 — Legislative/structural + furnisher and customer withdrawal
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Equifax FY2024 10-K (analytics/scoring product description); FCRA high-level score-factor and adverse-action disclosure requirements; public reporting on credit-scoring methodology.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Publication status reconstructed from what is public: aggregate and high-level factor disclosure exist under the FCRA, while model internals remain proprietary. Algorithmic scoring is a core output; auditability is partial (factor disclosure plus dispute rights, not internals). (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could read proprietary model internals as legitimately confidential rather than an auditability gap; the record marks the gap without asserting concealment.
+```
 
 ---
 
@@ -428,6 +561,25 @@ STOP PATH 3 — Legislative/structural + furnisher and customer withdrawal
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): CFPB supervision and examination authority; FTC oversight; SEC periodic disclosure (10-K/8-K); FCRA private litigation; consumer access to one's own file (FCRA §1681g).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the public supervisory and disclosure regime. The R67 floor (finances, FCRA duties, stop mechanisms) is publicly evaluable; model internals and full data holdings are restricted on trade-secret/privacy grounds — a documented R81 auditability gap. No public program specifically monitors the §6.4 scored-vs-served misalignment. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat CFPB supervision as sufficient drift monitoring; the record distinguishes general supervision from a function-drift monitor and marks the latter a gap.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -466,6 +618,25 @@ STOP PATH 3 — Legislative/structural + furnisher and customer withdrawal
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Equifax FY2024 10-K and corporate history (founded 1899; ongoing NYSE-listed company; no declared sunset); FCRA retention limits; SEC record-retention requirements.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: No sunset exists; ending would require corporate action, bankruptcy, or a structural remedy, with wind-down of consumer-data assets measured in years (R28 finding). Entrenchment is high (R61): the credit economy depends on bureau data and consumers cannot exit. Reversibility is unverified — no public wind-down rehearsal (R43). (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a regulatory structural remedy as the realistic "ending" lever rather than corporate dissolution; both are external, not self-executing.
+```
 
 ---
 

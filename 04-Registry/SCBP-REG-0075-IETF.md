@@ -122,6 +122,25 @@ Internet Society (ISOC). First meeting: 16 January 1986.
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Internet Engineering Task Force (founded 1986); it develops and publishes voluntary technical standards (RFCs and Best Current Practices) through an open working-group / IESG consensus process ("rough consensus and running code"); it issues no binding directive - its output (the IP, TCP, DNS, HTTP, and TLS families, among others) is voluntarily adopted by implementers, vendors, operators, and regulators, and that adoption determines the interoperability, security, and privacy properties of the Internet. The IAB acts as internal oversight/appeal; the IETF Administration LLC and the IRTF are scoped out.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "indirect" classification verified against the IETF process documents; under R58 a body whose standards materially shape others' decisions at global scale exercises authority despite issuing no directive. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could say the IETF has no "authority" at all (purely voluntary); the record records its R58 influence over the Internet's technical properties.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 2.1 — Affected party categories (select all that apply):
@@ -174,6 +193,25 @@ who depends on it. This places the authority in the SCBP-09 §II
       listed category as a defined population.
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Everyone who uses the Internet (indirectly, via the protocols), and directly the implementers/vendors/operators who adopt the standards; the record's estimates. Adoption is voluntary but effectively universal for core protocols.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the global Internet public indirectly and the adopting implementers/vendors/operators directly; the figure anchors the §10.7 threshold range. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to the implementer community; the record records the broader protocol-dependent public.
+```
 
 ---
 
@@ -249,6 +287,25 @@ substitute lever to compel adoption (R66, R74). ANNOTATION: this is a
 reconstructed structural commitment, not an IETF declaration.
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The IETF's function (publish technical specifications by rough consensus; it compels nothing); its "ceiling" is the practical effect of widely-adopted standards - a TLS or DNS decision shapes global security/privacy - bounded by the open process, the appeal path to the IAB, and the ultimate limit that adoption is voluntary (implementers can ignore or fork); it allocates nothing and enforces nothing.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is the practical effect of voluntarily-adopted standards, not any directive - bounded by the open consensus process, IAB appeals, and the voluntary nature of adoption. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note core-protocol decisions (TLS, DNS) carry outsized systemic weight; the record records that within the voluntary-adoption ceiling.
+```
 
 ---
 
@@ -335,6 +392,25 @@ ANNOTATION: In this third-party record every threshold below is a reconstructed 
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates, in the technical/communicative register: a standard with security or privacy weaknesses propagating globally; capture of the consensus process by dominant vendors/governments; and exclusionary effects of design choices. The IETF has taken a normative stance against surveillance - RFC 7258 (2014) declared pervasive monitoring a technical "attack" to be mitigated by protocol design. No bodily/economic coercion.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates in the technical register - propagated security/privacy weaknesses, process capture, and exclusionary design - with RFC 7258 noted as the IETF's normative anti-surveillance stance. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat standards-making as harmless; the record records the systemic security/privacy stakes and the capture risk.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ANNOTATION: The IETF has no coercive ceiling, so the operative "stop" is not stopping an enforcement action but stopping a standard from having effect. All three declared paths are external to the IETF and require no IETF cooperation, which is the basis for their independence (see §5.5).
@@ -410,6 +486,25 @@ STOP PATH 3 — Adoption of a competing standard from another body
       registry, and a third party cannot assert it on the IETF's behalf.
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The open consensus process itself (anyone can participate; rough consensus is required); the IESG and the IAB (appeals); the voluntary nature of adoption (the ultimate check - bad standards aren't adopted); competing standards bodies (W3C, IEEE, 3GPP); and implementer/operator choice.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the open consensus process, IESG/IAB appeals, voluntary adoption, competing standards bodies, and implementer choice - voluntary adoption being the ultimate check. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note dominant implementers can shape outcomes via participation; the record records the open process as the designed safeguard.
+```
 
 ---
 
@@ -506,6 +601,25 @@ nearest relationship is the IANA function it relies on, addressed in
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The voluntary participation of the technical community; the willingness of implementers to adopt; the IETF Administration LLC (logistics/funding, scoped out); the broader standards ecosystem; the legitimacy of "rough consensus."
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: voluntary technical participation, implementer adoption, the administrative LLC (scoped out), the standards ecosystem, and the legitimacy of rough consensus. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the IETF's authority is entirely adoption-dependent; the record records that as its defining dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 7.1 — Declared metrics:
@@ -540,6 +654,25 @@ in no formal metric. Disclosed here as a §7.2 signal.
       comparable to its declared process by any external party.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The published RFC/BCP series; working-group archives and mailing lists; IESG/IAB actions.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are the published RFC/BCP series, the working-group archives/mailing lists, and IESG/IAB actions - the IETF process is radically open and public. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the openness of the mailing-list record is itself the accountability mechanism; the record records it.
+```
 
 ---
 
@@ -595,6 +728,25 @@ not as current findings of wrongdoing.
       IETF assertion.
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The technical community itself (open participation); the IAB; implementers and operators; other standards bodies; security researchers.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the open technical community, the IAB, implementers/operators, other standards bodies, and security researchers - transparency is the accountability mechanism. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note peer scrutiny of drafts is the core check; the record records the open participation.
+```
 
 ---
 
@@ -654,6 +806,25 @@ Not attempted. No public record of a rehearsed or simulated wind-down.
 The §9.1 timeline is therefore an estimate, not a verified figure (R43).
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The IETF persists as the standards body so long as the community treats its RFCs as authoritative; its influence is consent-based and could erode if implementers adopted other standards; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The IETF does not "end" in the ordinary sense; its influence is consent-based and would erode only if implementers adopted other standards. (Sources are the IETF's process documents (the RFC/BCP series and the working-group/IESG/IAB framework), verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note its authority could fade without any formal act, by loss of adoption; the record records that consent-based fragility.
+```
 
 ---
 

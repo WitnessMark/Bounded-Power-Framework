@@ -120,6 +120,25 @@ Legal-status note: The U.S. Department of Justice filed a civil antitrust lawsui
 
 Rules addressed: R04 (Authority Classification Stability), R58 (Indirect Authority Recognition).
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Visa fiscal 2025 annual report (payments-network services; 257.5B processed transactions; $14.2T payments volume; 4.9B payment credentials); Visa Rules and Policy public page.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the direct/indirect/both classification reconstructed from Visa's public corporate disclosures and rules page. Classified "both" because Visa imposes binding network rules on its direct clients and indirectly shapes issuer, acquirer, and merchant decisions (R58).
+Alternative Interpretation (optional): A reviewer could read Visa as primarily "direct" toward contracted participants and "indirect" only toward end users; this record uses "both" to capture both surfaces.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 2.1 — Affected party categories (select all that apply):
@@ -166,6 +185,25 @@ The estimate is intentionally conservative relative to Visa’s 4.9 billion cred
           Persons dependent on caregivers, benefit administrators, social-service agencies, emergency transactions, or assisted payment arrangements can be indirectly affected by payment-network availability. Visa-specific public protections are incomplete from public sources. UNKNOWN.
 
 Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Visa fiscal 2025 annual report (4.9B credentials; operations in 200+ countries and territories); public reporting on global cardholder and merchant reach.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected (4.9B) and non-consenting (~1B) population figures are order-of-magnitude estimates derived from credential counts and global reach, not from a Visa disclosure of unique affected persons. The non-consenting figure approximates those without a functionally equivalent non-Visa alternative at the point of transaction.
+Alternative Interpretation (optional): A narrower count (e.g. active cardholders in a given period) would still fall in the same SCBP-09 §II population band (>100,000,000).
+```
+
+---
 
 ## SECTION 3 — What can it do, and what can it not do?
 
@@ -288,6 +326,25 @@ Visa cannot directly produce state coercion, criminal punishment, formal legal e
 
 Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Visa fiscal 2025 annual report ($40.0B net revenue; 257.5B transactions; 4.9B credentials); Visa Rules; DOJ 2024 civil antitrust complaint (debit network markets) — alleged, pending.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive and resource ceilings are largely UNKNOWN because limits depend on confidential contractual terms, jurisdiction, and rulebook provisions; the stated ceilings are third-party reconstructed stop-review triggers. The §3.4 procedural-exclusion note records the DOJ 2024 antitrust allegations as pending, not as a finding.
+Alternative Interpretation (optional): Defenders frame network rules as voluntary contract terms; critics frame Visa's scale as making participation non-optional. The record holds both through the R72/indirect framing.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 4.1 — Bodily harm threshold:
@@ -389,6 +446,25 @@ Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fr
           Third-party public-source record. Visa has not filed this record and has not made a SCBP threshold-change-log commitment. Candidate threshold modifications should be logged by the registry if adopted at filing or renewal.
 
 Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): Visa fiscal 2025 annual report; Visa Rules; public reporting on payment-access exclusion cases; Visa public sustainability/infrastructure disclosures for the R82 reasoning.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: All harm thresholds are third-party reconstructed candidates, not Visa-declared. Direct bodily and ecological harm are marked Not applicable / None for Visa's direct authority; indirect pathways (payment denial affecting essentials; data-center and energy footprint) are flagged as contestable. No adjudicated harm finding is asserted.
+Alternative Interpretation (optional): A reviewer could treat the indirect bodily-harm and ecological pathways as out of scope for a payment network; this record retains them as monitored exposures under §4.7 and the R82 contestability note.
+```
+
+---
 
 ## SECTION 5 — What stops it?
 
@@ -503,6 +579,25 @@ Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Thresh
       Third-party public-source record. Visa has not filed an SCBP acknowledgment. The registry can still accept third-party trigger filings and treat public-source evidence as structurally relevant.
 
 Rules addressed: R15 (Independent Stop Authority), R29 (Stop Requirement), R30 (Redundant Stop Capacity), R31 (Trigger Accessibility), R32 (Stop Friction Prohibition), R33 (No Penalty for Good-Faith Challenge), R34 (Aggregation Trigger), R40 (Public Challenge Path).
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Public mandates of the named regulators (DOJ Antitrust Division, FTC, Federal Reserve, CFPB, state attorneys general, European Commission, UK PSR/CMA); the public litigation record; Visa's status as an SEC-listed company.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the public regulatory and litigation landscape. Independence is rated "partial": regulator and court paths are structurally independent, while participant-exit and corporate-governance paths are constrained by network effects and remain inside the firm. No-penalty confirmation could not be made because Visa has not filed this record.
+Alternative Interpretation (optional): A reviewer may weight participant exit as a stronger stop than this record allows; the "partial" rating reflects the network-effect lock-in noted in §5.7.
+```
+
+---
 
 ## SECTION 6 — What does it depend on?
 
@@ -639,6 +734,25 @@ Rules addressed: R15 (Independent Stop Authority), R29 (Stop Requirement), R30 (
 
 Rules addressed: R55 (Fragmentation), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R64 (Dependency Disclosure), R66 (Anti-Proxy), R72 (Type 1 Dependency Binding Rule), R73 (Type 3 Dependency Protection).
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Visa fiscal 2025 annual report (net revenue earned primarily from issuers and acquirers; transaction- and volume-based consideration); public description of VisaNet and processing infrastructure.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependency counts (Type 1/2/3) and the capture-risk identification are reconstructed structurally. No single funding source above 33% is disclosed, but issuer/acquirer concentration and infrastructure that cannot be replaced within 90 days support a capture-risk "yes." Funding-concentration percentage is UNKNOWN (not disclosed by client or client class).
+Alternative Interpretation (optional): A reviewer could decline a capture-risk finding absent a disclosed >33% source; this record records it on structural (infrastructure non-substitutability) grounds rather than funding concentration.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 7.1 — Declared metrics:
@@ -768,6 +882,25 @@ Yes. Indirect signals likely include client importance, transaction volume, merc
           Third-party public-source record. Visa has not filed an SCBP commitment. Public filings, regulatory oversight, audits, client monitoring, and litigation provide partial outcome review, but no public SCBP-aligned process was identified that compares observed outcomes to a declared full metric set and surfaces discrepancies as a framework finding.
 
 Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Visa fiscal 2025 annual report (aggregate transaction, volume, and credential metrics); Visa Rules and public product/dispute documentation.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The publication-status columns (aggregate / individual / methodology) are reconstructed from what Visa discloses publicly: aggregate scale metrics are published, while authorization, fraud, and dispute methodology are Partial/UNKNOWN. No individual-case metric publication is asserted.
+Alternative Interpretation (optional): A reviewer could read the fraud and risk methodology as legitimately confidential rather than a disclosure gap; the record marks it Partial/UNKNOWN without asserting concealment.
+```
+
+---
 
 ## SECTION 8 — How is this authority watched?
 
@@ -903,6 +1036,25 @@ Sources of restriction include privacy law, cybersecurity risk, trade-secret pro
 Auditability mitigation from public sources is partial. Existing mitigation includes SEC disclosures, regulator access, litigation discovery, client-specific reporting, public rules, audits, certifications, privacy rights in some jurisdictions, and public enforcement actions. SCBP gap: no public mechanism ensures that a structurally independent reviewer can see enough restricted material to verify scope, harm thresholds, dependencies, model performance, and stop capability without exposing security-sensitive or legally restricted information.
 
 Rules addressed: R38 (Transparency Sufficiency), R41 (Drift Detection), R42 (Structural Failure Memory), R44 (Systemic Risk Audit), R67 (Minimum Auditability Floor), R81 (Adversarial Auditability).
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): SEC annual and quarterly filings; public-company governance disclosures; the public regulator-supervision and enforcement record; Visa Rules updates.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: No SCBP-specific drift or capture monitor was identified in public sources; the existing monitors (SEC disclosure, board governance, regulators, litigation) are reconstructed from the public record. Internal monitoring frequency and thresholds are UNKNOWN.
+Alternative Interpretation (optional): A reviewer could treat existing securities and governance oversight as sufficient drift monitoring; the record distinguishes general corporate oversight from an SCBP function-drift monitor and marks the latter absent.
+```
+
+---
 
 ## SECTION 9 — How does it end?
 
@@ -1045,6 +1197,25 @@ Replacement is feasible only through staged migration to alternative card networ
 UNKNOWN. Public sources indicate that Visa maintains operational resilience and network availability practices, but no public source reviewed identifies a full Visa-network dismantling rehearsal or complete SCBP-style shutdown simulation. Therefore, the timeline in §9.1 is estimated, not verified.
 
 Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Reversal), R65 (Derived Output Expiration).
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Visa corporate history and SEC filings (Visa Inc. corporate formation era; authorization_date 2007-10-03); the absence of any public sunset or dissolution mechanism.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Expiration is UNKNOWN / indefinite: Visa is an ongoing public corporation with no declared sunset. The "ending" pathways (dissolution, regulatory breakup, acquisition, charter change) are reconstructed as structural possibilities, not declared commitments. The 2007-10-03 authorization_date reflects corporate formation, not an SCBP authorization with a fixed term.
+Alternative Interpretation (optional): A reviewer could treat regulatory divestiture (e.g. an antitrust remedy) as the realistic "ending" lever rather than corporate dissolution; both are recorded as external, not self-executing.
+```
+
+---
 
 ## SECTION 10 — Authorization, renewal, and trigger declarations
 

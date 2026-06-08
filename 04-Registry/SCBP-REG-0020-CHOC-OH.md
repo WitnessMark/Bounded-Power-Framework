@@ -174,6 +174,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City of Cleveland Division of Correction statement (jail operations closed; the House of Correction stopped receiving inmates March 15, 2018); the 2017 Cleveland-Cuyahoga County consolidation agreement; ORC Ch. 753 and §753.04 (municipal correctional facilities); Cleveland Codified Ordinances.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The authority is dormant - the City's jail operations are closed and City detainees are now confined at the Cuyahoga County Corrections Center under an intergovernmental contract; the closure (Mar 15, 2018) and transfer are verified against public sources. The record describes the municipal confinement authority as it operated and as the City retains it in dormant form. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could question recording a dormant authority at all; the record retains it because the City keeps the statutory confinement authority and could resume direct operation.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -248,6 +267,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor), R02 (Confinement Purpose Limit).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The former committing tribunals (Cleveland Municipal Court and others) and the categories of persons confined (misdemeanants, certain pretrial detainees); the current population is UNKNOWN because direct operations are closed.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: When operational, the acted-upon set was persons committed on a mittimus for municipal sentences plus certain pretrial detainees; the current directly-confined population under this authority is effectively zero/UNKNOWN, since confinement is now executed at the county facility. Confined persons are wholly non-consenting. The record routes to review on population given the dormant status. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could set the population to zero given closure; the record marks it UNKNOWN to preserve the dormant-but-retained authority framing.
+```
 
 ---
 
@@ -347,6 +385,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 753 / §753.04 (municipal confinement authority); ORC 2929.24 (first-degree-misdemeanor jail term capped at 180 days; aggregate terms for multiple offenses); the mittimus/commitment process.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The coercive ceiling (as operated and retained) is physical confinement of misdemeanants for the statutory term plus holding certain pretrial detainees; it could not exceed the statutory misdemeanor maxima. The ceiling is currently dormant and exercised on the City's behalf by the county facility. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the ceiling as effectively nil while dormant; the record records the retained statutory ceiling that would apply on resumption.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: The thresholds below are candidate thresholds reconstructed by the producing party (produced_by: ai). They are not commitments the authority has made. They describe excess harm beyond the normal, expected cost of lawful confinement, and apply to the mechanism as it operated and as it would apply if the City resumed direct operation. Where confinement of City detainees is currently executed at the Cuyahoga County Corrections Center (§6.8), the operational monitoring of these conditions is presently the county facility's; this record does not attribute the county facility's conditions to this authority.
@@ -410,6 +467,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R02 (Confinement Purpose Limit).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): In-custody death/injury benchmarks for comparable Ohio municipal/county jails; medical-care, mail/phone/visitation, and records-retention standards; the explicit non-attribution of the county facility's conditions to this authority.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates describing excess harm beyond lawful confinement (in-custody death rate, denial of timely medical care, communication restriction, records retention, confinement labor), applicable to the mechanism as it operated and if the City resumed operation. The record explicitly does NOT attribute the Cuyahoga County Corrections Center's documented conditions to this dormant authority, locating present operational monitoring with the county facility. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the harm is presently borne at the county facility (which has a documented conditions record); the record records that pointer in §6 without attributing it here.
+```
 
 ---
 
@@ -488,6 +564,25 @@ STOP PATH 3 — State jail-standards enforcement (ODRC)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): City of Cleveland legislative/executive action (Council vote / executive decision - observed: the 2017-2018 consolidation actually stopped operations); judicial order (Cleveland Municipal Court, Common Pleas, or a federal court on a conditions/consent-decree basis).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed and partly observed: City legislative/executive action (which in fact closed the facility in 2018, demonstrating the path is operative) and judicial orders on confinement conditions. The legislative/executive path is internal to the City (independence partial); judicial orders are external. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that City self-stopping is not independent oversight; the record records the 2018 closure as observed evidence the path works while flagging its internal character.
+```
 
 ---
 
@@ -607,6 +702,25 @@ STOP PATH 3 — State jail-standards enforcement (ODRC)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The intergovernmental contract with Cuyahoga County (the Cuyahoga County Corrections Center now executes confinement of City detainees, R60); City funding; ORC Ch. 753 authority.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The dominant dependency is now the Cuyahoga County Corrections Center, which operationalizes the City's confinement under the consolidation contract (R60); the City retains the statutory authority and funding relationship. Verified against public sources. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the county facility as a substitute authority rather than a dependency; the record records the contractual operationalization (R60).
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -649,6 +763,25 @@ STOP PATH 3 — State jail-standards enforcement (ODRC)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The former custody/booking and commitment records; the intergovernmental contract terms; any City reporting on detainees held at the county facility.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: While operational, decision-shaping inputs were commitment/mittimus records and custody data; the current signals are the consolidation-contract terms and whatever the County reports on City detainees. No proprietary scoring layer. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that, dormant, the authority produces no current operational metrics; the record records the historical record set and the contract.
+```
 
 ---
 
@@ -707,6 +840,25 @@ STOP PATH 3 — State jail-standards enforcement (ODRC)
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Ohio Department of Rehabilitation and Correction (jail inspection/standards); the courts (conditions litigation; the U.S. Marshals Service report on the county facility); City Council; the intergovernmental contract's oversight terms; the Ohio Public Records Act.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from state jail-inspection standards (ODRC), the courts, Council, and the contract - though, dormant, the City's own facility is not currently inspected; operational oversight now attaches to the county facility. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that consolidation shifted the oversight locus to the county facility and its inspectors; the record records that shift in §6.
+```
 
 ---
 
@@ -782,6 +934,25 @@ STOP PATH 3 — State jail-standards enforcement (ODRC)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The 2017 consolidation agreement and the March 15, 2018 cessation of inmate intake; ORC Ch. 753 (the authority persists in statute; the City could resume or formally dissolve it).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: This authority has, in the ordinary sense, already largely "ended" operationally - direct operations ceased in 2018 - while the statutory confinement authority is retained in dormant form and could be resumed or formally dissolved by City action. (The authority's closure and the transfer of confinement to the county facility are verified against public sources; thresholds describe the dormant authority as it operated; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the 2018 closure as a de facto ending and recommend formal dissolution; the record records the dormant-but-retained status.
+```
 
 ---
 

@@ -149,6 +149,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The court's general-jurisdiction trial authority (felony-criminal + major-civil) through 34 elected judges; sentencing up to LWOP and, in aggravated murder, death (R.C. 2929.03-2929.04, mandatory Ohio Supreme Court review); pretrial detention/bond/conditions incl. GPS (R.C. 2937; Crim.R. 46); the Justice Center, 1200 Ontario St.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (adjudicate guilt; sentence up to LWOP/death; order detention/bond/release conditions; impose fines/restitution/community control/protection orders/license restrictions; revoke community control) and the "direct" classification verified against Ohio statute and rule; the court issues binding orders directly, though sentences are executed by ODRC (incarceration) or the State (capital), not the court. (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the court's coercion is executed by others (ODRC/sheriff); the record keeps "direct" because its judgments are themselves the binding directive.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -217,6 +236,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Parties before the court (criminal defendants, civil litigants) for Cuyahoga County; the record's affected/non-consenting estimates.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is criminal defendants and civil parties whose cases fall within the court's general jurisdiction; criminal defendants are wholly non-consenting. The figure anchors the §10.7 threshold range. (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish criminal from civil parties (different consent postures); the record uses the combined party population.
+```
 
 ---
 
@@ -323,6 +361,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): R.C. 2929.03-2929.04 (sentencing incl. LWOP and capital, with mandatory Ohio Supreme Court review of death sentences); R.C. 2937 / Crim.R. 46 (detention, bond, conditions, GPS); the court's fine/restitution/community-control/protection-order powers; the limit that sentences are executed by ODRC/the State.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is among the heaviest in the registry - adjudicate guilt and impose deprivation of liberty up to LWOP, and in aggravated murder a death sentence (subject to mandatory Ohio Supreme Court review), plus pretrial detention and a range of civil/criminal orders - bounded by statutory ranges, the rules of procedure, and appellate review. (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out the capital sentence as a categorically distinct (irreversible) ceiling; the record records it within the sentencing power with its mandatory-review safeguard.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > **ANNOTATION:** All thresholds below are third-party reconstructions offered as candidate stop-review conditions a reviewer could adopt — not commitments the court has made. Per the framework's note on authorized harm, ordinary lawful consequences of conviction (a lawful prison term within range, a lawful civil judgment) are the cost of operation; the thresholds target *excess* — preventable, erroneous, or disparate harm.
@@ -409,6 +466,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07, R08, R21, R22, R78, R82.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): In-custody death/serious-harm rates among pretrial detainees held on the court's detention/bond decisions (the county jail's documented record); felony convictions/civil judgments reversed or vacated on appeal for due-process error vs the peer Ohio common-pleas rate; defendants proceeding without counsel at a critical stage; felony collateral consequences (generational binding).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess - indirect bodily (in-custody deaths/serious harm among pretrial detainees the court ordered held, given the documented jail conditions), agency impairment (reversal rates above the peer multiple; uncounselled defendants at critical stages), and generational binding (long-duration felony collateral consequences). The court does not apply force directly; the detention pathway runs through the jail. (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attribute in-custody harm to the jail rather than the court's bond decision; the record records the bond/detention decision as the indirect pathway.
+```
 
 ---
 
@@ -507,6 +583,25 @@ STOP PATH 4 — Electoral non-renewal and removal
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Appellate review (the Ohio Eighth District Court of Appeals; the Supreme Court of Ohio, with mandatory review in capital cases); recusal/disqualification; the jury; habeas corpus; the Ohio judicial-conduct system; the electorate (judges are elected).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from appellate review (mandatory in capital cases), the jury, habeas, judicial-conduct discipline, recusal, and judicial elections - a dense, layered set of checks on individual judges and outcomes. (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note appellate review corrects outcomes after the fact rather than preventing them; the record records the layered review structure.
+```
 
 ---
 
@@ -618,6 +713,25 @@ STOP PATH 4 — Electoral non-renewal and removal
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The prosecutor and defense bar (the adversarial inputs); ODRC and the sheriff (which execute sentences/detention); county and state funding; the jury pool; the appellate courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the adversarial parties that frame cases, ODRC/sheriff to execute its orders, court funding, the jury pool, and the appellate structure above it. (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat ODRC/sheriff as downstream executors rather than dependencies; the record records the execution dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -664,6 +778,25 @@ STOP PATH 4 — Electoral non-renewal and removal
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The public docket and case records; sentencing data; appellate reversal rates; pretrial-detention/bond data; capital-case review records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the public docket, sentencing and bond data, and appellate-reversal records - court proceedings and judgments are largely public (Ohio open-courts and public-records norms). (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note sentencing disparity is measurable only in aggregate; the record treats the public record as the signal.
+```
 
 ---
 
@@ -722,6 +855,25 @@ STOP PATH 4 — Electoral non-renewal and removal
 ```
 
 *Rules addressed: R38, R40, R41, R42, R44, R50, R67, R81.*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The appellate courts (incl. mandatory capital review); the Ohio judicial-conduct/disciplinary system; the public and press (open courts); the electorate; Ohio Public Records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from appellate review, judicial-conduct discipline, open-court public/press scrutiny, elections, and public records - external accountability through review and election. The judges' 2026 dispute over Justice Center conditions (resolved by a county repair commitment) illustrates the court asserting institutional independence. (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note elected judges face electoral as well as appellate accountability; the record records both.
+```
 
 ---
 
@@ -799,6 +951,25 @@ STOP PATH 4 — Electoral non-renewal and removal
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Ohio law (the court persists by statute; judges serve six-year elected terms; no sunset); elections; legislative change to the judgeship count.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The court does not "end" in the ordinary sense; it persists by statute, with judges on six-year elected terms; structural change (number of judgeships, jurisdiction) requires state legislative action. (Sources are the cited ORC/Crim.R. provisions defining the court's jurisdiction and the appellate structure, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat judicial elections as the operative turnover lever for individual judges rather than any dissolution of the court.
+```
 
 ---
 

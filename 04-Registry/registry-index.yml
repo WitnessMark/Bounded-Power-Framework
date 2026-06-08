@@ -1,5 +1,5 @@
 - mechanism_id: SCBP-REG-0001
-  mechanism_name: Bounded Power Project — Public Registry and Framework
+  mechanism_name: WitnessMark — Bounded Power Framework Registry
   authority_acronym: BPF
   status: ACTIVE
   filed_by: authority
@@ -27,8 +27,8 @@
   dependency_count_type3: 2
   capture_risk_identified: true
   registered_date: 2026-05-05
-  snapshot_date: 2026-05-25
-  last_reviewed_date: 2026-05-25
+  snapshot_date: 2026-06-08
+  last_reviewed_date: 2026-06-08
   record_version: v1
   file: SCBP-REG-0001-BPF.md
   path: 04-Registry/SCBP-REG-0001-BPF.md

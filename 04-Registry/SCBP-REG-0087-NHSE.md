@@ -109,6 +109,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): NHS England (formally the NHS Commissioning Board, created by the Health and Social Care Act 2012, operational 2013; an executive non-departmental public body of the DHSC); it plans and commissions health services, allocates NHS budgets to regions and Integrated Care Boards (ICBs), performs specialised commissioning, sets standards/targets, oversees NHS trusts/providers, and holds responsibility for NHS data/IT and elements of clinical training - determining what services are funded and to what standard for England's population, delivered through commissioners and providers. In March 2025 the UK government announced NHSE's abolition and its re-absorption into the DHSC over ~2 years.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "both" classification verified against the 2012/2022 Acts; direct over commissioners/providers (budgets, standards, oversight), indirect (R58) over the population whose care is shaped by what is commissioned. The announced 2025 abolition is verified against public reporting. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify it indirect-only (a commissioner, not a provider); the record keeps "both" because its budget/standards/oversight directives bind NHS bodies.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -138,6 +157,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Directly, the ICBs, NHS trusts, and providers it funds and oversees; indirectly, the ~57 million people of England whose access and standard of care it shapes; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the ICBs/trusts/providers directly and the population of England indirectly - the top aggregate bracket. The figure anchors the §10.7 threshold range. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to the commissioned bodies; the record records the population whose care is shaped.
+```
 
 ---
 
@@ -186,6 +224,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): NHSE's commissioning powers (allocate NHS budgets; commission services including specialised commissioning; set standards and targets; oversee trusts/providers); the bounds of the Secretary of State/DHSC (which directs and is now abolishing it), the Treasury (funding), Parliament (legislation), NICE (cost-effectiveness), and the CQC (quality); the fact that it does not itself treat patients.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is an allocation/commissioning power that determines what is funded for England, bounded by the DHSC/Secretary of State, the Treasury, Parliament, NICE, and the CQC; commissioners and providers deliver care. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note its allocation choices function as de facto rationing; the record records this within the commissioning ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -228,6 +285,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07, R08, R21, R22, R78, R82.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: allocation/rationing decisions that limit access or set standards below need (waiting-time targets, funding restrictions); commissioning failures; and the disruption risk of the current re-organisation itself (the abolition/transition, with ICB running-cost cuts of ~50% and large headcount reductions, carries documented service-disruption risk). The register is allocation/standard-setting, not bodily coercion.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - allocation/rationing limits, commissioning failures, and the documented disruption risk of the in-progress abolition/transition - in the allocation register, not bodily coercion. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note many funding limits originate with the Treasury/government; the record records NHSE's commissioning role and the transition-disruption risk.
+```
 
 ---
 
@@ -275,6 +351,25 @@ STOP PATH 3 — Independent regulation and oversight
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32, R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Secretary of State and DHSC (which direct it - and, as of March 2025, are abolishing it); Parliament (the legislation required to formalise abolition); the Treasury; NICE and the CQC; and judicial review and patient complaint/appeal mechanisms. NHSE was created in 2012 to be semi-independent of ministers; the 2025 abolition reverses that, returning commissioning to direct government control.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the DHSC/Secretary of State (now abolishing it), Parliament, the Treasury, NICE and the CQC, and judicial review - with the 2025 abolition noted as reversing the 2012 independence. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could debate whether re-absorption increases or reduces accountability; the record records the abolition as reversing the 2012 independence.
+```
 
 ---
 
@@ -327,6 +422,25 @@ STOP PATH 3 — Independent regulation and oversight
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Government funding (the Treasury/DHSC settlement); the legal framework (the 2012/2022 Acts); the ICBs and provider trusts that deliver; the NHS workforce; and political direction.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: government funding, the statutory framework, the ICBs/trusts that deliver, the workforce, and political direction. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note its dependence on Treasury funding bounds everything it commissions; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -351,6 +465,25 @@ STOP PATH 3 — Independent regulation and oversight
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Budget allocations; waiting-time and performance targets; commissioning decisions; and the transition/transformation plans.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are budget allocations, waiting-time/performance targets, commissioning decisions, and the transition plans - NHSE's performance data is public. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note waiting-time targets are the most visible performance signal; the record records them.
+```
 
 ---
 
@@ -393,6 +526,25 @@ STOP PATH 3 — Independent regulation and oversight
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The DHSC and Secretary of State; Parliament (and the Health and Social Care Select Committee); the National Audit Office; the CQC; and the press; during the transition the DHSC transformation team is the proximate overseer.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the DHSC/Secretary of State, Parliament and its select committee, the NAO, the CQC, and the press - with the DHSC transformation team the proximate overseer during the transition. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the abolition shifts oversight from an arms-length body toward direct ministerial control; the record records that shift.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -432,6 +584,25 @@ STOP PATH 3 — Independent regulation and oversight
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): NHSE is being abolished (announced March 2025) and re-absorbed into the DHSC over ~2 years; this is a concrete, in-progress ending - its functions revert to direct government control, requiring legislation to complete; a near-term sunset by design rather than indefinite persistence.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Unlike most authorities, NHSE has a concrete, in-progress ending: the announced 2025 abolition and re-absorption into the DHSC over ~2 years, requiring legislation to complete. (Sources are the Health and Social Care Act 2012 / Health and Care Act 2022 framework and public reporting on the 2025 abolition, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the functions persist (in the DHSC) even as the body ends; the record records the dissolution of the independent body.
+```
 
 ---
 

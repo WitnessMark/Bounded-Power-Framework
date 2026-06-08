@@ -136,6 +136,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City of Shaker Heights Police pages and Chief's bio (Chief Wayne D. Hudson, sworn Jan 23, 2023; three bureaus); CALEA accreditation (since 1989, first agency in Cuyahoga County); ALPR General Order GO6124 (Flock, eff. June 12, 2023); ORC municipal police powers; City Charter; Codified Ordinances (General Offenses / Traffic Code).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (stop/detain/arrest, force including deadly force under constitutional limits, citations, searches, SWAT/EOD, ALPR data) and the "direct" classification verified against city sources and CALEA; the ALPR/Flock feed is an external-vendor output operationalized under R72. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both" for the ALPR/data channel; the record keeps "direct" because the core function is the direct exercise of coercive force.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -191,6 +210,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (~29,000 residents); Chief Hudson statement (~84% of citations issued to non-residents, Fox 8, May 2023); ALPR/Flock data capture beyond city limits.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~29,000 is a conservative resident floor; the acted-upon population is larger (most citations go to non-residents; ALPR captures persons beyond the city) and cannot be bounded from public sources. Non-consenting (no opt-in to policing). §II 1,000-100,000 band (access-favorable). (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Using the true acted-upon population would raise the count; the resident floor is used as the conservative anchor.
+```
 
 ---
 
@@ -275,6 +313,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC municipal police/arrest/use-of-force provisions; constitutional search-and-seizure limits; Codified Ordinances (General Offenses / Traffic); felony referral to the Cuyahoga County Prosecutor and Court of Common Pleas; misdemeanor adjudication in the Shaker Heights Municipal Court; CALEA agency profile (~64 sworn officers + 38 support/part-time).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = arrest, detention, and force (including deadly force under constitutional limits); the department charges and refers but does not adjudicate or impose criminal penalty (the courts do). Staffing ~64 sworn (CALEA profile); budget and data-volume otherwise UNKNOWN. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat ALPR/data reach as part of the ceiling; the record records it as an R72 data surface in §6.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: Every threshold below is a third-party **candidate** reconstruction (`produced_by: ai`), not a threshold the department has adopted. Per the bundle's accuracy guards, none of these is presented as an authority commitment. They are stated as measurable conditions so that they could function as stop-review triggers if adopted.
@@ -346,6 +403,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): ORC use-of-force/arrest law and constitutional limits; ALPR General Order GO6124 (annual review; retention); the department's Crisis Intervention / mental-health response; Nov 22, 2021 Council public-comment matter (treatment of young Black bicycle riders, referred to the city DEI committee).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on use-of-force / in-custody-injury rates, ALPR data retention (informational sovereignty), and equitable-treatment concerns; the 2021 matter is a public-comment item under review, not an adjudicated finding. No adjudicated harm asserted. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat ALPR as legitimate law-enforcement tooling rather than a sovereignty threshold; the record frames unbounded retention as the candidate trigger (GO6124 sets annual review).
+```
 
 ---
 
@@ -426,6 +502,25 @@ STOP PATH 4 (additional)
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Shaker Heights Municipal Court (adjudication of charges); Cuyahoga County Prosecutor / Court of Common Pleas (felonies); the courts and civil-rights litigation (42 U.S.C. §1983); CALEA accreditation review; the Mayor (appoints/removes the Chief) and Council (budget).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the courts (charge adjudication, civil-rights suits), CALEA external review, and the elected executive/legislative controls; courts are independent of the department. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight §1983 litigation and the courts above accreditation review; the record records both the internal-accreditation and external-judicial paths.
+```
 
 ---
 
@@ -521,6 +616,25 @@ STOP PATH 4 (additional)
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City funding (general fund; Council appropriation); the ALPR vendor (Flock) platform (R72 external operationalization; GO6124); the Shaker Heights Municipal Court and County Prosecutor (adjudication dependencies); records/evidence systems.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: city appropriation, the third-party ALPR/Flock platform whose alerts the department operationalizes (R72), the courts/prosecutor for disposition (Type 2), and evidence/records systems (Type 3). Capture surface: vendor dependence on the ALPR platform. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the ALPR vendor as a Type 1 extension rather than Type 3 infrastructure; the record uses the R72 external-operationalization framing.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -561,6 +675,25 @@ STOP PATH 4 (additional)
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): ALPR General Order GO6124 (data capture/retention); CALEA-required written directives and records; the Chief Hudson citation statistic (Fox 8, 2023); department incident and use-of-force records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals = ALPR reads/alerts, warrant/criminal-history queries, and incident data; publication is partial (aggregate statistics and CALEA directives public; individual records restricted). (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could read ALPR/query data as legitimately restricted; the record marks the publication gap without asserting concealment.
+```
 
 ---
 
@@ -634,6 +767,25 @@ STOP PATH 4 (additional)
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): CALEA accreditation (independent external review since 1989, including community listening sessions); the Shaker Heights Municipal Court; Ohio Public Records Act; City Council/Mayor oversight; the city DEI committee/officer (2021- ).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from CALEA external review, the courts, public-records access, the elected Mayor/Council, and the city DEI review process; no standing independent civilian-review board was identified in public sources. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat CALEA accreditation as substantive oversight; the record distinguishes accreditation (process/standards) from outcome review of specific incidents.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 > ANNOTATION: Municipal policing in Shaker Heights is a permanent charter function; it is not currently structured to expire. The reconstruction below distinguishes the discretionary, more-reversible components (notably the ALPR program) from the entrenched core (the department itself).
@@ -689,6 +841,25 @@ STOP PATH 4 (additional)
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter and ORC Ch. 737 (the department exists by charter/ordinance under the Mayor); Civil Service rules; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The department does not "end" in the ordinary sense; it persists by charter/ordinance and changes only through executive/legislative restructuring; the Chief is appointed and removable by the Mayor. No self-executing sunset. (Sources are the cited charter/ordinance/ORC provisions and public records, with city facts verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a city decision to restructure policing (regionalization or an alternative-response model) as the realistic structural-change lever.
+```
 
 ---
 

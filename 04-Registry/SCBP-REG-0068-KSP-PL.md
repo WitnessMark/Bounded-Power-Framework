@@ -140,6 +140,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Polish Constitution (Art. 41 - detention may not exceed 48 hours before transfer to a court, which then has 24 hours to decide on provisional arrest); the Police Act (Ustawa o Policji, 1990); the Act on Direct Coercive Measures and Firearms of 24 May 2013 (means must be proportionate, necessary, and the least burdensome effective option; firearms a last resort); KSP (Komenda Stoleczna Policji / Warsaw Metropolitan Police) policing Warsaw and nine surrounding poviats - arrest/detain, use force incl. firearms, search/ID-check/seize, police assemblies (cordons/"kettling," pepper spray, batons), and operate police information/records systems (KSIP).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and the "direct" classification verified against the Polish constitutional and statutory framework; the command's coercive acts bind persons directly. As an EU member state, its policing is also subject to EU law and the ECHR. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to a single instrument (assembly policing, detention, records/surveillance); the record keeps the command-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 > ANNOTATION: A police command acts upon everyone within its territory; no one opts into being policed, so substantially the entire resident and transient population of the KSP area is the non-consenting population under §2.3 (the heightened-protection class under R26).
@@ -182,6 +201,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Residents of and visitors to Warsaw and the nine surrounding poviats; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the people of the Warsaw metropolitan policing area; the relationship is non-consenting. The figure anchors the §10.7 threshold range. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to those subject to a specific operation; the record uses the command-area reach.
+```
 
 ---
 
@@ -257,6 +295,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Constitution and the Police Act (arrest and detain within the 48-hour constitutional limit; use force including firearms within the 2013 Act's proportionality/necessity/last-resort limits; search, ID-check, and seize; police assemblies with crowd-control means; operate police records/information systems); the bounds of the Constitution, the 2013 coercive-measures Act, and (as an EU member) EU law and the ECHR.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is ordinary policing power - arrest, force incl. firearms, search/seizure, assembly policing, and records - bounded by the Constitution's 48-hour limit, the 2013 Act's use-of-force standard, and EU/ECHR law. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out firearms use and assembly policing as the heaviest edges; the record records them within the policing ceiling.
+```
 
 ---
 
@@ -355,6 +412,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates targeting EXCESS harm above lawful policing: death/serious injury from disproportionate force or firearms (against the 2013 Act's floor); detention beyond the 48-hour limit; excessive force or unlawful "kettling" in assembly policing (a documented concern in Poland, e.g., the 2020-2021 protest-policing episodes); and data/surveillance overreach via police records systems (EU data-protection limits). Measured against the statutory floor, not the authorized function.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates following the framework's convention of targeting excess harm - disproportionate force, over-long detention, assembly-policing excess, and data overreach - measured against the 2013 Act and constitutional floor. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight assembly-policing force as the most salient recent concern; the record records it among the excess-harm thresholds.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: KSP sits inside a supranational rights order, so its strongest stop paths include external European courts that no domestic actor controls — the principal structural contrast with a national police force outside such an order. The honest qualification is that during 2015–2023 Poland experienced a documented rule-of-law contraction (including the merger of the Prosecutor General with the Justice Minister, which compromised prosecutorial independence); reforms began after the change of government in December 2023. Independence and effectiveness are recorded separately.
@@ -427,6 +503,25 @@ STOP PATH 3 — Supranational European courts and mechanisms (ECtHR, CJEU, EU ru
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): The courts (the 48-hour rule, judicial review of detention, criminal liability for excess force); the Polish Commissioner for Human Rights (Rzecznik Praw Obywatelskich / RPO, the ombudsman); the prosecution service; EU law and the European Court of Human Rights (Strasbourg); the Constitution.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the courts, the RPO ombudsman, the prosecution service, and EU/ECHR review - the supranational layer being distinctive to an EU member state. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note EU/ECHR review is slow and external; the record records the domestic courts and the RPO as the front-line stops.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 > ANNOTATION: Dependencies below are reconstructed from public sources and limited to what is known and stop-path- or auditability-relevant.
@@ -490,6 +585,25 @@ STOP PATH 3 — Supranational European courts and mechanisms (ECtHR, CJEU, EU ru
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Constitution and the Police Act (authority); the national government and the Komendant Glowny Policji (command, funding); the courts (to try those it charges); records/IT infrastructure; public legitimacy.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: constitutional/statutory authority, national command and funding, the courts, the records infrastructure, and public legitimacy. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note policing by consent depends on public legitimacy; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -521,6 +635,25 @@ STOP PATH 3 — Supranational European courts and mechanisms (ECtHR, CJEU, EU ru
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Detention and use-of-force data; complaint records; RPO and court reports; assembly-policing records.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are detention and use-of-force data, complaints, and RPO/court reports - the ombudsman's and courts' findings being key external signals. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note independent RPO data is more reliable than internal figures; the record records both.
+```
 
 ---
 
@@ -559,6 +692,25 @@ STOP PATH 3 — Supranational European courts and mechanisms (ECtHR, CJEU, EU ru
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The courts; the RPO (ombudsman); the prosecution service; the European Court of Human Rights and EU bodies; Parliament; the press and civil society.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the courts, the RPO, the prosecution service, the ECtHR and EU bodies, Parliament, and the press/civil society - EU membership adds a supranational oversight layer. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the supranational ECHR layer is a distinctive external check; the record records it.
+```
 
 ---
 
@@ -608,6 +760,25 @@ STOP PATH 3 — Supranational European courts and mechanisms (ECtHR, CJEU, EU ru
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The command persists under the Police Act; its officers are subject to discipline and prosecution; structural change requires statutory action; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The command does not "end" in the ordinary sense; individual officers are subject to discipline and prosecution, while structural change requires statutory action. (Sources are the Polish Constitution (Art. 41), the Police Act and the 2013 Act on Direct Coercive Measures and Firearms, and the EU/ECHR oversight framework, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat statutory reform as the realistic structural-change lever.
+```
 
 ---
 

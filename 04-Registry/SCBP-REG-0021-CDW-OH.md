@@ -147,6 +147,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): City of Cleveland Charter and ORC (municipal waterworks; rate-setting by Council); ORC §743.04 (certification of unpaid balances as property-tax liens); Cleveland Water public reporting (1.4M customers, 80 communities, six counties, ~5,300 mi mains, 4 treatment plants, Lake Erie source; founded 1856; 10th-largest US system).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (set/bill charges, disconnect for nonpayment, certify §743.04 liens, condition restoration) and the "direct" classification verified against the cited statutes and Cleveland Water's public reporting; the scale (1.4M / 80 communities / Lake Erie / ~5,300 mi mains) is corroborated. As the sole supplier, affected parties cannot substitute another provider without vacating the property. (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the §743.04 lien channel gives the utility a property-encumbrance reach beyond simple service; the record records both disconnection and lien.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -206,6 +225,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Cleveland Water public reporting (~1.4M people across 80 communities / six counties; ~440,000 service connections; retail to 70 communities, wholesale to 7).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~1.4M is Cleveland Water's stated served population; all are non-consenting in the framework's sense because it is the sole drinking-water supplier across the service area and exit requires vacating the property. The figure anchors the §10.7 threshold range. (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Wholesale-served residents are reached indirectly through their own municipality's system; the record treats the served population as the affected set.
+```
 
 ---
 
@@ -286,6 +324,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): Cleveland City Council rate ordinances; ORC §743.04 (lien certification to the county fiscal officer; released on payment); the disconnection-after-notice process; sole-provider status.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = set water charges, disconnect for nonpayment after statutory notice, certify unpaid balances as property-tax liens (§743.04), and condition new/restored service on full payment; the lien is released on payment. Verified against the cited authority. (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank the §743.04 lien as the heaviest lever (it attaches to the property and is collected as taxes); the record records both disconnection and lien.
+```
 
 ---
 
@@ -389,6 +446,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Safe Drinking Water Act / Ohio EPA MCLs and the lead/copper action level (15 ppb 90th percentile; proposed 10 ppb); Cleveland Water's 2024 compliance (unconditioned license; lead below the action level since 1997); the lead-service-line replacement program (BIL-funded, 2023; ~178,000 possible lead lines, ~142,000 city-owned per 2024 reporting); the internal Water Review Board (not independent).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily (MCL or lead/copper action-level exceedance), agency-impairment (disconnection/lien without process; the appeal route is an internal, non-independent Water Review Board), ecological (Ohio EPA NPDES effluent limits), and generational binding (long-term bonded debt; legacy lead lines). NOTE: the record's "~30,000 city-owned lead connections remaining" is lower than Cleveland Water's 2024 public estimate of ~142,000 city-owned possible lead lines (of ~178,000 total); a reviewer should reconcile this against current program reporting. (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat lead exposure as fully managed given compliance since 1997; the record frames the remaining lead-line inventory as the live generational concern, and the specific figure needs reconciliation.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths are reconstructed from public structure, not declared by
@@ -457,6 +533,25 @@ STOP PATH 3 — Courts of competent jurisdiction
 ```
 
 *Rules addressed: R13, R15, R23, R24, R32 (Independent Stop Authority), R33.*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio EPA / U.S. EPA (Safe Drinking Water Act enforcement; the operating license); the Cuyahoga County fiscal officer/auditor (review of improperly certified liens); Cleveland City Council (rate authority); the courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from SDWA/Ohio EPA enforcement (the unconditioned operating license is revocable), county-auditor review of liens, Council rate control, and the courts; the record notes the internal Water Review Board is not independent. (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight Ohio EPA's license authority as the strongest systemic stop; the record records the regulatory, county, legislative, and judicial paths.
+```
 
 ---
 
@@ -547,6 +642,25 @@ STOP PATH 3 — Courts of competent jurisdiction
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Lake Erie as source water (Type 3 dependency); Cleveland City Council (rate-setting); the Cuyahoga County fiscal officer (lien operationalization, R60); capital financing (bonded debt) and the BIL-funded lead-line program.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: Lake Erie source water (Type 3), Council rate-setting, the county for lien collection (R60), and capital financing for infrastructure and lead-line replacement. (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat Lake Erie source-water risk (algal blooms, contamination) as an irreversible-floor concern; the record records it as a Type 3 dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -588,6 +702,25 @@ STOP PATH 3 — Courts of competent jurisdiction
 ```
 
 *Rules addressed: R58, R67, R79 (Metric Completeness), R80 (Outcome Dominance).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Water-quality monitoring and the annual Consumer Confidence (water-quality) Report; metered consumption and billing records; lead-service-line inventory data; Ohio EPA compliance reporting.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are water-quality monitoring (published annually), metered consumption/billing, the lead-line inventory, and Ohio EPA compliance data; no proprietary scoring layer. (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note household-level billing/disconnection data is less publicly visible than aggregate water-quality data; the record treats the published quality reporting as the transparency signal.
+```
 
 ---
 
@@ -645,6 +778,25 @@ STOP PATH 3 — Courts of competent jurisdiction
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio EPA (Safe Drinking Water Act oversight; annual reporting); the Cuyahoga County auditor (lien review); Cleveland City Council; the Ohio Public Records Act; the courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Ohio EPA SDWA regulation, county-auditor lien review, Council, public-records access, and the courts, all external to the utility (in contrast to the internal Water Review Board). (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note disconnection/affordability practices receive less external oversight than water quality; the record distinguishes the two.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -694,6 +846,25 @@ STOP PATH 3 — Courts of competent jurisdiction
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter/ORC (the utility exists by ordinance as a City division; no sunset); the regionalization debate (suburbs have periodically sought to regionalize the system).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The utility does not "end" in the ordinary sense; it persists as a City division and would change only through City action or a regionalization of ownership (which suburban communities have periodically sought); liens release on payment rather than binding indefinitely. (Sources are the cited charter/ORC §743.04 provisions, the Safe Drinking Water Act / Ohio EPA record, and Cleveland Water's public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat regionalization (as occurred for sewers via NEORSD) as the realistic structural-change lever.
+```
 
 ---
 

@@ -152,6 +152,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Ohio Const. Art. IV; R.C. 1901.01 (establishes the court), 1901.02 (territory: Shaker Heights plus University Heights, Beachwood, Pepper Pike, Hunting Valley), 1901.17/1901.18 (civil to $15,000), 1925.02 (small claims to $6,000), Ch. 1923 (forcible entry & detainer), 1901.20 (criminal/traffic), Crim.R. 5 (bind-over), 2929.24/2929.28 (misdemeanor sentencing), 4511.19 (OVI), 1901.14/1901.31 (clerk/disbursement); Ohio Supreme Court Rules of Superintendence; court website (single-judge; Judge Anne Walton Keller).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified "both": direct (judgments, sentences, jail commitments, fines, eviction/garnishment/protection orders) and indirect (dispositions propagate to the Ohio BMV, criminal-history systems, garnishment, credit reporting, tenant-screening databases, and protection-order registries, carrying originating-authority constraints under R60/R63). The five-municipality territory is verified against R.C. 1901.02 and the court site. (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the court purely direct; the record keeps "both" because adjudicated outputs are operationalized by downstream systems (R58).
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -228,6 +247,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): R.C. 1901.02 (five-municipality territory); 2020-census-era populations (Shaker Heights ~29,400, University Heights ~13,500, Beachwood ~13,100, Pepper Pike ~6,700, Hunting Valley ~700, totalling ~63,000); the court may act on anyone present in the territory.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: ~63,000 is the combined resident population of the five communities; the acted-upon population is larger (anyone who drives, works, shops, or transacts in the territory, including the Beachwood Place retail district and the John Carroll University community). Defendants are non-consenting; civil/small-claims filers invoke the court voluntarily. §II 1,000-100,000 band. (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Counting only parties in a given year would be smaller but fall in the same §II band.
+```
 
 ---
 
@@ -352,6 +390,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): R.C. 1901.17/1901.18 ($15,000 civil), 1925.02 ($6,000 small claims), Ch. 1923 (eviction), 1901.20 (criminal/traffic), 2929.24/2929.28 (misdemeanor max $1,000 / 180 days), 4511.19 (OVI); Crim.R. 5 (felony bind-over; the court may not try felonies); R.C. 1901.14/1901.31 (holds no funds of its own).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = misdemeanor sentencing (jail, fines, community control, restitution), civil judgments to $15,000, evictions, garnishment/replevin, protection orders, and bail/pretrial conditions; it may not try felonies (binds them over to Common Pleas) and holds no funds of its own. Verified against the cited statutes. (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the eviction (FED) docket carries outsized practical stakes despite the court's "limited jurisdiction"; the record records FED authority explicitly.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: In this third-party record, every threshold below is a
@@ -440,6 +497,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): R.C. Ch. 1923 (eviction); 2929.24/2929.28 (incarceration); 4511.19 (OVI/license sanctions); R.C. 1901.14/1901.31 (fines, costs, fees); Recovery Resources liaisons and the Domestic Violence and Driving-Under-Suspension specialized dockets.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on liberty (jail/bail), housing (eviction judgments propagating to tenant-screening), agency-impairment (indigent-defendant representation and the fines-and-costs burden), and license/collateral consequences. No adjudicated harm asserted. (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat fines and costs as ordinary court operation rather than a chronic-asymmetry harm; the record frames the fines-and-costs burden on indigent defendants as a candidate trigger.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -524,6 +600,25 @@ ADDITIONAL STOP PATHS (beyond the required three):
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Eighth District Court of Appeals (appellate review); the Ohio Supreme Court (superintendence); Ohio Const. Art. IV (judicial independence); the electorate (the judge is elected); the Office of Disciplinary Counsel / Board of Professional Conduct (judicial conduct).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from appellate review (Eighth District), Ohio Supreme Court superintendence, judicial-conduct discipline, and the judge's electoral accountability, all independent of the trial court. (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight appellate reversal and judicial-conduct discipline differently; the record records the appellate, disciplinary, and electoral paths together.
+```
 
 ---
 
@@ -649,6 +744,25 @@ ADDITIONAL STOP PATHS (beyond the required three):
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The five district police departments and private filers (case intake); the Clerk of Court (R.C. 1901.31); funding from the five municipalities; downstream systems (Ohio BMV, credit-reporting, tenant-screening, protection-order registries) the court's outputs feed (R60/R63).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: case intake from police and private filers (Type 1), the clerk and municipal funding (Type 2), and the downstream systems that operationalize the court's dispositions (R60/R63). (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the downstream BMV/credit/tenant systems as effects rather than dependencies; the record records them as the indirect-authority channel (R58/R60).
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -700,6 +814,25 @@ ADDITIONAL STOP PATHS (beyond the required three):
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Ohio Supreme Court annual case statistics and Rules of Superintendence (records retention, public access); the court's published criminal/traffic/civil/housing dockets; R.C. 1901.14 (annual reporting).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping records are the published dockets and dispositions and the court's statutory annual reporting to the Ohio Supreme Court; case records are publicly searchable. No proprietary scoring layer. (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that searchable case records create lasting collateral effects for defendants (the §4 informational concern); the record treats the public docket as the transparency signal.
+```
 
 ---
 
@@ -772,6 +905,25 @@ ADDITIONAL STOP PATHS (beyond the required three):
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Supreme Court superintendence and the Rules of Superintendence (public access, records); the Eighth District Court of Appeals (appellate review); the Board of Professional Conduct / Disciplinary Counsel; judicial elections; the Ohio Public Records Act.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Supreme Court superintendence, appellate review, judicial-conduct discipline, public-records access, and elections, all external to the trial court. (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that single-judge limited-jurisdiction courts receive less routine scrutiny than higher courts; the record distinguishes available from exercised oversight.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -840,6 +992,25 @@ ADDITIONAL STOP PATHS (beyond the required three):
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): R.C. Ch. 1901 (the court exists by state statute; territory set by R.C. 1901.02); the Ohio General Assembly (statutory creation, consolidation, or abolition of municipal courts).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The court does not "end" in the ordinary sense; it exists by state statute and changes only through legislative action altering R.C. Ch. 1901, or through a change in the judgeship by election; no self-executing sunset. (Sources are the cited Ohio Revised Code and Rules of Superintendence provisions and public court records, with the court's jurisdiction verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat legislative consolidation of municipal courts as the realistic structural-change lever rather than dissolution.
+```
 
 ---
 

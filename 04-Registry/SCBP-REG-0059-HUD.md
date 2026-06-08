@@ -199,6 +199,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): HUD as the federal executive department for housing and urban-development policy; its program offices - FHA (insure single/multifamily mortgages; approve/terminate FHA lenders; civil money penalty, debarment, offset); Housing Choice Voucher (Section 8) and Public Housing (fund/oversee PHAs whose eligibility/termination policies deny or restrict tenancy); CDBG/HOME/ESG block grants; and fair-housing enforcement (FHEO under the Fair Housing Act); Secretary Scott Turner.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description verified against HUD's programs and the Fair Housing Act; the classification reflects both HUD's direct acts (FHA insurance/lender debarment, fair-housing charges) and its indirect oversight of the PHAs that operate tenancy decisions (R58) - e.g., CMHA (REG-0040), which HUD funds and whose lead-hazard failures HUD's OIG documented in a July 2024 audit. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could split HUD into per-program records (FHA vs Section 8 vs CDBG vs FHEO); the record keeps the department-level scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -336,6 +355,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): FHA-insured borrowers and approved lenders; voucher and public-housing tenants via the PHAs HUD funds; block-grant jurisdictions; and fair-housing complainants and respondents - nationwide; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set spans FHA borrowers/lenders, assisted tenants via PHAs, grant jurisdictions, and fair-housing parties nationwide; the figure anchors the §10.7 threshold range. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to a single program's population; the record uses the department-wide reach.
+```
 
 ---
 
@@ -508,6 +546,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): HUD's programmatic ceiling - insure and condition mortgages; approve/terminate/debar FHA lenders and impose civil penalties; fund and condition PHAs and set the program rules under which they deny/terminate tenancy; allocate block grants; and charge and adjudicate Fair Housing Act violations; the limits that it does not itself evict tenants (the PHAs/owners do) or legislate (Congress).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling mixes direct program coercion (FHA lender debarment/penalties, fair-housing charges) with indirect conditioning of the PHAs and grantees that act on tenants; eviction and lawmaking sit elsewhere. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank PHA tenancy-termination policy-setting as the heaviest indirect edge; the record records it as a hand-off to the PHA records.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 ```
@@ -654,6 +711,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates: FHA/lender actions (debarment, claim denials) with downstream borrower effects; PHA tenancy denials/terminations operating under HUD-approved policies (handed to the PHA records, e.g., CMHA); habitability/lead-hazard failures in HUD-funded housing (the documented July 2024 HUD OIG finding on CMHA's unreported lead-poisoned children is illustrative); fair-housing under-enforcement.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - FHA/lender effects, PHA-operated tenancy harms (handed off), habitability/lead-hazard failures in funded housing (the CMHA OIG finding illustrative), and fair-housing under-enforcement. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attach more accountability to HUD for conditions in the housing it funds; the record records the funding/oversight link as the indirect pathway and points to the PHA records.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ```
@@ -766,6 +842,25 @@ STOP PATH 4 — State / local PHA boards and local government
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Congress (statute and appropriation); the federal courts (APA review; Fair Housing Act litigation); HUD's Office of Inspector General (the CMHA audit is an example); administrative appeal rights for lenders and grantees; the Fair Housing Act's private right of action.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from Congress, the courts (APA and Fair Housing Act), HUD's OIG (the CMHA audit a documented instance), administrative appeals, and the FHA private right of action. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note program funding levels (a political variable) drive much of HUD's real-world effect; the record records the structural stops.
+```
 
 ---
 
@@ -940,6 +1035,25 @@ STOP PATH 4 — State / local PHA boards and local government
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Congress (program authority and appropriation); the PHAs and grantees as the local delivery layer; FHA's insurance fund; the mortgage-lending market; the courts.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: congressional authority/appropriation, the PHAs and grantees that deliver programs locally, the FHA insurance fund, the lending market, and the courts. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note HUD's effect on tenants runs almost entirely through the PHAs it funds; the record records that delivery dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -1010,6 +1124,25 @@ STOP PATH 4 — State / local PHA boards and local government
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): FHA insurance and default data; PHA performance and REAC/NSPIRE inspection scores; fair-housing complaint and enforcement data; OIG audits.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are FHA insurance/default data, PHA inspection scores, fair-housing data, and OIG audits - much of the program data is public. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note physical-inspection scores (REAC/NSPIRE) are the main habitability signal; the record records them.
+```
 
 ---
 
@@ -1108,6 +1241,25 @@ STOP PATH 4 — State / local PHA boards and local government
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Congress (and GAO); HUD's OIG; the federal courts; fair-housing organizations; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Congress/GAO, HUD's OIG, the courts, fair-housing organizations, and the press - OIG audits (e.g., CMHA) are a recurring external check. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note fair-housing organizations are a distinctive private-enforcement watcher; the record records them.
+```
 
 ---
 
@@ -1218,6 +1370,25 @@ STOP PATH 4 — State / local PHA boards and local government
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The department persists by statute; the Secretary turns over by appointment; programs are continuously re-authorized and re-appropriated; congressional action for structural change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The department does not "end" in the ordinary sense; the Secretary turns over by appointment and programs are continuously re-authorized/appropriated, with structural change requiring congressional action. (Sources are HUD's statutory/programmatic framework (FHA, Section 8/Public Housing, CDBG/HOME, the Fair Housing Act) and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note appropriations levels are the practical lever on HUD's reach; the record records the statutory persistence.
+```
 
 ---
 
@@ -1385,7 +1556,7 @@ Role / position within or relationship to the authority:
 Date: 2026-05-27
 Contact for follow-up (email or other): via the Bounded Power Framework
                           repository
-                          (https://github.com/WitnessMark/Frameworks).
+                          (https://github.com/WitnessMark/Bounded-Power-Framework).
 ```
 
 ---

@@ -150,6 +150,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC felony-prosecution authority (the county prosecutor charges on behalf of the State; grand jury / bill of information; plea, immunity, diversion, disclosure, and sentence-recommendation powers); the current officeholder Michael C. O'Malley (D, in office since 2017, re-elected 2024, term to Jan 2029).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (charging decisions, grand-jury presentation, plea/immunity/diversion control, pretrial-detention positions, evidence disclosure under Brady, sentence recommendations) and the "both" classification verified against Ohio criminal procedure; direct = the charging/plea-control power, indirect = its influence over detention/conviction/sentencing decided by the court and jury (R58). Officeholder and term verified against election records. (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the office direct-only on its charging power; the record keeps "both" because the gravest outcomes (detention, conviction, sentence) are decided by others its decisions heavily shape.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -219,6 +238,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Persons subject to felony charging decisions in Cuyahoga County (defendants, victims, witnesses); the record's affected/non-consenting estimates.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is persons against whom felony charges are or could be brought in the county, plus victims and witnesses; all are non-consenting. The figure anchors the §10.7 threshold range. (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to charged defendants specifically; the record uses the broader set the charging power reaches.
+```
 
 ---
 
@@ -320,6 +358,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): Ohio criminal procedure (the charging, grand-jury, plea, immunity, diversion, disclosure, and sentence-recommendation powers); the limit that the office does not convict, set bond, or sentence.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is prosecutorial discretion - initiate/decline charges, select charges, extend/withhold pleas, grant immunity/diversion, argue detention/bond, disclose or withhold evidence (bounded by Brady), and recommend sentence - binding in effect but not the final adjudication, which the court and jury control. Charging discretion is among the least externally-checked powers at the charging stage. (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note charging discretion is largely unreviewable pre-indictment; the record records the grand jury and the court as the downstream checks.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION (whole section): All thresholds below are third-party reconstructions offered as **candidate** thresholds (`produced_by: ai`). None is a threshold the authority has declared or committed to. The "authorized harm" distinction applies: ordinary, lawful prosecution of crime is the function, not a harm; the thresholds target *excess* — preventable error, rates exceeding peer benchmarks, and process failures.
@@ -412,6 +469,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Wrongful-conviction and prosecutorial-error records (convictions/charges vacated, reversed, or dismissed for disclosure/Brady or other error); conviction-integrity review; the "excess" framing (preventable error vs lawful prosecution).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on excess/preventable error - convictions or charges vacated/reversed/dismissed for prosecutorial error (incl. Brady disclosure failures) and impairment of a defendant's ability to mount a defense; the office has no direct bodily or ecological harm pathway (detention/incarceration harm is borne via the court and jail). (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note in-custody harm to pretrial detainees the office argued to detain is a causally-attenuated pathway; the record records it for completeness with that qualifier.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: Stop paths below are reconstructed from existing constitutional and statutory structure. Relative to most authorities, this office sits within unusually strong, genuinely independent external checks. The framework treats that honestly: these are recorded as strong, not manufactured as weak.
@@ -495,6 +571,25 @@ ADDITIONAL PATHS (declared beyond the required three):
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The grand jury; the trial court and jury; appellate and post-conviction review (incl. conviction-integrity processes); the disciplinary bar (professional-conduct rules, incl. Brady duties); the electorate (the office is elective).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the grand jury, the trial court and jury, appellate/post-conviction review, attorney-discipline rules, and the electorate - the prosecutor's charging discretion is checked chiefly downstream (court/jury/appeal) and periodically (election). The office's own 2026 request for a state audit of the jail project illustrates its independent check role within county government. (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note pre-indictment charging discretion has the fewest external checks; the record records the downstream and electoral checks.
+```
 
 ---
 
@@ -585,6 +680,25 @@ ADDITIONAL PATHS (declared beyond the required three):
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Law-enforcement agencies (which investigate and refer cases); the courts (which adjudicate); the grand jury; county appropriation; the cooperation of victims and witnesses.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: police investigation/referral as the case input, the courts and grand jury for outcomes, county funding, and victim/witness cooperation - the office cannot generate convictions without these. (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat police referral as the upstream dependency that most shapes the caseload; the record records it among the structural dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -624,6 +738,25 @@ ADDITIONAL PATHS (declared beyond the required three):
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Charging/declination and disposition data; plea and diversion rates; conviction-integrity and exoneration outcomes; appellate reversal rates; the public docket.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are charging/declination patterns, plea and diversion rates, exoneration/conviction-integrity outcomes, and appellate reversals - much of which is on the public docket, though internal charging criteria are discretionary and not fully published. (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note charging discretion is hard to audit from outcome data; the record records the public docket and reversal data as the available signal.
+```
 
 ---
 
@@ -681,6 +814,25 @@ ADDITIONAL PATHS (declared beyond the required three):
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The courts and appellate review; the disciplinary bar; the electorate; the grand jury; Ohio Public Records (case dockets); any conviction-integrity unit.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from judicial and appellate review, attorney discipline, the electorate, the grand jury, and public-records access - external accountability primarily downstream and electoral. (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note conviction-integrity review is the office's own internal check whose independence varies; the record records the external checks alongside it.
+```
 
 ---
 
@@ -748,6 +900,25 @@ ADDITIONAL PATHS (declared beyond the required three):
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Ohio law (the elected prosecutor serves a four-year term; the office persists by statute, not sunset); elections.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The office does not "end" in the ordinary sense; the elected prosecutor is term-bounded and re-authorized by election (the current officeholder won a third term in 2024), and the office persists by statute; the realistic change lever is electoral. (Sources are ORC felony-prosecution provisions and Crim.R., the office's public record incl. the 2026 jail-audit request, and public reporting, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat electoral defeat as the operative change lever for the officeholder.
+```
 
 ---
 

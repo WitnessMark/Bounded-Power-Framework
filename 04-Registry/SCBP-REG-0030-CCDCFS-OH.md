@@ -113,6 +113,25 @@ ANNOTATION: classified `both`. Direct acts (emergency custody, safety/case plans
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC Ch. 5153 (County Children Services - 5153.16 duties; 5153.05 advisory committee; 5153.11 director; 5153.17 confidential records); the 696-KIDS 24/7 hotline; ORC 5153.16(A)(2) (permanent custody requires Juvenile Court consent).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (screening/investigation, safety/risk assessment and dispositions, protective supervision, safety/case plans, emergency custody, petitions to the Juvenile Court for temporary/permanent custody and adoption, placement oversight, reunification) and the "both" classification verified against ORC Ch. 5153; direct acts bind families, while the most severe outcomes (temporary/permanent custody, termination of parental rights) are Juvenile Court orders the agency initiates and shapes (R58). (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify the agency direct-only; the record keeps "both" because the gravest outcomes require, and are shaped by the agency's recommendations to, the court.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories (select all that apply):**
@@ -146,6 +165,25 @@ ANNOTATION (threshold band): the §10.7 aggregate-trigger range is set by this n
 - [x] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — infants, very young children, and children with significant medical, behavioral, or mental-health needs
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The county child population and families subject to investigation/custody; the record's ~40,000 affected / ~25,000 non-consenting estimates.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is children and families reported to and investigated by the agency, with the ~25,000 non-consenting figure approximating those subject to investigation, safety plans, removal, or custody (wholly non-consensual coercion). The figure anchors the §10.7 threshold range. (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish investigated families from those who reach removal/custody; the record uses the broader investigated population as the affected anchor.
+```
 
 ---
 
@@ -188,6 +226,25 @@ The authority's safety assessments, case plans, and recommendations are the prin
 ANNOTATION (reconstructed): the principal proxy concern in this domain is the use of poverty and material-hardship indicators (housing instability, inadequate food, untreated needs) as de facto grounds for a neglect finding or removal where the underlying condition is poverty rather than maltreatment. A bounded authority would commit not to substitute poverty indicators for maltreatment findings under R66/R74. Whether the authority has made such a commitment is UNKNOWN from public sources.
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 5153 and 2151 (emergency custody, protective supervision, safety/case plans, placement; petitions to the Juvenile Court); ORC 2151.314 (shelter-care/probable-cause hearing); the limit that the court, not the agency, adjudicates custody and terminates parental rights.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is split: direct coercion (emergency removal, safety plans binding parents, placement, protective supervision) and a court-mediated ceiling (temporary/permanent custody, termination of parental rights) the agency petitions for and shapes but cannot order itself. Emergency custody is among the most acute coercive acts in the registry (separating a child from parents). (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the court-mediated termination of parental rights as the gravest ceiling; the record records both the direct and court-mediated ceilings.
+```
 
 ---
 
@@ -235,6 +292,25 @@ ANNOTATION: left unchecked. This is a first-person commitment only the authority
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): The federal Child and Family Services Review maltreatment-in-care standard; the county Child Fatality Review Board (Ohio-required review of deaths of children with an open or recently-closed case - the 2018 ODJFS administrative review of the Aniya Day-Garrett case found systemic procedural failures); documented housing of children in non-licensed agency office space (the Jane Edna Hunter building, 2023-2024); ORC 2151.314 (removals not sustained at the shelter-care hearing); permanent custody/TPR (irreversible after adoption; R63/R78); documented racial over-representation (the agency's own mission and the Child Fatality Review Board's findings).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates anchored to documented matters, capturing BOTH harm directions - over-intervention (emergency removals not sustained at the ORC 2151.314 hearing; permanent custody/TPR as an irreversible generational binding; racial over-representation) and under-intervention / failure-to-protect (maltreatment-in-care above the federal CFSR standard; child fatalities/near-fatalities with agency history, as in the documented ODJFS review). The documented findings are the calibration basis, not hypotheticals. (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the failure-to-protect and the wrongful-removal directions as separate harm profiles; the record records both as candidate thresholds.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 ANNOTATION: in a third-party record the stop paths below are reconstructed from the authority's structural environment, not declared by the authority.
@@ -274,6 +350,25 @@ ANNOTATION (fourth path, supplementary): federal and state litigation — civil-
 ANNOTATION: left unchecked — a first-person acknowledgment only the authority can make; not asserted in a third-party record.
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): The Cuyahoga County Juvenile Court (Stop Path 1 - adjudicates custody/TPR, holds shelter-care hearings, appoints counsel/GAL); appellate review; ODJFS (state oversight and case review); the Child Fatality Review Board; the DCFS advisory committee (ORC 5153.05).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the Juvenile Court (the primary external check - it must consent to custody/TPR and tests removals at the shelter-care hearing), appellate review, ODJFS state oversight (which conducted the documented case review), the Child Fatality Review Board, and the statutory advisory committee. (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the advisory committee is advisory-only (no decision authority) and that the court is the operative check; the record records the court as Stop Path 1.
+```
 
 ---
 
@@ -320,6 +415,25 @@ ANNOTATION: left unasserted — a first-person assertion only the authority can 
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Juvenile Court (which must order the gravest outcomes); County appropriation and the Department of Health and Human Services; foster/kinship/adoptive placement providers; the state child-welfare information system; ODJFS funding/rules.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the court for custody/TPR orders, county and state funding, the placement-provider network the agency cannot function without, and the state information system of record. Caseload/staffing capacity (the focus of post-2018 reforms) is a recurring operational dependency. (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground caseload/staffing as the dependency most tied to the documented failures; the record records it among the structural dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -345,6 +459,25 @@ ANNOTATION: `algorithmic_decision_systems_used` set to `unknown_or_partial` to r
 ANNOTATION: left unchecked (a first-person commitment). Observed externally: the state Child and Family Services Review and the county Child Fatality Review Board provide periodic outcome-to-practice comparison.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The state child-welfare information system (case records/dispositions); CFSR and federal outcome measures; Child Fatality Review Board findings; caseload/staffing data; the racial-disproportionality data the agency itself tracks.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are the case-tracking system, federal CFSR outcome measures, fatality-review findings, caseload/staffing levels, and the disproportionality data the agency references in its own mission; much case-level data is statutorily confidential (ORC 5153.17). (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note confidentiality limits external visibility into individual decisions; the record records the aggregate measures as the available signal.
+```
 
 ---
 
@@ -380,6 +513,25 @@ An external party can evaluate the authority's scope, budget, custody counts, an
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The Juvenile Court; ODJFS (administrative case review, esp. after a child fatality); the Child Fatality Review Board; the county expert panel convened after the 2018 case; the advisory committee; the courts on appeal.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the court, ODJFS state review (which produced the documented post-fatality findings), the Child Fatality Review Board, the post-2018 expert panel and advisory committee, and appellate review - though, as the documented case showed, some oversight is triggered only after a death. (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the post-2018 reforms (added caseworkers, new intake, advisory board) were reactive; the record distinguishes reactive from preventive oversight.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:**
@@ -407,6 +559,25 @@ The function could be transferred to another PCSA form under O.R.C. 5153.02 with
 Not rehearsed or simulated; not applicable to a mandated standing authority. Per R43, the §9.1 estimate is treated as estimated/non-applicable rather than verified.
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC Ch. 5153 (the PCSA is statutorily required in every county; it persists by statute, not sunset); the possibility of state reassignment of functions for neglect; no ordinary termination.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The agency does not "end" in the ordinary sense; Ohio law requires each county to maintain a public children services agency, so it persists by statute; the realistic "changes" are leadership turnover, reform, or state intervention after documented failure, not dissolution. (Sources are ORC Ch. 5153 and related juvenile law, the 2018 ODJFS administrative review and county expert-panel findings, and the agency's public materials, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat state intervention/reform as the operative change lever rather than any ending.
+```
 
 ---
 

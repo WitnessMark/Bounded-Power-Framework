@@ -106,6 +106,25 @@ The Council itself does **not** arrest, cite, detain, inspect, issue code-violat
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Shaker Heights City Charter (legislative power vested in Council; Mayor + seven at-large members); Ohio Const. Art. XVIII (home rule); ORC Title 7 (general municipal law), Ch. 718 (municipal income tax), Ch. 5705 (county budget commission).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classification is "both": Council ordinances are themselves binding directives (direct), while coercive force on individuals is exercised by departments and the Municipal Court operationalizing Council legislation/appropriations (R58). Verified against the charter and Ohio municipal law. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could classify Council purely indirect (it neither arrests nor adjudicates); the record keeps "both" because ordinances are themselves binding law.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -128,6 +147,25 @@ Essentially the entire affected population. Residents are subject to Council ord
 > ANNOTATION: The Council acts on these populations through legislation and appropriation, not through direct custody or care. Protective measures live in the operating departments and the Municipal Court (handed off).
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): 2020 U.S. Census (29,439 residents); City Charter (ordinances bind all within city limits); ORC (curfew/juvenile/traffic ordinance authority).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: 29,439 residents is the 2020 census anchor; a daily non-resident population subject to traffic/parking/conduct ordinances is acknowledged but not precisely quantified. Residents treated as non-consenting (no opt-in; exit structurally sticky). §II 1,000-100,000 band. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): Including transient non-residents would raise the count but not change the §II band.
+```
 
 ---
 
@@ -176,6 +214,25 @@ The Council's outputs materially shape decisions made by others:
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): City Charter Art. VI (4.40 inside mills; 5.50 voted charter mills); ORC Ch. 718 (income tax; rate changes need voter approval); Ohio home-rule misdemeanor ceiling (up to first-degree misdemeanor); adopted budget (2026 general-fund revenue ~$65.6M; 2025 ~$64M); authorized sworn police strength 68.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Council's direct ceiling is legislative/fiscal: ordinances up to first-degree misdemeanor; taxation within charter/voter limits; appropriations and debt. Operational coercive ceilings are handed off to department records. Budget and millage figures taken from the charter and adopted budget. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could pull department coercive ceilings into this record; the coordinating-layer rule hands them off to avoid upward fabrication.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: All thresholds below are **candidate reconstructions** by the author (`produced_by: ai`). They are the conditions a third party can derive from public information as reasonable stop-review triggers; they are **not** thresholds the Council has declared or committed to.
@@ -215,6 +272,25 @@ Threshold (candidate): if **fines-and-fees revenue** rises above a declared shar
 > ANNOTATION (third-party record): The Council has made no change-log commitment to this framework, and a third party cannot make it on the Council's behalf. As a matter of existing practice, the Council records ordinance and fee changes through its codified ordinances and public minutes (R08-adjacent), but this is description, not a framework commitment.
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): ORC 121.22 (Open Meetings) and 149.43 (Public Records); Northeast Ohio Regional Sewer District obligations; adopted budget (~83% of operating revenue from income+property tax, income ~$45M/~69%; 10-year capital plan ~$113.7M; 2026 "Comprehensive Video Solution" ~$250K); Nov 22, 2021 Council public-comment matter (Police treatment of young Black cyclists; referred to the city DEI committee).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates centered on participation/transparency (Open-Meetings/Public-Records compliance), fiscal/distributional burden (fines-and-fees and tax-share signals), and generational binding (debt/pension share). The 2021 bodily-harm pathway is recorded as a public-comment matter under review attributed to the Police Division, not an adjudicated finding. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat tax-share figures as ordinary fiscal facts rather than a chronic-asymmetry threshold; the record frames a rising fines-and-fees share as the municipal capture signal.
+```
 
 ---
 
@@ -265,6 +341,25 @@ Threshold (candidate): if **fines-and-fees revenue** rises above a declared shar
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): Ohio Const. Art. II §1f and Art. XVIII §9; ORC 731.28-731.29 (referendum/initiative), 705.92 (recall: 15% of last municipal-election votes, 90-day window); Cuyahoga County Board of Elections; the 2016 "Democracy Day" voter initiative; the courts.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop architecture verified against Ohio charter/home-rule law: referendum, initiative, and recall sit with the electorate (administered by the county board of elections), independent of Council; the 2016 Democracy Day initiative shows the mechanism functioning here. Courts provide judicial review. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight courts and the county budget commission above the ballot as practical checks; the record records the electoral mechanisms as structurally strongest.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 **6.1 — Type 1 dependencies (operational extensions acting under this authority):**
@@ -311,6 +406,25 @@ The Council coordinates with the County, the School District, the Library, NEORS
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): City Charter (departments as Type 1 extensions funded/empowered by Council); ORC 5705 (Cuyahoga County Budget Commission review); adopted budget; Shaker Heights Municipal Court (adjudicates Council ordinances, Type 2).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the operating departments are Type 1 extensions the Council funds; the Municipal Court and county budget commission are Type 2 independent authorities; legislative records systems are the audit dependency. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the departments as independent rather than extensions; the record ties them to Council via appropriation and enabling legislation.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:**
@@ -332,6 +446,25 @@ Prioritization is shaped informally by administration framing of options, the ti
 > ANNOTATION (third-party record): not a commitment a third party can enter. Existing partial substitutes: the annual audit by the Ohio Auditor of State and the public budget process compare planned to actual spending (R79/R80-adjacent), but no formal completeness audit is documented.
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Adopted budget and capital plan (~83% tax share; ~$65.6M 2026 revenue; ~$113.7M 10-year capital); published ordinances, agendas, and minutes (Ohio Open Meetings); Cuyahoga County Fiscal Office (tax records).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Council's decision-shaping outputs are ordinances, the adopted budget, zoning designations, and tax rates, all published through codified ordinances, budget books, and the legislative record; tax assessments propagate into county records. No proprietary scoring layer. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Council is measured by inputs (budgets/ordinances) rather than outcome metrics; the record treats the published legislative/fiscal record as the relevant signal.
+```
 
 ---
 
@@ -361,6 +494,25 @@ Largely satisfied at the legislative level: an outside party can evaluate the Co
 Minimal at the Council level. Restricted categories are statutory (privileged legal advice, certain security and personnel records). Department-level vendor IP (e.g., video-analytics or any LPR system) is the main confidentiality surface and is addressed in the per-department records. R67 floor: the charter, ordinances, budgets, and meeting records are sufficient to evaluate the Council's own scope, effect, reversibility, and stop capability.
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): Ohio Open Meetings (ORC 121.22) and Public Records (ORC 149.43); Ohio Auditor of State audit; Cuyahoga County Budget Commission; at-large Council elections; published agendas/minutes/recordings.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from Ohio transparency law, mandatory state audit, county budget review, and elections, all external to the Council; auditability is comparatively high for a legislative body. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note strong formal transparency does not guarantee substantive equity review; the record distinguishes available from exercised oversight.
+```
 
 ---
 
@@ -396,6 +548,25 @@ Yes — the authority can be replaced or restructured without destabilizing serv
 Not rehearsed as a framework exercise. However, the charter-amendment mechanism has operated in practice (charter revisions in 1974, 1986, and 1999, and individual voter amendments), demonstrating the restructuring path functions. Under R43 the §9.1 estimate is treated as **estimated, not verified**.
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): City Charter and Ohio Const. Art. XVIII §9 / ORC 705.92 (charter amendment, recall); the election cycle; the electorate's initiative/referendum power.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: A legislative body does not "end" in the ordinary sense; members are term-bounded and re-authorized by election, and the Council's structure changes only through charter amendment or recall (R28/R61). No self-executing sunset. (Sources are the cited charter/ordinance/ORC provisions and public records, with city structure verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat charter amendment by the electorate as the realistic structural-change lever rather than dissolution; both are external and charter/election-driven.
+```
 
 ---
 

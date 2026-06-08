@@ -141,6 +141,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): ORC 2152.41 (establishment/operation of a county detention center); OAC Ch. 5139-37 (Detention Centers standards, administered by ODYS - incl. room-confinement and restraint limits); ORC 2152.02(C) (child definition); the constitutional floor (juvenile due process; U.S. Const. amends. VIII/XIV); the 180-bed ACA-accredited facility operated by the Juvenile Court.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description (confine children; control location/schedule/communication/visitation; searches incl. regulated strip searches; physical restraint/force; room confinement/observation under OAC 5139-37) and the "direct" classification verified against ORC 2152.41 and OAC 5139-37; the facility executes the court's detention orders. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): The record keeps "direct" because confinement is applied by the facility; the external admit/hold/release decision is recorded in §6 (R72).
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -201,6 +220,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor), R02 (Confinement Purpose Limit).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Children held per court order (alleged delinquents pending adjudication/disposition plus short dispositional terms); the 180-bed capacity and recent average daily population (up ~38% 2020-2023 per Marshall Project reporting).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is children held per court order; all are wholly non-consenting and, as minors, an especially vulnerable population. Capacity is 180 beds, with a documented ADP increase 2020-2023. The figure anchors the §10.7 threshold range. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could distinguish capacity from ADP; the record uses the secure-population figures.
+```
 
 ---
 
@@ -311,6 +349,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC 2152.41 and OAC Ch. 5139-37 (the custodial powers and their standards); the limit that the facility does not adjudicate guilt or impose sentences (court functions).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is direct physical confinement of children - deprive liberty, control movement/schedule/communication/visitation, search the person (incl. strip searches under regulated conditions), apply restraint/force, and place in room confinement/observation - a total coercive ceiling over minors, bounded by the OAC 5139-37 standards and the constitutional floor. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could single out room confinement and force as the acute powers distinct from routine custody; the record records both within the custodial ceiling.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 > ANNOTATION: Per the bundle's authorized-harm note, secure detention predictably involves some restriction that is the cost of operation, not a threshold. The thresholds below target *excess* harm — preventable injury, rates above peer/established baselines, due-process failures, and harms exceeding the regulated minimums. All thresholds are **[CANDIDATE]** reconstructions (produced_by: ai), not declarations by the authority.
@@ -407,6 +464,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): The documented conditions record - between Jan 2020 and June 2021, 611 incidents of violence (~34/month; ~70% of all incidents), with youth-on-staff assaults up ~80% in the first half of 2021 (the administrative judge's figures, FOX 8 reporting); staffing shortages driving increased room confinement (a developmental-harm and OAC-limit concern); the court's use of private placements (Marshall Project 2024) with documented compliance failures at some; OAC 5139-37 room-confinement and restraint limits.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess - preventable injury (calibrated to the documented 611-incident violence record), room confinement beyond OAC limits (driven by the documented staffing shortages), and force outside policy. The developmental harm of confining minors is the baseline concern, distinct from the excess the thresholds target. These are documented public matters. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight the staffing-driven room-confinement dynamic as the central harm pathway; the record records it alongside violence and force.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > ANNOTATION: All stop paths below are **[CANDIDATE]** reconstructions of the levers that exist in public structure. They are presented because the framework requires at least three genuinely independent paths; the authority has not declared them.
@@ -496,6 +572,25 @@ population
 ```
 
 *Rules addressed: R13 (Unplug-Ability), R15 (Stop Friction Prohibition), R23 (Tripwire Protocol), R24 (Redundant Stop Activation), R32 (Independent Stop Authority), R33 (No Penalty for Good-Faith Challenge).*
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): ODYS (detention-standards inspection under OAC 5139-37); the Juvenile Court (which orders and ends detention); the courts (§1983, habeas); ACA accreditation; counsel and the guardian ad litem; the constitutional floor.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from ODYS standards inspection (which caps room confinement and regulates restraint), the Juvenile Court's control of the hold, the courts, ACA accreditation, child counsel/GAL, and the constitutional floor - checks both regulatory (ODYS) and judicial. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note ODYS standards are the operative day-to-day constraint on confinement practice; the record records them as a primary check.
+```
 
 ---
 
@@ -608,6 +703,25 @@ population
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The Juvenile Court (the admit/hold/release decision); county and state funding; adequate trained staffing (the documented failure point - a $4.5M overtime deficit and a $2M hiring push); medical/mental-health and education services; ODYS standards.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: the court's hold decision, county/state funding, adequate trained staffing (the recurring documented failure point), in-facility medical/mental-health and education services, and ODYS standards. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could foreground staffing as the dependency most tied to the documented violence and room-confinement use; the record records it among the dependencies.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -661,6 +775,25 @@ population
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Incident/violence logs; room-confinement and use-of-force records; ADP and staffing ratios; ODYS inspection findings; grievance data.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are incident/violence logs, room-confinement and use-of-force records, ADP/staffing ratios, ODYS inspection findings, and grievance data; juvenile confidentiality limits external visibility, though council tours and press (FOX 8, the Marshall Project) have surfaced conditions. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note much of what is known emerged via tours and press rather than routine disclosure; the record records that dynamic.
+```
 
 ---
 
@@ -743,6 +876,25 @@ population
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): ODYS inspection; the Juvenile Court; the courts; ACA accreditation; the press; county council (which toured the facility over safety concerns).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from ODYS inspection, the Juvenile Court, the courts, ACA accreditation, investigative press, and county-council attention - largely reactive, with press and oversight surfacing the documented violence/staffing record. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note oversight intensified after the documented violence and staffing crisis; the record distinguishes reactive from preventive oversight.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -809,6 +961,25 @@ population
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): ORC 2152.41 (the county detention center persists by statute, operated by the court; no sunset); reform/staffing/population change as the operative levers; the facility is the oldest U.S. youth detention center and remains operational.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The facility does not "end" in the ordinary sense; it persists by statute as a county detention center operated by the court; the realistic changes are staffing, population, and program reform - or replacement - not closure. (Sources are ORC 2152.41 and OAC Ch. 5139-37 (ODYS detention standards), the constitutional floor, and documented public reporting on the facility's conditions, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat detention-alternative reform (reducing the held population) as the operative change lever rather than any closure.
+```
 
 ---
 

@@ -97,6 +97,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The State Medical Board of Ohio (ORC Ch. 4731, the Medical Practice Act; a ~12-member board of physicians and consumer members appointed by the Governor); it licenses physicians, PAs, podiatrists, and other regulated health professions, investigates complaints, and imposes discipline - reprimand, probation, practice limitation, suspension, and revocation (ORC 4731.22, by an affirmative vote of not fewer than six members) - thereby granting, conditioning, suspending, or ending a person's lawful ability to practice in Ohio.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Functional description and "direct" classification verified against ORC Ch. 4731; the Board's licensure and disciplinary orders are binding. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to physicians only; the record keeps the multi-profession licensure scope.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -130,6 +149,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14, R26.*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): The physicians and other licensed professionals it regulates (and, indirectly, their patients, who depend on the Board's gatekeeping); the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the regulated professionals plus, indirectly, their patients who depend on the Board's gatekeeping; the figure anchors the §10.7 threshold range. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to licensees only; the record records the patient interest the gatekeeping protects.
+```
 
 ---
 
@@ -171,6 +209,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04, R35, R55, R66, R74. SCBP-09 §VII, §VIII.*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): ORC Ch. 4731 (grant, condition, suspend, or revoke a license to practice; investigate complaints; subpoena and compel cooperation; impose the full range of discipline); the bounds of the six-vote requirement, ORC 119 administrative due process, and judicial review; the limits that it does not impose criminal penalties (it refers to prosecutors) or award damages.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is a direct gatekeeping power that can end a career - licensure and discipline up to revocation - bounded by the six-vote requirement, ORC 119 due process, and judicial review, with criminal matters referred out. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could rank revocation (ending a livelihood) as the heaviest edge; the record records it within the licensure ceiling.
+```
 
 ---
 
@@ -216,6 +273,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R07, R08, R21, R22, R78, R82.*
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates running in BOTH directions: over-enforcement (wrongful or disproportionate discipline ending a livelihood without adequate process); and the documented Ohio failure mode of under-enforcement - in 1996 the Board investigated Ohio State physician Richard Strauss, found he had been performing inappropriate exams "for years," yet took no action to revoke his license or notify police; the case "fell into a black hole." Gov. DeWine's 2019 working group confirmed the failure; the Board has since reported reforms (streamlined intake, highest-priority triage of sexual-boundary violations).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates in both directions - over-enforcement (disproportionate discipline) and under-enforcement (failure to act on a dangerous practitioner) - with the documented 1996 Strauss failure as the calibration case for the under-enforcement threshold and the post-2019 reforms as the correction. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the Strauss failure as historical; the record records it as the documented calibration case for the under-enforcement threshold.
+```
 
 ---
 
@@ -266,6 +342,25 @@ STOP PATH 3 — Executive appointment/oversight + administrative due process
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): ORC 119 administrative due process and the courts (appeal of Board orders); the six-member-vote requirement; the Governor (appointment) and the legislature; external review (the 2019 DeWine working group is an example of after-the-fact oversight); and public/press scrutiny.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from ORC 119 due process and the courts, the six-vote requirement, the Governor/legislature, external review (the 2019 working group), and public scrutiny - the Strauss case showing the internal process can fail silently, with external review as the backstop that surfaced it. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Strauss case showed the internal process can fail silently; the record records external review as the backstop that surfaced it.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 ```
@@ -312,6 +407,25 @@ STOP PATH 3 — Executive appointment/oversight + administrative due process
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): ORC Ch. 4731 authority and appropriation; complaint inputs (from patients, institutions, and mandatory reporters); the courts (to enforce/uphold orders); investigative staff; the Governor's appointments.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: statutory authority, complaint inputs from patients/institutions/reporters, the courts, investigative staff, and the Governor's appointments. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Board depends on complaints and reports reaching it - a dependency the Strauss case showed can fail; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -335,6 +449,25 @@ STOP PATH 3 — Executive appointment/oversight + administrative due process
 ```
 
 *Rules addressed: R58, R67, R79, R80.*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Complaint and disciplinary-action data; the National Practitioner Data Bank; license-status records; the reasons for action (impairment and criminal conduct being most common).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are complaint and disciplinary-action data, the National Practitioner Data Bank, license-status records, and the recorded reasons for action - disciplinary orders are public. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note cases closed without action (as Strauss was) are the hardest to see in the public data; the record records that visibility gap.
+```
 
 ---
 
@@ -376,6 +509,25 @@ STOP PATH 3 — Executive appointment/oversight + administrative due process
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The courts; the Governor and legislature; external review panels (as in 2019); the press; and the professions.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the courts, the Governor/legislature, external review panels, the press, and the professions - the Strauss review showed external scrutiny is sometimes the only effective watcher. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note confidentiality (ORC 4731.22(F)) limits routine external visibility; the record records external review as the backstop.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 ```
@@ -413,6 +565,25 @@ STOP PATH 3 — Executive appointment/oversight + administrative due process
 ```
 
 *Rules addressed: R27, R28, R43, R51, R60, R61, R63, R65.*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The Board persists under ORC Ch. 4731; members turn over by appointment; an individual's regulated status ends by revocation, surrender, or non-renewal; structural change requires legislative action; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Board does not "end" in the ordinary sense; members turn over by appointment, an individual's status ends by revocation/surrender/non-renewal, and structural change requires legislative action. (Sources are ORC Ch. 4731 (the Medical Practice Act) and the documented record of the Board's discipline and the 2019 Strauss review, verified against public sources; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat post-scandal legislative reform as the realistic structural-change lever; the record records it.
+```
 
 ---
 

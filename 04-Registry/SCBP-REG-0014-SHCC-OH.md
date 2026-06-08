@@ -148,6 +148,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): Ohio corporate charter ("Shaker Heights Country Club Company," founded 18 Aug 1913); club public materials (member-owned recreational/social club; ~155-acre property; golf, pool, tennis/paddle, fitness, dining); Ohio at-will employment.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Incorporation (1913), the single-property club model, and amenities verified or derived from public sources; the "direct" classification reflects binding directives (admission, dues/assessments, discipline, facility access, employment) to identifiable persons; any reputational signaling effect is treated as immaterial. (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could argue membership carries an indirect status-signaling channel; the record treats it as not operationalized by others and immaterial.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 ```
@@ -219,6 +238,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R14 (Non-Participant Exposure Mapping), R26 (Non-Participant Harm Floor).*
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): Club public materials (member-owned; members, guests, and staff); membership and staff counts are not public (UNKNOWN).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Affected parties are members (who consent and may exit at will), their guests, and employees; the population is UNKNOWN because membership and staff counts are not public. Because membership is voluntary and terminable, the non-consenting set is minimal (chiefly guests and employees), so this record routes to review rather than a fixed §II band. (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer with member/staff figures could set a precise count; the voluntary, exitable nature keeps the non-consenting floor low regardless.
+```
 
 ---
 
@@ -324,6 +362,25 @@ anti_weaponization_acknowledged: false
 ```
 
 *Rules addressed: R04 (Functional Effect), R35 (Scope Narrowing Default), R55 (Fragmentation), R66 (Anti-Proxy), R74 (Proxy Equivalence Expansion). SCBP-09 §VII (Geographic Specificity), §VIII (Coercive Ceiling Specificity).*
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): Club bylaws/membership contract (admission, dues, assessments, discipline, access - text not public); Ohio at-will employment; ordinary contract debt.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Coercive ceiling = admission decisions, monetary obligations (initiation, dues, minimums, assessments) as a condition of membership, access restriction/suspension/expulsion, conduct/dress enforcement, and employment actions; it holds no governmental or police power and cannot reach a person off its property. The governing-document text is not public (UNKNOWN). (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could view dues/assessment leverage as significant for members; the record bounds it to a private benefit plus a contractual money claim.
+```
 
 ---
 
@@ -435,6 +492,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): Cuyahoga County Board of Health (public-pool inspection); Ohio EPA / regional stormwater authority (discharge to the South Branch of Doan Brook / Shaker Lakes watershed); the club's own (non-public) bylaws/process; member/employee data held on its management platform.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates - bodily (a reportable pool drowning/near-drowning against county pool inspection), ecological (reportable stormwater/turf-chemical discharge to the Doan Brook watershed), agency-impairment (suspension/expulsion without the club's declared process), and informational (retention of former-member/employee data or a data breach). Generational binding is N/A (membership is terminable at will and binds no descendants). Bylaw text, turf practices, and confidentiality clauses are UNKNOWN from public sources. (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat a private club's internal discipline as outside the framework's harm scope; the record records the externally measurable hooks (pool/health, stormwater) and flags the rest as UNKNOWN.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 > *Third-party note:* Stop paths below are reconstructed from the
@@ -528,6 +604,25 @@ STOP PATH 3 — Member governance under the bylaws
 
 ---
 
+### Evidence Basis — Section 5
+
+```text
+Source(s): The courts (contract/employment/tort); Cuyahoga County Board of Health (pool); Ohio EPA / regional stormwater authority (discharge); voluntary exit (members may resign at will).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from the courts, county health inspection of the pool, environmental-discharge oversight, and the strongest member-side stop - the ability to resign at will, which a governmental authority's subjects lack. (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could weight voluntary exit as the dominant check, making external stops secondary; the record records both.
+```
+
+---
+
 ## SECTION 6 — What does it depend on?
 
 ```
@@ -614,6 +709,25 @@ STOP PATH 3 — Member governance under the bylaws
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Member dues/fees (funding); the club's management/billing platform (member financial and employee data); county/utility services and the property itself; Ohio corporate governance (board/bylaws).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: member revenue, the management/billing platform (Type 3 data system), the physical property and utilities, and the club's corporate governance. (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could probe vendor data-handling as a privacy-dependency risk; the specifics are UNKNOWN from public sources.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 ```
@@ -660,6 +774,25 @@ STOP PATH 3 — Member governance under the bylaws
 ```
 
 *Rules addressed: R58 (Indirect Authority Recognition), R67 (Minimum Auditability Floor), R79 (Metric Completeness), R80 (Outcome Dominance Principle).*
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Membership/billing records and conduct decisions (internal, non-public); the club's management platform; Ohio corporate filings (entity status).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping inputs (admission criteria, dues schedules, conduct decisions) are internal and non-public; the only externally visible signals are the corporate registration and any county pool/health or environmental filings. No public metric set. (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the near-total non-publicness limits external assessment; the record records corporate/health/environmental filings as the only public hooks.
+```
 
 ---
 
@@ -717,6 +850,25 @@ STOP PATH 3 — Member governance under the bylaws
 ```
 
 *Rules addressed: R38 (Transparency Sufficiency), R40 (Authority Surface Mapping), R41 (Institutional Drift Monitoring), R42 (Structural Failure Documentation), R44 (Independent Audit Capability), R50 (Capture Risk Monitoring), R67 (Minimum Auditability Floor), R81 (Adversarial Exposure Requirement).*
+
+---
+
+### Evidence Basis — Section 8
+
+```text
+Source(s): The courts (member/employee suits); Cuyahoga County Board of Health (pool inspection); Ohio EPA / regional stormwater oversight; the club's own membership governance (board/meetings); Ohio corporate-filing requirements.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the courts, county health inspection, environmental oversight, internal member governance, and corporate-filing requirements; as a private association it has no public regulator of its internal decisions, so external auditability is low. (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note member self-governance is the primary internal check; the record distinguishes that from external oversight.
+```
 
 ---
 
@@ -788,6 +940,25 @@ STOP PATH 3 — Member governance under the bylaws
 ```
 
 *Rules addressed: R27 (Reversibility), R28 (Expiration Default), R43 (Reversibility Verification), R51 (Institutional Replacement Feasibility), R60 (Derived Authority Inheritance), R61 (Anti-Entrenchment), R63 (Downstream Effect Reversibility), R65 (Propagation Duty Requirement).*
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): Ohio corporate law (the club exists as a member-owned corporation; dissolves only by corporate action); at-will membership (resignable).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The club does not "end" in the ordinary sense; it persists as an Ohio corporation and would dissolve only through corporate/member action; an individual's relationship ends at will by resignation or termination, binding no one further. (Verifiable facts -- incorporation, property, county pool inspection, watershed -- are confirmed against public sources; the club's bylaws, membership counts, and internal practices are not public (UNKNOWN); classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat corporate dissolution or sale of the property as the realistic institutional-ending lever.
+```
 
 ---
 

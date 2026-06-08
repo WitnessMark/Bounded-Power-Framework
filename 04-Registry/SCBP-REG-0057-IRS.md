@@ -94,6 +94,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 1
+
+```text
+Source(s): The Internal Revenue Code (26 U.S.C.); the IRS as the Treasury bureau administering and enforcing the Code; the executive/coordinating layer (bureau-wide policy, sub-regulatory guidance - revenue rulings/procedures/notices, inter-agency information-sharing, budget, reorganizations, supervision of operating divisions).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Classified indirect under the coordinating-layer convention (R58); the executive layer sets policy and directs the operating divisions, while the coercive acts (examination, assessment, lien, levy, seizure, summons enforcement, criminal referral, penalties) are executed by those divisions and resolve to per-instrument records. On current leadership: as of 2026 the IRS executive layer is unusually configured - Treasury Secretary Scott Bessent serves as Acting Commissioner of Internal Revenue while Frank Bisignano holds the newly-created IRS "CEO" role for day-to-day operations concurrently with serving as SSA Commissioner (REG-0058); the record is framed on the office, not the holders. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could mark "both," counting the executive's sub-regulatory guidance as itself binding; the record keeps "indirect" with binding coercion handed off to the divisions.
+```
+
+---
+
 ## SECTION 2 — Who can this authority act upon?
 
 **2.1 — Affected party categories:**
@@ -121,6 +140,25 @@ anti_weaponization_acknowledged: false
 - [ ] Detained or confined persons
 - [ ] Persons in coercive economic relationships
 - [x] Persons unable to advocate for themselves due to disability, incapacity, or circumstance — ANNOTATION: protective measures include the Taxpayer Advocate Service (TAS), Low-Income Taxpayer Clinics (LITCs), the Taxpayer Bill of Rights (26 U.S.C. § 7803(a)(3)), and statutory collection-due-process and innocent-spouse procedures. Instrument-level adequacy of these protections is properly evaluated in the per-instrument records (Collection, Examination).
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): All U.S. taxpayers and filers (individuals and entities) subject to the Internal Revenue Code; the record's affected/non-consenting estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The affected set is the universe of U.S. taxpayers and filers subject to the Code; the figure anchors the §10.7 threshold range. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could scope to those subject to a specific enforcement instrument; the record uses the full filer universe at the coordinating layer.
+```
 
 ---
 
@@ -163,6 +201,25 @@ anti_weaponization_acknowledged: false
 
 ---
 
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Code (the executive's direct ceiling - bureau-wide policy and priorities, sub-regulatory guidance, inter-agency arrangements, division leadership, budget, and reorganizations); the operationalized coercive ceiling (audit, assessment, lien, levy, seizure, summons, criminal referral, penalties) handed off to the per-instrument records; the limits that it does not write tax law (Congress) or adjudicate disputes (the Tax Court/courts).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The executive's own direct ceiling is governance - policy, guidance, inter-agency arrangements, leadership, budget, reorganizations - while the coercive enforcement instruments resolve to the per-instrument records, and lawmaking and adjudication sit with Congress and the courts. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could emphasize the executive's inter-agency data-sharing power as directly consequential; the record records it as an own-output while handing off enforcement.
+```
+
+---
+
 ## SECTION 4 — What harms can it cause?
 
 **ANNOTATION (scoping):** At the coordinating-layer scope, harm thresholds resolve by hand-off to the per-instrument records, per the bundle's scoping rule. The bureau's instruments produce distinct harm profiles — bodily-harm-indirect via collection-driven financial distress; agency impairment via due-process gaps in collection and examination; communicative suppression via § 6103 confidentiality and its breaches; informational sovereignty via permanent retention of return information. None is properly declared at the executive level. The candidate thresholds below are not stated.
@@ -188,6 +245,25 @@ anti_weaponization_acknowledged: false
 - [ ] Yes — committed
 - [ ] Cannot commit
 ANNOTATION: third-party record; the authority has not made this commitment in framework terms.
+
+---
+
+### Evidence Basis — Section 4
+
+```text
+Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers: collection-driven financial distress (bodily-indirect, Collection record); due-process gaps in collection/exam (Examination/Appeals records); 26 U.S.C. § 6103 return-information confidentiality and its breaches (Disclosure & Criminal Investigation records); indefinite retention of return information (Records record).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds resolve to UNKNOWN at the executive level with per-instrument pointers, per the coordinating-layer rule; fabricating single executive-level thresholds across collection, examination, disclosure, and retention would produce a false record. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could attach more accountability to the executive that sets enforcement priorities and inter-agency data arrangements; the record records the policy/guidance/arrangement link as the indirect pathway.
+```
 
 ---
 
@@ -229,6 +305,25 @@ ANNOTATION: third-party record; the authority has not made this commitment in fr
 
 **5.6 — Civic trigger acknowledgment:**
 - [ ] Acknowledged — third-party record; the authority has not entered the framework.
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Congress (Article I statutory amendment and appropriations - the bureau cannot block legislation directed at it); federal-court review (U.S. Tax Court, District Courts, Court of Federal Claims, Courts of Appeals, Supreme Court - Article III independence; demonstrated in Center for Taxpayer Rights v. IRS, D.D.C. Nov. 21, 2025, which enjoined the IRS-ICE address-sharing arrangement); the National Taxpayer Advocate and the IRS Independent Office of Appeals; the Taxpayer Bill of Rights (26 U.S.C. § 7803(a)(3)).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from congressional Article I authority, Article III judicial review (with a documented 2025 injunction of the IRS-ICE data-sharing arrangement), the National Taxpayer Advocate and Independent Office of Appeals, and the statutory Taxpayer Bill of Rights. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note enforcement intensity shifts with administrations and budgets; the record records the structural stops that persist across them.
+```
 
 ---
 
@@ -274,6 +369,25 @@ Also operating as Type 1 in narrower function: Office of Professional Responsibi
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): Congress (the Code, jurisdiction, appropriation); Treasury (the IRS is a Treasury bureau); the operating divisions as Type 1 extensions; the federal courts (to enforce summonses and liens); information systems and inter-agency data flows.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: congressional authority and appropriation, Treasury, the operating divisions, the courts that enforce its process, and the information/data systems. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the bureau depends on the courts to enforce summonses and liens; the record records that dependency.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 — Declared metrics:** ANNOTATION: at executive scope, the principal declared metrics are those in the IRS Strategic Operating Plan (2023, updated 2024), the annual IRS Data Book, the Commissioner's testimony to congressional tax-writing and oversight committees, and the National Taxpayer Advocate's annual reports. These include filing-season performance, processing inventories, level-of-service measures, examination coverage rates, and enforcement collection. Instrument-level decision metrics belong in per-instrument records.
@@ -288,6 +402,25 @@ Also operating as Type 1 in narrower function: Office of Professional Responsibi
 - [ ] Committed
 - [ ] Cannot commit
 ANNOTATION: third-party record. The bureau publishes annual Data Book outcomes but has not committed in framework terms to an outcome-vs-declaration discrepancy process. The National Taxpayer Advocate's annual reports function as a de facto outcome-vs-declaration audit.
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): Published guidance and the Internal Revenue Manual; enforcement and collection statistics; the Data Book; National Taxpayer Advocate reports.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping signals are published guidance and the Internal Revenue Manual, enforcement/collection statistics, the Data Book, and Taxpayer Advocate reports; the policy layer is largely public while individual return information is confidential under § 6103. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note § 6103 confidentiality both protects taxpayers and limits external visibility into individual decisions; the record records both dimensions.
+```
 
 ---
 
@@ -320,6 +453,25 @@ ANNOTATION: third-party record. The bureau publishes annual Data Book outcomes b
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): Congress (the tax-writing committees, GAO, and TIGTA - the Treasury Inspector General for Tax Administration); the federal courts; the National Taxpayer Advocate; the press.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from congressional committees, GAO, TIGTA, the courts, the Taxpayer Advocate, and the press - a dense oversight environment. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note TIGTA is a dedicated external inspector general for tax administration; the record records it among the watchers.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 — Estimated dismantling time:** UNKNOWN. ANNOTATION: at the coordinating-layer scope, dismantling timelines are properly evaluated against the bureau's full operating footprint, which belongs in per-instrument records. A statutory dissolution of the bureau (repeal of 26 U.S.C. § 7801 et seq. and reassignment of tax administration) would require (a) congressional enactment, (b) a multi-year transition for collections, refunds, and records, and (c) downstream-effect handling of taxpayer accounts, criminal investigations, and pending litigation. No publicly-available structured estimate exists.
@@ -340,6 +492,25 @@ ANNOTATION: third-party record. The bureau publishes annual Data Book outcomes b
 **9.6 — Replacement feasibility:** Replacement would require establishment of a successor federal tax administration; cannot occur without destabilizing federal-government funding within the meaning of R51 / R61. ANNOTATION: this is a structural finding rather than a defect.
 
 **9.7 — Reversibility verification:** No public record of a dismantling rehearsal or simulated shutdown. The 43-day partial federal government shutdown of late 2025 (referenced in GAO-26-108116) constitutes the most recent natural experiment in partial cessation; that experience indicated downstream disruption to hiring, training, and filing-season preparation rather than a controlled wind-down.
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The bureau persists under the Code and Treasury; leadership turns over by appointment (the recent acting-Commissioner / CEO configuration illustrates the instability of the top layer); congressional action for structural change; no sunset.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The bureau does not "end" in the ordinary sense; its leadership turns over by appointment - the recent acting-Commissioner/CEO configuration illustrating top-layer instability - and structural change requires congressional action. (Sources are the Internal Revenue Code (26 U.S.C.) and the IRS's governing framework; instrument-level coercion is handed off to those records; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could treat the leadership configuration as a point of governance fragility; the record records it as a turnover/stability observation.
+```
 
 ---
 

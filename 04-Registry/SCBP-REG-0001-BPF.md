@@ -1,6 +1,6 @@
 ---
 mechanism_id: SCBP-REG-0001
-mechanism_name: "Bounded Power Project — Public Registry and Framework"
+mechanism_name: "WitnessMark — Bounded Power Framework Registry"
 authority_acronym: "BPF"
 status: ACTIVE
 filed_by: authority
@@ -14,11 +14,11 @@ region: UNKNOWN
 subregion: UNKNOWN
 primary_postal_code: UNKNOWN
 primary_address: UNKNOWN
-primary_url: "https://github.com/WitnessMark/Frameworks"
+primary_url: "https://github.com/WitnessMark/Bounded-Power-Framework"
 tax_id: not_applicable
 registered_date: 2026-05-05
-snapshot_date: 2026-05-25
-last_reviewed_date: 2026-05-25
+snapshot_date: 2026-06-08
+last_reviewed_date: 2026-06-08
 record_version: v1
 authorization_date: 2026-05-05
 expiration_date: 2028-05-05
@@ -54,7 +54,7 @@ anti_weaponization_acknowledged: true
 
 # Mechanism Record — SCBP-REG-0001
 
-**Bounded Power Project — Public Registry and Framework**
+**WitnessMark — Bounded Power Framework Registry**
 
 | Field | Value |
 |---|---|
@@ -71,7 +71,7 @@ anti_weaponization_acknowledged: true
 
 ## SECTION 1 — What is this authority?
 
-**1.1 Mechanism name:** Bounded Power Project — Public Registry and Framework
+**1.1 Mechanism name:** WitnessMark — Bounded Power Framework Registry. ("The Project," used throughout this record, denotes WitnessMark in its operator role.)
 
 **1.2 Functional description:** The Project maintains a public registry of authority systems, publishes framework documents defining structural constraints on authority, receives and logs stop trigger submissions, and notifies registered authorities of triggers filed against them.
 
@@ -82,6 +82,25 @@ The Project cannot compel, fine, suspend, or terminate any authority. It cannot 
 **1.4 Domain:** Information / Governance Infrastructure.
 
 **1.5 Statutory or constitutional basis:** The Project operates as a self-organized voluntary entity, not incorporated under any specific statute. Its authority derives from voluntary participation by registrants, public hosting infrastructure (GitHub), and the framework documents it maintains. It claims no governmental authority and no statutory privilege. It exists at the discretion of its operator and the willingness of registrants to participate.
+
+---
+
+### Evidence Basis — Section 1
+
+```text
+Source(s): The framework's own published documents - WitnessMark - Bounded Power Framework Registry ("the Project"): it maintains a public registry of authority systems, publishes framework documents defining structural constraints on authority, logs stop-trigger submissions, and notifies registered authorities of triggers filed against them; it cannot compel, fine, suspend, terminate, or enforce - all outputs are informational and public-record only.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: This is the registry's self-registration record; functional description and the "indirect" (R58) classification verified against the Project's own canonical documents (the Charter, the SCBP series, the README); the Project is a structured-visibility instrument whose records and findings shape decisions made by others, with no coercive surface of its own. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could question whether a zero-coercion instrument is an "authority" at all; the record records it under R58 because its outputs materially shape others' decisions.
+```
 
 ---
 
@@ -107,6 +126,25 @@ The Project has no coercive ceiling. It cannot compel anyone to do anything. Rea
 
 **2.4 Vulnerable population specifics:**
 - [ ] All categories not applicable. The Project does not act upon any vulnerable population. Vulnerable populations are *served* by the Project's existence (because the framework's structural-honesty principle is meant to surface authority's behavior toward them) but they are not *subject to* the Project.
+
+---
+
+### Evidence Basis — Section 2
+
+```text
+Source(s): No one in the coercive sense (the acted-upon count is zero - the Project cannot compel anyone); and, in the R58 sense, an indeterminate open readership (civic actors, registered authorities, scholars, civil-society organizations, technologists, journalists) whose decisions its records shape; the record's estimates.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[ ] Analytical Judgment
+[X] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The acted-upon count is zero (no coercive surface); the R58-affected set is an indeterminate open readership whose decisions the records shape. The figure anchors the §10.7 threshold range. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the indirect-influence population is genuinely unbounded and unmeasurable; the record records it as positive but indeterminate.
+```
 
 ---
 
@@ -144,6 +182,25 @@ For each: the institutional or individual reader makes the actual decision. The 
 - *Proxy for institutional preference:* Will not preferentially treat governmental authorities over private authorities, or vice versa
 - *Proxy for size:* Will not preferentially treat large authorities over small authorities, or vice versa
 - *Proxy for financial relationship:* The Project does not accept payment from any registered authority and will not allow informal financial relationships to influence registry treatment
+
+---
+
+### Evidence Basis — Section 3
+
+```text
+Source(s): The Project's informational ceiling (publish framework documents and Mechanism Records, log civic stop-triggers, and notify registered authorities); the explicit limits that it cannot compel, fine, suspend, terminate, enforce, or take any coercive action; its sole mode of effect being R58 (shaping others' voluntary decisions through public record).
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The ceiling is informational/visibility only - publishing records, logging triggers, and notifying authorities - with an explicit absence of any coercive, financial, or enforcement power; its only mode of effect is R58. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that visibility itself can carry reputational weight; the record records the influence as real but non-coercive.
+```
 
 ---
 
@@ -190,6 +247,25 @@ If the Project excludes submitters in good-faith retaliation or out of personal 
 
 ---
 
+### Evidence Basis — Section 4
+
+```text
+Source(s): AI-reconstructed candidates, in the informational register: misclassification or factual error in a Mechanism Record; a false "veneer of authority/provenance" lending unwarranted credibility to a record; reputational harm to a named authority or person from an erroneous or incomplete entry; and over-claiming the registry's significance. This Evidence Basis retrofit and its standing "AI-assembled, pending human verification" caveat exist precisely to mitigate the misclassification/provenance-veneer harm this section names.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Harm thresholds are AI-reconstructed candidates in the informational register - misclassification, false provenance veneer, reputational harm from error, and over-claiming - and the standing verification caveat is itself the designed mitigation of those harms. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Project's harms are entirely informational and correctable; the record records them as the relevant register for a visibility instrument.
+```
+
+---
+
 ## SECTION 5 — What stops it?
 
 **STOP PATH 1 — Public stop trigger**
@@ -218,6 +294,25 @@ If the Project excludes submitters in good-faith retaliation or out of personal 
 **5.5 Stop-path independence verification:** [x] Yes for all three paths. Public stop triggers cannot be blocked by the Project. Testing Protocol evaluations are framework-level. Expiration is automatic.
 
 **5.6 Civic trigger acknowledgment:** [x] Acknowledged. The Project acknowledges that any party affected by it may file a civic trigger (Tripwire, Challenge, or contribute to Aggregate) per SCBP-08, and commits to publicly responding within 30 days.
+
+---
+
+### Evidence Basis — Section 5
+
+```text
+Source(s): Its own public, inspectable, and correctable nature (errors can be shown and fixed); the voluntariness of all participation (no one is bound); the total absence of enforcement power; the operator's maintenance choices; the framework's own honesty rules and this verification caveat; and public/registrant scrutiny.
+Claim Type:
+[X] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Stop paths reconstructed from its public/correctable nature, the voluntariness of participation, the absence of enforcement power, the operator's choices, the framework's honesty rules, and public scrutiny. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note that, lacking coercive power, the Project needs few external stops; the record records its self-limiting design and public correctability as the operative checks.
+```
 
 ---
 
@@ -259,6 +354,25 @@ The Project does not operationalize any external authority's decisions within it
 
 ---
 
+### Evidence Basis — Section 6
+
+```text
+Source(s): The voluntary participation of registrants and readers; public hosting infrastructure (GitHub); the framework documents it maintains; the operator's continued maintenance; and public trust in its accuracy and neutrality.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Dependencies reconstructed structurally: voluntary participation, public hosting (GitHub), the framework documents, the operator's maintenance, and public trust in its accuracy and neutrality. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note public trust in accuracy is the Project's core dependency, given it has nothing but its credibility; the record records it.
+```
+
+---
+
 ## SECTION 7 — What metrics, signals, and decision inputs shape outcomes?
 
 **7.1 Declared metrics:**
@@ -277,6 +391,25 @@ The Project produces structured records but does not produce scoring, ranking, c
 **7.3 Algorithmic decision systems:** [ ] No. The Project does not use algorithmic decision systems.
 
 **7.4 Outcome-versus-declaration check:** [x] Committed. The Project publishes monthly metrics; if observed outcomes diverge from declared metrics, the divergence is itself published.
+
+---
+
+### Evidence Basis — Section 7
+
+```text
+Source(s): The registry contents; the Mechanism Records; the civic-trigger logs; and the framework documents - all public and openly inspectable.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Decision-shaping outputs are the registry contents, the Mechanism Records, the civic-trigger logs, and the framework documents - all public and openly inspectable, so the Project's accuracy is itself the signal governing its credibility. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the Project's own accuracy is the signal that governs its credibility; the record records it.
+```
 
 ---
 
@@ -313,6 +446,25 @@ The Project has no trade-secret restrictions. All operations, methodologies, and
 
 ---
 
+### Evidence Basis — Section 8
+
+```text
+Source(s): The open public; registrants; civic actors; scholars of governance; civil-society organizations; and journalists (the same population from which a renewal review would be drawn).
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: Oversight reconstructed from the open public, registrants, civic actors, scholars, civil-society organizations, and journalists - the Project is self-published and fully inspectable, and this is the same population §11.4 names for renewal review. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note a self-published instrument is watched only insofar as readers choose to scrutinize it; the record records the open inspectability as the mechanism.
+```
+
+---
+
 ## SECTION 9 — How does it end?
 
 **9.1 Estimated dismantling time:** 30 days. The Project is small enough to wind down in a single month.
@@ -336,6 +488,25 @@ The Project has no trade-secret restrictions. All operations, methodologies, and
 **9.6 Replacement feasibility:** The Project's dissolution would not create a regulatory vacuum (the Project does not regulate). Its records and framework documents are public domain and forkable; any successor entity can establish a new instance using the same framework. The non-transferable-instance principle (Charter §3) means the *specific* Project instance cannot transfer, but the *content* persists openly.
 
 **9.7 Reversibility verification:** No formal rehearsal. R43 gap acknowledged. Remediation: desktop simulation within 18 months of registration.
+
+---
+
+### Evidence Basis — Section 9
+
+```text
+Source(s): The Project ends simply by ceasing to be maintained; having no coercive surface, it requires no wind-down, and its records persist as public, forkable artifacts (consistent with the framework's own design); no sunset, and its continuation is wholly at the discretion of its operator and registrants.
+Claim Type:
+[ ] Fact
+[X] Structural Assessment
+[X] Analytical Judgment
+[ ] Estimate
+Basis:
+[ ] Observed
+[X] Reported
+[X] Inferred
+Evidence Notes: The Project ends by ceasing to be maintained; with no coercive surface it needs no wind-down, and its public records persist as forkable artifacts - continuation resting entirely on the operator's and registrants' discretion. (Sources are the framework's own published documents - the Charter, the SCBP series, and the registry README - verified against the project's public record; classification AI-assembled, pending human verification.)
+Alternative Interpretation (optional): A reviewer could note the forkability of its public records means the construct can outlive its operator; the record records this.
+```
 
 ---
 
@@ -418,6 +589,7 @@ The Project has no trade-secret restrictions. All operations, methodologies, and
 | 2026-05-09 | Record clarified | §2.2 reconciliation with §11.4; self-applies-to-itself note added at §10.8 in response to external assessment surfacing the parallel to the bad-faith counter-example. No change to scope, thresholds, stop paths, or authorization period. |
 | 2026-05-16 | Metadata schema aligned | YAML frontmatter brought into compliance with the AI Registration Bundle's required schema. Added `filed_by`, `record_version`, `snapshot_date`, `last_reviewed_date`. No change to body content. The Project's own record now follows the schema the Project asks every other registrant to follow. |
 | 2026-05-16 | Registry identity fields aligned | YAML frontmatter updated to match schema revisions adopted across the framework. Added 8 location/identity fields (`authority_acronym`, `country`, `region`, `subregion`, `primary_postal_code`, `primary_address`, `primary_url`, `tax_id`). Corrected `mechanism_id` so versioning lives in `record_version` alone. Location fields marked `UNKNOWN`; tax ID marked `not_applicable`. No change to body content. |
+| 2026-06-08 | Identity and repository rename | Operator/publisher name set to WitnessMark (legacy "Bounded Power Project"); mechanism name set to "WitnessMark — Bounded Power Framework Registry"; repository renamed from Frameworks to Bounded-Power-Framework and all repository URLs updated. No change to scope, thresholds, stop paths, or authorization period. |
 
 ## Stop Event Log
 
@@ -429,6 +601,6 @@ The Project has no trade-secret restrictions. All operations, methodologies, and
 
 ---
 
-*SCBP-REG-0001 — Bounded Power Project*
+*SCBP-REG-0001 — WitnessMark — Bounded Power Framework Registry*
 *This mechanism registers itself first, under the same rules it applies to all others.*
 *All authority governed by the Structural Constitution (SCBP-04)*
