@@ -289,8 +289,8 @@ A Mechanism Record that classifies as indirect (§1.3) without populating §3.5,
 ### Dimension 3 — Harm thresholds (form §§4.1–4.7)
 
 Required minimum elements:
-- For each of the six R21 harm categories (bodily harm, agency impairment, ecological damage, generational binding, communicative suppression, informational sovereignty), either at least one measurable threshold per Section VI of this document, or an explicit "Not applicable" declaration with brief justification
-- At least one declared threshold across all categories total — a Mechanism Record that declares "Not applicable" to all six R21 categories fails the floor regardless of justification, on the grounds that any authority capable of being registered necessarily produces effects that fall under at least one harm category
+- For each declared R21 harm category (bodily harm, agency impairment, ecological damage, generational binding, communicative suppression, informational sovereignty), either at least one measurable threshold per Section VI of this document, or an explicit "Not applicable" declaration with brief justification
+- At least one declared threshold across all categories total — A Mechanism Record that declares "Not applicable" to all declared R21 harm categories fails the floor... regardless of justification, on the grounds that any authority capable of being registered necessarily produces effects that fall under at least one harm category
 - §4.8 threshold change-log commitment must be marked
 
 A Mechanism Record with one or more harm categories returning a threshold stated as an intention rather than a measurable condition (per Section VI) fails the floor for that category.
