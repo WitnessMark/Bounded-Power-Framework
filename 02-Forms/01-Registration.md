@@ -297,7 +297,7 @@ Alternative Interpretation (optional):
 
 ## SECTION 4 — What harms can it cause?
 
-> *Diagnostic prompt:* The framework's harm categories (R21) are six. For each one, you must either declare a measurable threshold that triggers a stop review, or mark "Not applicable" with justification. A measurable threshold is an observable condition (e.g., "particulate matter exceeds 150 µg/m³ averaged over 24 hours"), not an intention (e.g., "when air quality becomes harmful"). The framework's harm categories are *open* — the listed six are the floor, not the ceiling. If your authority can cause harm not captured by the six categories, declare an additional threshold.
+> *Diagnostic prompt:* TThe framework's harm categories are defined under R21. For each one, you must either declare a measurable threshold that triggers a stop review, or mark "Not applicable" with justification. A measurable threshold is an observable condition (e.g., "particulate matter exceeds 150 µg/m³ averaged over 24 hours"), not an intention (e.g., "when air quality becomes harmful"). The framework's harm categories are *open* — the listed six are the floor, not the ceiling. If your authority can cause harm not captured by the six categories, declare an additional threshold.
 >> Additional threshold-development guidance is available in the Registration Process Methodology.
 >
 
