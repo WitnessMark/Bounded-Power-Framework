@@ -9,7 +9,7 @@
 
 ## Preamble
 
-Authority tends to expand. This is not a moral failure. It is a structural condition.
+Unconstrained authority tends to expand. This is not a moral failure. It is a structural condition.
 
 Left unattended, authority grows through extension, reinterpretation, and accumulation until it becomes difficult to interrupt, reverse, or review. By the time the problem is visible, the cost of correction may exceed what society is willing to pay.
 
