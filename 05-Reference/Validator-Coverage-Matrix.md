@@ -14,10 +14,10 @@
 | Required reversibility field present     | ✓         |              |
 | Date formatting                          | ✓         |              |
 | Registration identifier formatting       | ✓         |              |
-| Cross-reference existence                | ✓         |              |
+| Cross-reference existence                | Partial   |              |
 | Missing declarations                     | ✓         |              |
-| Population-band calculation consistency  | ✓         |              |
-| Aggregate-threshold consistency          | ✓         |              |
+| Population-band calculation consistency  | Planned   |              |
+| Aggregate-threshold consistency          | Planned   |              |
 | Evidence Basis quality                   |           | ✓            |
 | Source credibility                       |           | ✓            |
 | Threshold justification quality          |           | ✓            |
@@ -36,7 +36,9 @@
 
 ## Principle
 
-The Validator verifies completeness, structure, formatting, and internal consistency.
+**Key:** ✓ = implemented in `validate_registry.py`. *Partial* = partially implemented (filename↔ID and duplicate-ID checks are enforced; cross-references into `03-Examples/` are not yet checked). *Planned* = specified in SCBP-09 §II but not yet implemented in the validator; until then these remain maintainer-discipline checks.
+
+The Validator verifies completeness, structure, formatting, and the internal-consistency checks marked ✓ above.
 
 Human Review evaluates evidence quality, reasoning quality, disputed interpretations, and judgment-dependent determinations.
 

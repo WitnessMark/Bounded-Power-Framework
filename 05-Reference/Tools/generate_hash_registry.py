@@ -48,6 +48,7 @@ CANONICAL = [
 # Provenance / origin documents — what BPF was built from.
 PROVENANCE = [
     "00-Reading/01-BPF-Reasoning.md",                    # renamed from 01-Reasoning-BPF.md
+    "05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv",  # supporting dataset — kept under integrity coverage
 ]
 
 BEGIN = "----- BEGIN HASHES (sha256  bytes  path) -----"

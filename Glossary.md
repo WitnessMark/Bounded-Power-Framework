@@ -10,6 +10,8 @@ The organization that publishes and maintains the frameworks, records, and suppo
 
 WitnessMark does not grant authority, issue legal judgments, or exercise enforcement power. Its role is publication, documentation, and stewardship.
 
+"Bounded Power Project" is the legacy name for WitnessMark in its role as operator of the registry; the two refer to the same entity. Where the term appears in historical records (e.g., the SCBP-REG-0001 amendment log), it denotes WitnessMark.
+
 ------
 
 ## Frameworks

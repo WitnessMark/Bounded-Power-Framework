@@ -67,7 +67,7 @@ These principles define what custody means for the registry.
 
 The registry's operator is the entity that maintains the records, processes pull requests, and handles mechanical corrections.
 
-The Bounded Power Project is the current operator of the registry. The Project is maintained independently by one person and is not an incorporated organization. If the Project ever becomes an incorporated body, that change is itself a structural event under the Framework and will be disclosed by amendment to SCBP-REG-0001.
+WitnessMark is the current operator of the registry. The Project is maintained independently by one person and is not an incorporated organization. If the Project ever becomes an incorporated body, that change is itself a structural event under the Framework and will be disclosed by amendment to SCBP-REG-0001.
 
 The operator — whoever currently performs the function — is itself subject to the Framework. SCBP-REG-0001 is the Project's Mechanism Record, filed under the same form that any other authority would use. It declares the operator's scope, dependencies, and stop paths. It is bound by the Structural Constitution like any other authority.
 

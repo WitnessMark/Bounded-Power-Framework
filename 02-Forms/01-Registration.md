@@ -1038,7 +1038,7 @@ Contact for follow-up (email or other):
 4. The Mechanism Record is published in the registry within 7 days of acceptance (per Charter §3).
 5. The submitter is notified of the assigned ID.
 
-Registration does not constitute endorsement, certification, or validation by the Bounded Power Project. It creates a public record that the authority exists and has declared its scope, thresholds, stop paths, and structural commitments.
+Registration does not constitute endorsement, certification, or validation by WitnessMark. It creates a public record that the authority exists and has declared its scope, thresholds, stop paths, and structural commitments.
 
 ---
 

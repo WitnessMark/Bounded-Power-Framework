@@ -61,7 +61,7 @@ generated bundle.
 > *Build provenance (source SHA-256, first 12 hex):*
 >   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `aad002060f58`
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `74a585af5b90`
->   - `02-Forms/01-Registration.md` — `571d9fa74a43`
+>   - `02-Forms/01-Registration.md` — `1f548649967e`
 >   - `01-Framework/SCBP-04-Structural-Constitution.md` — `f3f688344180`
 >   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `b9ed94ca04b9``
 
@@ -69,9 +69,9 @@ generated bundle.
 
 # Bounded Power Framework — AI Registration Bundle
 
-**Snapshot date:** 2026-06-07
+**Snapshot date:** 2026-06-08
 
-**Snapshot timestamp (UTC):** 2026-06-07T21:35:55Z
+**Snapshot timestamp (UTC):** 2026-06-08T20:50:46Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
@@ -1661,7 +1661,7 @@ Contact for follow-up (email or other):
 4. The Mechanism Record is published in the registry within 7 days of acceptance (per Charter §3).
 5. The submitter is notified of the assigned ID.
 
-Registration does not constitute endorsement, certification, or validation by the Bounded Power Project. It creates a public record that the authority exists and has declared its scope, thresholds, stop paths, and structural commitments.
+Registration does not constitute endorsement, certification, or validation by WitnessMark. It creates a public record that the authority exists and has declared its scope, thresholds, stop paths, and structural commitments.
 
 ---
 
