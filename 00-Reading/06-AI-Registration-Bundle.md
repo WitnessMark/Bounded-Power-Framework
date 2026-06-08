@@ -62,7 +62,7 @@ generated bundle.
 >   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `aad002060f58`
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `74a585af5b90`
 >   - `02-Forms/01-Registration.md` — `a73906be4ae8`
->   - `01-Framework/SCBP-04-Structural-Constitution.md` — `f3f688344180`
+>   - `01-Framework/SCBP-04-Structural-Constitution.md` — `d7af161740b8`
 >   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `e1a2a35367f0``
 
 ---
@@ -71,7 +71,7 @@ generated bundle.
 
 **Snapshot date:** 2026-06-08
 
-**Snapshot timestamp (UTC):** 2026-06-08T23:12:35Z
+**Snapshot timestamp (UTC):** 2026-06-08T23:16:16Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
@@ -1694,7 +1694,7 @@ Updates follow the same submission process. An update PR/Issue must reference th
 
 ## Preamble
 
-Authority tends to expand. This is not a moral failure. It is a structural condition.
+Unconstrained authority tends to expand. This is not a moral failure. It is a structural condition.
 
 Left unattended, authority grows through extension, reinterpretation, and accumulation until it becomes difficult to interrupt, reverse, or review. By the time the problem is visible, the cost of correction may exceed what society is willing to pay.
 
