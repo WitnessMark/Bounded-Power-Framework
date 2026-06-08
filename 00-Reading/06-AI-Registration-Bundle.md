@@ -63,7 +63,7 @@ generated bundle.
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `74a585af5b90`
 >   - `02-Forms/01-Registration.md` — `a73906be4ae8`
 >   - `01-Framework/SCBP-04-Structural-Constitution.md` — `f3f688344180`
->   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `b9ed94ca04b9``
+>   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `e1a2a35367f0``
 
 ---
 
@@ -71,7 +71,7 @@ generated bundle.
 
 **Snapshot date:** 2026-06-08
 
-**Snapshot timestamp (UTC):** 2026-06-08T23:07:59Z
+**Snapshot timestamp (UTC):** 2026-06-08T23:12:35Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
@@ -2424,8 +2424,8 @@ A Mechanism Record that classifies as indirect (§1.3) without populating §3.5,
 ### Dimension 3 — Harm thresholds (form §§4.1–4.7)
 
 Required minimum elements:
-- For each of the six R21 harm categories (bodily harm, agency impairment, ecological damage, generational binding, communicative suppression, informational sovereignty), either at least one measurable threshold per Section VI of this document, or an explicit "Not applicable" declaration with brief justification
-- At least one declared threshold across all categories total — a Mechanism Record that declares "Not applicable" to all six R21 categories fails the floor regardless of justification, on the grounds that any authority capable of being registered necessarily produces effects that fall under at least one harm category
+- For each declared R21 harm category (bodily harm, agency impairment, ecological damage, generational binding, communicative suppression, informational sovereignty), either at least one measurable threshold per Section VI of this document, or an explicit "Not applicable" declaration with brief justification
+- At least one declared threshold across all categories total — A Mechanism Record that declares "Not applicable" to all declared R21 harm categories fails the floor... regardless of justification, on the grounds that any authority capable of being registered necessarily produces effects that fall under at least one harm category
 - §4.8 threshold change-log commitment must be marked
 
 A Mechanism Record with one or more harm categories returning a threshold stated as an intention rather than a measurable condition (per Section VI) fails the floor for that category.
