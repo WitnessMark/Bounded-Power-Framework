@@ -112,7 +112,7 @@ Evidence Notes: Name, Lausanne HQ, 1924 Paris founding, ~203 member federations,
 IOC recognition are stated on FIDE's own site and corroborated by independent sources. The
 sanction range (~1 month–15 years) and title-revocation power are stated in the FIDE Ethics
 & Disciplinary Code. "Both" classification reflects that FIDE issues binding directives AND
-produces ratings/titles operationalized by others.
+produces ratings/titles operationalized by others. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: FIDE might describe itself purely as a "voluntary federation of
 federations" whose authority over individuals is mediated entirely through national bodies.
@@ -166,7 +166,7 @@ Basis:
 Evidence Notes: Exact active-player counts vary by month and time control. The ~1,000,000
 figure is an intentionally rounded ceiling-of-magnitude for "directly affected." The
 non-consenting estimate is the most uncertain figure in this record and is offered as an
-analytical lower-bound for players with no realistic alternative authority.
+analytical lower-bound for players with no realistic alternative authority. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: FIDE could argue that all rated players opt in voluntarily by
 entering rated events, making the non-consenting count near zero. This record rejects that
@@ -238,7 +238,7 @@ Evidence Notes: The 1-month-to-15-year range and title-revocation power are draw
 Disciplinary Code and corroborated by reported cases in which titles were revoked and
 multi-year bans imposed. Staff FTE and exact data volume are not publicly itemized and are
 left as "not publicly verified." Exclusions in 3.4 are this record's reconstruction; only an
-authority-filed record could convert them into binding structural commitments.
+authority-filed record could convert them into binding structural commitments. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: FIDE may hold that all individual sanctions flow through due
 process with CAS appeal, so the proxy concerns in 3.6 are already foreclosed by procedure.
@@ -300,7 +300,7 @@ Basis:
 Evidence Notes: Thresholds were chosen to be observable and time-bounded per the form's
 guidance. The 15% appeal-overturn and 180-day provisional-suspension figures are analytical
 constructions by this record, not FIDE-declared limits; an authority filing would set its own.
-Permanent public indexing of players (including minors) is directly observable on FIDE's site.
+Permanent public indexing of players (including minors) is directly observable on FIDE's site. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: FIDE could argue disrepute sanctions never target protected
 criticism (only conduct), making 4.5 inapplicable, and that data publication is justified by
@@ -370,7 +370,7 @@ Basis:
 Evidence Notes: The CAS route for IOC-recognized federations is well established and FIDE
 disputes have reached arbitral review. The General Assembly's supremacy is in the Charter;
 the capture caveat reflects documented governance disputes around FIDE elections and agenda
-control. Path 3 reflects standard Swiss association law rather than a FIDE-specific channel.
+control. Path 3 reflects standard Swiss association law rather than a FIDE-specific channel. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: FIDE could present the General Assembly as a fully independent and
 sufficient stop path, making the capture caveat overstated. Critics would argue the Assembly
@@ -437,7 +437,7 @@ Basis:
 Evidence Notes: The ethics matter is described here only by its adjudicated status — a formal
 reprimand and a conditional federation suspension — without restating allegations; this keeps
 the record to legal posture, not characterization. Sponsorship concentration is an estimate;
-FIDE's financial reports list revenue lines but exact single-source shares vary by year.
+FIDE's financial reports list revenue lines but exact single-source shares vary by year. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: FIDE could classify national federations as Type 2 (independent
 authorities) rather than Type 1 operational extensions. This record treats them as Type 1 for
@@ -489,7 +489,7 @@ Basis:
 Evidence Notes: Rating and title methodologies are openly published, supporting high
 auditability there. Fair-play statistical thresholds are intentionally not fully published to
 deter circumvention, which is defensible operationally but reduces external auditability and
-is the main R79 exposure.
+is the main R79 exposure. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: FIDE could argue full disclosure of fair-play parameters would
 defeat anti-cheating and that aggregate reporting satisfies the auditability floor. A critic
@@ -550,7 +550,7 @@ Basis:
 Evidence Notes: FIDE scores comparatively well on document-level transparency (rules,
 decisions, finances all public) and poorly on automatic, independent drift/capture monitoring
 with public triggers. The failure modes listed are drawn from observed disputes and from the
-generic risks of a monopoly standards body.
+generic risks of a monopoly standards body. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: FIDE could argue the General Assembly, statutory audit, and EDC
 together constitute adequate oversight, making a dedicated drift monitor unnecessary. The
@@ -614,7 +614,7 @@ Basis:
 Evidence Notes: The entrenchment finding is high-confidence given monopoly position, IOC
 recognition, and a century of embedded records. The specific day-count and staged sequence
 are this record's estimate; FIDE has published no dismantling or data-disposition plan, which
-is itself the key reversibility finding.
+is itself the key reversibility finding. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 
 Alternative Interpretation: A successor-friendly view holds that ratings/titles are data that
 could be transferred to a new body relatively quickly, shortening the timeline. This record

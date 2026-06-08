@@ -133,7 +133,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Functional description and the direct/indirect/both classification reconstructed from Visa's public corporate disclosures and rules page. Classified "both" because Visa imposes binding network rules on its direct clients and indirectly shapes issuer, acquirer, and merchant decisions (R58).
+Evidence Notes: Functional description and the direct/indirect/both classification reconstructed from Visa's public corporate disclosures and rules page. Classified "both" because Visa imposes binding network rules on its direct clients and indirectly shapes issuer, acquirer, and merchant decisions (R58). (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could read Visa as primarily "direct" toward contracted participants and "indirect" only toward end users; this record uses "both" to capture both surfaces.
 ```
 
@@ -199,7 +199,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: The affected (4.9B) and non-consenting (~1B) population figures are order-of-magnitude estimates derived from credential counts and global reach, not from a Visa disclosure of unique affected persons. The non-consenting figure approximates those without a functionally equivalent non-Visa alternative at the point of transaction.
+Evidence Notes: The affected (4.9B) and non-consenting (~1B) population figures are order-of-magnitude estimates derived from credential counts and global reach, not from a Visa disclosure of unique affected persons. The non-consenting figure approximates those without a functionally equivalent non-Visa alternative at the point of transaction. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A narrower count (e.g. active cardholders in a given period) would still fall in the same SCBP-09 §II population band (>100,000,000).
 ```
 
@@ -339,7 +339,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Coercive and resource ceilings are largely UNKNOWN because limits depend on confidential contractual terms, jurisdiction, and rulebook provisions; the stated ceilings are third-party reconstructed stop-review triggers. The §3.4 procedural-exclusion note records the DOJ 2024 antitrust allegations as pending, not as a finding.
+Evidence Notes: Coercive and resource ceilings are largely UNKNOWN because limits depend on confidential contractual terms, jurisdiction, and rulebook provisions; the stated ceilings are third-party reconstructed stop-review triggers. The §3.4 procedural-exclusion note records the DOJ 2024 antitrust allegations as pending, not as a finding. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): Defenders frame network rules as voluntary contract terms; critics frame Visa's scale as making participation non-optional. The record holds both through the R72/indirect framing.
 ```
 
@@ -460,7 +460,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: All harm thresholds are third-party reconstructed candidates, not Visa-declared. Direct bodily and ecological harm are marked Not applicable / None for Visa's direct authority; indirect pathways (payment denial affecting essentials; data-center and energy footprint) are flagged as contestable. No adjudicated harm finding is asserted.
+Evidence Notes: All harm thresholds are third-party reconstructed candidates, not Visa-declared. Direct bodily and ecological harm are marked Not applicable / None for Visa's direct authority; indirect pathways (payment denial affecting essentials; data-center and energy footprint) are flagged as contestable. No adjudicated harm finding is asserted. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could treat the indirect bodily-harm and ecological pathways as out of scope for a payment network; this record retains them as monitored exposures under §4.7 and the R82 contestability note.
 ```
 
@@ -593,7 +593,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Stop paths reconstructed from the public regulatory and litigation landscape. Independence is rated "partial": regulator and court paths are structurally independent, while participant-exit and corporate-governance paths are constrained by network effects and remain inside the firm. No-penalty confirmation could not be made because Visa has not filed this record.
+Evidence Notes: Stop paths reconstructed from the public regulatory and litigation landscape. Independence is rated "partial": regulator and court paths are structurally independent, while participant-exit and corporate-governance paths are constrained by network effects and remain inside the firm. No-penalty confirmation could not be made because Visa has not filed this record. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer may weight participant exit as a stronger stop than this record allows; the "partial" rating reflects the network-effect lock-in noted in §5.7.
 ```
 
@@ -747,7 +747,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Dependency counts (Type 1/2/3) and the capture-risk identification are reconstructed structurally. No single funding source above 33% is disclosed, but issuer/acquirer concentration and infrastructure that cannot be replaced within 90 days support a capture-risk "yes." Funding-concentration percentage is UNKNOWN (not disclosed by client or client class).
+Evidence Notes: Dependency counts (Type 1/2/3) and the capture-risk identification are reconstructed structurally. No single funding source above 33% is disclosed, but issuer/acquirer concentration and infrastructure that cannot be replaced within 90 days support a capture-risk "yes." Funding-concentration percentage is UNKNOWN (not disclosed by client or client class). (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could decline a capture-risk finding absent a disclosed >33% source; this record records it on structural (infrastructure non-substitutability) grounds rather than funding concentration.
 ```
 
@@ -896,7 +896,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: The publication-status columns (aggregate / individual / methodology) are reconstructed from what Visa discloses publicly: aggregate scale metrics are published, while authorization, fraud, and dispute methodology are Partial/UNKNOWN. No individual-case metric publication is asserted.
+Evidence Notes: The publication-status columns (aggregate / individual / methodology) are reconstructed from what Visa discloses publicly: aggregate scale metrics are published, while authorization, fraud, and dispute methodology are Partial/UNKNOWN. No individual-case metric publication is asserted. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could read the fraud and risk methodology as legitimately confidential rather than a disclosure gap; the record marks it Partial/UNKNOWN without asserting concealment.
 ```
 
@@ -1050,7 +1050,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: No SCBP-specific drift or capture monitor was identified in public sources; the existing monitors (SEC disclosure, board governance, regulators, litigation) are reconstructed from the public record. Internal monitoring frequency and thresholds are UNKNOWN.
+Evidence Notes: No SCBP-specific drift or capture monitor was identified in public sources; the existing monitors (SEC disclosure, board governance, regulators, litigation) are reconstructed from the public record. Internal monitoring frequency and thresholds are UNKNOWN. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could treat existing securities and governance oversight as sufficient drift monitoring; the record distinguishes general corporate oversight from an SCBP function-drift monitor and marks the latter absent.
 ```
 
@@ -1211,7 +1211,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Expiration is UNKNOWN / indefinite: Visa is an ongoing public corporation with no declared sunset. The "ending" pathways (dissolution, regulatory breakup, acquisition, charter change) are reconstructed as structural possibilities, not declared commitments. The 2007-10-03 authorization_date reflects corporate formation, not an SCBP authorization with a fixed term.
+Evidence Notes: Expiration is UNKNOWN / indefinite: Visa is an ongoing public corporation with no declared sunset. The "ending" pathways (dissolution, regulatory breakup, acquisition, charter change) are reconstructed as structural possibilities, not declared commitments. The 2007-10-03 authorization_date reflects corporate formation, not an SCBP authorization with a fixed term. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could treat regulatory divestiture (e.g. an antitrust remedy) as the realistic "ending" lever rather than corporate dissolution; both are recorded as external, not self-executing.
 ```
 

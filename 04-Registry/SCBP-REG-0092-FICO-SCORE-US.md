@@ -108,7 +108,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Functional description and classification reconstructed from public corporate and regulatory sources. FICO issues a classification, not a binding directive; classification as "indirect" follows R58.
+Evidence Notes: Functional description and classification reconstructed from public corporate and regulatory sources. FICO issues a classification, not a binding directive; classification as "indirect" follows R58. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could classify FICO as "both" if license terms and GSE mandates are read as quasi-binding on the mortgage channel; this record treats those as indirect operationalization under R72.
 ```
 
@@ -156,7 +156,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Population figures are order-of-magnitude estimates from public reporting on credit-file coverage, not from FICO disclosures of unique scored individuals.
+Evidence Notes: Population figures are order-of-magnitude estimates from public reporting on credit-file coverage, not from FICO disclosures of unique scored individuals. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A narrower count (only consumers scored in a given year for a credit decision) would still fall in the same SCBP-09 §II band.
 ```
 
@@ -201,7 +201,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Coercive ceiling stated as indirect-effect ceiling per R72. Score range is the standard consumer-model range; specialized models vary.
+Evidence Notes: Coercive ceiling stated as indirect-effect ceiling per R72. Score range is the standard consumer-model range; specialized models vary. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): Defenders note FICO sells a tool and lenders set cutoffs; critics note the tool's near-ubiquity makes the distinction thin in the mortgage channel. Both are accommodated by the indirect/R72 framing.
 ```
 
@@ -256,7 +256,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Thresholds are reconstructed candidates. Whether FICO's models produce disparate impact under ECOA is contested and unresolved in public sources; stated here as a monitored question, not a finding.
+Evidence Notes: Thresholds are reconstructed candidates. Whether FICO's models produce disparate impact under ECOA is contested and unresolved in public sources; stated here as a monitored question, not a finding. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer may judge §4.2/§4.6 "Not applicable" on the view that correction belongs to the bureaus under FCRA; this record retains them under R72 because the score is FICO's output.
 ```
 
@@ -313,7 +313,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Stop Paths 1–2 are evidenced by 2025–2026 events. Stop Path 3 is structural (available, not necessarily exercised).
+Evidence Notes: Stop Paths 1–2 are evidenced by 2025–2026 events. Stop Path 3 is structural (available, not necessarily exercised). (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could argue Paths 1 and 2 are facets of one "mortgage-channel substitution" path; Path 3 (regulatory/legal) is clearly distinct, and statutory change is a fourth.
 ```
 
@@ -361,7 +361,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: The bureaus' dual role (channel + competitor-owner) is documented. Royalty figures are from trade-press reporting of FICO and bureau announcements.
+Evidence Notes: The bureaus' dual role (channel + competitor-owner) is documented. Royalty figures are from trade-press reporting of FICO and bureau announcements. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): FICO frames recent pricing as flat-to-lower via direct licensing; trade groups frame it as steep increases. Both framings are recorded; the registry does not adjudicate.
 ```
 
@@ -399,7 +399,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Category weights are FICO's own published figures and are approximate/illustrative; exact weights vary by model and consumer profile.
+Evidence Notes: Category weights are FICO's own published figures and are approximate/illustrative; exact weights vary by model and consumer profile. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): FICO holds that published factors plus reason codes satisfy transparency needs; the framework's R79 sets a higher completeness bar, recorded here as unmet from the public vantage.
 ```
 
@@ -440,7 +440,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: No FICO-specific independent automatic drift/capture monitor was located in public sources; absence recorded as a finding, not asserted as nonexistent beyond what sources show.
+Evidence Notes: No FICO-specific independent automatic drift/capture monitor was located in public sources; absence recorded as a finding, not asserted as nonexistent beyond what sources show. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): FICO and licensees may treat regulator supervision of the ecosystem as adequate oversight; the framework's R67/R81 set a higher independent-auditability bar.
 ```
 
@@ -478,7 +478,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Timeline is bounded by the publicly reported, still-incomplete GSE transition; exact end-state and dates are not finalized in sources.
+Evidence Notes: Timeline is bounded by the publicly reported, still-incomplete GSE transition; exact end-state and dates are not finalized in sources. (Public-source reconstruction; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): If migration stalls (lender reluctance, cost), effective dismantling could exceed the upper estimate; if accelerated by FHFA, it could be shorter.
 ```
 

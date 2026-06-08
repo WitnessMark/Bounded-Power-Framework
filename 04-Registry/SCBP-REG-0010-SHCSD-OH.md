@@ -130,7 +130,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Functional description and the "both" classification verified against the district's audited ACFR and Ohio statute: the district directly governs enrollment, discipline, and instruction (direct) and shapes long-run outcomes for students and community (indirect). (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: Functional description and the "both" classification verified against the district's audited ACFR and Ohio statute: the district directly governs enrollment, discipline, and instruction (direct) and shapes long-run outcomes for students and community (indirect). (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could classify a public school district as purely "direct"; the record keeps "both" for the indirect, long-horizon effects on students' later opportunities.
 ```
 
@@ -185,7 +185,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: The ~30,000 figure is the resident population the district serves, not enrollment (~4,377 students). Residents are non-consenting in that the district's taxing and educational authority applies regardless of whether a household has children enrolled. The figure sits in the SCBP-09 §II 1,000–100,000 band. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: The ~30,000 figure is the resident population the district serves, not enrollment (~4,377 students). Residents are non-consenting in that the district's taxing and educational authority applies regardless of whether a household has children enrolled. The figure sits in the SCBP-09 §II 1,000–100,000 band. (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): Counting only enrolled students and their families would yield a smaller number but the same §II band.
 ```
 
@@ -248,7 +248,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Authority and exclusions are bounded by Ohio statute; the district cannot act outside ORC-granted educational powers. Resource ceiling reconstructed from audited financials; the district relies primarily on voter-approved property-tax levies (last operating levy 2014; a 9.9-mill levy was on the November 2025 ballot). (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: Authority and exclusions are bounded by Ohio statute; the district cannot act outside ORC-granted educational powers. Resource ceiling reconstructed from audited financials; the district relies primarily on voter-approved property-tax levies (last operating levy 2014; a 9.9-mill levy was on the November 2025 ballot). (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could treat compulsory attendance and discipline as a more coercive ceiling than framed; the record bounds it to statutory educational authority.
 ```
 
@@ -307,7 +307,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Harm thresholds are reconstructed candidates centered on discipline disparities, special-education service gaps, and achievement/graduation gaps surfaced in the report card's gap-closing and graduation components. No adjudicated harm finding is asserted. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: Harm thresholds are reconstructed candidates centered on discipline disparities, special-education service gaps, and achievement/graduation gaps surfaced in the report card's gap-closing and graduation components. No adjudicated harm finding is asserted. (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could treat report-card gap metrics as performance measures rather than "harm"; the record frames persistent gaps as a candidate agency-impairment threshold.
 ```
 
@@ -370,7 +370,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Stop paths reconstructed from Ohio's public-education oversight structure: state-agency supervision, mandatory state audit, courts, elected-board accountability, and the voters' levy power are all external to district administration and independently activatable. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: Stop paths reconstructed from Ohio's public-education oversight structure: state-agency supervision, mandatory state audit, courts, elected-board accountability, and the voters' levy power are all external to district administration and independently activatable. (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could weight levy rejection as a blunt stop (it cuts budgets rather than targeting conduct); the record records it as a real but coarse lever.
 ```
 
@@ -438,7 +438,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Funding dependencies reconstructed from district financial materials: a majority comes from local property-tax levies, with state Fair-School-Funding and federal-grant components; the auditor/ACFR relationship is the Type 3 audit dependency. Concentration by individual source is not separately broken out. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: Funding dependencies reconstructed from district financial materials: a majority comes from local property-tax levies, with state Fair-School-Funding and federal-grant components; the auditor/ACFR relationship is the Type 3 audit dependency. Concentration by individual source is not separately broken out. (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could treat the state funding formula as a Type 2 independent-authority dependency rather than operational; the record notes both the local-levy and state-formula channels.
 ```
 
@@ -483,7 +483,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Decision-shaping metrics are the publicly published state report-card measures plus audited enrollment and financial figures; report-card methodology is published by ODEW. No proprietary scoring layer is involved. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: Decision-shaping metrics are the publicly published state report-card measures plus audited enrollment and financial figures; report-card methodology is published by ODEW. No proprietary scoring layer is involved. (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could note report-card methodology is set by the state, not the district, limiting district control over the metric; the record treats the metrics as inputs the district is measured against.
 ```
 
@@ -531,7 +531,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Oversight reconstructed from Ohio's public-body transparency regime: mandatory state audit, the state report card, open-meeting/public-records obligations, and at-large board elections. Auditability is comparatively high for a public body. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: Oversight reconstructed from Ohio's public-body transparency regime: mandatory state audit, the state report card, open-meeting/public-records obligations, and at-large board elections. Auditability is comparatively high for a public body. (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could note that strong formal transparency does not guarantee substantive review of equity gaps; the record distinguishes available oversight from exercised oversight.
 ```
 
@@ -580,7 +580,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: A school district does not "end" in the ordinary sense: it persists by statute and changes only through consolidation/merger or state intervention (fiscal caution/emergency). Levy failure forces budget cuts rather than dissolution. Reversibility of educational outcomes for affected cohorts is partial. (Sources verified against the cited public filings; section classification is AI-assembled and pending human verification.)
+Evidence Notes: A school district does not "end" in the ordinary sense: it persists by statute and changes only through consolidation/merger or state intervention (fiscal caution/emergency). Levy failure forces budget cuts rather than dissolution. Reversibility of educational outcomes for affected cohorts is partial. (Sources verified against the cited public filings; section classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could treat a state fiscal-emergency takeover as the realistic "ending"-adjacent lever rather than dissolution; both are external and statute-driven.
 ```
 
