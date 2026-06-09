@@ -15,6 +15,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: repo-autocommit
+  cancel-in-progress: false
+
 # validate_registry.py prints three tiers (see 05-Reference/Tools/README.md):
 #   ERROR  - blocks the merge (exit 1): missing/locked field, filename<->id mismatch,
 #            duplicate id, out-of-bounds value, missing SECTION, or a third-party
@@ -53,5 +57,6 @@ jobs:
             echo "Registry index already up to date - nothing to commit."
           else
             git commit -m "Auto: regenerate registry index/README/summary [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi
