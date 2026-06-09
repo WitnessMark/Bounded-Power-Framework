@@ -19,8 +19,12 @@ NOTES
     list — update ARTIFACTS below or add the file, then re-run.
   - Hash is over the file's raw bytes. For stable hashes keep files UTF-8 (no BOM),
     LF line endings, no trailing spaces, single trailing newline.
-  - The registry does not hash itself, and does not hash the 04-Registry records
-    (except REG-0001-BPF, the framework's own record), per the file's own note.
+  - The registry does not hash itself. As of this version it DOES hash every
+    04-Registry/SCBP-REG-*.md record (auto-discovered), so a silent edit to any
+    record is detectable. It does NOT hash the generated index/summary/README,
+    which are rebuilt on every change and would churn the hashes constantly.
+    Consequence: adding or editing any record means re-minting this file, so it
+    now changes far more often than when only the canonical core was covered.
 """
 import sys, hashlib, datetime
 from pathlib import Path
@@ -51,6 +55,16 @@ PROVENANCE = [
     "05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv",  # supporting dataset — kept under integrity coverage
 ]
 
+# Registry Mechanism Records — auto-discovered so new filings are covered without
+# editing this file. REG-0001 stays under CANONICAL above, so it is excluded here
+# to avoid a duplicate entry.
+_canon_set = set(CANONICAL + PROVENANCE)
+REGISTRY_RECORDS = sorted(
+    str(p.relative_to(ROOT))
+    for p in (ROOT / "04-Registry").glob("SCBP-REG-*.md")
+    if str(p.relative_to(ROOT)) not in _canon_set
+)
+
 BEGIN = "----- BEGIN HASHES (sha256  bytes  path) -----"
 END   = "----- END HASHES -----"
 
@@ -62,14 +76,17 @@ def sha256(path):
     return h.hexdigest(), path.stat().st_size
 
 def collect():
+    """Return (hashed, missing). hashed entries are (rel, digest, size, group)."""
     hashed, missing = [], []
-    for rel in CANONICAL + PROVENANCE:
-        p = ROOT / rel
-        if p.exists():
-            digest, size = sha256(p)
-            hashed.append((rel, digest, size))
-        else:
-            missing.append(rel)
+    groups = (("canonical", CANONICAL + PROVENANCE), ("registry", REGISTRY_RECORDS))
+    for group, rels in groups:
+        for rel in rels:
+            p = ROOT / rel
+            if p.exists():
+                digest, size = sha256(p)
+                hashed.append((rel, digest, size, group))
+            else:
+                missing.append(rel)
     return hashed, missing
 
 def generate():
@@ -100,6 +117,12 @@ def generate():
     w("reasoning and the source dataset it was built from) are hashed to")
     w("fix the origin record.")
     w("")
+    w("Every accepted registry Mechanism Record (04-Registry/SCBP-REG-*.md) is")
+    w("also hashed and listed under REGISTRY RECORDS below, so a silent edit to")
+    w("any published record is detectable. The generated index, summary, and")
+    w("registry README are deliberately NOT hashed: they are rebuilt from the")
+    w("records on every change and would otherwise churn constantly.")
+    w("")
     w("------------------------------------------------")
     w("")
     w("HOW TO VERIFY")
@@ -116,12 +139,23 @@ def generate():
     w("")
     w("HASHES")
     w("------")
-    for rel, digest, size in hashed:
+    canonical_hashed = [h for h in hashed if h[3] == "canonical"]
+    registry_hashed  = [h for h in hashed if h[3] == "registry"]
+    for rel, digest, size, _group in canonical_hashed:
         tag = "  (constitutional — binding)" if "SCBP-04" in rel else ""
         w(f"{rel}{tag}")
         w(f"    sha256: {digest}")
         w(f"    bytes:  {size}")
         w("")
+    if registry_hashed:
+        w("REGISTRY RECORDS (04-Registry/SCBP-REG-*.md — auto-discovered)")
+        w("-------------------------------------------------------------")
+        w("")
+        for rel, digest, size, _group in registry_hashed:
+            w(rel)
+            w(f"    sha256: {digest}")
+            w(f"    bytes:  {size}")
+            w("")
     if missing:
         w("NOT FOUND AT MINT TIME (not hashed — add the file or fix the path, then re-run):")
         for rel in missing:
@@ -131,16 +165,18 @@ def generate():
     w("")
     w("AMENDMENT")
     w("---------")
-    w("Updates to any hashed artifact produce a new entry here. Prior entries")
-    w("are preserved as historical record. Silent replacement of an entry")
-    w("without preservation of the prior entry is itself a finding under R56")
-    w("(Canonical Integrity Requirement).")
+    w("Updates to any hashed artifact produce a new mint of this file. The full")
+    w("history of prior hashes is preserved in version control (git), not inside")
+    w("this file: each re-mint is a separate commit, so any earlier hash for any")
+    w("artifact remains recoverable from history. Replacing an entry WITHOUT that")
+    w("commit trail — e.g. editing this file by hand outside version control — is")
+    w("itself a finding under R56 (Canonical Integrity Requirement).")
     w("")
     w("------------------------------------------------")
     w("")
     w("# Machine-readable block (used by --verify). Do not hand-edit.")
     w(BEGIN)
-    for rel, digest, size in hashed:
+    for rel, digest, size, _group in hashed:
         w(f"{digest}  {size}  {rel}")
     w(END)
     w("")

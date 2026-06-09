@@ -8,7 +8,7 @@ If you are new to the project, start with the orientation material in [`00-Readi
 
 - [Project History, Purpose, and Scope](Project-History-Purpose-and-Scope.md) — why the project exists, how it developed, and what it does and does not try to do.
 - [A Reading Note on the Framework's Reasoning](A-Reading-Note-on-the-Frameworks-Reasoning.md) — an essay on the framework's core move: treating power as a material with tolerances, surface area, and drift rather than as a moral problem.
-- [Findability](06-Findability.md) — how the project stays discoverable and usable over time without continuous promotion or author presence.
+- [Findability](Findability.md) — how the project stays discoverable and usable over time without continuous promotion or author presence.
 
 ## Relationship to the Framework
 

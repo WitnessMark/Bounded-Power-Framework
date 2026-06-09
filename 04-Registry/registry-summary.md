@@ -35,22 +35,19 @@ Total accepted records: 92
 - cultural_religious: 1
 
 ## Harm categories declared
-- agency_impairment: 85
-- informational_sovereignty: 70
+- agency_impairment: 87
+- informational_sovereignty: 72
+- communicative_suppression: 45
 - generational_binding: 45
-- communicative_suppression: 43
 - bodily_harm: 42
-- bodily_harm_indirect: 39
-- ecological_damage: 26
+- bodily_harm_indirect: 40
+- ecological_damage: 27
 - chronic_asymmetry: 16
-- agency_impairment, ecological_damage, communicative_suppression, informational_sovereignty: 1
-- 4: 1
 
 ## Algorithmic decision systems used
-- unknown_or_partial: 53
+- unknown_or_partial: 54
 - false: 24
 - true: 14
-- UNKNOWN: 1
 
 ## Capture risk
 - Records with capture risk identified: 88

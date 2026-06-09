@@ -9,7 +9,7 @@ production_continuity: continuous
 domain:
   - government
 authority_classification: indirect
-country: United States
+country: US
 region: Arizona; New Mexico; Utah (Navajo Nation sovereign territory)
 subregion: Window Rock, Navajo Nation (Arizona)
 primary_postal_code: 86515
@@ -23,7 +23,10 @@ record_version: v1
 authorization_date: 2023-01-10
 expiration_date: 2027-01-12
 renewal_interval_years: 4
-funding_types: tribal own-source revenue (taxes, mineral and resource royalties, Permanent Trust Fund distributions, enterprise dividends); U.S. federal funds (self-determination/self-governance compact funds, grants, trust accounts)
+funding_types:
+  - national_government_mandatory
+  - federal_government_discretionary
+  - mixed
 funding_concentration_max_pct: UNKNOWN
 affected_party_categories: general public; residents of defined geographic area; members; regulated industry participants; children/minors; vulnerable populations; future generations; non-consenting third parties
 affected_population_estimate: 399494
@@ -35,8 +38,12 @@ aggregate_threshold_count: 20
 aggregate_threshold_window_days: 90
 aggregate_threshold_contestability: low
 response_window_days: 30
-harm_categories_declared: agency_impairment, ecological_damage, communicative_suppression, informational_sovereignty
-algorithmic_decision_systems_used: UNKNOWN
+harm_categories_declared:
+  - agency_impairment
+  - ecological_damage
+  - communicative_suppression
+  - informational_sovereignty
+algorithmic_decision_systems_used: unknown_or_partial
 dependency_count_type1: 5
 dependency_count_type2: 4
 dependency_count_type3: 2

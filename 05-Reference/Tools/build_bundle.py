@@ -161,6 +161,36 @@ def read(rel):
     p = os.path.join(REPO, rel)
     return open(p, encoding="utf-8").read() if os.path.isfile(p) else None
 
+# Relative links in a canonical source are written relative to THAT source's
+# location. When the text is injected into the bundle (which lives at a different
+# depth), those links must be recomputed relative to the bundle's directory or
+# they break (e.g. methodology's "../../02-Forms/..." becomes "../02-Forms/..."
+# once it lives under 00-Reading/). This resolves each relative link to a repo-
+# root path using the source dir, then re-expresses it relative to OUTPUT's dir.
+# Absolute URLs, mailto, and bare anchors are left untouched. SCBP-04/09 carry no
+# relative links, so the Part 4 clause faithfulness check is unaffected.
+_OUTPUT_DIR = os.path.dirname(OUTPUT)
+_LINK_RE = re.compile(r'(\]\()([^)]+)(\))')
+
+def rewrite_links(text, src_rel):
+    src_dir = os.path.dirname(src_rel)
+    def repl(m):
+        target = m.group(2).strip()
+        if target.startswith(("http://", "https://", "mailto:", "#", "/")):
+            return m.group(0)
+        frag = ""
+        if "#" in target:
+            target, _, frag = target.partition("#")
+            frag = "#" + frag
+        if not target:
+            return m.group(0)
+        from_root = os.path.normpath(os.path.join(src_dir, target))
+        new_rel = os.path.relpath(from_root, _OUTPUT_DIR)
+        if m.group(2).strip().endswith("/") and not new_rel.endswith("/"):
+            new_rel += "/"
+        return m.group(1) + new_rel + frag + m.group(3)
+    return _LINK_RE.sub(repl, text)
+
 def sha12(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:12]
 
@@ -176,7 +206,7 @@ for header, desc, path, tf in PARTS:
         errors.append(f"source missing or empty: {path}")
     body = body or ""
     bodies[path] = body                       # raw canonical (for hashing + faithfulness)
-    emitted[path] = tf(body) if tf else body   # what actually goes in the bundle
+    emitted[path] = rewrite_links(tf(body) if tf else body, path)   # what actually goes in the bundle (links fixed for bundle location)
 
 # ---- assemble ----
 # Reproducible builds: the embedded date/timestamp are derived from

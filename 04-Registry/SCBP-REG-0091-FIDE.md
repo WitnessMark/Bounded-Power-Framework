@@ -6,9 +6,10 @@ status: PUBLIC_SOURCES
 filed_by: third_party
 produced_by: ai
 production_continuity: single_session
-domain: standards_setting
+domain:
+  - standards_setting
 authority_classification: both
-country: Switzerland
+country: CH
 region: Vaud
 subregion: Lausanne
 primary_postal_code: "1007"
@@ -36,14 +37,18 @@ affected_party_categories:
   - non_consenting_third_parties
 affected_population_estimate: 1000000
 non_consenting_population_estimate: 400000
-entity_size: international_federation_small_secretariat
+entity_size: small
 geographic_specificity: global
 geographic_reach: global
 aggregate_threshold_count: 25
 aggregate_threshold_window_days: 180
 aggregate_threshold_contestability: low
 response_window_days: 30
-harm_categories_declared: 4
+harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
 algorithmic_decision_systems_used: true
 dependency_count_type1: 3
 dependency_count_type2: 4

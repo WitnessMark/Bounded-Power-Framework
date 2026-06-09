@@ -350,7 +350,7 @@ Do not ask the user which they want. Default to a **Mechanism Record** whenever 
 
 *Version 1.1*
 
-*The reusable method for completing the [Registration Form](../../02-Forms/01-Registration.md) for any authority — a real registration or a worked example. Steps run in order; later steps depend on the outputs of earlier ones.*
+*The reusable method for completing the [Registration Form](../02-Forms/01-Registration.md) for any authority — a real registration or a worked example. Steps run in order; later steps depend on the outputs of earlier ones.*
 
 ---
 
@@ -557,7 +557,7 @@ Final placement:
 ---
 
 *Bounded Power Framework — Registration Process & Methodology*
-*Companion to the [Registration Form](../../02-Forms/01-Registration.md) and the worked examples in [03-Examples/](../../03-Examples/).*
+*Companion to the [Registration Form](../02-Forms/01-Registration.md) and the worked examples in [03-Examples/](../03-Examples/).*
 
 
 ---

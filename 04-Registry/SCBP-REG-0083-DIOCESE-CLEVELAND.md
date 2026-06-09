@@ -50,7 +50,7 @@ harm_categories_declared:
   - agency_impairment
   - communicative_suppression
   - generational_binding
-algorithmic_decision_systems_used: no
+algorithmic_decision_systems_used: false
 dependency_count_type1: 3
 dependency_count_type2: 4
 dependency_count_type3: 2

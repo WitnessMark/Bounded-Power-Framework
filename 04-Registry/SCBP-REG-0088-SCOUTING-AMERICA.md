@@ -49,7 +49,7 @@ harm_categories_declared:
   - agency_impairment
   - generational_binding
   - informational_sovereignty
-algorithmic_decision_systems_used: no
+algorithmic_decision_systems_used: false
 dependency_count_type1: 3
 dependency_count_type2: 3
 dependency_count_type3: 2

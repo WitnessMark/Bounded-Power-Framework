@@ -335,6 +335,37 @@ def check(path):
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(dv)):
             errors.append((path.name, f'{df}={dv!r} is not ISO 8601 (YYYY-MM-DD)'))
 
+    # List-type validation. These fields are machine-aggregated (index, summary)
+    # and MUST be YAML lists, not a scalar count or a comma-joined string. A bare
+    # value here silently corrupts every downstream rollup, so it is a hard error.
+    # (A placeholder UNKNOWN/none is tolerated.)
+    for lf in ('harm_categories_declared', 'domain', 'funding_types'):
+        if lf not in data:
+            continue
+        lv = data.get(lf)
+        if lv in (None, [], 'UNKNOWN', 'none', 'not_applicable'):
+            continue
+        if not isinstance(lv, list):
+            errors.append((path.name, f'{lf} must be a YAML list, got {type(lv).__name__} ({lv!r})'))
+
+    # Controlled-vocabulary validation. Off-vocabulary values break grouping and
+    # filtering. Enforced against the de-facto registry vocabulary; a placeholder
+    # UNKNOWN is tolerated. entity_size and the algorithmic-systems flag are hard
+    # errors; country (ISO-3166 alpha-2) is advisory while the convention beds in.
+    ENTITY_SIZES = {'micro', 'small', 'medium', 'large', 'massive'}
+    ALGO_VALUES = {'true', 'false', 'unknown_or_partial'}
+    es = data.get('entity_size')
+    if es not in (None, 'UNKNOWN') and str(es) not in ENTITY_SIZES:
+        errors.append((path.name, f'entity_size={es!r} not in {sorted(ENTITY_SIZES)}'))
+    algo = data.get('algorithmic_decision_systems_used')
+    if algo is not None:
+        algo_norm = {True: 'true', False: 'false'}.get(algo, str(algo))
+        if algo_norm != 'UNKNOWN' and algo_norm not in ALGO_VALUES:
+            errors.append((path.name, f'algorithmic_decision_systems_used={algo!r} not in {sorted(ALGO_VALUES)} (use unknown_or_partial, not UNKNOWN/no)'))
+    country = data.get('country')
+    if country not in (None, 'UNKNOWN') and not re.fullmatch(r'[A-Z]{2}', str(country)):
+        warnings.append((path.name, f'country={country!r} is not ISO-3166 alpha-2 (e.g. US, CH, GB)'))
+
     # --- Evidence Basis screen ---------------------------------------------
     check_evidence_basis(path, text)
 

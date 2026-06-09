@@ -3149,7 +3149,7 @@
   domain:
   - government
   authority_classification: indirect
-  country: United States
+  country: US
   region: Arizona; New Mexico; Utah (Navajo Nation sovereign territory)
   subregion: Window Rock, Navajo Nation (Arizona)
   entity_size: large
@@ -3160,9 +3160,12 @@
   aggregate_threshold_count: 20
   aggregate_threshold_window_days: 90
   response_window_days: 30
-  harm_categories_declared: agency_impairment, ecological_damage, communicative_suppression,
-    informational_sovereignty
-  algorithmic_decision_systems_used: UNKNOWN
+  harm_categories_declared:
+  - agency_impairment
+  - ecological_damage
+  - communicative_suppression
+  - informational_sovereignty
+  algorithmic_decision_systems_used: unknown_or_partial
   dependency_count_type1: 5
   dependency_count_type2: 4
   dependency_count_type3: 2
@@ -3327,12 +3330,13 @@
   status: PUBLIC_SOURCES
   filed_by: third_party
   produced_by: ai
-  domain: standards_setting
+  domain:
+  - standards_setting
   authority_classification: both
-  country: Switzerland
+  country: CH
   region: Vaud
   subregion: Lausanne
-  entity_size: international_federation_small_secretariat
+  entity_size: small
   geographic_specificity: global
   affected_population_estimate: 1000000
   non_consenting_population_estimate: 400000
@@ -3340,7 +3344,11 @@
   aggregate_threshold_count: 25
   aggregate_threshold_window_days: 180
   response_window_days: 30
-  harm_categories_declared: 4
+  harm_categories_declared:
+  - agency_impairment
+  - communicative_suppression
+  - informational_sovereignty
+  - bodily_harm_indirect
   algorithmic_decision_systems_used: true
   dependency_count_type1: 3
   dependency_count_type2: 4
