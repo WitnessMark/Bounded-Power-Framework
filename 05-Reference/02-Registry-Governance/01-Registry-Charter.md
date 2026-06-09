@@ -147,5 +147,5 @@ This process cannot authorize anything the Constitution prohibits, and cannot in
 
 ---
 
-*Registry Charter*  
+*Registry Charter*
 *The registry is custody, not authority. Its function is to be reachable, to be honest, and to keep the record.*

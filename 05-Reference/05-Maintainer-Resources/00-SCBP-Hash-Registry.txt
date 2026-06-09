@@ -86,8 +86,8 @@ HASHES
     bytes:  42185
 
 05-Reference/02-Registry-Governance/01-Registry-Charter.md
-    sha256: 3c5f5b42efef67a73b4a3d99be4d3501de809ab2fae5224e42633e564f92bfa0
-    bytes:  10568
+    sha256: 204bb1c07741b55ba93a54dfabc221270153d2fb4adfab68a844cd8930863d68
+    bytes:  10566
 
 00-Reading/01-BPF-Reasoning.md
     sha256: 73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f
@@ -106,6 +106,13 @@ are preserved as historical record. Silent replacement of an entry
 without preservation of the prior entry is itself a finding under R56
 (Canonical Integrity Requirement).
 
+PRIOR ENTRIES (preserved per R56)
+---------------------------------
+05-Reference/02-Registry-Governance/01-Registry-Charter.md
+    superseded 2026-06-09: trailing whitespace removed (Canonical Text Standard)
+    prior sha256: 3c5f5b42efef67a73b4a3d99be4d3501de809ab2fae5224e42633e564f92bfa0
+    prior bytes:  10568
+
 ------------------------------------------------
 
 # Machine-readable block (used by --verify). Do not hand-edit.
@@ -122,7 +129,7 @@ e79346647c19d8189784f13a950a42cd975d0816731a86e7e7a73770f0e17d04  17312  01-Fram
 1f16f3f8e4d75e36ab7455ff2f70fe5d78dcbf968965e424652bcba2c4d21011  53577  02-Forms/01-Registration.md
 abf917586501bd0a6e14aa94421a3b3ffdf030bf31a6eca6c6b3d1d4edaeeec2  7886  02-Forms/02-Stop-Trigger.md
 3a6a3c8c26378e9a02d88706860ab8cbf69ad00ca817376278631a66c316ce3e  42185  04-Registry/SCBP-REG-0001-BPF.md
-3c5f5b42efef67a73b4a3d99be4d3501de809ab2fae5224e42633e564f92bfa0  10568  05-Reference/02-Registry-Governance/01-Registry-Charter.md
+204bb1c07741b55ba93a54dfabc221270153d2fb4adfab68a844cd8930863d68  10566  05-Reference/02-Registry-Governance/01-Registry-Charter.md
 73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f  33725  00-Reading/01-BPF-Reasoning.md
 7fc8c4d555bff7b24654b7ed639d3168cd6f4f8fe498171e98a6593f66079471  29798  05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv
 ----- END HASHES -----

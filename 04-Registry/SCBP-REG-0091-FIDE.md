@@ -18,7 +18,7 @@ tax_id: not_publicly_verified
 registered_date: 2026-06-07
 snapshot_date: 2026-06-07
 last_reviewed_date: 2026-06-07
-record_version: "1.0"
+record_version: v1
 authorization_date: 2022-08-07
 expiration_date: 2026-09-27
 renewal_interval_years: 4

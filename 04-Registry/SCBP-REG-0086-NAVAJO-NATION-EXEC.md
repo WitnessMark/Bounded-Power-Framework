@@ -19,7 +19,7 @@ tax_id: UNKNOWN
 registered_date: 2026-06-03
 snapshot_date: 2026-06-03
 last_reviewed_date: 2026-06-03
-record_version: 1
+record_version: v1
 authorization_date: 2023-01-10
 expiration_date: 2027-01-12
 renewal_interval_years: 4

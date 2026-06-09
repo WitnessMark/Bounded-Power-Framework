@@ -71,7 +71,7 @@ generated bundle.
 
 **Snapshot date:** 2026-06-09
 
-**Snapshot timestamp (UTC):** 2026-06-09T20:33:48Z
+**Snapshot timestamp (UTC):** 2026-06-09T00:00:00Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 

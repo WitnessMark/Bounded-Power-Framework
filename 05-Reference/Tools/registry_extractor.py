@@ -82,7 +82,7 @@ for rid,r in recs.items():
     if fb=="third_party" and st!="PUBLIC_SOURCES": fl("WARN",rid,f"third_party but status {st}")
     if fb=="authority" and st!="ACTIVE": fl("WARN",rid,f"authority but status {st}")
     if st=="PUBLIC_SOURCES" and "public sources only" not in low: fl("WARN",rid,"no PUBLIC SOURCES banner")
-    sp=len(re.findall(r"STOP PATH",t))
+    sp=len(re.findall(r"stop path\s+\d",t,re.I))
     if sp<3: fl("ERROR",rid,f"{sp} stop paths (<3 floor)")
     if cls in ("indirect","both") and not re.search(r"3\.5\b.{0,80}(indirect|influence)",t,re.S):
         if re.search(r"3\.5\b.{0,40}not applicable",t,re.S|re.I): fl("WARN",rid,"indirect/both but §3.5 = N/A (floor)")

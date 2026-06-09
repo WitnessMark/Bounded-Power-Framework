@@ -179,8 +179,20 @@ for header, desc, path, tf in PARTS:
     emitted[path] = tf(body) if tf else body   # what actually goes in the bundle
 
 # ---- assemble ----
-today = datetime.date.today().isoformat()
-timestamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+# Reproducible builds: the embedded date/timestamp are derived from
+# SOURCE_DATE_EPOCH (Unix seconds, UTC) when set, so two builds of identical
+# inputs are byte-identical. When unset, the build is still deterministic — it
+# falls back to a fixed epoch rather than wall-clock time. Set
+# SOURCE_DATE_EPOCH=$(date +%s) to stamp a real build time.
+_epoch_env = os.environ.get("SOURCE_DATE_EPOCH")
+if _epoch_env and _epoch_env.strip().isdigit():
+    _build_dt = datetime.datetime.fromtimestamp(int(_epoch_env), datetime.timezone.utc)
+else:
+    # Fixed fallback (2026-01-01T00:00:00Z) keeps rebuilds byte-stable when no
+    # epoch is supplied; the provenance hashes below still pin the real inputs.
+    _build_dt = datetime.datetime(2026, 1, 1, tzinfo=datetime.timezone.utc)
+today = _build_dt.date().isoformat()
+timestamp = _build_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 prov_lines = [">", "> *Build provenance (SHA-256 of FULL canonical sources, first 12 hex):*"]
 prov_lines.append(f">   - Part 1 shell `{SHELL}` — `{sha12(shell)}`")
 for header, desc, path, tf in PARTS:

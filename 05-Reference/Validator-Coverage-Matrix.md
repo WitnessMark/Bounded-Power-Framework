@@ -8,10 +8,10 @@
 | Required field present                   | ✓         |              |
 | Required YAML field present              | ✓         |              |
 | Required Evidence Basis block present    | ✓         |              |
-| Required threshold field present         | ✓         |              |
+| Required threshold field present         | Partial   |              |
 | Required stop-path field present         | ✓         |              |
-| Required dependency field present        | ✓         |              |
-| Required reversibility field present     | ✓         |              |
+| Required dependency field present        | Partial   |              |
+| Required reversibility field present     | Partial   |              |
 | Date formatting                          | ✓         |              |
 | Registration identifier formatting       | ✓         |              |
 | Cross-reference existence                | Partial   |              |
@@ -36,7 +36,7 @@
 
 ## Principle
 
-**Key:** ✓ = implemented in `validate_registry.py`. *Partial* = partially implemented (filename↔ID and duplicate-ID checks are enforced; cross-references into `03-Examples/` are not yet checked). *Planned* = specified in SCBP-09 §II but not yet implemented in the validator; until then these remain maintainer-discipline checks.
+**Key:** ✓ = implemented in `validate_registry.py`. *Partial* = partially implemented — for cross-reference existence, filename↔ID and duplicate-ID checks are enforced but cross-references into `03-Examples/` are not yet checked; for threshold/dependency/reversibility rows, the validator enforces that the section and its Evidence Basis block are present, but does not yet check the presence of each individual field within the section (per-field presence remains a maintainer-discipline check, surfaced via the migration-safe Evidence Basis warnings). *Planned* = specified in SCBP-09 §II but not yet implemented in the validator; until then these remain maintainer-discipline checks. Stop-path floor (≥3, SCBP-09 §IV) and ISO-8601 date formatting are enforced as hard errors.
 
 The Validator verifies completeness, structure, formatting, and the internal-consistency checks marked ✓ above.
 

@@ -3170,7 +3170,7 @@
   registered_date: 2026-06-03
   snapshot_date: 2026-06-03
   last_reviewed_date: 2026-06-03
-  record_version: 1
+  record_version: v1
   file: SCBP-REG-0086-NAVAJO-NATION-EXEC.md
   path: 04-Registry/SCBP-REG-0086-NAVAJO-NATION-EXEC.md
 - mechanism_id: SCBP-REG-0087
@@ -3349,7 +3349,7 @@
   registered_date: 2026-06-07
   snapshot_date: 2026-06-07
   last_reviewed_date: 2026-06-07
-  record_version: '1.0'
+  record_version: v1
   file: SCBP-REG-0091-FIDE.md
   path: 04-Registry/SCBP-REG-0091-FIDE.md
 - mechanism_id: SCBP-REG-0092

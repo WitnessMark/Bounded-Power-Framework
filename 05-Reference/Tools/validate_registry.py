@@ -171,7 +171,12 @@ def field_content_after(label, block):
     This is deliberately lightweight. It does not attempt semantic parsing; it
     only checks whether an answer area appears empty.
     """
-    pattern = rf'{re.escape(label)}\s*:\s*(.*?)(?=\n\s*(Source\(s\)|Claim Type|Basis|Evidence Notes|Alternative Interpretation)\s*:|\Z)'
+    # A field label may carry a parenthetical qualifier before the colon, e.g.
+    # "Alternative Interpretation (optional):". Tolerate it in both the label
+    # match and the lookahead so populated fields are not read as empty.
+    qual = r'(?:\s*\([^)]*\))?'
+    next_label = r'(Source\(s\)|Claim Type|Basis|Evidence Notes|Alternative Interpretation)'
+    pattern = rf'{re.escape(label)}{qual}\s*:\s*(.*?)(?=\n\s*{next_label}{qual}\s*:|\Z)'
     m = re.search(pattern, block, re.I | re.S)
     return (m.group(1).strip() if m else '')
 
@@ -308,6 +313,27 @@ def check(path):
 
     rng('renewal_interval_years', 1, 10)
     rng('response_window_days', 7, 90)
+
+    # SCBP-09 §IV — Stop Path Count floor. At least three independent stop paths
+    # must be declared. This counts the structural presence of numbered stop-path
+    # blocks (case-insensitive); it does NOT adjudicate their independence, which
+    # remains a Challenge-class question under SCBP-08. Below the floor is a hard
+    # error (returned for correction).
+    stop_path_count = len(re.findall(r'stop path\s+\d', text, re.I))
+    if stop_path_count < 3:
+        errors.append((path.name, f'{stop_path_count} stop path(s) declared; SCBP-09 §IV floor is 3'))
+
+    # Date-format validation. The required date fields must be ISO 8601
+    # (YYYY-MM-DD) when present and non-placeholder. Format only — calendar
+    # validity beyond the pattern is not adjudicated here.
+    DATE_FIELDS = ('registered_date', 'snapshot_date', 'last_reviewed_date',
+                   'authorization_date', 'expiration_date')
+    for df in DATE_FIELDS:
+        dv = data.get(df)
+        if dv in (None, '', 'UNKNOWN', 'not_applicable', 'none', 'None'):
+            continue
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(dv)):
+            errors.append((path.name, f'{df}={dv!r} is not ISO 8601 (YYYY-MM-DD)'))
 
     # --- Evidence Basis screen ---------------------------------------------
     check_evidence_basis(path, text)
