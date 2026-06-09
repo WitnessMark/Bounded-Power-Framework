@@ -3,7 +3,6 @@
 # Bounded Power Framework
 
 A governance framework for observing, documenting, and evaluating authority through structural constraints, public records, and institutional transparency. "Structural Quiet Objective" — bounded authority lowers civic friction: "Legibility reduces suspicion. Reversibility reduces fear. Expiration reduces permanence."
-
 <br clear="all">
 
 ---
