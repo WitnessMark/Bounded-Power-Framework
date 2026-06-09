@@ -49,6 +49,7 @@ Anyone can produce a record about an authority without that authority's cooperat
 - **Completeness is impossible, and that's expected.** No record captures everything; records are living documents and improve as they're revised.
 - **Structure is not morality.** Showing that an authority is hard to stop is a structural fact, not a moral conviction. A benevolent authority can be poorly bounded; a disliked one can be well bounded.
 - **This is one lens, applied consistently — not the only lens.** The framework doesn't claim to be the complete or final way to evaluate an institution. Its strength is that it asks the same disciplined questions every time, so the picture across many authorities can be compared fairly.
+- **Different framings of the core idea are intentional.** The central requirement appears as *conditions* (Preamble), *objectives* (Purpose), and *properties* (orientation) in different places. These are deliberately different lenses on the same idea at different layers — not a single claim with an inconsistent count.
 
 ---
 
