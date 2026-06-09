@@ -63,15 +63,15 @@ generated bundle.
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `74a585af5b90`
 >   - `02-Forms/01-Registration.md` — `a73906be4ae8`
 >   - `01-Framework/SCBP-04-Structural-Constitution.md` — `d7af161740b8`
->   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `e1a2a35367f0``
+>   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `6f09571ab8fa``
 
 ---
 
 # Bounded Power Framework — AI Registration Bundle
 
-**Snapshot date:** 2026-06-08
+**Snapshot date:** 2026-06-09
 
-**Snapshot timestamp (UTC):** 2026-06-08T23:16:16Z
+**Snapshot timestamp (UTC):** 2026-06-09T00:02:53Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
@@ -2265,14 +2265,16 @@ The recommendations are from SCBP-03 §1.6 and are not enforced by the registry.
 
 ## Section VI — Harm Threshold Coverage
 
-The Mechanism Record §4 declares harm thresholds across categories. The framework's open harm categories (R21) are:
+The Mechanism Record §4 declares harm thresholds across categories. R21 names its categories with "including," so the set is open: the categories below are those currently in registry use, and a record may declare an additional category where a documented harm does not fit an existing one.
 
 - Bodily harm
+- Bodily harm, indirect (`bodily_harm_indirect`) — bodily harm arising through documented indirect pathways rather than as the authority's primary function (see Glossary)
 - Agency impairment
 - Ecological damage
 - Generational binding
 - Communicative suppression
 - Informational sovereignty violations
+- Chronic asymmetry accumulation (`chronic_asymmetry`) — gradual concentration of structural power that erodes others' ability to stop, contest, renew, or exit the authority (see Glossary)
 
 ### Floor
 
@@ -2424,7 +2426,7 @@ A Mechanism Record that classifies as indirect (§1.3) without populating §3.5,
 ### Dimension 3 — Harm thresholds (form §§4.1–4.7)
 
 Required minimum elements:
-- For each declared R21 harm category (bodily harm, agency impairment, ecological damage, generational binding, communicative suppression, informational sovereignty), either at least one measurable threshold per Section VI of this document, or an explicit "Not applicable" declaration with brief justification
+- For each declared R21 harm category (the categories listed in Section VI of this document), either at least one measurable threshold per Section VI, or an explicit "Not applicable" declaration with brief justification
 - At least one declared threshold across all categories total — A Mechanism Record that declares "Not applicable" to all declared R21 harm categories fails the floor... regardless of justification, on the grounds that any authority capable of being registered necessarily produces effects that fall under at least one harm category
 - §4.8 threshold change-log commitment must be marked
 
