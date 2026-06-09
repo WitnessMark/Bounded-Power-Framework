@@ -177,3 +177,19 @@ Reference materials are informative but are not themselves binding framework rul
 ## Binding Rule
 
 A rule contained within the Structural Constitution of Bounded Power (SCBP) that governs the operation of the framework and its associated processes.
+
+------
+
+## Indirect Bodily Harm (`bodily_harm_indirect`)
+
+A harm category for bodily harm that arises through documented indirect causal pathways rather than as an authority's direct or primary function — for example, health effects linked to foreclosure, eviction, or financial distress produced by the authority's decisions.
+
+It is recorded separately from direct bodily harm (form §4.1) so that real but indirect bodily-harm pathways are neither forced into the direct category nor omitted. It is one of the open harm categories under R21 (see SCBP-09 Section VI).
+
+------
+
+## Chronic Asymmetry Accumulation (`chronic_asymmetry`)
+
+A harm category for the gradual concentration of structural power over time, where the ability of affected parties to stop, contest, renew-influence, or exit an authority steadily erodes even absent any single acute event.
+
+Thresholds for this category are defined using measures such as a concentration index or distribution indicator, a stop-ability distribution ratio, a renewal-influence differential, and a dependency-concentration metric (see the Threshold Definition Handbook). It is one of the open harm categories under R21 (see SCBP-09 Section VI).
