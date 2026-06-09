@@ -11,20 +11,14 @@ A governance framework for observing, documenting, and evaluating authority thro
 ## Why This Project Exists
 
 The Bounded Power Framework began with a simple observation:
-
 Many of the largest harms experienced by individuals, communities, and societies do not arise from a single malicious person. They arise from institutions, systems, and authorities operating without sufficient structural limits.
-
 Throughout modern history, authorities have repeatedly accumulated powers that exceeded their original purpose, persisted beyond their justification, expanded into adjacent domains, or continued producing harm long after warning signs became visible.
-
 The project began as an attempt to understand these failures and identify recurring patterns.
-
 Its central question was:
-
 **What structural conditions allow authority to produce harm, and what structural constraints might reduce that harm?**
-
 The concern is not who holds power.
-
 The concern is how power behaves.
+"Structural Quiet Objective" — bounded authority lowers civic friction: "Legibility reduces suspicion. Reversibility reduces fear. Expiration reduces permanence."
 
 ---
 
