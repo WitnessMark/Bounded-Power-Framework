@@ -29,10 +29,8 @@ The framework emerged from two primary sources:
 - [BPF Reasoning](00-Reading/01-BPF-Reasoning.md)
 - [Historical datasets documenting institutional failures and harmful outcomes](00-Reading/03-Historical-Context.md)
 
-As recurring patterns emerged, the project shifted from documenting failures to identifying the structural conditions that made those failures possible.
-
-Those observations eventually became the Structural Constitution of Bounded Power (SCBP), which serves as the constitutional core of the framework.
-
+As recurring patterns emerged, the project shifted from documenting failures to identifying the structural conditions that made those failures possible. 
+Those observations eventually became the Structural Constitution of Bounded Power (SCBP), which serves as the constitutional core of the framework. 
 The registration system was later developed as a practical method for applying the framework to real-world authorities.
 
 ---
@@ -47,13 +45,7 @@ The framework exists to:
 - Encourage structural analysis
 - Create durable public witness records
 
-The framework does not grant authority.
-
-It does not remove authority.
-
-It does not determine legality or illegality.
-
-It provides a structured method for documenting, evaluating, and understanding authority.
+The framework does not grant authority. It does not remove authority. It does not determine legality or illegality. It provides a structured method for documenting, evaluating, and understanding authority.
 
 ---
 
