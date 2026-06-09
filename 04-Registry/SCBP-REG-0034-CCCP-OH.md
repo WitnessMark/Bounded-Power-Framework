@@ -463,9 +463,27 @@ Alternative Interpretation (optional): A reviewer could single out the capital s
       ANNOTATION: Not asserted. This is a third-party record; the court
       has not entered the framework and has made no change-log
       commitment. Left unchecked rather than answered on its behalf.
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: the authority's role in capital punishment (imposing, affirming, or carrying out a death sentence) is authority-caused irreversible bodily harm and crosses the R84 floor. R84 admits no necessity exception, so no declared safeguard cures it; other bodily-harm pathways in §4.1 remain bounded by the §5 stop paths.
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Supreme Court of Ohio: review + superintendence + discipline; Federal review (habeas corpus and §1983); none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Supreme Court of Ohio: review + superintendence + discipline; Federal review (habeas corpus and §1983); none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Supreme Court of Ohio: review + superintendence + discipline; Federal review (habeas corpus and §1983); none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Supreme Court of Ohio: review + superintendence + discipline; Federal review (habeas corpus and §1983); none may rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4 / chronic_asymmetry; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Supreme Court of Ohio: review + superintendence + discipline; Federal review (habeas corpus and §1983); none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] No effect — basis: §4.3 ecological not applicable and §4.4 generational binding not applicable; no irreversible ecological or generational pathway.
+
 ```
 
-*Rules addressed: R07, R08, R21, R22, R78, R82.*
+*Rules addressed: R07, R08, R21, R22, R78, R82, R83–R90 (Non-Derogable Rights).*
 
 ---
 

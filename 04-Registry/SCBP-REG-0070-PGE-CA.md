@@ -296,6 +296,24 @@ Alternative Interpretation (optional): A reviewer could single out PSPS de-energ
       The authority commits to logging all threshold modifications publicly with justification and impact analysis at the time of change (per R08).
       [ ] Yes — committed
       [X] Cannot commit — explain: Third-party profiling; the corporate entity has not formally bound its corporate governance to the Bounded Power Framework's registry requirements.
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — The California Public Utilities Commission (CPUC) Commissioners via majority executive…; The California State Judiciary (Superior Court system / Supreme Court of California); The California State Legislature and Governor, confirm none rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — The California Public Utilities Commission (CPUC) Commissioners via majority executive…; The California State Judiciary (Superior Court system / Supreme Court of California); The California State Legislature and Governor, confirm none rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — The California Public Utilities Commission (CPUC) Commissioners via majority executive…; The California State Judiciary (Superior Court system / Supreme Court of California); The California State Legislature and Governor, confirm none rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — The California Public Utilities Commission (CPUC) Commissioners via majority executive…; The California State Judiciary (Superior Court system / Supreme Court of California); The California State Legislature and Governor, confirm none rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — The California Public Utilities Commission (CPUC) Commissioners via majority executive…; The California State Judiciary (Superior Court system / Supreme Court of California); The California State Legislature and Governor, confirm none rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — The California Public Utilities Commission (CPUC) Commissioners via majority executive…; The California State Judiciary (Superior Court system / Supreme Court of California); The California State Legislature and Governor, confirm none rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — The California Public Utilities Commission (CPUC) Commissioners via majority executive…; The California State Judiciary (Superior Court system / Supreme Court of California); The California State Legislature and Governor, confirm none rely on an emergency/necessity exception (R83).
+
 ```
 
 ***

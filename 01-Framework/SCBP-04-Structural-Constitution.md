@@ -15,7 +15,7 @@ Left unattended, authority grows through extension, reinterpretation, and accumu
 
 This Constitution exists to prevent that outcome.
 
-It does not prescribe policy. It does not allocate rights. It does not determine who governs or what decisions are made. It specifies only how authority must behave — regardless of who holds it, what it is called, or what purpose it claims to serve. It names no goals authority must pursue; it marks only the outer boundary of harm no authority may cross.
+It does not prescribe policy. It does not allocate rights — the non-derogable rights it recognizes exist prior to any authority and bind authority alone. It does not determine who governs or what decisions are made. It specifies only how authority must behave — regardless of who holds it, what it is called, or what purpose it claims to serve. It names no goals authority must pursue; it marks only the outer boundaries of harm no authority may cross.
 
 Three conditions apply to all authority, without exception:
 
@@ -26,6 +26,8 @@ Three conditions apply to all authority, without exception:
 These are not aspirations. They are structural requirements. The rules that follow give them binding form.
 
 These three conditions hold inside a boundary none of them creates. Every authority operates within a living system it did not build and cannot replace, and some of that system's limits, once crossed, cannot be uncrossed — no price clears them and no growth justifies them. Those limits are not for sale. This is the framework's harm-first rule at civilizational scale: the ecological floor. It binds every authority, with equal force.
+
+A second boundary runs alongside the first, through the person rather than the living system. Some harms to a person — the destruction of the body, of the mind, of due process, of the capacity to take part in one's own correction — cannot be undone once done. These protections exist prior to and independent of any authority, and no emergency, necessity, or claimed benefit justifies crossing them. This is the framework's harm-first rule at human scale: the non-derogable rights. They bind every authority, with equal force.
 
 **This Constitution does not grant authority. It constrains it.**
 
@@ -438,4 +440,36 @@ No authority may authorize, cause, or accumulate toward crossing a defined irrev
 
 ---
 
-*End of Document — R01 through R82*
+## Explicit Non-Derogable Rights
+
+*Human Understanding:*
+
+*The rest of this Constitution constrains how authority behaves. This section names what authority may never do to a person, whatever its purpose. These are not grants and not policies; they are the floor beneath which no authority may operate. Like the Ecological Floor, they are not for sale — and unlike most rules, they cannot be set aside in an emergency, because emergencies are exactly when they are most often violated.*
+
+### R83 — Non-Derogable Rights Precedence
+The rights in this section exist prior to and independent of any authority recognized under this Constitution. No authority may suspend, reinterpret, narrow, or subordinate them, and no emergency, necessity, administrative convenience, or claimed benefit justifies their violation. They apply to every person subject to an authority governed by this Constitution. A violation of any right in this section is a constitutional violation regardless of the violating authority's purpose, classification, or label.
+
+### R84 — Bodily Integrity
+No authority may subject any person to irreversible bodily harm, torture, involuntary medical intervention, or permanent physical degradation, except where immediate force is strictly necessary to prevent imminent harm to others and is applied within bounded, renewable, and externally stoppable structures. Punishment, detention, or administrative action may not intentionally inflict irreversible bodily damage. Coercive labor, economic extraction, humiliation, and permanent status degradation in detention are separately prohibited under R02.
+
+### R85 — Agency and Cognitive Integrity
+No authority may intentionally destroy or permanently impair an individual's capacity for autonomous thought, communication, or meaningful decision-making. Psychological coercion, cognitive manipulation, or forced mental alteration beyond recoverable limits is prohibited.
+
+### R86 — Due Process and Justification
+No person may be deprived of liberty, property, or legal standing without transparent justification, procedural review, and the ability to challenge the action before an authority independent of the one taking it. Secret law and undisclosed enforcement criteria are prohibited.
+
+### R87 — Informational Sovereignty
+Personal information may be collected only for defined purposes, retained only for the duration necessary to fulfill those purposes, and protected from unauthorized exposure. No system may construct permanent informational profiles that eliminate a person's practical ability to move beyond past actions. This right establishes the non-derogable floor beneath the operational limits in R18–R22.
+
+### R88 — Communicative Integrity
+No authority may suppress the reporting, detection, or correction of harm through intimidation, censorship of lawful criticism, or obstruction of oversight. Channels for reporting institutional harm must remain accessible and protected. Good-faith use of stop and challenge mechanisms is separately protected under R15 and R33.
+
+### R89 — Freedom from Structural Entrapment
+No person may be bound indefinitely to institutional obligations, surveillance regimes, or administrative classifications without periodic justification and a real ability to challenge or exit the condition.
+
+### R90 — Protection of Future Generations
+No authority may impose irreversible environmental, economic, or social burdens that permanently bind future generations without renewal opportunities. Irreversible ecological burdens are additionally governed by the Ecological Floor, R82.
+
+---
+
+*End of Document — R01 through R90*

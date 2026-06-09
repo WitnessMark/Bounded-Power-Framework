@@ -299,11 +299,29 @@ Candidate threshold (reconstructed): the continued presence of company-origin le
 - [ ] Yes — committed
 - [X] **Cannot commit** — explain: This is a third-party record; the authority has made no commitment to publicly log threshold modifications. A change-log commitment can be made only by the authority filing about itself.
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
 
 ### Evidence Basis — Section 4
+
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — Regulatory enforcement**; Judicial / litigation (private and public-entity claims)**; Capital-market and shareholder mechanisms**; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Regulatory enforcement**; Judicial / litigation (private and public-entity claims)**; Capital-market and shareholder mechanisms**; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Regulatory enforcement**; Judicial / litigation (private and public-entity claims)**; Capital-market and shareholder mechanisms**; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Regulatory enforcement**; Judicial / litigation (private and public-entity claims)**; Capital-market and shareholder mechanisms**; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — Regulatory enforcement**; Judicial / litigation (private and public-entity claims)**; Capital-market and shareholder mechanisms**; none may rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — Regulatory enforcement**; Judicial / litigation (private and public-entity claims)**; Capital-market and shareholder mechanisms**; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — Regulatory enforcement**; Judicial / litigation (private and public-entity claims)**; Capital-market and shareholder mechanisms**; none may rely on an emergency/necessity exception (R83).
 
 ```text
 Source(s): People v. ConAgra Grocery Products Co. (Santa Clara County, 2014 trial; 6th Dist. Court of Appeal 2017 affirmed, limited to pre-1951 homes; CA Supreme Court No. S246102 and U.S. Supreme Court denied review; 2019 combined $305M settlement, six-year payment, SHW one of three co-defendants, per-defendant allocation UNKNOWN); OSHA lead/solvent limits; the Nov 2025 U.S. EPA RCRA settlement ($306,436 penalty, Commerce, CA resin facility - xylene/toluene/butanol); the Sherwin-Williams/Hilliards Creek (Gibbsboro, NJ) CERCLA Superfund site; R78/R82.

@@ -491,6 +491,24 @@ Alternative Interpretation (optional): A reviewer could note the eviction (FED) 
       between the SCBP-09 §X Dimension-3 floor (which assumes an authority
       filer marks §4.8) and the third-party convention; a reviewer or an
       authority-filed update would complete it.
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Extraordinary writs (prohibition, mandamus, procedendo); Affidavit of disqualification to the Chief Justice; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Extraordinary writs (prohibition, mandamus, procedendo); Affidavit of disqualification to the Chief Justice; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Extraordinary writs (prohibition, mandamus, procedendo); Affidavit of disqualification to the Chief Justice; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Extraordinary writs (prohibition, mandamus, procedendo); Affidavit of disqualification to the Chief Justice; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — Appeal of right to the Eighth District Court of Appeals; Extraordinary writs (prohibition, mandamus, procedendo); Affidavit of disqualification to the Chief Justice; none may rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] No effect — basis: §4.4 not applicable; no binding of successors.
+      g) Protection of Future Generations (R90):
+         [x] No effect — basis: §4.3 ecological not applicable and §4.4 generational binding not applicable; no irreversible ecological or generational pathway.
+
 ```
 
 *Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint).*

@@ -241,9 +241,27 @@ Alternative Interpretation (optional): Defenders note FICO sells a tool and lend
      [ ] Yes — committed
      [X] Cannot commit — explain: third-party record; the filer cannot commit FICO to logging threshold changes. FICO does publish notice of major model releases (e.g., FICO Score 10/10T) and version documentation, but this is not a framework commitment.
 
-*Rules addressed: R07, R08, R21, R22, R78, R82.*
+*Rules addressed: R07, R08, R21, R22, R78, R82, R83–R90 (Non-Derogable Rights).*
 
 ### Evidence Basis — Section 4
+
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect (indirect) — pathway: documented indirect bodily-harm pathway (bodily_harm_indirect, per §4.1/§4.7); safeguard: independent stop paths declared in §5 — Regulatory de-designation in the mandated channel; Market substitution; Regulatory / antitrust / fair-lending action; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Regulatory de-designation in the mandated channel; Market substitution; Regulatory / antitrust / fair-lending action; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Regulatory de-designation in the mandated channel; Market substitution; Regulatory / antitrust / fair-lending action; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Regulatory de-designation in the mandated channel; Market substitution; Regulatory / antitrust / fair-lending action; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] No effect — basis: §4.5 not applicable.
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: indefinite retention or classification of individuals with no built-in exit; safeguard: independent stop paths declared in §5 — Regulatory de-designation in the mandated channel; Market substitution; Regulatory / antitrust / fair-lending action, plus any removal/expiration process; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] No effect — basis: §4.3 R82 none and no generational binding.
 
 ```text
 Source(s): FCRA / Regulation V framework (NCUA/CFPB compliance materials); FICO public model documentation; FHFA 2025 materials referencing predictiveness and rent-payment inclusion.

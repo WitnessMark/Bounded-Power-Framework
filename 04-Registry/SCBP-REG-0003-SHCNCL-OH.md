@@ -277,6 +277,24 @@ Threshold (candidate): if **fines-and-fees revenue** rises above a declared shar
 
 ### Evidence Basis — Section 4
 
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect (indirect) — pathway: documented indirect bodily-harm pathway (bodily_harm_indirect, per §4.1/§4.7); safeguard: independent stop paths declared in §5 — Referendum and Initiative (the electorate)**; Recall of Council members (the electorate)**; Judicial / taxpayer action (the courts)**; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Referendum and Initiative (the electorate)**; Recall of Council members (the electorate)**; Judicial / taxpayer action (the courts)**; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Referendum and Initiative (the electorate)**; Recall of Council members (the electorate)**; Judicial / taxpayer action (the courts)**; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Referendum and Initiative (the electorate)**; Recall of Council members (the electorate)**; Judicial / taxpayer action (the courts)**; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — Referendum and Initiative (the electorate)**; Recall of Council members (the electorate)**; Judicial / taxpayer action (the courts)**; none may rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — Referendum and Initiative (the electorate)**; Recall of Council members (the electorate)**; Judicial / taxpayer action (the courts)**; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — Referendum and Initiative (the electorate)**; Recall of Council members (the electorate)**; Judicial / taxpayer action (the courts)**; none may rely on an emergency/necessity exception (R83).
+
 ```text
 Source(s): ORC 121.22 (Open Meetings) and 149.43 (Public Records); Northeast Ohio Regional Sewer District obligations; adopted budget (~83% of operating revenue from income+property tax, income ~$45M/~69%; 10-year capital plan ~$113.7M; 2026 "Comprehensive Video Solution" ~$250K); Nov 22, 2021 Council public-comment matter (Police treatment of young Black cyclists; referred to the city DEI committee).
 Claim Type:

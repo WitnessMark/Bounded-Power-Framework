@@ -293,11 +293,29 @@ Threshold: n/a.
 
 Third-party record: this is a first-person commitment SHFD has not made; both boxes are left unmarked. *(recommended)* SHFD could commit to logging threshold and standard-operating-procedure changes publicly with justification and impact analysis (R08).
 
-*Rules addressed: R07, R08, R21, R22, R78, R82.*
+*Rules addressed: R07, R08, R21, R22, R78, R82, R83–R90 (Non-Derogable Rights).*
 
 ---
 
 ### Evidence Basis — Section 4
+
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — City Council (legislative).**; Judicial and administrative appeal.**; State regulatory oversight.**; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — City Council (legislative).**; Judicial and administrative appeal.**; State regulatory oversight.**; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — City Council (legislative).**; Judicial and administrative appeal.**; State regulatory oversight.**; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — City Council (legislative).**; Judicial and administrative appeal.**; State regulatory oversight.**; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — City Council (legislative).**; Judicial and administrative appeal.**; State regulatory oversight.**; none may rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — City Council (legislative).**; Judicial and administrative appeal.**; State regulatory oversight.**; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — City Council (legislative).**; Judicial and administrative appeal.**; State regulatory oversight.**; none may rely on an emergency/necessity exception (R83).
 
 ```text
 Source(s): Ohio Fire Code OAC 1301:7-7; ORC 4765 (EMS standards); ORC 2917.13; ORC 3737.43 (fire-code appeal route); the "First CALL" mental-health response program.

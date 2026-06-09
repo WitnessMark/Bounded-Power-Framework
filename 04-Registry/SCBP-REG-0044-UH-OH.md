@@ -330,11 +330,29 @@ Alternative Interpretation (optional): A reviewer could rank the involuntary-hol
       [ ] Yes — committed
       [X] Cannot commit — explain: this is a third-party record produced from public sources. The authority has made no R08 change-log commitment to the registry through this record; only the authority can commit under §4.8. The boxes reflect that the commitment is absent, not refused.
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
 
 ### Evidence Basis — Section 4
+
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — the Ohio Department of Health; the Centers for Medicare & Medicaid Services (CMS); The Joint Commission, confirm none rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — the Ohio Department of Health; the Centers for Medicare & Medicaid Services (CMS); The Joint Commission, confirm none rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — the Ohio Department of Health; the Centers for Medicare & Medicaid Services (CMS); The Joint Commission, confirm none rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — the Ohio Department of Health; the Centers for Medicare & Medicaid Services (CMS); The Joint Commission, confirm none rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — the Ohio Department of Health; the Centers for Medicare & Medicaid Services (CMS); The Joint Commission, confirm none rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — the Ohio Department of Health; the Centers for Medicare & Medicaid Services (CMS); The Joint Commission, confirm none rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — the Ohio Department of Health; the Centers for Medicare & Medicaid Services (CMS); The Joint Commission, confirm none rely on an emergency/necessity exception (R83).
 
 ```text
 Source(s): Excess/preventable harm vs public benchmarks (CDC/NHSN infection ratios >1.0; CMS Care Compare mortality/readmission "worse than national"; Joint Commission sentinel/never-events); collection-litigation share vs peer median, charity-care denial, HIPAA access timeliness; indefinite retention of identifiable genetic/biospecimen material implicating non-consenting relatives; non-disparagement/confidentiality settlement terms; medical-debt-driven care avoidance; the documented 2018 UH Fertility Center cryo-tank failure (~4,000 eggs/embryos lost, ~950 families; the remote alarm was off; UH took responsibility; ~66+ lawsuits settled).

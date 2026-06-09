@@ -305,6 +305,8 @@ Alternative Interpretation (optional):
 >
 > *Note on the ecological floor:* Category 4.3 has two prongs because R82 treats irreversible ecological thresholds as a hard floor, not a priceable cost. Declare reversible ecological costs as an ordinary measurable threshold; separately surface any pathway that could authorize, cause, or accumulate toward crossing an irreversible threshold — that prong falls under R78 preemption and cannot be priced or offset under R82.
 >
+> *Note on non-derogable rights:* Section 4.9 covers the rights in R83–R90, which sit beneath the harm thresholds as an absolute floor. Unlike a threshold, a non-derogable right cannot be satisfied by pricing, offset, or an emergency exception — a safeguard that works by suspending the right does not count. For each right, declare whether any activity of this authority could affect it; where it could, name the pathway and the bounded, renewable, externally stoppable safeguard that prevents the violation. Like the ecological floor, the registry checks only that each prong is answered; whether a safeguard actually holds is contestable under SCBP-08 and governed by enforcement.
+>
 > *Note on indirect harm:* If the authority's primary frame is not bodily harm but documented pathways still run through it (e.g., foreclosure- or financial-distress-linked health effects), record those under the `bodily_harm_indirect` category rather than forcing them into §4.1 or omitting them.
 >
 > *Example of a measurable threshold:* "If more than 8% of citations issued in any rolling 30-day period are subsequently dismissed by the Municipal Court for procedural error." Observable, time-bounded, automatic.
@@ -369,9 +371,47 @@ Alternative Interpretation (optional):
       change (per R08).
       [ ] Yes — committed
       [ ] Cannot commit — explain:
+
+4.9 — Non-derogable rights (R83–R90):
+      These rights may not be suspended, narrowed, or subordinated,
+      and no emergency, necessity, or claimed benefit justifies their
+      violation (R83). For each right, declare whether any activity of
+      this authority could affect it. Where it could, name the pathway
+      and the bounded, renewable, and externally stoppable safeguard
+      that prevents the violation. An emergency or necessity exception
+      may NOT be declared as the safeguard.
+
+      a) Bodily Integrity (R84):
+         [ ] No effect — basis (evidence, or the pathway by which
+             any effect is foreclosed):
+         [ ] Could affect — pathway + safeguard that prevents violation:
+
+      b) Agency and Cognitive Integrity (R85):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      c) Due Process and Justification (R86):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      d) Informational Sovereignty (R87):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      e) Communicative Integrity (R88):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      f) Freedom from Structural Entrapment (R89):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      g) Protection of Future Generations (R90):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
 ```
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83 (Non-Derogable Rights Precedence), R84–R90 (Non-Derogable Rights).*
 
 ### Evidence Basis — Section 4
 

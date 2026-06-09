@@ -204,11 +204,29 @@ Alternative Interpretation (optional): A reviewer could note the lack of any aut
 
 **4.8 — Threshold change-log commitment:** [ ] Not committed — third-party record; the authority has made no such commitment identifiable from public sources.
 
-*Rules addressed: R07, R08, R21, R22, R78, R82.*
+*Rules addressed: R07, R08, R21, R22, R78, R82, R83–R90 (Non-Derogable Rights).*
 
 ---
 
 ### Evidence Basis — Section 4
+
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — Data-protection regulator order.**; Court injunction.**; Statutory ban / moratorium.**; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Data-protection regulator order.**; Court injunction.**; Statutory ban / moratorium.**; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Data-protection regulator order.**; Court injunction.**; Statutory ban / moratorium.**; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Data-protection regulator order.**; Court injunction.**; Statutory ban / moratorium.**; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — Data-protection regulator order.**; Court injunction.**; Statutory ban / moratorium.**; none may rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: indefinite retention or classification of individuals with no built-in exit; safeguard: independent stop paths declared in §5 — Data-protection regulator order.**; Court injunction.**; Statutory ban / moratorium.**, plus any removal/expiration process; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] No effect — basis: §4.3 R82 none and no generational binding.
 
 ```text
 Source(s): AI-reconstructed candidates: informational-sovereignty harm (non-consensual biometric enrolment of the general public, complete at indexing); enforcement harm via clients (misidentification leading to wrongful investigation/detention; chilling of anonymity in public life); and the absence of any removal path in most jurisdictions. The multi-country unlawfulness findings calibrate these.

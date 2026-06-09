@@ -58,12 +58,12 @@ canonical source files and rebuild. Do not edit embedded copies inside the
 generated bundle.
 
 `>
-> *Build provenance (source SHA-256, first 12 hex):*
->   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `aad002060f58`
+> *Build provenance (SHA-256 of FULL canonical sources, first 12 hex):*
+>   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `93273783094f`
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `74a585af5b90`
->   - `02-Forms/01-Registration.md` — `a73906be4ae8`
->   - `01-Framework/SCBP-04-Structural-Constitution.md` — `d7af161740b8`
->   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `6f09571ab8fa``
+>   - `02-Forms/01-Registration.md` — `1f16f3f8e4d7`
+>   - `01-Framework/SCBP-04-Structural-Constitution.md` — `68cd8f2586c8`
+>   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `1b69de8b1730``
 
 ---
 
@@ -71,7 +71,7 @@ generated bundle.
 
 **Snapshot date:** 2026-06-09
 
-**Snapshot timestamp (UTC):** 2026-06-09T00:02:53Z
+**Snapshot timestamp (UTC):** 2026-06-09T16:35:40Z
 
 This bundle is a snapshot of the following files from the Bounded Power Framework repository (https://github.com/WitnessMark/Frameworks). The repository copies are authoritative. If this bundle and the repository disagree, the repository wins.
 
@@ -190,7 +190,7 @@ Parts 2–5 of this bundle contain everything you need:
 7. **Run a self-verification pass before declaring done.** Confirm:
    - All 13 sections present
    - No opinion-forcing words (search your output for: extract, predator, prey, crush, hostile, regressive)
-   - All R-citations used appear in Part 4 (SCBP-04 rules range R01–R82)
+   - All R-citations used appear in Part 4 (SCBP-04 rules range R01–R90)
    - §10.4, §10.7, §10.9 values within SCBP-09 bounds
    - At least 3 stop paths declared in §5
    - §13 filled in (this is the most commonly skipped section)
@@ -617,7 +617,7 @@ Examples:
 
 # PART 3 — The Registration Form
 
-*The form itself. The AI reproduces this structure exactly when producing the completed Mechanism Record.*
+*The form itself. The AI reproduces this structure exactly when producing the completed Mechanism Record. Human-onboarding framing is omitted here; the canonical form in 02-Forms/01-Registration.md carries it.*
 
 ---
 
@@ -626,54 +626,6 @@ Examples:
 *Version 1.1*
 
 ## Bounded Power Framework — Structural Disclosure Form
-
----
-
-## What this form is
-
-This is the Bounded Power Framework's Registration Form. Completing it produces a structured public document — a Mechanism Record — that surfaces an authority's scope, harm thresholds, dependencies, stop paths, and oversight gaps in a way most disclosure regimes never force into one place.
-
-The form is organized around what the framework wants visible — not around how authorities typically describe themselves. Some sections ask questions an authority's own internal documents may not address. That is intentional. The framework's structural logic surfaces patterns of capture, drift, and proxy substitution that are easy to miss from inside.
-
-Each section begins with a short *diagnostic prompt* — questions to consider before answering. The prompts are scaffolding for thinking; they are not part of the record. The record is what is written in the answer fields.
-
-Where a section references specific constitutional rules (e.g., "R12, R39"), those references are footnoted at the end of the section. They are provided so readers can consult the underlying rule for context. They are not a citation requirement.
-
----
-
-## Who fills it out
-
-This form supports one kind of record with two kinds of filers.
-
-**The authority being analyzed.** An authority that chooses to enter the Bounded Power Framework files this form as a public act of structural disclosure. The record is set to `filed_by: authority` and `status: ACTIVE`. The honesty assertions in §12 are binding commitments by the filing authority.
-
-**A third party — citizen, journalist, researcher, or civic actor — analyzing an authority from public sources.** Anyone affected by an authority can use this form to produce a structured analysis using publicly available information. Third-party use does not require the authority's cooperation. The record is set to `filed_by: third_party` and `status: PUBLIC_SOURCES`, and carries the `PUBLIC SOURCES ONLY` banner at the top and bottom of the body — signaling that the record has not been confirmed by the authority it describes. In a third-party record, all five §12 honesty assertions are left unchecked (and their YAML flags set to `false`): §12 is a set of first-person commitments that only the authority filing about itself can make, so a third party does not assert them on the authority's behalf.
-
-The same form, the same rules, and the same SCBP-09 numerical bounds apply to both. The form's diagnostic power does not depend on the authority's cooperation. If an authority later files corrections to a third-party-produced record about itself, the existing record is updated in place — the mechanism_id and filename stay, the YAML flips to `filed_by: authority` and `status: ACTIVE`, the banner is removed, and the Renewal Log inside the body records the transition.
-
-**Who produced the record — `produced_by`.** Independently of who files it, every record declares `produced_by`: `authority` if the authority itself authored the content, `ai` if an AI system generated it from public sources, or `human` for a non-AI third party. This field is required. `filed_by` records who stands behind the filing; `produced_by` records who actually wrote it, so a reader can tell an authority's own declaration from an AI reconstruction. Every current third-party record is `produced_by: ai`.
-
-For a guided way to complete a third-party analysis, see [00-Reading/06-AI-Registration-Bundle.md](../00-Reading/06-AI-Registration-Bundle.md).
-
----
-
-## Before you begin — three things to know
-
-1. **Records become public when they are accepted into the registry.** Submit a record by opening a GitHub issue; the maintainer performs a structural review only (format and completeness, not content or merits) and, if accepted, files it into the registry. Once filed, a record can be updated but never deleted.
-
-2. **The registry validates structural bounds, not the narrative.** Numerical declarations (response windows, aggregate thresholds, harm threshold values) must fall within the bounds defined in *SCBP-09 — Registry Acceptance Standards*. Out-of-bounds declarations are returned for correction. The registry does not assess whether descriptive claims are accurate.
-
-3. **What is not disclosed is itself a finding.** This form ends with an explicit honesty assertion. The framework's response to undisclosed-but-discoverable information is structural, not punitive — but the gap becomes a public finding when it surfaces.
-
----
-
-## How to submit
-
-Submissions are made through the GitHub issue form ("Submit a Mechanism Record"). Completed Mechanism Records are placed in [04-Registry/](../04-Registry/).
-
-All records use the same sequential naming pattern: `SCBP-REG-NNNN-{DESCRIPTIVE-SUFFIX}.md`. The `NNNN` is a placeholder, left as the literal token NNNN (four capital N's, chosen to be filename-safe) in the filename and in the YAML `mechanism_id`; the registry custodian replaces it with the next sequential number (the next integer after the highest existing record) at the moment the record is filed. A filed record thus becomes, e.g., `SCBP-REG-0002-CCCC-OH.md`. The descriptive suffix is a short human-readable identifier for the authority. A record produced by an AI or any other drafter always carries the `NNNN` placeholder; the drafter does not assign the number.
-
-There is no submission fee and no editorial gatekeeping. Before a record is filed, the maintainer performs a structural review only: verifying that the submission uses the form, meets SCBP-09 numerical bounds, and is labeled correctly. The maintainer does not assess content accuracy.
 
 ---
 
@@ -928,6 +880,8 @@ Alternative Interpretation (optional):
 >
 > *Note on the ecological floor:* Category 4.3 has two prongs because R82 treats irreversible ecological thresholds as a hard floor, not a priceable cost. Declare reversible ecological costs as an ordinary measurable threshold; separately surface any pathway that could authorize, cause, or accumulate toward crossing an irreversible threshold — that prong falls under R78 preemption and cannot be priced or offset under R82.
 >
+> *Note on non-derogable rights:* Section 4.9 covers the rights in R83–R90, which sit beneath the harm thresholds as an absolute floor. Unlike a threshold, a non-derogable right cannot be satisfied by pricing, offset, or an emergency exception — a safeguard that works by suspending the right does not count. For each right, declare whether any activity of this authority could affect it; where it could, name the pathway and the bounded, renewable, externally stoppable safeguard that prevents the violation. Like the ecological floor, the registry checks only that each prong is answered; whether a safeguard actually holds is contestable under SCBP-08 and governed by enforcement.
+>
 > *Note on indirect harm:* If the authority's primary frame is not bodily harm but documented pathways still run through it (e.g., foreclosure- or financial-distress-linked health effects), record those under the `bodily_harm_indirect` category rather than forcing them into §4.1 or omitting them.
 >
 > *Example of a measurable threshold:* "If more than 8% of citations issued in any rolling 30-day period are subsequently dismissed by the Municipal Court for procedural error." Observable, time-bounded, automatic.
@@ -992,9 +946,47 @@ Alternative Interpretation (optional):
       change (per R08).
       [ ] Yes — committed
       [ ] Cannot commit — explain:
+
+4.9 — Non-derogable rights (R83–R90):
+      These rights may not be suspended, narrowed, or subordinated,
+      and no emergency, necessity, or claimed benefit justifies their
+      violation (R83). For each right, declare whether any activity of
+      this authority could affect it. Where it could, name the pathway
+      and the bounded, renewable, and externally stoppable safeguard
+      that prevents the violation. An emergency or necessity exception
+      may NOT be declared as the safeguard.
+
+      a) Bodily Integrity (R84):
+         [ ] No effect — basis (evidence, or the pathway by which
+             any effect is foreclosed):
+         [ ] Could affect — pathway + safeguard that prevents violation:
+
+      b) Agency and Cognitive Integrity (R85):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      c) Due Process and Justification (R86):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      d) Informational Sovereignty (R87):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      e) Communicative Integrity (R88):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      f) Freedom from Structural Entrapment (R89):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
+
+      g) Protection of Future Generations (R90):
+         [ ] No effect — basis:
+         [ ] Could affect — pathway + safeguard:
 ```
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83 (Non-Derogable Rights Precedence), R84–R90 (Non-Derogable Rights).*
 
 ### Evidence Basis — Section 4
 
@@ -1653,33 +1645,11 @@ Contact for follow-up (email or other):
 
 ---
 
-## What happens after submission
-
-1. The submission is logged immediately as a public GitHub Issue.
-2. The registry validates structural bounds (per SCBP-09). Out-of-bounds declarations are returned within 7 days for correction.
-3. A Mechanism Record is created and assigned a unique sequential ID of the form `SCBP-REG-NNNN`, with the custodian replacing `NNNN` with the next number at filing. (Record version is tracked separately in the YAML `record_version` field, not in the ID.)
-4. The Mechanism Record is published in the registry within 7 days of acceptance (per Charter §3).
-5. The submitter is notified of the assigned ID.
-
-Registration does not constitute endorsement, certification, or validation by WitnessMark. It creates a public record that the authority exists and has declared its scope, thresholds, stop paths, and structural commitments.
-
 ---
 
-## Updating a record
+# PART 4 — SCBP-04 Structural Constitution (rule clauses)
 
-Updates follow the same submission process. An update PR/Issue must reference the existing Mechanism ID and describe the change. The existing Mechanism Record is preserved in version history; the file shows the current version. All updates are logged with timestamp and reason.
-
-
----
-
-*Bounded Power Framework — Registration Form (v1.1)*
-*Records accepted into the registry become permanent public records*
-
----
-
-# PART 4 — SCBP-04 Structural Constitution v1.0
-
-*The binding rules the form references by number (R01–R82). Only the clause text of each rule is binding; section headings and Human Understanding text are explanatory.*
+*The binding rule clauses the form references by number, plus the interpretive definitions and interpretation rules. Extracted verbatim from the canonical SCBP-04 at build time; explanatory and Human Understanding prose is omitted. The full constitution, with all commentary, is 01-Framework/SCBP-04-Structural-Constitution.md.*
 
 ---
 
@@ -1689,42 +1659,6 @@ Updates follow the same submission process. An update PR/Issue must reference th
 
 > Only the clause text of each rule is binding. All section headings
 > and Human Understanding text are explanatory and non-binding.
-
----
-
-## Preamble
-
-Unconstrained authority tends to expand. This is not a moral failure. It is a structural condition.
-
-Left unattended, authority grows through extension, reinterpretation, and accumulation until it becomes difficult to interrupt, reverse, or review. By the time the problem is visible, the cost of correction may exceed what society is willing to pay.
-
-This Constitution exists to prevent that outcome.
-
-It does not prescribe policy. It does not allocate rights. It does not determine who governs or what decisions are made. It specifies only how authority must behave — regardless of who holds it, what it is called, or what purpose it claims to serve. It names no goals authority must pursue; it marks only the outer boundary of harm no authority may cross.
-
-Three conditions apply to all authority, without exception:
-
-- Power must remain small enough to stop.
-- Harm must remain interruptible before it becomes permanent.
-- Mistakes must remain correctable before they become irreversible.
-
-These are not aspirations. They are structural requirements. The rules that follow give them binding form.
-
-These three conditions hold inside a boundary none of them creates. Every authority operates within a living system it did not build and cannot replace, and some of that system's limits, once crossed, cannot be uncrossed — no price clears them and no growth justifies them. Those limits are not for sale. This is the framework's harm-first rule at civilizational scale: the ecological floor. It binds every authority, with equal force.
-
-**This Constitution does not grant authority. It constrains it.**
-
----
-
-## Purpose
-
-This Structural Constitution defines the permanent constraint structure of the Bounded Power Framework.
-
-These rules do not prescribe policy outcomes. They establish structural limits that authority systems must obey.
-
-All operational procedures, diagnostic evaluations, and containment mechanisms derive their authority from these rules.
-
-The objective of the constitution is to ensure that authority remains: limited, interruptible, reversible, transparent enough to evaluate, and temporary unless renewed.
 
 ---
 
@@ -1769,16 +1703,10 @@ Nothing beyond the authorities, mechanisms, categories, and processes defined in
 
 ## Governance Humility
 
-*Human Understanding: Authority systems must assume fallibility. Institutions must remain designed for correction, revision, and replacement. Institutions are created by people operating under limited knowledge and changing conditions. Systems that assume permanent correctness eventually become rigid and dangerous. Safe systems assume error and preserve the ability to correct themselves.*
-
 ### R01 — Governance Humility Principle
 Authority must operate under the assumption of fallibility. No institutional decision system may presume permanent correctness or immunity from revision.
 
----
-
 ## Purpose and Scope Limitation
-
-*Human Understanding: Institutions often expand slowly through reinterpretation, small adjustments, or administrative convenience. Over time this drift can transform a narrow mandate into a broad one. These rules prevent that drift.*
 
 ### R02 — Confinement Purpose Limit
 Detention or confinement may occur only for the prevention of defined harm and may not be used for economic extraction, coercive labor, humiliation, or permanent status degradation.
@@ -1795,11 +1723,7 @@ If an authority expands its reach, duration, intensity, or geographic scope beyo
 ### R06 — Semantic Expansion Prohibition
 Authority may not expand through linguistic reinterpretation, administrative relabeling, or definitional drift.
 
----
-
 ## Pre-Authorization Safeguards
-
-*Human Understanding: Institutions frequently operate without clear limits and only define boundaries after harm occurs. The framework requires those limits to exist before the system begins operating.*
 
 ### R07 — Pre-Authorization Harm Threshold Requirement
 Before a system becomes operational, measurable harm thresholds must be defined. Undefined thresholds invalidate authorization.
@@ -1807,11 +1731,7 @@ Before a system becomes operational, measurable harm thresholds must be defined.
 ### R08 — Threshold Registry and Change Log
 All harm thresholds must be publicly documented, and any modification must include justification and impact analysis.
 
----
-
 ## Drift Detection and Correction
-
-*Human Understanding: Institutional drift rarely occurs intentionally. It develops through small adjustments that gradually alter the system. These rules require active monitoring and correction.*
 
 ### R09 — Rollback Requirement
 When drift or harm occurs, systems must prioritize rollback to the last compliant state rather than layering additional complexity onto the system.
@@ -1828,11 +1748,7 @@ Institutions must disclose structural dependencies that could undermine their in
 ### R13 — Unplug-Ability Requirement
 Critical systems must remain interruptible, replaceable, and auditable.
 
----
-
 ## Non-Participant Protection
-
-*Human Understanding: Governance decisions often impose consequences on people who never consented to the system producing those decisions. Additional protections are required in such cases.*
 
 ### R14 — Non-Participant Exposure Mapping
 Institutions must identify individuals affected without participation or consent.
@@ -1846,11 +1762,7 @@ All reinterpretations affecting scope or thresholds must be recorded in a public
 ### R17 — Citizen Ledger Output
 Institutions must publish periodic high-level summaries of expenditures, renewals, stop events, and structural dependencies.
 
----
-
 ## Informational Constraints
-
-*Human Understanding: Data systems can create permanent records that prevent individuals from escaping past actions or mistakes. These rules limit informational permanence.*
 
 ### R18 — Data Retention Purpose Limit
 Personal data may be retained only for the duration necessary to fulfill the purpose of its collection.
@@ -1867,11 +1779,7 @@ Institutions must define harm thresholds across core harm categories including b
 ### R22 — Informational Sovereignty Constraint
 Personal data systems may not create permanent, indefinite informational indexing of individuals.
 
----
-
 ## Stop Mechanisms
-
-*Human Understanding: A system that cannot be stopped cannot be safely operated.*
 
 ### R23 — Tripwire Protocol
 When harm thresholds are crossed, affected operations must immediately enter provisional stop pending review.
@@ -1885,11 +1793,7 @@ Independent review must evaluate threshold breach, rollback necessity, and autho
 ### R26 — Non-Participant Harm Floor
 Operations affecting non-participants must meet stricter harm tolerances.
 
----
-
 ## Reversibility
-
-*Human Understanding: Institutions that cannot be dismantled eventually become permanent regardless of performance.*
 
 ### R27 — Reversibility Requirement
 Authority structures and all downstream effects must remain reversible within defined operational timelines, including decisions, classifications, restrictions, propagated outputs, and dependent-system effects.
@@ -1912,11 +1816,7 @@ Stop authorities must remain structurally independent from the institutions they
 ### R33 — No Penalty for Good-Faith Challenge
 Individuals invoking oversight or stop procedures may not be penalized.
 
----
-
 ## Structural Containment
-
-*Human Understanding: Institutions often expand through interconnection and complexity rather than explicit decisions. Structural containment prevents this.*
 
 ### R34 — Aggregation Review Requirement
 Aggregation of authority, data, or jurisdiction across domains requires independent review.
@@ -1948,11 +1848,7 @@ Known structural failure modes must be documented and periodically reviewed.
 ### R43 — Reversibility Verification
 Institutions must demonstrate that operational systems can be halted, replaced, or dismantled safely.
 
----
-
 ## Oversight Structure
-
-*Human Understanding: Oversight bodies can become captured by the institutions they supervise. Structural independence is therefore required.*
 
 ### R44 — Independent Audit Capability
 Independent review bodies must retain unrestricted ability to evaluate authority structures.
@@ -1987,38 +1883,22 @@ No rule may be interpreted to justify harm that the framework itself is designed
 ### R54 — Constitutional Renewal Principle
 This constitution must remain subject to periodic review under its own bounded power principles.
 
----
-
 ## Structural Evasion
-
-*Human Understanding: Delegating work is allowed. Splitting the authority system in order to escape limits is not. Authorities may hire employees, contractors, or partner institutions to perform tasks. These operational structures do not hold authority themselves. However, when they operate under the direction or coordination of an authority, they become part of that authority's operational system. Delegation does not transfer constitutional responsibility. For purposes of constitutional limits, the framework evaluates the entire system performing the authority's work.*
 
 ### R55 — Fragmentation Must Not Defeat Containment
 Division of authority across multiple institutions, contractors, subsidiaries, time periods, technical systems, jurisdictions, or coordinated actors may not be used to evade containment rules, expiration limits, renewal requirements, or expansion limits. Authorities that coordinate operational structures as part of a shared authority function shall be evaluated as a single authority system regardless of legal, organizational, temporal, technical, or jurisdictional separation.
 
----
-
 ## Document Integrity
-
-*Human Understanding: If the constitutional documents themselves can be quietly altered, the framework cannot reliably constrain power.*
 
 ### R56 — Canonical Integrity Requirement
 All canonical artifacts of the Bounded Power Framework must include a publicly recorded cryptographic hash stored in the official hash registry. Any modification requires publication of: the modified artifact, a new version identifier, the updated hash value, and the updated registry entry. If an artifact differs from the hash recorded in the registry, that artifact is not considered an official version of the framework. No artifact may be silently replaced or superseded.
 
----
-
 ## Expiration Enforcement
-
-*Human Understanding: Without enforcement of expiration, institutions could continue operating indefinitely during prolonged review processes.*
 
 ### R57 — Expiration Enforcement
 When an authority reaches its expiration point without completed renewal authorization, the authority must enter provisional suspension until renewal evaluation is complete. Expired authority may not continue operating solely because review is pending.
 
----
-
 ## Modern Authority Evasion
-
-*Human Understanding: Modern authority often does not look like direct command. It may appear as advice, scoring, infrastructure, standards, models, data systems, outsourced services, contractor tools, or shared decision pipelines. If those systems shape real outcomes, they exercise authority in substance even when they avoid the language of authority.*
 
 ### R58 — Indirect Authority Recognition
 Any system that materially influences, conditions, constrains, ranks, scores, recommends, routes, filters, allocates, or otherwise shapes the decisions of other authorities or actors at scale shall be treated as exercising authority, regardless of whether it issues binding directives. Systems subject to this rule include advisory systems, decision-support systems, scoring systems, standards, models, infrastructures, and dependency-producing outputs when their practical effect materially shapes access, enforcement, allocation, classification, or restriction.
@@ -2050,11 +1930,7 @@ A prohibited variable, classification, action, restriction, or authority effect 
 ### R67 — Minimum Auditability Floor
 No authority may operate below a non-waivable level of auditability sufficient to evaluate scope, effect, harm thresholds, dependencies, derived outputs, reversibility, expiration, and stop capability. Security, confidentiality, trade secrecy, emergency, technical complexity, or institutional sensitivity may alter the form of disclosure but may not eliminate the minimum ability to evaluate constitutional compliance.
 
----
-
 ## Hostile Compliance
-
-*Human Understanding: A system can appear to follow the words while still preserving the same power, delay, dependency, secrecy, irreversibility, or practical effect. The constitution therefore evaluates what authority does in reality, not only how it describes itself.*
 
 ### R68 — Interpretation Abuse Prohibition
 Interpretations that preserve formal compliance while materially violating constitutional purpose, increasing practical authority, reducing stoppability, weakening reversibility, avoiding expiration, or concealing authority effects are invalid.
@@ -2089,11 +1965,7 @@ All systems participating in, depending upon, receiving outputs from, contributi
 ### R78 — Irreversibility Preemption Rule
 If an action, output, classification, dependency, technical change, data operation, or operational sequence risks becoming irreversible or materially difficult to reverse, it must be blocked before execution unless it has been explicitly authorized under the strictest applicable constitutional review.
 
----
-
 ## Authority Measurement and Verification
-
-*Human Understanding: Authority systems may appear compliant by limiting what they declare while still producing broader effects in practice. The framework therefore evaluates both what is declared and what actually occurs.*
 
 ### R79 — Metric Completeness Requirement
 All metrics, variables, signals, classifications, and decision inputs that materially influence outcomes must be declared. If observed outcomes, decisions, classifications, restrictions, or allocations cannot be fully explained by the declared metric set, the system is presumed to contain undeclared influence. Undeclared influence constitutes non-compliance. Failure to demonstrate metric completeness triggers provisional pause.
@@ -2104,32 +1976,46 @@ Authority is evaluated based on observable outcomes rather than declared structu
 ### R81 — Adversarial Exposure Requirement
 Authority systems must remain capable of independent evaluation. All information, interfaces, and system behaviors necessary to evaluate scope, effect, compliance, and reversibility must be accessible in a form that allows independent analysis. If independent evaluation cannot be performed, the authority is non-compliant. Restriction of evaluation capability constitutes violation.
 
----
-
 ## The Ecological Floor
-
-*Human Understanding:*
-
-*Every human system runs inside a living system it did not build and cannot replace. Air, water, soil, a stable climate, and the web of living things are not resources any authority manufactures; they are the conditions all of them depend on to exist. They set the outer wall, and every authority operates inside it or not at all.*
-
-*This is a hard boundary, not an externality to be priced after the fact. One bright line: some ecological thresholds are not for sale. Crossing them — species extinction, climate tipping points, the loss of an aquifer or living soil, the build-up of persistent toxins — causes harm that cannot be repaired; no price clears it and no growth justifies it. Beneath those hard limits, reversible sub-threshold costs may be measured and carried by the activity that creates them — pricing and trade are tools allowed there, but never as a way to reach past the wall.*
-
-*The floor binds every authority, not a special class of them. It is not a green agenda set beside the others; it is the framework's own harm-first rule applied at civilizational scale — the largest, least reversible harm, falling hardest on those who never consented and are not yet born. The same floor applies whatever an authority does — whether it governs, builds, lends, or allocates.*
-
-*The wager, named plainly: that some ecological limits are hard walls, not prices — that you cannot pay your way past irreversible harm. The opposing view, that all costs including ecological ones can be efficiently priced and that markets handle the environment better than fixed limits, is coherent and widely held. The framework does not take it, on harm-first and irreversibility grounds.*
 
 ### R82 — Ecological Floor
 No authority may authorize, cause, or accumulate toward crossing a defined irreversible ecological threshold. Reversible costs below such a threshold may be measured and borne by the activity that creates them; their pricing may not be used to authorize, offset, or justify crossing one. This limit binds every authority, with equal force.
 
+## Explicit Non-Derogable Rights
+
+### R83 — Non-Derogable Rights Precedence
+The rights in this section exist prior to and independent of any authority recognized under this Constitution. No authority may suspend, reinterpret, narrow, or subordinate them, and no emergency, necessity, administrative convenience, or claimed benefit justifies their violation. They apply to every person subject to an authority governed by this Constitution. A violation of any right in this section is a constitutional violation regardless of the violating authority's purpose, classification, or label.
+
+### R84 — Bodily Integrity
+No authority may subject any person to irreversible bodily harm, torture, involuntary medical intervention, or permanent physical degradation, except where immediate force is strictly necessary to prevent imminent harm to others and is applied within bounded, renewable, and externally stoppable structures. Punishment, detention, or administrative action may not intentionally inflict irreversible bodily damage. Coercive labor, economic extraction, humiliation, and permanent status degradation in detention are separately prohibited under R02.
+
+### R85 — Agency and Cognitive Integrity
+No authority may intentionally destroy or permanently impair an individual's capacity for autonomous thought, communication, or meaningful decision-making. Psychological coercion, cognitive manipulation, or forced mental alteration beyond recoverable limits is prohibited.
+
+### R86 — Due Process and Justification
+No person may be deprived of liberty, property, or legal standing without transparent justification, procedural review, and the ability to challenge the action before an authority independent of the one taking it. Secret law and undisclosed enforcement criteria are prohibited.
+
+### R87 — Informational Sovereignty
+Personal information may be collected only for defined purposes, retained only for the duration necessary to fulfill those purposes, and protected from unauthorized exposure. No system may construct permanent informational profiles that eliminate a person's practical ability to move beyond past actions. This right establishes the non-derogable floor beneath the operational limits in R18–R22.
+
+### R88 — Communicative Integrity
+No authority may suppress the reporting, detection, or correction of harm through intimidation, censorship of lawful criticism, or obstruction of oversight. Channels for reporting institutional harm must remain accessible and protected. Good-faith use of stop and challenge mechanisms is separately protected under R15 and R33.
+
+### R89 — Freedom from Structural Entrapment
+No person may be bound indefinitely to institutional obligations, surveillance regimes, or administrative classifications without periodic justification and a real ability to challenge or exit the condition.
+
+### R90 — Protection of Future Generations
+No authority may impose irreversible environmental, economic, or social burdens that permanently bind future generations without renewal opportunities. Irreversible ecological burdens are additionally governed by the Ecological Floor, R82.
+
 ---
 
-*End of Document — R01 through R82*
+*End of Document — R01 through R90*
 
 ---
 
-# PART 5 — SCBP-09 Registry Acceptance Standards v1.0
+# PART 5 — SCBP-09 Registry Acceptance Standards (bounds)
 
-*The numerical bounds the form's declarations must fall within.*
+*The numerical bounds and acceptance requirements the form's declarations must satisfy. Rationale prose omitted; full document is 01-Framework/SCBP-09-Registry-Acceptance-Standards.md.*
 
 ---
 
@@ -2139,18 +2025,6 @@ No authority may authorize, cause, or accumulate toward crossing a defined irrev
 
 *Operational Layer*
 *Subordinate to: the Structural Constitution*
-
----
-
-## Purpose
-
-This document defines the floors and ceilings the registry applies to authority-declared variables in Mechanism Records.
-
-The Mechanism Record is filed by the authority itself. The authority declares its own scope, thresholds, response windows, and stop paths. This is by design — authorities know their own functional reality better than any external party. But unbounded self-declaration can be gamed: an authority can declare absurdly high response windows, unreachably high aggregate trigger thresholds, or insufficient stop paths, technically completing registration while making the framework's own mechanisms ineffective.
-
-This document defines the structural bounds within which authority self-declaration is acceptable. Declarations outside these bounds are rejected at registration. Declarations within these bounds but visibly gamed for the authority's specific scope can be challenged by stakeholders through the civic trigger process (see SCBP-08).
-
-This document is operational, not constitutional. It does not modify SCBP-04. It can be amended through the registry's amendment process without touching the frozen Constitution.
 
 ---
 
@@ -2194,16 +2068,6 @@ Aggregate thresholds must fall within the proportional bounds shown below. Bound
 | 1,000,000 – 100,000,000 | 25 in 90 days | 250 in 90 days |
 | > 100,000,000 | 100 in 90 days | 1,000 in 90 days |
 
-### Why the bounds scale this way
-
-The bounds scale sublinearly with affected population. A small authority is signaled to be in serious trouble by even a few independent triggers; a larger authority generates more background noise and requires a higher absolute count to indicate organized concern. Per-capita thresholds remain very low across all scales — the ceiling for the largest category is 1,000 in 90 days against an authority affecting 100M+ people, which is a per-capita rate of approximately 0.001 percent per quarter.
-
-### Rationale
-
-The minimum (floor) prevents authorities from declaring such a high threshold that aggregate review becomes practically unreachable. The maximum (ceiling) prevents adversarial filers from gaming a competitor's authority registration with an artificially low threshold that would trigger constant noise.
-
-The default within the bounds is the authority's declaration, with justification recorded in the Mechanism Record.
-
 ### Time window flexibility
 
 The 90-day window above is the structural default. Authorities may declare different windows (e.g., 30 days, 180 days) provided the resulting threshold remains proportionally reasonable. Short windows with low counts (e.g., 5 in 7 days) and long windows with high counts (e.g., 200 in 365 days) are both acceptable structurally; the registry does not enforce a single window length.
@@ -2221,14 +2085,6 @@ The response time window defines how long the authority has to respond publicly 
 | Minimum | 7 days |
 | Maximum | 90 days |
 | Default if unspecified | 30 days |
-
-### Why these bounds
-
-7 days is the floor because shorter windows are not realistic for any authority larger than an individual. 90 days is the ceiling because longer windows defeat the purpose of the response clock — by the time response is due, the precipitating concern may have already produced irreversible effects.
-
-The default of 30 days matches the value declared in the existing stop-trigger form. Authorities may declare a shorter window as a public commitment to faster response. Authorities may declare a longer window only with explicit justification recorded in the Mechanism Record.
-
----
 
 ## Section IV — Stop Path Count
 
@@ -2508,6 +2364,37 @@ Every Mechanism Record declares a `status` value in its YAML frontmatter. The re
 `status` must be consistent with `filed_by`: `authority` pairs with `ACTIVE`, `third_party` pairs with `PUBLIC_SOURCES`. A record whose `status` and `filed_by` are inconsistent is returned for correction.
 
 Under the authority-after-third-party update path (see SCBP-08 and the AI Registration Bundle), when an authority files corrections to a third-party record about itself, the record is updated in place: `filed_by` flips to `authority`, `status` flips from `PUBLIC_SOURCES` to `ACTIVE`, the `PUBLIC SOURCES ONLY` banner is removed, `record_version` increments, and the transition is logged in the record's Renewal Log.
+
+---
+
+## Section IX-G — Non-Derogable Rights Disclosure Floor (form §4.9)
+
+R83 (Non-Derogable Rights Precedence) establishes that the rights in R84–R90 exist prior to any authority and may not be suspended, narrowed, or subordinated, and that no emergency, necessity, administrative convenience, or claimed benefit justifies their violation. This section defines what a Mechanism Record must contain so that an authority's exposure to those rights is auditable. Consistent with Section VI and the no-gatekeeping principle, the registry checks only that the disclosure is present in the required form; it does not adjudicate whether a right is in fact respected. Substantive adequacy is contestable through the SCBP-08 Challenge mechanism, and actual violation is governed by R78 preemption and the enforcement system.
+
+The non-derogable rights are:
+
+- Bodily Integrity (R84)
+- Agency and Cognitive Integrity (R85)
+- Due Process and Justification (R86)
+- Informational Sovereignty (R87)
+- Communicative Integrity (R88)
+- Freedom from Structural Entrapment (R89)
+- Protection of Future Generations (R90)
+
+### Floor
+
+For each non-derogable right, the Mechanism Record §4.9 must declare whether any activity of the authority could affect that right.
+
+- Where a right could be affected, the record must identify the pathway and the bounded, renewable, and externally stoppable safeguard or limit that prevents the violation — stated in the same form as the stop and reversibility paths declared elsewhere in §4 and §5.
+- A declaration of "no effect" for a right must state a basis: either independently reproducible evidence, or the material pathway by which any effect is foreclosed. An unsupported "no effect" is treated as a non-applicable declaration under the Section VI Floor and is challengeable.
+
+A Mechanism Record that leaves the §4.9 prong unanswered for any right fails the floor and is returned for correction.
+
+### Precedence constraint
+
+Because R83 makes these rights non-derogable, a record may not declare an emergency power, necessity exception, or benefit justification as its means of remaining compliant with any right in R84–R90. A declared safeguard that operates by suspending the right does not satisfy the floor. This parallels the Irreversible ecological floor, where pricing may not be declared as the means of compliance.
+
+Consistent with the no-gatekeeping principle, whether a declared safeguard actually prevents a violation falls to the enforcement system and is contestable by Challenge-class trigger; the registry validates only that the prong is answered in the required form.
 
 ---
 

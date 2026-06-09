@@ -184,7 +184,7 @@ Parts 2–5 of this bundle contain everything you need:
 7. **Run a self-verification pass before declaring done.** Confirm:
    - All 13 sections present
    - No opinion-forcing words (search your output for: extract, predator, prey, crush, hostile, regressive)
-   - All R-citations used appear in Part 4 (SCBP-04 rules range R01–R82)
+   - All R-citations used appear in Part 4 (SCBP-04 rules range R01–R90)
    - §10.4, §10.7, §10.9 values within SCBP-09 bounds
    - At least 3 stop paths declared in §5
    - §13 filled in (this is the most commonly skipped section)

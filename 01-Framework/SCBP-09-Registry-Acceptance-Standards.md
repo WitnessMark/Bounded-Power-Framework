@@ -376,6 +376,37 @@ Under the authority-after-third-party update path (see SCBP-08 and the AI Regist
 
 ---
 
+## Section IX-G — Non-Derogable Rights Disclosure Floor (form §4.9)
+
+R83 (Non-Derogable Rights Precedence) establishes that the rights in R84–R90 exist prior to any authority and may not be suspended, narrowed, or subordinated, and that no emergency, necessity, administrative convenience, or claimed benefit justifies their violation. This section defines what a Mechanism Record must contain so that an authority's exposure to those rights is auditable. Consistent with Section VI and the no-gatekeeping principle, the registry checks only that the disclosure is present in the required form; it does not adjudicate whether a right is in fact respected. Substantive adequacy is contestable through the SCBP-08 Challenge mechanism, and actual violation is governed by R78 preemption and the enforcement system.
+
+The non-derogable rights are:
+
+- Bodily Integrity (R84)
+- Agency and Cognitive Integrity (R85)
+- Due Process and Justification (R86)
+- Informational Sovereignty (R87)
+- Communicative Integrity (R88)
+- Freedom from Structural Entrapment (R89)
+- Protection of Future Generations (R90)
+
+### Floor
+
+For each non-derogable right, the Mechanism Record §4.9 must declare whether any activity of the authority could affect that right.
+
+- Where a right could be affected, the record must identify the pathway and the bounded, renewable, and externally stoppable safeguard or limit that prevents the violation — stated in the same form as the stop and reversibility paths declared elsewhere in §4 and §5.
+- A declaration of "no effect" for a right must state a basis: either independently reproducible evidence, or the material pathway by which any effect is foreclosed. An unsupported "no effect" is treated as a non-applicable declaration under the Section VI Floor and is challengeable.
+
+A Mechanism Record that leaves the §4.9 prong unanswered for any right fails the floor and is returned for correction.
+
+### Precedence constraint
+
+Because R83 makes these rights non-derogable, a record may not declare an emergency power, necessity exception, or benefit justification as its means of remaining compliant with any right in R84–R90. A declared safeguard that operates by suspending the right does not satisfy the floor. This parallels the Irreversible ecological floor, where pricing may not be declared as the means of compliance.
+
+Consistent with the no-gatekeeping principle, whether a declared safeguard actually prevents a violation falls to the enforcement system and is contestable by Challenge-class trigger; the registry validates only that the prong is answered in the required form.
+
+---
+
 ## Section X — Amendment
 
 This document is subject to the registry's amendment process (Registry Charter §9). Amendments may adjust bounds, add categories, or refine validation rules.

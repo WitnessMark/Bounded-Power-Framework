@@ -296,9 +296,19 @@ Candidate threshold (reconstructed): Triggers stop review for:
 - *Healthcare access*: Any preventable death in custody from delayed or denied medical care, as adjudicated in court or substantiated by OIG.
 - *Capture-by-staffing-deficit*: Augmentation (use of non-correctional staff in CO duties) exceeding 25% of CO shifts at any facility for any consecutive 30-day period, which independently impairs First Step Act program access (per Senate Judiciary 2024 testimony).
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R26 (Non-Participant Harm Floor), R78 (Preemption), R82 (Irreversible Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R26 (Non-Participant Harm Floor), R78 (Preemption), R82 (Irreversible Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
+
+**4.9 — Non-derogable rights (R83–R90):** These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+
+- a) Bodily Integrity (R84): Could affect — the Bureau carries out federal executions, which is authority-caused irreversible bodily harm and crosses the R84 floor; R84 admits no necessity exception, so no declared safeguard cures it. Other bodily-harm pathways (deaths in custody, use of force per §4.1) remain bounded by the §5 stop paths.
+- b) Agency & Cognitive Integrity (R85): Could affect — prolonged restrictive housing without independent due-process review, and administrative-remedy backlog (§4.2); safeguard: the §5 stop paths.
+- c) Due Process & Justification (R86): Could affect — conditions and segregation decisions deprive liberty interests; safeguard: federal-court review, OIG and Federal Prison Oversight Act inspection (§5).
+- d) Informational Sovereignty (R87): Could affect — propagation and retention of custody, PATTERN, and medical records beyond authorized purpose (§4.6); safeguard: the §5 stop paths and statutory limits (R18/R22).
+- e) Communicative Integrity (R88): Could affect — mail rejection and legal-mail interference, group communication sanctions (§4.5); safeguard: the §5 stop paths.
+- f) Freedom from Structural Entrapment (R89): Could affect — indefinite restrictive-housing placement and permanent custody records (§4.7); safeguard: independent due-process review via the §5 stop paths.
+- g) Protection of Future Generations (R90): No effect — §4.3 ecological floor None and §4.4 generational binding not applicable.
 
 ### Evidence Basis — Section 4
 

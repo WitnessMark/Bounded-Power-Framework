@@ -435,9 +435,27 @@ Alternative Interpretation (optional): A reviewer could treat the disenfranchise
       [X] Cannot commit — explain: this is a third-party record; the
           author cannot commit the authority to a change-log. Recorded
           as a gap for the authority to address if it files.
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] No effect — basis: §4.1 not applicable; no direct physical-contact pathway.
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Ohio Secretary of State; The Ohio and federal courts; The bipartisan board structure (internal adversarial check); none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Ohio Secretary of State; The Ohio and federal courts; The bipartisan board structure (internal adversarial check); none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Ohio Secretary of State; The Ohio and federal courts; The bipartisan board structure (internal adversarial check); none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — Ohio Secretary of State; The Ohio and federal courts; The bipartisan board structure (internal adversarial check); none may rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: indefinite retention or classification of individuals with no built-in exit; safeguard: independent stop paths declared in §5 — Ohio Secretary of State; The Ohio and federal courts; The bipartisan board structure (internal adversarial check), plus any removal/expiration process; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] No effect — basis: §4.3 R82 none and no generational binding.
+
 ```
 
-*Rules addressed: R07, R08, R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption), R82 (Ecological Floor).*
+*Rules addressed: R07, R08, R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption), R82 (Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
 

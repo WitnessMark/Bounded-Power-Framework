@@ -406,9 +406,27 @@ Alternative Interpretation (optional): A reviewer could note the commercial-nami
       [x] Cannot commit — explain: this is a third-party record; a change-log commitment is
           a first-person commitment only the authority can make. The IAU does publish its
           resolutions and naming guidelines through its General Assembly and working groups.
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] No effect — basis: §4.1 not applicable; no direct physical-contact pathway.
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Non-adoption by the scientific community; National Member organizations and the International Science Council; The General Assembly's revision and rescission power; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Non-adoption by the scientific community; National Member organizations and the International Science Council; The General Assembly's revision and rescission power; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] No effect — basis: §4.6 not applicable; no permanent indexing of individuals.
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — Non-adoption by the scientific community; National Member organizations and the International Science Council; The General Assembly's revision and rescission power; none may rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — Non-adoption by the scientific community; National Member organizations and the International Science Council; The General Assembly's revision and rescission power; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — Non-adoption by the scientific community; National Member organizations and the International Science Council; The General Assembly's revision and rescission power; none may rely on an emergency/necessity exception (R83).
+
 ```
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
 

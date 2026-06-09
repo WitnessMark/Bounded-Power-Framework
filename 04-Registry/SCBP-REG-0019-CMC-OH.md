@@ -269,6 +269,24 @@ Candidate threshold: If, in any rolling 12-month period, the share of defendants
 
 ### Evidence Basis — Section 4
 
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — Appellate reversal**; Judicial discipline and electoral accountability**; Legislative restructuring/abolition and Supreme Court superintendence**; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Appellate reversal**; Judicial discipline and electoral accountability**; Legislative restructuring/abolition and Supreme Court superintendence**; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Appellate reversal**; Judicial discipline and electoral accountability**; Legislative restructuring/abolition and Supreme Court superintendence**; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Appellate reversal**; Judicial discipline and electoral accountability**; Legislative restructuring/abolition and Supreme Court superintendence**; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] No effect — basis: §4.5 not applicable.
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4 / chronic_asymmetry; safeguard: independent stop paths declared in §5 — Appellate reversal**; Judicial discipline and electoral accountability**; Legislative restructuring/abolition and Supreme Court superintendence**; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] No effect — basis: §4.3 ecological not applicable and §4.4 generational binding not applicable; no irreversible ecological or generational pathway.
+
 ```text
 Source(s): Pretrial-detention data (the Cuyahoga County Jail is the proximate custodial actor; the court's bond decision is the contribution); eviction/default and pro-se rates; records sealing/expungement law (R22); ORC fines-and-costs and ability-to-pay practices; Ohio HB 29 (registration-hold changes).
 Claim Type:

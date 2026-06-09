@@ -241,6 +241,24 @@ Alternative Interpretation (optional): A reviewer could rank the license suspens
 
 ### Evidence Basis — Section 4
 
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] No effect — basis: §4.1 not applicable; no direct physical-contact pathway.
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Juvenile court adjudication and the statutory affirmative defense**; The statutory intervention precondition and state oversight**; BMV license-suspension hearing and Board governance**; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Juvenile court adjudication and the statutory affirmative defense**; The statutory intervention precondition and state oversight**; BMV license-suspension hearing and Board governance**; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Juvenile court adjudication and the statutory affirmative defense**; The statutory intervention precondition and state oversight**; BMV license-suspension hearing and Board governance**; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] No effect — basis: §4.5 not applicable.
+      f) Freedom from Structural Entrapment (R89):
+         [x] No effect — basis: §4.4 not applicable; no binding of successors.
+      g) Protection of Future Generations (R90):
+         [x] No effect — basis: §4.3 ecological not applicable and §4.4 generational binding not applicable; no irreversible ecological or generational pathway.
+
 ```text
 Source(s): AI-reconstructed candidates: court referrals/adjudications and license suspensions issued in error or disproportion (the criminalization-of-absence pathway); parental criminal exposure; disparate enforcement across student groups. HB 410 was itself a documented corrective - it ended exclusion-for-absence and front-loaded intervention.
 Claim Type:

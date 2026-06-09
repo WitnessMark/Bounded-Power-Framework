@@ -173,7 +173,17 @@ Alternative Interpretation (optional): A reviewer could rank exclusive represent
 
 4.8 Threshold change-log commitment: UNKNOWN (third-party record; no authority commitment).
 
-*Rules addressed: R07, R08, R21, R22, R82.*
+*Rules addressed: R07, R08, R21, R22, R82, R83–R90 (Non-Derogable Rights).*
+
+4.9 Non-derogable rights (R83–R90): These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+
+- a) Bodily Integrity (R84): No effect — bodily harm is not a primary pathway (§4.1).
+- b) Agency & Cognitive Integrity (R85): Could affect — denial or obstruction of representation, grievance, or internal-election rights (§4.2); safeguard: independent stop paths in §5 — the record's declared §5 stop paths; none may rely on an emergency/necessity exception (R83).
+- c) Due Process & Justification (R86): Could affect — internal discipline or representation decisions can affect a member's standing without independent process; safeguard: LMRDA rights and the federal-monitor/court stop paths (§5).
+- d) Informational Sovereignty (R87): Could affect — material misuse or non-consensual disclosure of member data (§4.6); safeguard: the §5 stop paths.
+- e) Communicative Integrity (R88): Could affect — systematic restriction of internal dissent, election communication, or access to governance information (§4.5); safeguard: the §5 stop paths.
+- f) Freedom from Structural Entrapment (R89): Could affect — negotiated commitments binding future members or retirees without member review (§4.4); safeguard: member-review and the §5 stop paths.
+- g) Protection of Future Generations (R90): Could affect — generational/social binding of future members or retirees (§4.4); §4.3 ecological floor None; safeguard: the §5 stop paths.
 
 ### Evidence Basis — Section 4
 

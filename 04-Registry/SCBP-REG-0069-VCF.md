@@ -384,9 +384,27 @@ Alternative Interpretation (optional): A reviewer could rank the tort waiver as 
       [x] Cannot commit — explain: this is a third-party record; a change-log commitment is a
           first-person commitment only the authority can make. The Fund does publish its
           policies and procedures and reassesses them at least every five years by statute.
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] No effect — basis: §4.1 not applicable; no direct physical-contact pathway.
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Congress; Audit and oversight bodies; Internal appeal and amendment (claimant-level); none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Congress; Audit and oversight bodies; Internal appeal and amendment (claimant-level); none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Congress; Audit and oversight bodies; Internal appeal and amendment (claimant-level); none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] No effect — basis: §4.5 not applicable.
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4 / chronic_asymmetry; safeguard: independent stop paths declared in §5 — Congress; Audit and oversight bodies; Internal appeal and amendment (claimant-level); none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] No effect — basis: §4.3 R82 none and no generational binding.
+
 ```
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
 

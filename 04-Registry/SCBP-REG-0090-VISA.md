@@ -449,6 +449,24 @@ Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Thresh
 
 ### Evidence Basis — Section 4
 
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect (indirect) — pathway: documented indirect bodily-harm pathway (bodily_harm_indirect, per §4.1/§4.7); safeguard: independent stop paths declared in §5 — U; Merchants, consumers, competitors, issuers, acquirers, processors, payment…; Issuers, acquirers, processors, merchants, payment facilitators, fintechs, wallet…; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — U; Merchants, consumers, competitors, issuers, acquirers, processors, payment…; Issuers, acquirers, processors, merchants, payment facilitators, fintechs, wallet…, confirm none rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — U; Merchants, consumers, competitors, issuers, acquirers, processors, payment…; Issuers, acquirers, processors, merchants, payment facilitators, fintechs, wallet…, confirm none rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — U; Merchants, consumers, competitors, issuers, acquirers, processors, payment…; Issuers, acquirers, processors, merchants, payment facilitators, fintechs, wallet…, confirm none rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — U; Merchants, consumers, competitors, issuers, acquirers, processors, payment…; Issuers, acquirers, processors, merchants, payment facilitators, fintechs, wallet…, confirm none rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4 / chronic_asymmetry; safeguard: independent stop paths declared in §5 — U; Merchants, consumers, competitors, issuers, acquirers, processors, payment…; Issuers, acquirers, processors, merchants, payment facilitators, fintechs, wallet…, confirm none rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — U; Merchants, consumers, competitors, issuers, acquirers, processors, payment…; Issuers, acquirers, processors, merchants, payment facilitators, fintechs, wallet…, confirm none rely on an emergency/necessity exception (R83).
+
 ```text
 Source(s): Visa fiscal 2025 annual report; Visa Rules; public reporting on payment-access exclusion cases; Visa public sustainability/infrastructure disclosures for the R82 reasoning.
 Claim Type:

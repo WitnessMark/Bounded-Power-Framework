@@ -193,3 +193,19 @@ It is recorded separately from direct bodily harm (form §4.1) so that real but 
 A harm category for the gradual concentration of structural power over time, where the ability of affected parties to stop, contest, renew-influence, or exit an authority steadily erodes even absent any single acute event.
 
 Thresholds for this category are defined using measures such as a concentration index or distribution indicator, a stop-ability distribution ratio, a renewal-influence differential, and a dependency-concentration metric (see the Threshold Definition Handbook). It is one of the open harm categories under R21 (see SCBP-09 Section VI).
+
+------
+
+## Non-Derogable Right
+
+A protection that exists prior to and independent of any authority, which no authority may suspend, reinterpret, narrow, or subordinate — and which no emergency, necessity, administrative convenience, or claimed benefit can justify violating.
+
+Non-derogable rights (SCBP-04 R83–R90) are expressed as absolute limits on authority, not as entitlements the framework grants. They sit beneath the harm thresholds as a floor: unlike a threshold, a non-derogable right cannot be satisfied by pricing, offset, or an emergency exception. A safeguard that works by suspending the right does not satisfy it. This is the human-scale counterpart to the ecological floor (R82).
+
+------
+
+## Due Process and Justification
+
+The requirement (SCBP-04 R86) that no person be deprived of liberty, property, or legal standing without transparent justification, procedural review, and the ability to challenge the action before an authority independent of the one taking it.
+
+Secret law and undisclosed enforcement criteria are prohibited. Due process is one of the non-derogable rights and may not be suspended by emergency or necessity.

@@ -298,11 +298,29 @@ Threshold (candidate): a measurable rise in the volume of delinquent sewer/storm
 
 ANNOTATION: This is a first-person commitment the authority makes about itself; in a third-party record it is left unmarked. As a candidate, the analogous public artifact is the District's Board-resolution process for adopting rate and Sewer Use Code changes (e.g., Resolution No. 123-24 adopting the Sewer Use Code), which is conducted in public meetings.
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
 
 ### Evidence Basis — Section 4
+
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — Federal consent-decree enforcement (US District Court / US EPA / DOJ / State of Ohio)**; NPDES permitting authority (Ohio EPA)**; Judicial challenge by communities and property owners (Ohio courts)**; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Federal consent-decree enforcement (US District Court / US EPA / DOJ / State of Ohio)**; NPDES permitting authority (Ohio EPA)**; Judicial challenge by communities and property owners (Ohio courts)**; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Federal consent-decree enforcement (US District Court / US EPA / DOJ / State of Ohio)**; NPDES permitting authority (Ohio EPA)**; Judicial challenge by communities and property owners (Ohio courts)**; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] No effect — basis: §4.6 not applicable; no permanent indexing of individuals.
+      e) Communicative Integrity (R88):
+         [x] No effect — basis: §4.5 not applicable.
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — Federal consent-decree enforcement (US District Court / US EPA / DOJ / State of Ohio)**; NPDES permitting authority (Ohio EPA)**; Judicial challenge by communities and property owners (Ohio courts)**; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: irreversible ecological pathway (§4.3 R82); safeguard: independent stop paths declared in §5 — Federal consent-decree enforcement (US District Court / US EPA / DOJ / State of Ohio)**; NPDES permitting authority (Ohio EPA)**; Judicial challenge by communities and property owners (Ohio courts)**; none may rely on an emergency/necessity exception (R83).
 
 ```text
 Source(s): AI-reconstructed candidates: rate/fee burden and lien enforcement on properties (a regressive-cost concern); industrial-permit penalties; and the environmental pathway it both causes and remediates - combined-sewer overflows to Lake Erie, the very harm the Project Clean Lake consent decree (a 25-year, ~$3B program; ~2 billion gallons/year of overflow eliminated as of 2023) is reducing under the Clean Water Act.

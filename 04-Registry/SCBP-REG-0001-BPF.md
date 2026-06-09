@@ -247,6 +247,16 @@ If the Project excludes submitters in good-faith retaliation or out of personal 
 
 ---
 
+**4.9 — Non-derogable rights (R83–R90):** These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+
+- a) Bodily Integrity (R84): No effect — the Project has no physical interaction with persons (§4.1).
+- b) Agency & Cognitive Integrity (R85): Could affect — Project unavailability or inaccessible processes can impair a good-faith submitter's ability to file a registration or stop trigger (§4.2); safeguard: the §4.2 access-review triggers and the stop paths in §5 — the record's declared §5 stop paths; none may rely on an emergency/necessity exception (R83).
+- c) Due Process & Justification (R86): Could affect — publication of a Mechanism Record can affect a named subject's standing or reputation; safeguard: the SCBP-08 Challenge process, logged public correction, and operator recusal (§4.7 conflict threshold).
+- d) Informational Sovereignty (R87): Could affect — the Project handles submitter contact information and anonymous-filing elections and maintains permanent public records (§4.6); safeguard: the no-sharing and anonymity rules and logged correction in §4.6.
+- e) Communicative Integrity (R88): Could affect — this is a primary Project harm category: suppressing, editing, or removing a submitted record, or differential processing (§4.5); safeguard: mandatory public logging of any removal/edit and the SCBP-08 Challenge process.
+- f) Freedom from Structural Entrapment (R89): Could affect — records persist and a recorded subject cannot erase the record; safeguard: logged correction/update-in-place with preserved history, and SCBP-08.
+- g) Protection of Future Generations (R90): No effect — §4.3 ecological floor None and §4.4 generational binding not applicable.
+
 ### Evidence Basis — Section 4
 
 ```text

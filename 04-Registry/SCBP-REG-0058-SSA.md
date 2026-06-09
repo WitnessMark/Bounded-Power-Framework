@@ -315,6 +315,24 @@ Alternative Interpretation (optional): A reviewer could treat the clawback-rate 
 
 ### Evidence Basis — Section 4
 
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — Congressional action.**; Federal court order.**; Presidential removal of the Commissioner; presidential redirection.**; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Congressional action.**; Federal court order.**; Presidential removal of the Commissioner; presidential redirection.**; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Congressional action.**; Federal court order.**; Presidential removal of the Commissioner; presidential redirection.**; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — Congressional action.**; Federal court order.**; Presidential removal of the Commissioner; presidential redirection.**; none may rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] No effect — basis: §4.5 not applicable.
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — Congressional action.**; Federal court order.**; Presidential removal of the Commissioner; presidential redirection.**; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — Congressional action.**; Federal court order.**; Presidential removal of the Commissioner; presidential redirection.**; none may rely on an emergency/necessity exception (R83).
+
 ```text
 Source(s): Most §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers (benefit denial/termination linked in research to adverse health outcomes - bodily-indirect, per-dept). The coordinating layer directly governs administrative-process design: a candidate agency-impairment threshold is the 800-number average speed of answer exceeding 30 minutes for two consecutive months, or the initial disability-claims pending caseload exceeding 1.0 million for two consecutive quarters (FY2026 figures: ~853,000 backlog, down from 1.27M; ~6.6-minute average wait). Ecological None; communicative-suppression Not applicable (the agency publishes actuary, Trustees, and OIG reports); generational binding handed to a Congress-and-Trustees record.
 Claim Type:

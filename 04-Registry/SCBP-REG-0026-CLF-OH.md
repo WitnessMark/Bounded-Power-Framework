@@ -590,9 +590,27 @@ Alternative Interpretation (optional): A reviewer could treat the market-allocat
       ONLY) record. Only the authority can commit to an R08 public
       threshold change-log. Recorded as a gap a self-filing by the
       authority would resolve.
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — Environmental regulator + federal court (CAA/CWA); Worker-safety / mine-safety authority (OSHA / MSHA); Private/citizen litigation and collective labor action; none may rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — Environmental regulator + federal court (CAA/CWA); Worker-safety / mine-safety authority (OSHA / MSHA); Private/citizen litigation and collective labor action; none may rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — Environmental regulator + federal court (CAA/CWA); Worker-safety / mine-safety authority (OSHA / MSHA); Private/citizen litigation and collective labor action; none may rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] No effect — basis: §4.6 not applicable; no permanent indexing of individuals.
+      e) Communicative Integrity (R88):
+         [x] No effect — basis: §4.5 not applicable.
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — Environmental regulator + federal court (CAA/CWA); Worker-safety / mine-safety authority (OSHA / MSHA); Private/citizen litigation and collective labor action; none may rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: irreversible ecological pathway (§4.3 R82); safeguard: independent stop paths declared in §5 — Environmental regulator + federal court (CAA/CWA); Worker-safety / mine-safety authority (OSHA / MSHA); Private/citizen litigation and collective labor action; none may rely on an emergency/necessity exception (R83).
+
 ```
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
 

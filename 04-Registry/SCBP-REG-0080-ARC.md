@@ -359,11 +359,29 @@ Third-party candidate threshold: Review is triggered if ARC retains donor, healt
       [ ] Yes — committed
       [x] Cannot commit — explain: Third-party record. ARC has not made this framework commitment in the public sources reviewed.
 
-*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor).*
+*Rules addressed: R07 (Pre-Authorization Harm Threshold Requirement), R08 (Threshold Registry and Change Log), R21 (Open Harm Categories), R22 (Informational Sovereignty Constraint), R78 (Irreversibility Preemption Rule), R82 (Ecological Floor), R83–R90 (Non-Derogable Rights).*
 
 ---
 
 ### Evidence Basis — Section 4
+
+
+      4.9 — Non-derogable rights (R83–R90):
+         These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
+      a) Bodily Integrity (R84):
+         [x] Could affect — pathway: direct bodily-harm pathway declared in §4.1; safeguard: independent stop paths declared in §5 — U; Federal regulators and enforcement bodies, including FDA for blood operations, IRS for…; Donors, volunteers, employees, disaster clients, patients through healthcare…, confirm none rely on an emergency/necessity exception (R83).
+      b) Agency & Cognitive Integrity (R85):
+         [x] Could affect — pathway: agency-impairment pathway declared in §4.2; safeguard: independent stop paths declared in §5 — U; Federal regulators and enforcement bodies, including FDA for blood operations, IRS for…; Donors, volunteers, employees, disaster clients, patients through healthcare…, confirm none rely on an emergency/necessity exception (R83).
+      c) Due Process & Justification (R86):
+         [x] Could affect — pathway: deprivation of liberty, property, standing, or essential access via the authority’s decisions; safeguard: independent stop paths declared in §5 — U; Federal regulators and enforcement bodies, including FDA for blood operations, IRS for…; Donors, volunteers, employees, disaster clients, patients through healthcare…, confirm none rely on an emergency/necessity exception (R83).
+      d) Informational Sovereignty (R87):
+         [x] Could affect — pathway: informational-sovereignty pathway declared in §4.6; safeguard: independent stop paths declared in §5 — U; Federal regulators and enforcement bodies, including FDA for blood operations, IRS for…; Donors, volunteers, employees, disaster clients, patients through healthcare…, confirm none rely on an emergency/necessity exception (R83).
+      e) Communicative Integrity (R88):
+         [x] Could affect — pathway: communicative-suppression pathway declared in §4.5; safeguard: independent stop paths declared in §5 — U; Federal regulators and enforcement bodies, including FDA for blood operations, IRS for…; Donors, volunteers, employees, disaster clients, patients through healthcare…, confirm none rely on an emergency/necessity exception (R83).
+      f) Freedom from Structural Entrapment (R89):
+         [x] Could affect — pathway: generational/entrenchment pathway declared in §4.4; safeguard: independent stop paths declared in §5 — U; Federal regulators and enforcement bodies, including FDA for blood operations, IRS for…; Donors, volunteers, employees, disaster clients, patients through healthcare…, confirm none rely on an emergency/necessity exception (R83).
+      g) Protection of Future Generations (R90):
+         [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — U; Federal regulators and enforcement bodies, including FDA for blood operations, IRS for…; Donors, volunteers, employees, disaster clients, patients through healthcare…, confirm none rely on an emergency/necessity exception (R83).
 
 ```text
 Source(s): AI-reconstructed candidates anchored to a documented record: blood-safety failures (ARC's blood services operated under an FDA consent decree from 1993, amended 2003 to permit fines, with $45M+ in cumulative penalties for persistent violations before reaching "sustained compliance") - the gravest, given the product is transfused into patients; disaster-relief allocation failures and donor-fund controversies (documented across 9/11, Katrina, Haiti, and Sandy); and blood-supply concentration risk (>40% of national supply).
