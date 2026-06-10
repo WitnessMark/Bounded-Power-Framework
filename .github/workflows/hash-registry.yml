@@ -1,0 +1,75 @@
+# GitHub Action: keep the hash list (your tamper-check) up to date automatically.
+#
+# WHAT IT DOES, IN PLAIN TERMS:
+#   Every time you upload or change a registration record (or a core framework file),
+#   this runs the hash generator in the cloud, re-mints
+#   05-Reference/05-Maintainer-Resources/00-SCBP-Hash-Registry.txt, and commits the
+#   refreshed list back for you. You never install Python or open a terminal — you
+#   upload your records the way you always do, and the hash list keeps itself current.
+#
+#   If you upload 10 records at once, this runs once and re-mints the list for all 10.
+#
+# WHERE THIS FILE GOES:
+#   .github/workflows/hash-registry.yml   (the .github/workflows folder already exists)
+#
+# HOW TO RUN IT BY HAND (optional):
+#   On GitHub, open the "Actions" tab, pick "Refresh hash registry", click "Run workflow".
+
+name: Refresh hash registry
+
+on:
+  # Run automatically when records or hashed core files change.
+  push:
+    paths:
+      - '04-Registry/**'
+      - '01-Framework/**'
+      - '02-Forms/**'
+      - '05-Reference/02-Registry-Governance/**'
+      - '05-Reference/Tools/bundle-part1-shell.md'
+      - '.github/workflows/hash-registry.yml'
+  # Also allow a manual "Run workflow" button in the Actions tab.
+  workflow_dispatch: {}
+
+# Let the run commit the refreshed hash list back to the repo.
+permissions:
+  contents: write
+
+# Share one lock with your other auto-commit workflows so two of them never push
+# at the same moment.
+concurrency:
+  group: repo-autocommit
+  cancel-in-progress: false
+
+jobs:
+  hash:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the repo
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Re-mint the hash list
+        run: python3 05-Reference/Tools/generate_hash_registry.py
+
+      # Save the refreshed hash list back, but only on a real push to main (not on pull
+      # requests). The "[skip ci]" in the commit message stops this commit from
+      # re-triggering any workflow, so there is no loop.
+      - name: Commit the refreshed hash list if it changed
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 05-Reference/05-Maintainer-Resources/00-SCBP-Hash-Registry.txt
+          if git diff --cached --quiet; then
+            echo "Hash list already up to date - nothing to commit."
+          else
+            git commit -m "Auto: re-mint hash registry [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi

@@ -1,0 +1,62 @@
+name: Registry check
+
+on:
+  push:
+    paths:
+      - '04-Registry/**'
+      - '05-Reference/Tools/**'
+  pull_request:
+    paths:
+      - '04-Registry/**'
+      - '05-Reference/Tools/**'
+  workflow_dispatch:
+
+# Lets the job save the regenerated index/README/summary back to the repo.
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-autocommit
+  cancel-in-progress: false
+
+# validate_registry.py prints three tiers (see 05-Reference/Tools/README.md):
+#   ERROR  - blocks the merge (exit 1): missing/locked field, filename<->id mismatch,
+#            duplicate id, out-of-bounds value, missing SECTION, or a third-party
+#            record missing the PUBLIC SOURCES ONLY banner.
+#   WARN   - advisory, does NOT block: status/filed_by mismatch, possible duplicate.
+#   REVIEW - advisory legal-discipline screen, does NOT block.
+# Only ERROR fails the job. If validation fails, the regenerate + commit steps below
+# do NOT run, so a broken registry never gets a refreshed index committed on top of it.
+
+jobs:
+  validate-registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install dependencies
+        run: python -m pip install pyyaml
+      - name: Validate registry records (errors block; warnings + reviews are advisory)
+        run: python 05-Reference/Tools/validate_registry.py
+      - name: Regenerate registry index, summary, and README
+        run: python 05-Reference/Tools/generate_registry_index.py
+      # Save the three regenerated files back to the repo, but only on a real push to
+      # the main branch (not on pull requests). The "[skip ci]" in the commit message
+      # stops this commit from re-triggering the workflow, so there is no loop.
+      - name: Commit regenerated index back to the repo
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 04-Registry/README.md 04-Registry/registry-summary.md 04-Registry/registry-index.yml
+          if git diff --cached --quiet; then
+            echo "Registry index already up to date - nothing to commit."
+          else
+            git commit -m "Auto: regenerate registry index/README/summary [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
