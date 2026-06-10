@@ -59,11 +59,11 @@ generated bundle.
 
 `>
 > *Build provenance (SHA-256 of FULL canonical sources, first 12 hex):*
->   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `2a3feb897e98`
+>   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `41329a9a2e4c`
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `291fa8ff85fb`
->   - `02-Forms/01-Registration.md` — `1f16f3f8e4d7`
->   - `01-Framework/SCBP-04-Structural-Constitution.md` — `a87f452f10b0`
->   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `1b69de8b1730``
+>   - `02-Forms/01-Registration.md` — `1da2b1ba2314`
+>   - `01-Framework/SCBP-04-Structural-Constitution.md` — `299690edae59`
+>   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `261e339b7160``
 
 ---
 
@@ -651,13 +651,20 @@ Examples:
      Describe in plain language what it actually does.
 
 1.3 — Authority classification:
-     Is this authority direct (issues binding directives), or indirect
-     (advisory, scoring, recommending, ranking, routing,
-     filtering, allocating, or otherwise materially shaping decisions
-     made by others)?
+     Direct authority issues binding directives. Indirect authority
+     issues none, but its influence is operationalized into compulsion:
+     a compelling party relies on its outputs to bind specific affected
+     parties, OR those affected cannot reasonably refuse or exit its
+     effect without material cost (e.g., a credit-scoring agency — it
+     decides nothing itself, yet lenders act on its scores and the
+     scored person cannot opt out). Influence that can be freely
+     disregarded or exited, and that no compelling party acts on, is
+     NOT an authority under this framework — record it as
+     influence-bearing rather than as Direct/Indirect/Both.
      [ ] Direct
-     [ ] Indirect — describe the form of indirect influence:
+     [ ] Indirect — describe how the influence is operationalized into compulsion:
      [ ] Both
+     [ ] Not an authority (influence-bearing only) — describe the influence and why it is escapable / binds no one:
 
 1.4 — Domain (select primary; mark others if applicable):
      [ ] Government
@@ -1593,7 +1600,7 @@ Alternative Interpretation (optional):
 
 > *Diagnostic prompt:* This section is the authority's structural commitment to disclosure honesty. The framework is built around making things visible. The authority's commitment here is what makes the rest of the form load-bearing.
 >
-> *Filer note:* These are first-person assertions by the authority filing about itself. In a third-party (`PUBLIC SOURCES ONLY`) record, leave all five boxes unchecked and set the corresponding YAML flags to `false` — a third party cannot make these commitments on the authority's behalf.
+> *Filer note:* These are first-person assertions by the authority filing about itself. In a third-party (`PUBLIC SOURCES ONLY`) record, leave all five boxes unchecked and set the corresponding YAML flags to `false` — a third party cannot make these commitments on the authority's behalf — and instead complete §12B (Public-source evidence assertions).
 
 ```
 12.1 — Disclosure completeness assertion:
@@ -1637,6 +1644,49 @@ Alternative Interpretation (optional):
 ```
 
 *Rules addressed: R53 (Anti-Weaponization Clause), R69 (Burden of Proof Reversal), R75 (Evidence Integrity Requirement).*
+
+---
+
+## SECTION 12B — Public-source evidence assertions (third-party records)
+
+> *Diagnostic prompt:* For a third-party (`PUBLIC SOURCES ONLY`) record, the §12 honesty assertions cannot be made — a third party cannot commit on the authority's behalf. This section is the parallel commitment that makes a public-source record load-bearing: not the authority's honesty, but the filer's evidentiary discipline. An `ACTIVE` (authority-filed) record leaves this section blank; a `PUBLIC_SOURCES` record completes it and leaves §12 blank.
+
+```
+12B.1 — Source sufficiency:
+        I assert that every material claim in this record rests on a
+        cited, publicly available source, and that claims not so
+        supported are marked UNKNOWN rather than asserted.
+        [ ] Asserted
+
+12B.2 — Uncertainty marking:
+        I assert that inferred, partial, or unconfirmed claims are
+        labeled as such, that the PUBLIC SOURCES ONLY banner is
+        present, and that confidence is marked per the Evidentiary
+        Confidence Scale (SCBP-09 §IX-F3).
+        [ ] Asserted
+
+12B.3 — No private-source speculation:
+        I assert that no claim rests on private, non-public, or
+        speculative sources, and that I have not inferred internal
+        facts the public record does not support.
+        [ ] Asserted
+
+12B.4 — No natural-person exposure:
+        I assert that no natural person is named; roles and titles are
+        used in place of individuals, except published-precedent
+        citations as permitted by these standards.
+        [ ] Asserted
+
+12B.5 — Correction openness:
+        I acknowledge that this record is subject to the public-source
+        record ethics standard (SCBP-09 §IX-F2), that the documented
+        entity may respond, correct, or seek withdrawal through the
+        correction process (TERMS.md), and that corrections are
+        preserved alongside the record.
+        [ ] Acknowledged
+```
+
+*Rules addressed: R26 (Non-Participant Harm Floor), R87 (Informational Sovereignty); standards: SCBP-09 §IX-F2 (Public-Source Record Ethics), §IX-F3 (Evidentiary Confidence Scale).*
 
 ---
 
@@ -1695,11 +1745,19 @@ Nothing beyond the authorities, mechanisms, categories, and processes defined in
 
 ## Interpretive Definitions
 
-**Materially Influence** — Any output, condition, metric, classification, recommendation, score, ranking, dependency, or operational signal that changes decision probability, access, classification, restriction, allocation, enforcement, or outcome in a non-trivial way. If removal of the output or condition would change outcomes, influence is material.
+**Authority** — The means to compel an outcome over others: to compel, restrict, allocate, bind future action, or otherwise determine what another party must do, may not do, or will receive. Authority may be exercised directly (binding directive, enforcement, allocation) or indirectly. Indirect influence constitutes authority only when it is **operationalized into compulsion** (see below): a compelling party relies on it as a structured determinant of a decision that binds specific affected parties, or those affected cannot refuse or exit its effect without material cost — even though the influencing system decides nothing itself. Influence that affected parties can disregard or exit without material cost, and that no compelling party operationalizes against them, is not authority under this Constitution, however widely it travels or however many decisions it informs.
+
+**Operationalized into compulsion** — An influence is operationalized into compulsion when its output functions as a structured, relied-upon determinant of a specific decision that compels, restricts, allocates, or binds an identifiable affected party — not merely as information that may inform diffuse or discretionary judgment. A credit score wired into loan underwriting is operationalized; a public report that a funder may or may not weigh is not, unless that funder formally makes it a determinant of a compelling decision, in which case the influence is operationalized by that actor's use. Whether an influence is operationalized is a structural determination, contestable under SCBP-08, and may not be settled by the influencing system's own assertion.
+
+**Material cost** — A cost is material, for the purpose of the Authority definition, when avoiding an influence would require an affected party to forgo a legally protected interest, lose access to an essential good or service or a substantial economic opportunity, or bear more than a de minimis burden. The breadth, durability, or reputational weight of an influence does not by itself make its cost material; what matters is whether escape carries one of these costs. Whether a cost is material is a structural determination, contestable under SCBP-08, and may not be settled by the influencing system's own assertion.
+
+**Materially Influence** — Any output, condition, metric, classification, recommendation, score, ranking, dependency, or operational signal that changes decision probability, access, classification, restriction, allocation, enforcement, or outcome in a non-trivial way. If removal of the output or condition would change outcomes, influence is material. Material influence defines what must be disclosed and what falls within an authority's scope; it constitutes authority only where it meets the Authority definition above.
 
 **Derived Output** — Any data, model, score, profile, classification, transformed artifact, aggregated artifact, embedded representation, statistical representation, model-weight representation, or decision-support output that retains functional influence from a source authority.
 
 **Functional Continuity** — Persistence of substantially the same authority function across time, entities, systems, ownership structures, jurisdictions, or structural forms. Functional continuity exists when removal of one system results in another system continuing substantially the same effect.
+
+**Causation Ladder** — The graduated evidentiary standard governing any finding that two or more systems are one authority (R55, R59, R72), that a variable is a prohibited proxy (R66, R74), or that influence is operationalized into compulsion (R58). Such a finding must state the tier of evidence on which it rests, and its strength may not exceed the strength of that tier. The tiers, strongest to weakest: (1) formal control — ownership, governance, or binding directive; (2) contractual dependency — enforceable obligation to use or supply; (3) data dependency — one system cannot function without another's data; (4) operational reliance — routine, structured reliance in practice; (5) shared decision criteria — common rules, models, or thresholds; (6) statistically demonstrated proxy effect — reproducible evidence that one variable reproduces another's effect; (7) residual correlation — similar outcomes, cause unestablished. A finding of consolidated authority or prohibited proxy requires at least tier 5; tiers 6–7 alone support only a recorded concern and a request for evidence, not a consolidation or proxy finding. Similar outcomes arising from different causes do not, without more, establish equivalence. The burden-of-proof reversal (R69) applies to the authority's rebuttal once a sufficient tier is shown, not to establishing the tier itself.
 
 **Dependency** — A condition where removal of a system would disrupt operations beyond the system's original authorized scope, create a strong institutional incentive not to remove the system, or make replacement impractical within defined operational timelines.
 
@@ -1725,7 +1783,7 @@ Detention or confinement may occur only for the prevention of defined harm and m
 Institutions exercising authority may not become structurally dependent upon concentrated private interests or technological infrastructures that undermine their independence.
 
 ### R04 — Authority Classification Stability
-Authority classification is determined by functional effect, including indirect influence over decisions, allocations, classifications, constraints, or access. Renaming, reclassifying, relabeling, outsourcing, or restructuring an activity does not change the nature of the authority being exercised.
+Authority classification is determined by functional effect, including indirect influence that is operationalized into compulsion (R58) over decisions, allocations, classifications, constraints, or access. Renaming, reclassifying, relabeling, outsourcing, or restructuring an activity does not change the nature of the authority being exercised.
 
 ### R05 — Functional Scope Test
 If an authority expands its reach, duration, intensity, or geographic scope beyond the original authorization, the authority must undergo renewal review.
@@ -1896,7 +1954,7 @@ This constitution must remain subject to periodic review under its own bounded p
 ## Structural Evasion
 
 ### R55 — Fragmentation Must Not Defeat Containment
-Division of authority across multiple institutions, contractors, subsidiaries, time periods, technical systems, jurisdictions, or coordinated actors may not be used to evade containment rules, expiration limits, renewal requirements, or expansion limits. Authorities that coordinate operational structures as part of a shared authority function shall be evaluated as a single authority system regardless of legal, organizational, temporal, technical, or jurisdictional separation.
+Division of authority across multiple institutions, contractors, subsidiaries, time periods, technical systems, jurisdictions, or coordinated actors may not be used to evade containment rules, expiration limits, renewal requirements, or expansion limits. Authorities that coordinate operational structures as part of a shared authority function shall be evaluated as a single authority system regardless of legal, organizational, temporal, technical, or jurisdictional separation. A finding of shared authority function is subject to the Causation Ladder.
 
 ## Document Integrity
 
@@ -1906,12 +1964,12 @@ All canonical artifacts of the Bounded Power Framework must include a publicly r
 ## Expiration Enforcement
 
 ### R57 — Expiration Enforcement
-When an authority reaches its expiration point without completed renewal authorization, the authority must enter provisional suspension until renewal evaluation is complete. Expired authority may not continue operating solely because review is pending.
+When an authority reaches its expiration point without completed renewal authorization, the authority must enter provisional suspension until renewal evaluation is complete. Expired authority may not continue operating solely because review is pending. For a non-adopted authority, continued operation past expiration without completed renewal is recorded as structural non-compliance; the framework does not itself suspend the authority.
 
 ## Modern Authority Evasion
 
 ### R58 — Indirect Authority Recognition
-Any system that materially influences, conditions, constrains, ranks, scores, recommends, routes, filters, allocates, or otherwise shapes the decisions of other authorities or actors at scale shall be treated as exercising authority, regardless of whether it issues binding directives. Systems subject to this rule include advisory systems, decision-support systems, scoring systems, standards, models, infrastructures, and dependency-producing outputs when their practical effect materially shapes access, enforcement, allocation, classification, or restriction.
+A system that issues no binding directive of its own nonetheless exercises authority when its outputs are operationalized into compulsion (as defined in the Interpretive Definitions): when other parties rely on those outputs as a structured determinant of decisions that compel, restrict, allocate, or bind specific affected parties, or when those affected parties cannot refuse or exit the effect without material cost (as defined). Where this condition holds, scoring, ranking, recommending, routing, filtering, allocating, standard-setting, model output, and dependency-producing infrastructure are exercises of authority, regardless of form or label. Where it does not hold — where the influence can be disregarded or exited without material cost and no compelling party acts on it — the system is not authority under this Constitution, though it may be recorded as influence-bearing and monitored for movement toward the threshold. The test is the practical force of the output on those affected, not its terminology, intent, or technical form.
 
 ### R59 — Functional Continuity Consolidation
 Where a function of authority persists across multiple entities, time periods, authorizations, systems, jurisdictions, ownership structures, or structural configurations, it shall be treated as a single continuous authority system. Expiration, renewal, scope limits, aggregation limits, and containment requirements apply to the function as a whole, not merely to the individual component currently exercising it.
@@ -1920,13 +1978,13 @@ Where a function of authority persists across multiple entities, time periods, a
 Any derived output inherits the constraints, expiration limits, purpose limits, auditability requirements, reversibility duties, and downstream obligations of the authority that produced, authorized, trained, conditioned, or materially shaped it. Derived outputs may not extend influence beyond the originating authority's purpose, persist beyond the originating authority's expiration, or become independent authority through transformation, aggregation, embedding, retraining, proxy conversion, or transfer. Expiration, invalidation, or termination of the source authority requires removal, invalidation, or reversal of derived outputs unless independently reauthorized under full constitutional review.
 
 ### R61 — Anti-Entrenchment Constraint
-No authority system may become so embedded, dependent, technically integrated, economically relied upon, or operationally necessary that removal becomes impractical, destabilizing beyond the original authorized scope, or structurally discouraged. If an authority reaches such dependency, the authority is non-compliant and must enter reduction, modularization, replacement, contraction, or termination review.
+No authority system may become so embedded, dependent, technically integrated, economically relied upon, or operationally necessary that removal becomes impractical, destabilizing beyond the original authorized scope, or structurally discouraged. If an authority reaches such dependency, the authority is non-compliant and must enter reduction, modularization, replacement, contraction, or termination review. For a non-adopted authority, reaching such dependency is recorded as structural non-compliance; the framework evaluates and flags it but does not itself compel reduction or termination.
 
 ### R62 — Necessity Decay Requirement
 Claims of continued necessity weaken over time unless supported by independently verifiable changes in external conditions. Authority may not be renewed solely because it previously existed, because prior justification persists, because risk can never be reduced to zero, or because the authority's own operation produces evidence of its necessity. Renewal requires evidence that continued authority remains necessary and that the authority is reducing dependency, scope, impact, or permanence over time.
 
 ### R63 — Downstream Effect Reversibility
-Any decision, classification, restriction, score, allocation, record, derived output, or propagated consequence produced by an authority system must remain traceable to its source and reversible upon expiration, invalidation, rollback, or termination of that authority. External or dependent systems that rely on such outputs may not treat them as independent, permanent, or exempt from the originating authority's limits.
+Any decision, classification, restriction, score, allocation, record, derived output, or propagated consequence produced by an authority system must remain traceable to its source and reversible upon expiration, invalidation, rollback, or termination of that authority. External or dependent systems that rely on such outputs may not treat them as independent, permanent, or exempt from the originating authority's limits. Reversibility here is a design precondition and a burden on the authority, not a guarantee that every propagated effect can be undone: where full reversal is impossible, the authority may not create the effect except under the strict preauthorization required by R78, and where reversal nonetheless fails, the correction, notice, and non-reliance duties of R65 activate.
 
 ### R64 — External Circumvention Prohibition
 An authority may not obtain, rely upon, operationalize, import, purchase, receive, or otherwise use outputs from external systems where doing so would produce a result the authority could not directly create under this constitution. Contractor, vendor, partner, foreign, private, technical, or affiliated systems are treated as part of the authority system when their outputs are used to achieve constitutionally restricted effects.
@@ -1958,10 +2016,10 @@ Creating, accelerating, preserving, or transferring effects that become difficul
 If an external system produces materially equivalent outcomes to those produced by an authority system, and the authority relies upon, incorporates, coordinates with, benefits from, or operationalizes those outcomes, the external system is treated as part of the same authority system for constitutional purposes. Ownership, jurisdiction, contract status, technical separation, or formal independence does not defeat functional equivalence.
 
 ### R73 — Enforcement Non-Discretion Principle
-Where violation conditions are met, enforcement must occur. Discretion, negotiation, political preference, institutional convenience, administrative burden, or claimed usefulness may not override constitutional triggers.
+Within an adopted authority, where violation conditions are met, enforcement must occur. Discretion, negotiation, political preference, institutional convenience, administrative burden, or claimed usefulness may not override constitutional triggers. For a non-adopted authority, a met violation condition is recorded as a constitutional failure under this framework; the framework does not itself execute enforcement, and any operative consequence depends on an adopting executor or external actor.
 
 ### R74 — Proxy Equivalence Expansion
-Any proxy, model feature, variable cluster, inferred classification, statistical substitute, behavioral indicator, derived signal, or transformed artifact that reproduces materially similar effects to a restricted variable or authority action is treated as the restricted variable or action.
+Any proxy, model feature, variable cluster, inferred classification, statistical substitute, behavioral indicator, derived signal, or transformed artifact that reproduces materially similar effects to a restricted variable or authority action is treated as the restricted variable or action. Such treatment is subject to the Causation Ladder.
 
 ### R75 — Evidence Integrity Requirement
 Evidence used for authorization, renewal, continuation, classification, threshold adjustment, or compliance must be independently reproducible and sufficient for external evaluation. Non-reproducible, selectively disclosed, internally dependent, opaque, or strategically narrowed evidence is invalid.
@@ -1981,7 +2039,7 @@ If an action, output, classification, dependency, technical change, data operati
 All metrics, variables, signals, classifications, and decision inputs that materially influence outcomes must be declared. If observed outcomes, decisions, classifications, restrictions, or allocations cannot be fully explained by the declared metric set, the system is presumed to contain undeclared influence. Undeclared influence constitutes non-compliance. Failure to demonstrate metric completeness triggers provisional pause.
 
 ### R80 — Outcome Dominance Principle
-Authority is evaluated based on observable outcomes rather than declared structure. If the practical effects of a system exceed its authorized scope, the authority is deemed expanded regardless of labeling, structural separation, sequence of actions, or intermediary systems. Outcome-based expansion constitutes non-compliance and triggers enforcement.
+Authority is evaluated based on observable outcomes rather than declared structure. If the practical effects of a system exceed its authorized scope, the authority is deemed expanded regardless of labeling, structural separation, sequence of actions, or intermediary systems. Outcome-based expansion constitutes non-compliance and triggers enforcement. A finding of outcome-based expansion across separate systems is subject to the Causation Ladder.
 
 ### R81 — Adversarial Exposure Requirement
 Authority systems must remain capable of independent evaluation. All information, interfaces, and system behaviors necessary to evaluate scope, effect, compliance, and reversibility must be accessible in a form that allows independent analysis. If independent evaluation cannot be performed, the authority is non-compliant. Restriction of evaluation capability constitutes violation.
@@ -2152,11 +2210,19 @@ The registry does not adjudicate whether a category applies. An authority that d
 
 Declared thresholds must be measurable — expressed as observable conditions, not intentions. SCBP-03 §1.3 provides examples. The registry checks that declared thresholds are stated as conditions; it does not validate that the conditions are well-chosen.
 
+### Threshold rationale
+
+For each declared measurable threshold, the record must state a brief rationale covering: (a) why the threshold triggers early enough to allow stop or reversal before irreversible harm; (b) what harms the metric does not capture; (c) what proxy or leading indicators, if any, are monitored alongside it; and (d) what triggers review of the threshold itself when its measurement is contested or proves inadequate. This guards against thresholds that are precise but too late, or measurable but morally inadequate. Consistent with the no-gatekeeping principle, the registry checks that the rationale is present in this form; it does not adjudicate whether the threshold is well-chosen. Adequacy is contestable by Challenge-class trigger.
+
 ### Irreversible ecological floor (R82)
 
 The ecological-damage category (form §4.3) carries a second prong beyond the measurable sub-threshold. The Mechanism Record must declare whether any activity of the authority could authorize, cause, or accumulate toward crossing a defined irreversible ecological threshold, as defined in the Structural Constitution. A declaration of "none" must state a basis — independently reproducible evidence, or the material pathway by which crossing is foreclosed; an unsupported "none" is treated as a non-applicable declaration under the Floor above and is challengeable. Where one or more pathways are identified, the record must list each with the stop or reversibility path that prevents crossing before execution.
 
 Consistent with the no-gatekeeping principle, the registry does not reject a record on the substance of this declaration; it checks only that the prong is answered in the required form. Whether a declared safeguard actually prevents crossing falls to R78 preemption and the enforcement system, and is contestable by Challenge-class trigger. Pricing, offset, or compensation may not be declared as the means of remaining compliant: a reversible sub-threshold cost may be priced, but crossing an irreversible threshold may not.
+
+### Threshold sourcing (ecological and generational thresholds)
+
+Where a record relies on a defined irreversible ecological threshold (R82) or a generational-binding threshold (R90), the threshold's source must be externally recognized, dated, and itself contestable — for example, a peer-reviewed scientific finding, an established standards body, or a recognized regulatory determination, cited with its date. An authority may not supply its own bespoke threshold as the operative limit without such a recognized source. Where the relevant external thresholds are themselves disputed among recognized sources, a precautionary-uncertainty rule applies: the record must adopt the more protective of the disputed thresholds, or declare and justify a narrower operating margin, until the dispute is resolved. As elsewhere, the registry checks for the presence and citation of a source in the required form; the adequacy or currency of the source is contestable by Challenge-class trigger.
 
 ---
 
@@ -2196,7 +2262,7 @@ Every validation event is logged publicly:
 - Validation result (accepted / returned with specific bounds-violations listed)
 - If returned, the resubmission (if any) and its validation result
 
-The validation log is part of the registry's permanent record. Declarations that pass validation are not endorsed by the validation log — the log records only that the declaration met the structural bounds defined in this document.
+The validation log is part of the registry's durable record. Declarations that pass validation are not endorsed by the validation log — the log records only that the declaration met the structural bounds defined in this document.
 
 ---
 
@@ -2374,6 +2440,41 @@ Every Mechanism Record declares a `status` value in its YAML frontmatter. The re
 `status` must be consistent with `filed_by`: `authority` pairs with `ACTIVE`, `third_party` pairs with `PUBLIC_SOURCES`. A record whose `status` and `filed_by` are inconsistent is returned for correction.
 
 Under the authority-after-third-party update path (see SCBP-08 and the AI Registration Bundle), when an authority files corrections to a third-party record about itself, the record is updated in place: `filed_by` flips to `authority`, `status` flips from `PUBLIC_SOURCES` to `ACTIVE`, the `PUBLIC SOURCES ONLY` banner is removed, `record_version` increments, and the transition is logged in the record's Renewal Log.
+
+---
+
+## Section IX-F2 — Public-Source Record Ethics
+
+*A third-party (`PUBLIC_SOURCES`) record describes an authority that did not file it and has not confirmed it. This creates influence exposure: a public record shapes how the described authority is perceived, even though it compels nothing and is not authority over it. The framework — which subjects its own influence to the same scrutiny (SCBP-REG-0001) — governs that exposure as a load-bearing condition of acceptance, not merely as a practice.*
+
+A `PUBLIC_SOURCES` record may be accepted and retained only when all of the following hold:
+
+1. **Public-interest basis outweighs exposure.** The described entity is one whose structure is a matter of legitimate public interest — it exercises authority, or its conduct materially affects an identifiable population — and the visibility the record provides is proportionate to that interest.
+2. **Sourcing is public and cited.** Every material claim rests on a publicly available source, cited in the record. Private, non-public, or speculative sources may not be used.
+3. **Uncertainty is prominently marked.** The `PUBLIC SOURCES ONLY` banner is present, unconfirmed or inferred claims are labeled as such, and gaps are marked `UNKNOWN` rather than filled by assumption.
+4. **Natural-person exposure is minimized.** No natural person is named; roles and titles are used in place of individuals. Published-precedent citations are the only exception (per the registration standards).
+5. **Correction and objection are easy.** A documented entity can respond, correct, or seek withdrawal through a low-friction, publicly described process (TERMS.md), and the correction history is preserved alongside the record.
+
+A record that cannot meet these conditions is not accepted, or is withdrawn if already filed. These are not viewpoint or policy judgments; they are structural conditions on non-consensual documentation, and a record's compliance with them is itself contestable through the SCBP-08 Challenge mechanism.
+
+This standard is the framework applying its own harm-first and informational-sovereignty commitments (R26, R87) to its own visibility instrument: the registry's influence over how a documented entity is perceived is real, and is bounded here even though it falls below the authority threshold.
+
+---
+
+## Section IX-F3 — Evidentiary Confidence Scale
+
+*Record status (Section IX-F) marks who filed a record. This scale marks how well-supported its claims are, so the registry can preserve visibility without overstating certainty. It applies to material claims within a record and to the record as a whole.*
+
+Each material claim carries one of the following confidence markers. Where unmarked, a `PUBLIC_SOURCES` record defaults to "public-source, partial" and an `ACTIVE` record to "authority-confirmed."
+
+1. **Authority-confirmed** — asserted by the authority itself under the §12 honesty assertions (ACTIVE records).
+2. **Public-source, high confidence** — supported by multiple independent public sources, or one authoritative public source (statute, official filing, court record).
+3. **Public-source, partial** — supported by limited or single non-authoritative public sources; gaps marked `UNKNOWN`.
+4. **Unresolved allegation** — asserted in a trigger or filing, not yet substantiated by stakeholder review.
+5. **Contested by authority** — the named authority has disputed the claim; the dispute is recorded alongside.
+6. **Corrected** — superseded by a correction; the prior version and the correction are both preserved.
+
+The scale is descriptive, not editorial: it records the evidentiary basis of a claim, not the registry's endorsement of it. A claim's marker is itself contestable through the SCBP-08 Challenge mechanism. No marker raises or lowers a claim's standing under any rule; it only makes the basis legible.
 
 ---
 
