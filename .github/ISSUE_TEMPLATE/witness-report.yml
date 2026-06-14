@@ -1,0 +1,143 @@
+name: File a Witness Report
+description: Document a specific incident or concern about an authority. Becomes a durable public record.
+title: "Witness Report: [Authority name]"
+labels: ["witness-report", "submission", "pending-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to file a **Witness Report** — a public, dated record that an authority did, failed to do, or threatened to do something that crosses a bound.
+
+        **Two rules that protect you — please follow them:**
+        1. **No personal names.** Refer to people by **role or title** ("the officer," "the caseworker"), never by name — anywhere in this form. The subject is the institution, not a person. (Naming an individual is what could turn this into a personal legal fight.)
+        2. **Public sources and your own observation only.** No private, leaked, or rumored material.
+
+        **Do not attach photos or videos.** They show identifiable faces and cannot be removed later. Instead, *describe* your evidence below and link only media that is **already public** (a news clip, an official body-cam release).
+
+        Not legal advice. For what you can actually do about this, see `00-Reading/07-What-You-Can-Do.md`.
+
+  - type: input
+    id: authority_name
+    attributes:
+      label: Authority name
+      description: The institution this is about (a police department, agency, court, etc.).
+      placeholder: Springfield Police Department
+    validations:
+      required: true
+
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction
+      description: Country / state / locality.
+      placeholder: USA / Ohio / Cuyahoga County
+    validations:
+      required: true
+
+  - type: input
+    id: mechanism_ref
+    attributes:
+      label: Authority record reference
+      description: A record's ID if one exists; the pending ID (e.g. SCBP-NNNN-SHPD-OH); or NONE.
+      placeholder: NONE
+    validations:
+      required: true
+
+  - type: dropdown
+    id: trigger_class
+    attributes:
+      label: What kind of concern is this?
+      options:
+        - Tripwire — a specific harm/threshold was crossed
+        - Challenge — other non-compliance (outside scope, blocked complaint path, expired authority, retaliation)
+        - Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: incident_date
+    attributes:
+      label: Date it happened (or "ongoing")
+      placeholder: 2026-06-01
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened
+      description: |
+        In your own words. People by role only. Include if you can: a timeline (in order, with dates), where it happened, the impact on those affected, and any prior attempt to raise it and the response.
+      placeholder: "On [date], at [location], the department ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence (describe — do not attach files)
+      description: |
+        List what exists and where it can be found (e.g., "a 30-second phone video, kept by me"; "police report #1234"; "news article: <link>"). Link only already-public media. For each key point, note whether it is something you witnessed, a documented fact, or an allegation.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: protection
+    attributes:
+      label: Which protection do you think should apply? (your view — not a legal ruling)
+      description: See 05-Reference/03-Analytical-Standards/Stop-Path-Protections-Reference.md. Choose any that fit.
+      multiple: true
+      options:
+        - Due process / fair procedure
+        - Public-records / transparency right
+        - Anti-discrimination protection
+        - Oversight body / Inspector General / ombudsman
+        - Child protection
+        - Environmental protection / citizen-suit right
+        - Whistleblower / anti-retaliation
+        - Electoral / petition / recall
+        - Other / not sure
+    validations:
+      required: false
+
+  - type: dropdown
+    id: identity_disclosure
+    attributes:
+      label: How do you want to be identified?
+      description: Pseudonymous (a handle, no real name) is the recommended balance for most people.
+      options:
+        - Pseudonymous (a handle, no legal name) — recommended
+        - Anonymous (nothing identifying)
+        - Identified (legal name)
+    validations:
+      required: true
+
+  - type: input
+    id: verification_hash
+    attributes:
+      label: Verification token (optional)
+      description: To prove later this report was yours without revealing who you are — paste a SHA-256 hash of a secret phrase you keep. Leave blank otherwise.
+      placeholder: (optional)
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: attestations
+    attributes:
+      label: Before you submit
+      options:
+        - label: I am filing in good faith (not to harass), and I understand good-faith filing is protected under R33.
+          required: true
+        - label: This rests on public sources and/or my own observation — nothing private, leaked, or speculative.
+          required: true
+        - label: I have not named any private individual; people are referred to by role or title only.
+          required: true
+        - label: I have kept what is proven separate from what is alleged or witnessed.
+          required: true
+        - label: I understand this becomes a durable public record and that registry review checks structure, not truth or endorsement.
+          required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        **What happens next:** when accepted, this becomes a permanent public record. A **30-day response window** starts — the authority can respond publicly, or its silence is logged as a finding. If a record for this authority exists (or is later created), your report is cross-linked to it.
