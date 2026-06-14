@@ -84,8 +84,8 @@ HASHES
     bytes:  56627
 
 02-Forms/02-Stop-Trigger.md
-    sha256: e87021f4704ad093596c20bbbd38d2416cc6243546cfc85a8ac2609b3518a23c
-    bytes:  11980
+    sha256: 83967ceb24e5ba4b506ae6ba3e80fdf4d7a164b14070309e925b6ee035a83da3
+    bytes:  13682
 
 04-Registry/SCBP-REG-0001-BPF.md
     sha256: c7817077db811a6f2dfc84892a84dba7cd80b3a6fd8da37d0d658e41f30907f3
@@ -128,7 +128,7 @@ b05ecd111991d92c77088cf870255ae1691611cf7b21b28a615726eab0ab2c96  28538  01-Fram
 a732d7ed46d1f931e02bd58090744feab1f13e8262580cf0a2d6bfcd537abe89  17974  01-Framework/SCBP-08-Civic-Trigger-Protocol.md
 261e339b7160f1e48da084699db978adce968ff1c0b9f662bc1aeedf842a2b43  35007  01-Framework/SCBP-09-Registry-Acceptance-Standards.md
 1da2b1ba2314d21ba6e7feccafc41e5f93f9a6fce141673a1b6146ad1bf87b4a  56627  02-Forms/01-Registration.md
-e87021f4704ad093596c20bbbd38d2416cc6243546cfc85a8ac2609b3518a23c  11980  02-Forms/02-Stop-Trigger.md
+83967ceb24e5ba4b506ae6ba3e80fdf4d7a164b14070309e925b6ee035a83da3  13682  02-Forms/02-Stop-Trigger.md
 c7817077db811a6f2dfc84892a84dba7cd80b3a6fd8da37d0d658e41f30907f3  45064  04-Registry/SCBP-REG-0001-BPF.md
 b724deae9ce4b5f9cd20d744202d97e958d12e250266d608d4f32958c806bc45  10564  05-Reference/02-Registry-Governance/01-Registry-Charter.md
 73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f  33725  00-Reading/01-BPF-Reasoning.md
