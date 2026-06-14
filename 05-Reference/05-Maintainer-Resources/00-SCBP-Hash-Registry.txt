@@ -44,16 +44,16 @@ from the version originally hashed.
 HASHES
 ------
 01-Framework/SCBP-01-Orientation.md
-    sha256: bcd59d54d4301083020d2157e766089c19b86e9b88a7f6209644801c9bd42d95
-    bytes:  6777
+    sha256: bd1716dcb18b5800044c33502748dd42d44db0807844dba9c66d1c6845cfe58e
+    bytes:  6779
 
 01-Framework/SCBP-02-Foundational-Theory.md
     sha256: 8a524f7bee09ecfcb5e9583b50d5e36cb1eb39f984053d451a62d6f9c1e7c11f
     bytes:  5539
 
 01-Framework/SCBP-03-Operations-Manual.md
-    sha256: b05ecd111991d92c77088cf870255ae1691611cf7b21b28a615726eab0ab2c96
-    bytes:  28538
+    sha256: 7529e6354b280288d145d1c68880553590272fc68091ed74dcd70865b1da1198
+    bytes:  28542
 
 01-Framework/SCBP-04-Structural-Constitution.md  (constitutional — binding)
     sha256: 299690edae59649d785d5045967dddb2305254def6a70c89e016213de6ba9719
@@ -72,36 +72,35 @@ HASHES
     bytes:  4871
 
 01-Framework/SCBP-08-Civic-Trigger-Protocol.md
-    sha256: a732d7ed46d1f931e02bd58090744feab1f13e8262580cf0a2d6bfcd537abe89
-    bytes:  17974
+    sha256: 32ed3fe57247c50c19abcc259fd767f885cf14c0e97bfd8436f9fd99d8d71c39
+    bytes:  18000
 
 01-Framework/SCBP-09-Registry-Acceptance-Standards.md
-    sha256: 261e339b7160f1e48da084699db978adce968ff1c0b9f662bc1aeedf842a2b43
-    bytes:  35007
+    sha256: c7ae0ae78085820be02f5d2df6aefa0cab1fa81ef77a51439c27381f78447be4
+    bytes:  35013
 
 02-Forms/01-Registration.md
-    sha256: 1da2b1ba2314d21ba6e7feccafc41e5f93f9a6fce141673a1b6146ad1bf87b4a
-    bytes:  56627
-
-02-Forms/02-Witness-Report.md
-    sha256: e87021f4704ad093596c20bbbd38d2416cc6243546cfc85a8ac2609b3518a23c
-    bytes:  11980
+    sha256: 2ce71dd8b5d86f0fa25a8cd59c6591c674588e90f93c08c53ba1b62a5833c80d
+    bytes:  56633
 
 04-Registry/SCBP-REG-0001-BPF.md
-    sha256: c7817077db811a6f2dfc84892a84dba7cd80b3a6fd8da37d0d658e41f30907f3
-    bytes:  45064
+    sha256: f9f1fc804ed19f5a8cfbd4936b8babb94b17013f2ecd7b942d047e34dc2c6348
+    bytes:  45114
 
 05-Reference/02-Registry-Governance/01-Registry-Charter.md
-    sha256: b724deae9ce4b5f9cd20d744202d97e958d12e250266d608d4f32958c806bc45
-    bytes:  10564
+    sha256: 1c68d1ecd9f3130b8bcf12f1cc9653c49d6e18238915743ca09c47bf63cdaff3
+    bytes:  10553
 
 00-Reading/01-BPF-Reasoning.md
-    sha256: 73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f
-    bytes:  33725
+    sha256: 163f8ebb87d6741700e9aa71a07dd5264f15d6a7d6fcafd4837be8ba64b5729a
+    bytes:  33727
 
 05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv
     sha256: 7fc8c4d555bff7b24654b7ed639d3168cd6f4f8fe498171e98a6593f66079471
     bytes:  29798
+
+NOT FOUND AT MINT TIME (not hashed — add the file or fix the path, then re-run):
+    - 02-Forms/02-Stop-Trigger.md
 
 ------------------------------------------------
 
@@ -118,19 +117,18 @@ itself a finding under R56 (Canonical Integrity Requirement).
 
 # Machine-readable block (used by --verify). Do not hand-edit.
 ----- BEGIN HASHES (sha256  bytes  path) -----
-bcd59d54d4301083020d2157e766089c19b86e9b88a7f6209644801c9bd42d95  6777  01-Framework/SCBP-01-Orientation.md
+bd1716dcb18b5800044c33502748dd42d44db0807844dba9c66d1c6845cfe58e  6779  01-Framework/SCBP-01-Orientation.md
 8a524f7bee09ecfcb5e9583b50d5e36cb1eb39f984053d451a62d6f9c1e7c11f  5539  01-Framework/SCBP-02-Foundational-Theory.md
-b05ecd111991d92c77088cf870255ae1691611cf7b21b28a615726eab0ab2c96  28538  01-Framework/SCBP-03-Operations-Manual.md
+7529e6354b280288d145d1c68880553590272fc68091ed74dcd70865b1da1198  28542  01-Framework/SCBP-03-Operations-Manual.md
 299690edae59649d785d5045967dddb2305254def6a70c89e016213de6ba9719  46196  01-Framework/SCBP-04-Structural-Constitution.md
 6ede0f2e2ad785b55ec54274ae7abc246bc46afc062a903dc79ad862945d21db  5179  01-Framework/SCBP-05-Testing-Protocol.md
 3b7e9330c5a56a56f0d6b64d462af686b50485d47472cf7235d7e4c1b7db2067  7604  01-Framework/SCBP-06-Enforcement-System.md
 7b5740d5946c3304368a66acf98afa99f9b671f958a6ea9796bbf20648de9ef3  4871  01-Framework/SCBP-07-Integration-and-Adversarial-Testing.md
-a732d7ed46d1f931e02bd58090744feab1f13e8262580cf0a2d6bfcd537abe89  17974  01-Framework/SCBP-08-Civic-Trigger-Protocol.md
-261e339b7160f1e48da084699db978adce968ff1c0b9f662bc1aeedf842a2b43  35007  01-Framework/SCBP-09-Registry-Acceptance-Standards.md
-1da2b1ba2314d21ba6e7feccafc41e5f93f9a6fce141673a1b6146ad1bf87b4a  56627  02-Forms/01-Registration.md
-e87021f4704ad093596c20bbbd38d2416cc6243546cfc85a8ac2609b3518a23c  11980  02-Forms/02-Witness-Report.md
-c7817077db811a6f2dfc84892a84dba7cd80b3a6fd8da37d0d658e41f30907f3  45064  04-Registry/SCBP-REG-0001-BPF.md
-b724deae9ce4b5f9cd20d744202d97e958d12e250266d608d4f32958c806bc45  10564  05-Reference/02-Registry-Governance/01-Registry-Charter.md
-73565bca4e04a2d43e238f04a58f4c712273936f48a830c91b3d60860d4a944f  33725  00-Reading/01-BPF-Reasoning.md
+32ed3fe57247c50c19abcc259fd767f885cf14c0e97bfd8436f9fd99d8d71c39  18000  01-Framework/SCBP-08-Civic-Trigger-Protocol.md
+c7ae0ae78085820be02f5d2df6aefa0cab1fa81ef77a51439c27381f78447be4  35013  01-Framework/SCBP-09-Registry-Acceptance-Standards.md
+2ce71dd8b5d86f0fa25a8cd59c6591c674588e90f93c08c53ba1b62a5833c80d  56633  02-Forms/01-Registration.md
+f9f1fc804ed19f5a8cfbd4936b8babb94b17013f2ecd7b942d047e34dc2c6348  45114  04-Registry/SCBP-REG-0001-BPF.md
+1c68d1ecd9f3130b8bcf12f1cc9653c49d6e18238915743ca09c47bf63cdaff3  10553  05-Reference/02-Registry-Governance/01-Registry-Charter.md
+163f8ebb87d6741700e9aa71a07dd5264f15d6a7d6fcafd4837be8ba64b5729a  33727  00-Reading/01-BPF-Reasoning.md
 7fc8c4d555bff7b24654b7ed639d3168cd6f4f8fe498171e98a6593f66079471  29798  05-Reference/06-Supporting-Data/Major-US-Political-Events-1900-2026.csv
 ----- END HASHES -----
