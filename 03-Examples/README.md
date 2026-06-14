@@ -1,5 +1,7 @@
 # Examples
 
+> **Layout:** Mechanism Record examples are in [`Mechanism-Records/`](Mechanism-Records/); Witness Report examples are in [`Witness-Reports/`](Witness-Reports/). The bad-faith counter-example and the classification test case remain at the top level.
+
 This directory holds twenty-five worked diagnostics — applications of the [Registration Form](../02-Forms/01-Registration.md) to authority types, showing what the form surfaces when applied honestly to each kind of authority.
 
 The examples are not registrations. None has been submitted by the institutions described — those institutions have not filed anything. The examples ask: *if this form were filled out honestly about each of these authority types, what would the form surface, and would the surfacing produce something useful?*
@@ -43,40 +45,40 @@ The remaining twenty-four examples are organized below by approximate scale of a
 
 These examples test the form at the smallest scale, where authority is most often informal, voluntary, and operationally close to the people it acts upon. Genuine exit is usually available; exit costs vary.
 
-- [Worker-Cooperative.md](Worker-Cooperative.md) — single-facility worker-owned cooperative, ~50 affected. Member-ownership combines employment, governance, and capital; expulsion entails simultaneous loss of all three.
-- [Community-Land-Trust.md](Community-Land-Trust.md) — single-jurisdiction community land trust, ~480 affected. Tripartite governance; 99-year ground leases as honest engagement with intergenerational binding.
-- [Time-Bank.md](Time-Bank.md) — neighborhood time bank operating member-issued time-credit currency, ~320 affected. Credit-and-currency authority structured to remain below money-transmitter thresholds.
-- [Mutual-Aid-Network.md](Mutual-Aid-Network.md) — neighborhood-scale volunteer-run mutual aid, ~1.4K affected. Most informal authority in the set; tests the form at the smallest scale.
-- [Congregational-Discipline.md](Congregational-Discipline.md) — disciplinary council of a religious assembly, ~4.8K affected. Voluntary in form, often non-consenting in practice; high exit costs.
-- [HOA.md](HOA.md) — single-subdivision homeowners association, ~940 affected. Micro-scale coercive authority pervasive in modern American suburbia.
-- [Rental-Subsidy-Administration.md](Rental-Subsidy-Administration.md) — municipal Section 8 voucher administrator, ~4.2K affected. Small authority over a population for whom benefit loss is catastrophic.
-- [Tenant-Union.md](Tenant-Union.md) — neighborhood-scale tenant union, ~2.4K affected. Member non-participation as a structural stop path; organizing authority shape.
+- [Worker-Cooperative.md](Mechanism-Records/Worker-Cooperative.md) — single-facility worker-owned cooperative, ~50 affected. Member-ownership combines employment, governance, and capital; expulsion entails simultaneous loss of all three.
+- [Community-Land-Trust.md](Mechanism-Records/Community-Land-Trust.md) — single-jurisdiction community land trust, ~480 affected. Tripartite governance; 99-year ground leases as honest engagement with intergenerational binding.
+- [Time-Bank.md](Mechanism-Records/Time-Bank.md) — neighborhood time bank operating member-issued time-credit currency, ~320 affected. Credit-and-currency authority structured to remain below money-transmitter thresholds.
+- [Mutual-Aid-Network.md](Mechanism-Records/Mutual-Aid-Network.md) — neighborhood-scale volunteer-run mutual aid, ~1.4K affected. Most informal authority in the set; tests the form at the smallest scale.
+- [Congregational-Discipline.md](Mechanism-Records/Congregational-Discipline.md) — disciplinary council of a religious assembly, ~4.8K affected. Voluntary in form, often non-consenting in practice; high exit costs.
+- [HOA.md](Mechanism-Records/HOA.md) — single-subdivision homeowners association, ~940 affected. Micro-scale coercive authority pervasive in modern American suburbia.
+- [Rental-Subsidy-Administration.md](Mechanism-Records/Rental-Subsidy-Administration.md) — municipal Section 8 voucher administrator, ~4.2K affected. Small authority over a population for whom benefit loss is catastrophic.
+- [Tenant-Union.md](Mechanism-Records/Tenant-Union.md) — neighborhood-scale tenant union, ~2.4K affected. Member non-participation as a structural stop path; organizing authority shape.
 
 ### Mid-scale authority (5,000 to 1 million affected)
 
 At this scale the form starts to surface dependencies and downstream effects more visibly than at small scale.
 
-- [School-District.md](School-District.md) — public K-12 unified school district, ~28K affected. Direct authority over minors; vulnerable population is the entire affected population.
-- [Public-University-Trustees.md](Public-University-Trustees.md) — flagship state research university board of trustees, ~95K affected. **High-existing-disclosure test case** — operates within state sunshine laws, public-records law, and accreditation reporting; tests what the form yields against an authority whose procedural transparency is already extensive.
-- [Municipal-Police-Department.md](Municipal-Police-Department.md) — mid-size municipal police department, ~165K affected. Authorized lethal force; arrest records propagating to permanent federal databases.
-- [Family-Court-Custody.md](Family-Court-Custody.md) — state family court authority over custody, visitation, parental rights, ~240K affected. Authority over the most intimate human relationships; termination of parental rights is permanent.
-- [Open-Source-Governance.md](Open-Source-Governance.md) — open-source software project governance body, ~240K affected. The fork as the foundational stop path of open source; non-geographic, non-financial digital authority.
-- [Hospital-System.md](Hospital-System.md) — regional nonprofit integrated health system, ~285K affected. Direct authority over patients during care; vulnerability is structural to the relationship.
-- [Risk-Scoring-Vendor.md](Risk-Scoring-Vendor.md) — private recidivism risk-assessment vendor, ~480K affected. Indirect authority through a tool licensed to other authorities; classic R58 case.
-- [Child-Protective-Services.md](Child-Protective-Services.md) — state child welfare agency and dependent foster care, ~850K affected. Disparate impact by race and poverty as foundational structural fact.
+- [School-District.md](Mechanism-Records/School-District.md) — public K-12 unified school district, ~28K affected. Direct authority over minors; vulnerable population is the entire affected population.
+- [Public-University-Trustees.md](Mechanism-Records/Public-University-Trustees.md) — flagship state research university board of trustees, ~95K affected. **High-existing-disclosure test case** — operates within state sunshine laws, public-records law, and accreditation reporting; tests what the form yields against an authority whose procedural transparency is already extensive.
+- [Municipal-Police-Department.md](Mechanism-Records/Municipal-Police-Department.md) — mid-size municipal police department, ~165K affected. Authorized lethal force; arrest records propagating to permanent federal databases.
+- [Family-Court-Custody.md](Mechanism-Records/Family-Court-Custody.md) — state family court authority over custody, visitation, parental rights, ~240K affected. Authority over the most intimate human relationships; termination of parental rights is permanent.
+- [Open-Source-Governance.md](Mechanism-Records/Open-Source-Governance.md) — open-source software project governance body, ~240K affected. The fork as the foundational stop path of open source; non-geographic, non-financial digital authority.
+- [Hospital-System.md](Mechanism-Records/Hospital-System.md) — regional nonprofit integrated health system, ~285K affected. Direct authority over patients during care; vulnerability is structural to the relationship.
+- [Risk-Scoring-Vendor.md](Mechanism-Records/Risk-Scoring-Vendor.md) — private recidivism risk-assessment vendor, ~480K affected. Indirect authority through a tool licensed to other authorities; classic R58 case.
+- [Child-Protective-Services.md](Mechanism-Records/Child-Protective-Services.md) — state child welfare agency and dependent foster care, ~850K affected. Disparate impact by race and poverty as foundational structural fact.
 
 ### Large-scale authority (1 million+ affected)
 
 At population scale the form is asked to do its hardest work: registering authorities whose effects propagate through dependency chains across many other systems.
 
-- [Immigration-Enforcement.md](Immigration-Enforcement.md) — federal interior immigration enforcement, ~47M affected. Civil detention without Sixth Amendment counsel; removal as permanent banishment.
-- [Health-Insurance-Adjudication.md](Health-Insurance-Adjudication.md) — major health insurance carrier's claim-adjudication authority, ~50M affected. Private adjudication of medical-care access; bodily-harm pathways.
-- [Platform-Content-Moderation.md](Platform-Content-Moderation.md) — Trust & Safety operations of a global social media platform, ~89M affected. Authority operating through Terms of Service rather than statute; clickwrap consent at scale.
-- [Tenant-Screening.md](Tenant-Screening.md) — national tenant-screening company, ~90M affected. Records reflecting documented systemic disparities operationalized as housing-access decisions.
-- [Voluntary-Advocacy.md](Voluntary-Advocacy.md) — national consumer product testing and advocacy nonprofit, ~195M affected. Small organization with massive indirect reach through trusted recommendations.
-- [Consumer-Credit-Reporting.md](Consumer-Credit-Reporting.md) — national consumer credit reporting agency, ~245M affected. Indirect authority at population scale; non-consenting third parties as the default condition.
-- [FOMC-Monetary-Policy.md](FOMC-Monetary-Policy.md) — Federal Open Market Committee monetary policy authority, ~340M affected directly with substantial global indirect effect. **High-existing-disclosure test case** — operates within an unusually thick disclosure regime (Humphrey-Hawkins reports, FOMC minutes, transcripts at five-year lag, quarterly press conferences); tests what the form yields when the authority's procedural transparency is already among the most developed in modern governance.
-- [Payment-Processor.md](Payment-Processor.md) — global card-payment network, ~4B affected. Private duopoly deciding which legal businesses can transact.
+- [Immigration-Enforcement.md](Mechanism-Records/Immigration-Enforcement.md) — federal interior immigration enforcement, ~47M affected. Civil detention without Sixth Amendment counsel; removal as permanent banishment.
+- [Health-Insurance-Adjudication.md](Mechanism-Records/Health-Insurance-Adjudication.md) — major health insurance carrier's claim-adjudication authority, ~50M affected. Private adjudication of medical-care access; bodily-harm pathways.
+- [Platform-Content-Moderation.md](Mechanism-Records/Platform-Content-Moderation.md) — Trust & Safety operations of a global social media platform, ~89M affected. Authority operating through Terms of Service rather than statute; clickwrap consent at scale.
+- [Tenant-Screening.md](Mechanism-Records/Tenant-Screening.md) — national tenant-screening company, ~90M affected. Records reflecting documented systemic disparities operationalized as housing-access decisions.
+- [Voluntary-Advocacy.md](Mechanism-Records/Voluntary-Advocacy.md) — national consumer product testing and advocacy nonprofit, ~195M affected. Small organization with massive indirect reach through trusted recommendations.
+- [Consumer-Credit-Reporting.md](Mechanism-Records/Consumer-Credit-Reporting.md) — national consumer credit reporting agency, ~245M affected. Indirect authority at population scale; non-consenting third parties as the default condition.
+- [FOMC-Monetary-Policy.md](Mechanism-Records/FOMC-Monetary-Policy.md) — Federal Open Market Committee monetary policy authority, ~340M affected directly with substantial global indirect effect. **High-existing-disclosure test case** — operates within an unusually thick disclosure regime (Humphrey-Hawkins reports, FOMC minutes, transcripts at five-year lag, quarterly press conferences); tests what the form yields when the authority's procedural transparency is already among the most developed in modern governance.
+- [Payment-Processor.md](Mechanism-Records/Payment-Processor.md) — global card-payment network, ~4B affected. Private duopoly deciding which legal businesses can transact.
 
 ### High-existing-disclosure test cases
 
@@ -90,13 +92,13 @@ The brief answer, developed in the meta-notes of each example, is: yes, in a sma
 
 A reading order that gives the most useful comparison across scales:
 
-1. Start with a small-scale example — [HOA.md](HOA.md) or [Worker-Cooperative.md](Worker-Cooperative.md) — to see the full shape of a Mechanism Record without the volume that comes with population-scale authorities.
+1. Start with a small-scale example — [HOA.md](Mechanism-Records/HOA.md) or [Worker-Cooperative.md](Mechanism-Records/Worker-Cooperative.md) — to see the full shape of a Mechanism Record without the volume that comes with population-scale authorities.
 
-2. Read a large-scale example — [Consumer-Credit-Reporting.md](Consumer-Credit-Reporting.md) — to see the same template applied at much larger scale.
+2. Read a large-scale example — [Consumer-Credit-Reporting.md](Mechanism-Records/Consumer-Credit-Reporting.md) — to see the same template applied at much larger scale.
 
 3. Read the bad-faith case — [Bad-Faith-Consulting.md](Bad-Faith-Consulting.md) — to see what the form does not catch and where it leaks. The editorial annotations show what to look for in any record.
 
-4. Read one mid-scale or large-scale coercive example — [Municipal-Police-Department.md](Municipal-Police-Department.md) or [Immigration-Enforcement.md](Immigration-Enforcement.md) — to see what the form does with the hardest cases.
+4. Read one mid-scale or large-scale coercive example — [Municipal-Police-Department.md](Mechanism-Records/Municipal-Police-Department.md) or [Immigration-Enforcement.md](Mechanism-Records/Immigration-Enforcement.md) — to see what the form does with the hardest cases.
 
 After this, any example matching reader interest. Sections worth comparing across examples:
 
