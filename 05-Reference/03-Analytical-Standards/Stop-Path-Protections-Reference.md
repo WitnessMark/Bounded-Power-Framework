@@ -4,7 +4,7 @@
 mechanisms meant to protect the people, children, and environments affected. In Bounded Power
 Framework terms, these **are the stop paths** — what is supposed to make an authority
 interruptible, reversible, and accountable. This reference supports **Section 4 of the
-Registration form** (stop paths) and **Section 4 of the Stop-Trigger form** (which protection
+Registration form** (stop paths) and **Section 4 of the Witness-Report form** (which protection
 applies). For plain-language "how do I actually use these," see
 `00-Reading/07-What-You-Can-Do.md`.*
 

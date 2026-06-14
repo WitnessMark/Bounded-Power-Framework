@@ -89,11 +89,11 @@ Good-faith filing is protected under R33. No party — including the authority n
 
 ### Filing channel
 
-Triggers are filed as pull requests on the registry repository on GitHub, adding the completed record to [04-Registry/Violations/](../04-Registry/Violations/). The filing becomes public when the pull request is merged. Public visibility *is* the act of filing — there is no separate publication step.
+Triggers are filed as pull requests on the registry repository on GitHub, adding the completed record to [04-Registry/Witness-Reports/](../04-Registry/Witness-Reports/). The filing becomes public when the pull request is merged. Public visibility *is* the act of filing — there is no separate publication step.
 
 ### Required fields
 
-The required fields are defined in [02-Forms/02-Stop-Trigger.md](../02-Forms/02-Stop-Trigger.md). Future updates to that form are subject to the registry's amendment process.
+The required fields are defined in [02-Forms/02-Witness-Report.md](../02-Forms/02-Witness-Report.md). Future updates to that form are subject to the registry's amendment process.
 
 
 ---
@@ -102,7 +102,7 @@ The required fields are defined in [02-Forms/02-Stop-Trigger.md](../02-Forms/02-
 
 ### Recording
 
-Every filing is recorded as a public Mechanism Record entry in [04-Registry/Violations/](../04-Registry/Violations/). The filing:
+Every filing is recorded as a public Mechanism Record entry in [04-Registry/Witness-Reports/](../04-Registry/Witness-Reports/). The filing:
 
 - Receives a timestamp at creation
 - Is labeled by trigger class (Tripwire / Challenge / Aggregate)
@@ -285,7 +285,7 @@ This document operationalizes the civic trigger references in:
 - Registry Charter §7 (operator recusal during reviews of the Project itself)
 - SCBP-09 (the floors and ceilings on aggregate threshold and response window)
 
-The forms `02-Forms/02-Stop-Trigger.md` and `02-Forms/01-Registration.md` operationalize this document's filing requirements.
+The forms `02-Forms/02-Witness-Report.md` and `02-Forms/01-Registration.md` operationalize this document's filing requirements.
 
 If conflict exists between this document and the Structural Constitution, the Constitution governs. If conflict exists between this document and the Registry Charter, the Charter governs registry operation; this document governs trigger mechanics.
 

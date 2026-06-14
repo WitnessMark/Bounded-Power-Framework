@@ -272,7 +272,7 @@ HOA stop paths are notably weaker than government authority stop paths. Member-v
 |---|---|---|---|
 | Assessment payment status | Treasurer records | Lien filing | Yes (to members) |
 | Architectural review applications | Architectural Committee | Modification approval | Aggregate yes |
-| Violation reports | Member or Board observation | Enforcement | Aggregate yes |
+| Witness reports | Member or Board observation | Enforcement | Aggregate yes |
 | Fine amounts and frequency | Treasurer | Enforcement | Aggregate yes |
 
 **7.2 Indirect signals:**

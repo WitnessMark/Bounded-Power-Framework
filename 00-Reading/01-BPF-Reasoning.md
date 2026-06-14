@@ -238,7 +238,7 @@ Stops are physical or procedural facts, not permissions. They do not require app
 
 Multiple independent stopping paths exist. No single mechanism is relied upon. If one fails, others remain available. Redundancy favors interruption over continuity.
 
-Harm indicators are decoupled from performance signals. Success metrics do not suppress or outweigh stop triggers. Systems that reward throughput, growth, or completion do not control stopping thresholds.
+Harm indicators are decoupled from performance signals. Success metrics do not suppress or outweigh witness reports. Systems that reward throughput, growth, or completion do not control stopping thresholds.
 
 Stopping harm does not assume reversibility. Even when effects are permanent, interruption still reduces further damage. Irreversibility lowers tolerance for continuation rather than raising it.
 

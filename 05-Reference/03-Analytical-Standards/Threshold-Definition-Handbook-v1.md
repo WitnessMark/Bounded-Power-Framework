@@ -27,7 +27,7 @@ Every harm threshold must contain:
 1.  Observable Condition
 2.  Data Source
 3.  Detection Method
-4.  Stop Trigger Condition
+4.  Witness Report Condition
 5.  Independent Verification Pathway
 6.  Renewal Review Impact Statement
 
@@ -140,7 +140,7 @@ IX. DOCUMENTATION OUTPUT
 Each threshold must be recorded in the public registry with:
 
 • Defined harm category mapping. • Measurement methodology. •
-Aggregation rule. • Stop trigger condition. • Review authority. • Change
+Aggregation rule. • Witness report condition. • Review authority. • Change
 log entry.
 
 Registry absence or incompleteness defaults to non-authorization.

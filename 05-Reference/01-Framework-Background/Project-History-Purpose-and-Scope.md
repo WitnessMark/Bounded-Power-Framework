@@ -65,7 +65,7 @@ In concrete terms, each canonical document descends from the one before it, so t
 3. **Rule set.** The reasoning was converted into a binding rule set: the **Structural Constitution, SCBP-04** (`01-Framework/SCBP-04-Structural-Constitution.md`).
 4. **Form.** SCBP-04 was operationalized into a working instrument, the **Registration form** (`02-Forms/01-Registration.md`), which asks of any authority exactly what the rules require to be made visible.
 5. **Acceptance standards.** **SCBP-09** (`01-Framework/SCBP-09-Registry-Acceptance-Standards.md`) was created to support the form, defining the floors and ceilings a submitted record must meet.
-6. **Supporting documents.** The remaining canon was built around that core: the Orientation (SCBP-01), Foundational Theory (SCBP-02), Operations Manual (SCBP-03), Testing Protocol (SCBP-05), Enforcement System (SCBP-06), Integration and Adversarial Testing (SCBP-07), and the Civic Trigger Protocol (SCBP-08); the Stop-Trigger form; the public registry; and the reference, governance, and analytical-standards materials.
+6. **Supporting documents.** The remaining canon was built around that core: the Orientation (SCBP-01), Foundational Theory (SCBP-02), Operations Manual (SCBP-03), Testing Protocol (SCBP-05), Enforcement System (SCBP-06), Integration and Adversarial Testing (SCBP-07), and the Civic Trigger Protocol (SCBP-08); the Witness-Report form; the public registry; and the reference, governance, and analytical-standards materials.
 
 Read top to bottom, this is how the framework was built; read bottom to top, it is how any rule or form field can be traced back to the historical observation that motivated it.
 

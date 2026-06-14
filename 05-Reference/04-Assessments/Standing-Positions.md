@@ -1,6 +1,6 @@
 # Standing Positions — read before assessing
 
-**Stage.** This repo is aspirational and pre-adoption. No human reviewer has seen it; the only records are maintainer-authored registrations. There are no authority filings, violation reports, or second-process actions, because the system is not live. Assess the design, not an operating record — the operational questions below are open by definition at this stage.
+**Stage.** This repo is aspirational and pre-adoption. No human reviewer has seen it; the only records are maintainer-authored registrations. There are no authority filings, witness reports, or second-process actions, because the system is not live. Assess the design, not an operating record — the operational questions below are open by definition at this stage.
 
 The following are deliberate positions, not unresolved gaps:
 

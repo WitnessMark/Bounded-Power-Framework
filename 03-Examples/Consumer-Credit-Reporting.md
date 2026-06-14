@@ -249,7 +249,7 @@ The authority operates with approximately 47 Type 1 dependencies, including:
 - *FICO scoring license:* if FICO terminated the license, FICO scores could not be produced — but core records would remain, and stop paths would still function
 - *Federal regulatory infrastructure (CFPB, FTC, courts, state AGs):* if federal regulatory infrastructure were dismantled or captured, stop path 1 and significantly stop path 3 would be compromised. Acknowledged: this is a structural fragility outside the authority's control.
 - *Cloud infrastructure providers:* outages would prevent operation but would not compromise stop paths against the authority
-- *Multi-state legal counsel network:* compliance with 50+ jurisdictions' varying requirements depends on legal infrastructure — but compliance failure is itself a stop trigger, not a compromise of stop paths
+- *Multi-state legal counsel network:* compliance with 50+ jurisdictions' varying requirements depends on legal infrastructure — but compliance failure is itself a witness report, not a compromise of stop paths
 - *Identity verification vendors:* failures here would affect dispute resolution times, potentially triggering §4.2 thresholds
 
 **6.4 Capture risk identification:** [x] Yes. Multiple risks:

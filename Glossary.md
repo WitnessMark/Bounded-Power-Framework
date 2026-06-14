@@ -63,15 +63,15 @@ Accepted Mechanism Records are published in the Registry.
 
 ------
 
-## Violation Report
+## Witness Report
 
 A structured report describing a specific event, action, failure, or incident involving an authority.
 
-Violation Reports are distinct from Mechanism Records.
+Witness Reports are distinct from Mechanism Records.
 
 A Mechanism Record describes the authority itself.
 
-A Violation Report describes a particular occurrence involving that authority.
+A Witness Report describes a particular occurrence involving that authority.
 
 ------
 

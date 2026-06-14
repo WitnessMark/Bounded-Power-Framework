@@ -8,7 +8,7 @@ This Charter defines the registry as an institution. It establishes what the reg
 
 ## What this document is
 
-This Charter is not the Bounded Power Framework. The Framework — defined by [the Structural Constitution (SCBP-04)](../../01-Framework/SCBP-04-Structural-Constitution.md) and its operational documents — sets the rules that apply to all authority. This Charter governs only the operation of the registry that records Mechanism Records and Violation Reports under the Framework.
+This Charter is not the Bounded Power Framework. The Framework — defined by [the Structural Constitution (SCBP-04)](../../01-Framework/SCBP-04-Structural-Constitution.md) and its operational documents — sets the rules that apply to all authority. This Charter governs only the operation of the registry that records Mechanism Records and Witness Reports under the Framework.
 
 The Charter is subordinate to the Structural Constitution. Nothing in this Charter authorizes the registry to act in ways the Constitution prohibits. Where conflict exists, the Constitution governs.
 
@@ -21,7 +21,7 @@ The registry is a public, append-only record-keeping infrastructure for the Boun
 The registry's purpose is to:
 
 - Make declared authority visible by preserving Mechanism Records (authority self-registrations and citizen-produced structural diagnostics)
-- Receive and log Violation Reports filed by affected parties
+- Receive and log Witness Reports filed by affected parties
 - Preserve a durable public record of those filings and any responses
 - Make absence visible when absence is the relevant fact
 
@@ -59,7 +59,7 @@ These principles define what custody means for the registry.
 
 **Mechanical errors are corrected with public logs.** If the operator makes a mechanical error (typos, broken links, formatting issues, duplicate entries), the correction is logged with timestamp and reason. Substantive content is never altered, only annotated.
 
-**Filings are not validated.** The registry does not check whether a Mechanism Record's claims are accurate, whether a Violation Report's allegations are credible, or whether a non-response is justified. The registry records what is filed and lets visibility be the mechanism.
+**Filings are not validated.** The registry does not check whether a Mechanism Record's claims are accurate, whether a Witness Report's allegations are credible, or whether a non-response is justified. The registry records what is filed and lets visibility be the mechanism.
 
 ---
 
@@ -80,8 +80,8 @@ Operating the registry does not grant the operator special authority. The operat
 The operator may:
 
 - Add new Mechanism Records (authority self-registrations or citizen-produced structural diagnostics) when filings are made
-- Add new Violation Reports to the `04-Registry/Violations/` directory when filings are made
-- Log Violation Reports, responses, and non-responses against existing Mechanism Records
+- Add new Witness Reports to the `04-Registry/Witness-Reports/` directory when filings are made
+- Log Witness Reports, responses, and non-responses against existing Mechanism Records
 - Correct mechanical errors with logged annotations
 - Initiate Charter renewal and Mechanism Record renewal of SCBP-REG-0001, subject to the same independent-review requirements that apply to any authority
 - Communicate publicly on behalf of the registry about registry operations
@@ -95,7 +95,7 @@ The operator may not:
 - Delete any submitted record
 - Edit the substantive content of any submission
 - Suppress, hide, or selectively withhold filings from public view
-- Decide whether a Violation Report is credible, actionable, or sufficient
+- Decide whether a Witness Report is credible, actionable, or sufficient
 - Designate, recruit, or select reviewers for any authority's renewal review (including for SCBP-REG-0001 itself)
 - Issue findings of compliance or non-compliance against any authority
 - Charge fees for registration, filing, or any other registry function
@@ -104,13 +104,13 @@ The operator may not:
 - Transfer the registry, its records, or operator authority to any authority recorded in it
 - Communicate publicly *as* an authority — the operator speaks for the registry, not for any authority recorded in it
 
-When the operator's individual judgment is required (e.g., classifying which template applies to a filing, deciding whether an issue is mechanical or substantive), the decision is logged with reasoning and remains subject to challenge through the same Violation Report process available to any affected party.
+When the operator's individual judgment is required (e.g., classifying which template applies to a filing, deciding whether an issue is mechanical or substantive), the decision is logged with reasoning and remains subject to challenge through the same Witness Report process available to any affected party.
 
 ---
 
 ## Section 7 — Self-review and conflict of interest
 
-When the Project itself is the subject of a Violation Report, a renewal review, or any other Framework process that would normally involve operator participation:
+When the Project itself is the subject of a Witness Report, a renewal review, or any other Framework process that would normally involve operator participation:
 
 - The operator does not participate in the review
 - The operator preserves the same evidence and procedural support that would be provided for any other authority

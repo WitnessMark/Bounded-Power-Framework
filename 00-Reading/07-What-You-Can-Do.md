@@ -15,7 +15,7 @@ start**, and **what to expect**. It pairs with the full list in
 
 ## Start here: three questions
 
-1. **Do you mainly want it documented and public?** → File a **Stop Trigger** (this project)
+1. **Do you mainly want it documented and public?** → File a **Witness Report** (this project)
    and/or make a **public-records request**.
 2. **Do you want an official body to look into it?** → File a **complaint** with an oversight
    office (Inspector General, ombudsman, or the relevant agency).
@@ -38,12 +38,12 @@ request describing the records you want. It can be a short email.
 **What to expect:** A response within a set number of days (varies). Some records may be
 withheld with a reason you can challenge. Often free or low-cost.
 
-### 2. File a Stop Trigger (this framework)
+### 2. File a Witness Report (this framework)
 **What it is:** A structured, public report that an authority breached a bound — see
-`02-Forms/02-Stop-Trigger.md`.
+`02-Forms/02-Witness-Report.md`.
 **When it fits:** You want a durable, public, dated record and a 30-day response clock —
 especially when the authority's own complaint channel is a black hole.
-**How to start:** Use the Stop-Trigger form. Public sources only; refer to people by role,
+**How to start:** Use the Witness-Report form. Public sources only; refer to people by role,
 not name.
 **What to expect:** It becomes public and permanent; the authority can respond or its silence
 becomes part of the record.
@@ -148,7 +148,7 @@ your state's anti-SLAPP law applies.
 ## A note on choosing
 
 You don't have to pick perfectly. The low-cost, high-leverage starting moves are almost
-always: **document it** (Stop Trigger + records request) and **route it to the body whose job
+always: **document it** (Witness Report + records request) and **route it to the body whose job
 it is** (oversight office or the matching agency complaint). Those create a paper trail that
 makes every later step — including talking to a lawyer — stronger. And remember the deadlines:
 when in doubt, start the clock by filing *something* now.

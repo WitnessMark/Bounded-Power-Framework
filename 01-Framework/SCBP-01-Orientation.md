@@ -54,7 +54,7 @@ Most people have almost no leverage over the systems that run their lives. You c
 
 This framework adds something that does not currently exist: a **public, durable record** of what an authority is allowed to do, when that permission expires, what would trigger a stop, and how to start one. Anyone can produce one — without the authority's cooperation, without a lawyer, without a government's permission. The record cannot be quietly edited later, but it can be corrected, with the correction kept alongside the original. It is auditable, and it stays. (It is a record of authority behavior, not of private individuals.)
 
-It also adds a **stop trigger**: a documented report that something is wrong — public the moment you file it, timestamped, requiring a response within a set window. It does not halt anything by itself. What it does is leave a durable public mark that a specific concern was raised about a specific authority on a specific day — and that the response, or the silence, is now on the record too.
+It also adds a **witness report**: a documented report that something is wrong — public the moment you file it, timestamped, requiring a response within a set window. It does not halt anything by itself. What it does is leave a durable public mark that a specific concern was raised about a specific authority on a specific day — and that the response, or the silence, is now on the record too.
 
 That is not a promise that you win. It is something most people have never had: a voice that cannot be quietly ignored. That voice is influence, not authority — it compels no one and decides nothing. Its power is that it is on the record, not that it can force a hand.
 

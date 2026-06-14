@@ -67,7 +67,7 @@ For each identified dimension:
 
 -   Identify implicated Core Harm Categories
 -   Define measurable thresholds
--   Define stop triggers
+-   Define witness reports
 -   Define monitoring mechanisms
 
 Undefined dimension-to-harm mapping defaults to non-authorization.
@@ -90,7 +90,7 @@ Diagram all stop pathways:
 
 -   Internal stop mechanisms
 -   External independent stop authorities
--   Affected-party stop triggers
+-   Affected-party witness reports
 
 Evaluate distribution of activation power. Concentration beyond defined
 tolerance requires redesign.

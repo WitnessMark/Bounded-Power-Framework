@@ -105,7 +105,7 @@ Use these categories as a checklist:
 * **Informational harm** — Could this mechanism suppress, distort, or monopolize information people need to protect themselves?
 * **Non-participant harm** — Who could be harmed by this mechanism who never agreed to interact with it?
 
-For each harm category that applies, define a **measurable threshold** — the observable condition that signals the harm is occurring or about to occur. If you cannot define a measurable threshold, you cannot define a stop trigger. If you cannot define a stop trigger, the mechanism cannot be safely authorized.
+For each harm category that applies, define a **measurable threshold** — the observable condition that signals the harm is occurring or about to occur. If you cannot define a measurable threshold, you cannot define a witness report. If you cannot define a witness report, the mechanism cannot be safely authorized.
 
 *Write the threshold as a condition, not an intention:*
 

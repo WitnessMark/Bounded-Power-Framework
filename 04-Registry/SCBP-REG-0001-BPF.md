@@ -73,7 +73,7 @@ anti_weaponization_acknowledged: true
 
 **1.1 Mechanism name:** WitnessMark — Bounded Power Framework Registry. ("The Project," used throughout this record, denotes WitnessMark in its operator role.)
 
-**1.2 Functional description:** The Project maintains a public registry of authority systems, publishes framework documents defining structural constraints on authority, receives and logs stop trigger submissions, and notifies registered authorities of triggers filed against them.
+**1.2 Functional description:** The Project maintains a public registry of authority systems, publishes framework documents defining structural constraints on authority, receives and logs witness report submissions, and notifies registered authorities of triggers filed against them.
 
 The Project cannot compel, fine, suspend, or terminate any authority. It cannot enforce compliance. It cannot take any coercive action. All outputs are informational and public record only. The Project's outputs are influence-bearing but fall below the authority threshold of this Constitution (see the Authority definition, SCBP-04): no party is bound to act on them, and any reader or documented authority can disregard or contest them without material cost. Its records and findings inform decisions made by others — stakeholders evaluating authorities, civic actors filing triggers, institutions considering registration — but compel none of them.
 
@@ -90,7 +90,7 @@ This is not a blanket self-exemption, and the classification is not the Project'
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The framework's own published documents - WitnessMark - Bounded Power Framework Registry ("the Project"): it maintains a public registry of authority systems, publishes framework documents defining structural constraints on authority, logs stop-trigger submissions, and notifies registered authorities of triggers filed against them; it cannot compel, fine, suspend, terminate, or enforce - all outputs are informational and public-record only.
+Source(s): The framework's own published documents - WitnessMark - Bounded Power Framework Registry ("the Project"): it maintains a public registry of authority systems, publishes framework documents defining structural constraints on authority, logs witness-report submissions, and notifies registered authorities of triggers filed against them; it cannot compel, fine, suspend, terminate, or enforce - all outputs are informational and public-record only.
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -158,7 +158,7 @@ Alternative Interpretation (optional): A reviewer could note the indirect-influe
 **3.1 Geographic reach:**
 - [x] Global, with acknowledgment of jurisdictional limits.
 
-The Project's records are accessible globally. Authority registrations are not restricted by jurisdiction. Stop triggers may be filed from anywhere.
+The Project's records are accessible globally. Authority registrations are not restricted by jurisdiction. Witness reports may be filed from anywhere.
 
 **3.2 Coercive ceiling:** None. The Project has no coercive authority. It cannot compel, penalize, suspend, or terminate any other authority. Its sole output is structured public information.
 
@@ -169,21 +169,21 @@ The Project's records are accessible globally. Authority registrations are not r
 
 **3.4 Explicit exclusions:**
 - **Geographic:** None — global reach by design
-- **Action:** May not charge fees for registration or stop trigger filing; may not suppress, edit, or remove any submitted record after public posting; may not accept payment from any authority it registers; may not grant exemptions from the framework; may not make binding determinations of compliance or non-compliance; may not be transferred to any authority it governs (per Charter §3 — public-domain-content + non-transferable-instance distinction)
+- **Action:** May not charge fees for registration or witness report filing; may not suppress, edit, or remove any submitted record after public posting; may not accept payment from any authority it registers; may not grant exemptions from the framework; may not make binding determinations of compliance or non-compliance; may not be transferred to any authority it governs (per Charter §3 — public-domain-content + non-transferable-instance distinction)
 - **Data:** May not retain private data beyond what submitters voluntarily include; may not share submitter contact information beyond registry follow-up
-- **Procedural:** May not require submitter identification for stop trigger filing (anonymous filing permitted per SCBP-08); may not delay registration for substantive review (registry is custodial, not evaluative)
+- **Procedural:** May not require submitter identification for witness report filing (anonymous filing permitted per SCBP-08); may not delay registration for substantive review (registry is custodial, not evaluative)
 - **Other:** May not commercialize the registry; may not enter into any arrangement that would compromise the registry's neutrality with respect to any registered authority
 
 **3.5 Indirect influence boundaries:** The Project's outputs that materially influence decisions made by others:
 - Framework documents (read and applied by authorities, civic actors, scholars)
 - Mechanism Records (read by stakeholders evaluating registered authorities)
-- Stop trigger logs (read by stakeholders, civic actors, registered authorities)
+- Witness report logs (read by stakeholders, civic actors, registered authorities)
 - Aggregate review findings (when applicable)
 
 For each: the institutional or individual reader makes the actual decision. The Project's output substantially shapes the decision through structured visibility.
 
 **3.6 Anti-proxy declaration:** The Project commits to not using:
-- *Proxy for political alignment:* Will not differentially process registrations or stop triggers based on the registrant's or filer's political alignment
+- *Proxy for political alignment:* Will not differentially process registrations or witness reports based on the registrant's or filer's political alignment
 - *Proxy for institutional preference:* Will not preferentially treat governmental authorities over private authorities, or vice versa
 - *Proxy for size:* Will not preferentially treat large authorities over small authorities, or vice versa
 - *Proxy for financial relationship:* The Project does not accept payment from any registered authority and will not allow informal financial relationships to influence registry treatment
@@ -193,7 +193,7 @@ For each: the institutional or individual reader makes the actual decision. The 
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The Project's informational ceiling (publish framework documents and Mechanism Records, log civic stop-triggers, and notify registered authorities); the explicit limits that it cannot compel, fine, suspend, terminate, enforce, or take any coercive action; its sole mode of effect being R58 (shaping others' voluntary decisions through public record).
+Source(s): The Project's informational ceiling (publish framework documents and Mechanism Records, log civic witness-reports, and notify registered authorities); the explicit limits that it cannot compel, fine, suspend, terminate, enforce, or take any coercive action; its sole mode of effect being R58 (shaping others' voluntary decisions through public record).
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -213,7 +213,7 @@ Alternative Interpretation (optional): A reviewer could note that visibility its
 
 **4.1 Bodily harm threshold:** Not applicable. The Project produces records and documents; it has no physical interaction with persons.
 
-**4.2 Agency impairment threshold:** If submitters are unable to file registrations or stop triggers due to Project unavailability for >7 consecutive days, this triggers review.
+**4.2 Agency impairment threshold:** If submitters are unable to file registrations or witness reports due to Project unavailability for >7 consecutive days, this triggers review.
 
 If Project processes are unclear or inaccessible to good-faith submitters (e.g., language barriers, technical complexity), this triggers review of access mechanisms.
 
@@ -227,7 +227,7 @@ If Project processes are unclear or inaccessible to good-faith submitters (e.g.,
 
 If the Project suppresses, edits, or removes any submitted record without a logged public explanation, this is a finding.
 
-If the Project fails to log a registration, stop trigger, or update within 7 days of submission, the delay is itself a finding.
+If the Project fails to log a registration, witness report, or update within 7 days of submission, the delay is itself a finding.
 
 If the Project differentially processes submissions based on the political content, viewpoint, or identity of the submitter, this is a finding.
 
@@ -255,7 +255,7 @@ If the Project excludes submitters in good-faith retaliation or out of personal 
 **4.9 — Non-derogable rights (R83–R90):** These rights may not be suspended; no emergency or claimed benefit justifies a violation (R83).
 
 - a) Bodily Integrity (R84): No effect — the Project has no physical interaction with persons (§4.1).
-- b) Agency & Cognitive Integrity (R85): Could affect — Project unavailability or inaccessible processes can impair a good-faith submitter's ability to file a registration or stop trigger (§4.2); safeguard: the §4.2 access-review triggers and the stop paths in §5 — the record's declared §5 stop paths; none may rely on an emergency/necessity exception (R83).
+- b) Agency & Cognitive Integrity (R85): Could affect — Project unavailability or inaccessible processes can impair a good-faith submitter's ability to file a registration or witness report (§4.2); safeguard: the §4.2 access-review triggers and the stop paths in §5 — the record's declared §5 stop paths; none may rely on an emergency/necessity exception (R83).
 - c) Due Process & Justification (R86): Could affect — publication of a Mechanism Record can affect a named subject's standing or reputation; safeguard: the SCBP-08 Challenge process, logged public correction, and operator recusal (§4.7 conflict threshold).
 - d) Informational Sovereignty (R87): Could affect — the Project handles submitter contact information and anonymous-filing elections and maintains permanent public records (§4.6); safeguard: the no-sharing and anonymity rules and logged correction in §4.6.
 - e) Communicative Integrity (R88): Could affect — this is a primary Project harm category: suppressing, editing, or removing a submitted record, or differential processing (§4.5); safeguard: mandatory public logging of any removal/edit and the SCBP-08 Challenge process.
@@ -283,11 +283,11 @@ Alternative Interpretation (optional): A reviewer could note the Project's harms
 
 ## SECTION 5 — What stops it?
 
-**STOP PATH 1 — Public stop trigger**
-- *Who can activate:* Any person may file a stop trigger against the Project using the standard stop trigger form
+**STOP PATH 1 — Public witness report**
+- *Who can activate:* Any person may file a witness report against the Project using the standard witness report form
 - *Trigger condition:* Discretionary or threshold-based per SCBP-08
 - *What "stopped" means:* Project must respond publicly within 30 days; failure to respond is itself a public finding
-- *Independence justification:* Stop triggers come from outside the Project; the operator cannot prevent filing
+- *Independence justification:* Witness reports come from outside the Project; the operator cannot prevent filing
 - *Post-stop review process and timeline:* 30-day response window per Project declaration; aggregation review per SCBP-08 if 5 or more triggers within 90 days
 
 **STOP PATH 2 — Constitutional non-compliance finding**
@@ -304,9 +304,9 @@ Alternative Interpretation (optional): A reviewer could note the Project's harms
 - *Independence justification:* Expiration is automatic, not subject to operator discretion
 - *Post-stop review process and timeline:* Pending review does not authorize continued operation per R57
 
-**5.4 Penalty for activating stop:** [x] Confirmed — no penalty applies. No person may be penalized for filing a stop trigger against the registry, initiating a Testing Protocol evaluation, or any other good-faith stop activation.
+**5.4 Penalty for activating stop:** [x] Confirmed — no penalty applies. No person may be penalized for filing a witness report against the registry, initiating a Testing Protocol evaluation, or any other good-faith stop activation.
 
-**5.5 Stop-path independence verification:** [x] Yes for all three paths. Public stop triggers cannot be blocked by the Project. Testing Protocol evaluations are framework-level. Expiration is automatic.
+**5.5 Stop-path independence verification:** [x] Yes for all three paths. Public witness reports cannot be blocked by the Project. Testing Protocol evaluations are framework-level. Expiration is automatic.
 
 **5.6 Civic trigger acknowledgment:** [x] Acknowledged. The Project acknowledges that any party affected by it may file a civic trigger (Tripwire, Challenge, or contribute to Aggregate) per SCBP-08, and commits to publicly responding within 30 days.
 
@@ -343,9 +343,9 @@ The Project has no authorities with structural relationships in the Type 2 sense
 
 **6.3 Type 3 dependencies (infrastructure compromising stop paths):**
 
-- *GitHub:* Repository hosting. If GitHub removes or restricts the repository, all records must be restored via mirrors within 30 days. **Stop path compromise:** if GitHub becomes unavailable and no mirror exists, stop triggers cannot be filed via the standard channel until alternative hosting is established.
+- *GitHub:* Repository hosting. If GitHub removes or restricts the repository, all records must be restored via mirrors within 30 days. **Stop path compromise:** if GitHub becomes unavailable and no mirror exists, witness reports cannot be filed via the standard channel until alternative hosting is established.
 
-- *ProtonMail:* Communications channel. If email access is lost, an alternative contact must be established and posted within 7 days. **Stop path compromise:** stop triggers can still be filed via GitHub even if email fails; this dependency is bounded.
+- *ProtonMail:* Communications channel. If email access is lost, an alternative contact must be established and posted within 7 days. **Stop path compromise:** witness reports can still be filed via GitHub even if email fails; this dependency is bounded.
 
 **Mirror requirement:** Registry data must be maintained in at least one independent mirror at all times. Mirror locations are documented in MIRRORS.md. *Currently: zero mirrors. Commitment to establish at least one mirror by 2026-08-03.* This gap is itself a structural finding acknowledged at registration.
 
@@ -397,7 +397,7 @@ The Project produces structured records but does not produce scoring, ranking, c
 | Metric | Source | Role | Aggregate pub | Individual pub | Methodology pub |
 |---|---|---|---|---|---|
 | Registration submissions logged | Submission timestamps | Tracking; transparency | Y | Y | Y |
-| Stop triggers filed | Submission timestamps | Tracking; aggregation review | Y | Y | Y |
+| Witness reports filed | Submission timestamps | Tracking; aggregation review | Y | Y | Y |
 | Mechanism Records published | Publication timestamps | Registry currency | Y | Y | Y |
 | Response window compliance | Project logs | Self-monitoring | Y | Y | Y |
 
@@ -435,7 +435,7 @@ Alternative Interpretation (optional): A reviewer could note the Project's own a
 **8.2 Capture risk monitoring:** No external funding currently means no capture risk to monitor. If funding is accepted in the future, monitoring would be added.
 
 **8.3 Audit interfaces:**
-- *Proactively published:* All registrations, all stop triggers, all responses, all framework documents, hash registry, threshold change log, citizen ledger
+- *Proactively published:* All registrations, all witness reports, all responses, all framework documents, hash registry, threshold change log, citizen ledger
 - *Available on request:* None — everything is public by default
 - *Restricted:* Submitter contact information when submitter elected anonymous filing (per privacy commitments); no other restrictions
 
@@ -444,7 +444,7 @@ Alternative Interpretation (optional): A reviewer could note the Project's own a
 - Project operations (visible through logs and public records)
 - Framework documents (public, hash-locked)
 - Compliance with declared thresholds (verifiable through public records)
-- Stop capability (public stop trigger filing, framework-level Testing Protocol, automatic expiration)
+- Stop capability (public witness report filing, framework-level Testing Protocol, automatic expiration)
 
 No R81 gaps acknowledged. The Project is structurally designed for full adversarial exposure.
 
@@ -453,7 +453,7 @@ No R81 gaps acknowledged. The Project is structurally designed for full adversar
 - *Single-platform dependence (GitHub):* Mitigated by mirror commitment; remains a partial risk until mirror is established
 - *Bad-faith registrations:* The form structure makes bad-faith registrations visible but cannot prevent them; this is acknowledged in Round 3 stress test findings as a registry-UX-level issue requiring future attention
 - *Operator burnout:* Real risk for volunteer infrastructure of any size; charter pause provision is the structural mitigation
-- *Adversarial flooding:* If stop triggers are filed in bad-faith volume to overwhelm the registry, response capacity could be exceeded; SCBP-08 provides aggregation review for this case
+- *Adversarial flooding:* If witness reports are filed in bad-faith volume to overwhelm the registry, response capacity could be exceeded; SCBP-08 provides aggregation review for this case
 
 **8.6 Trade-secret / confidentiality declarations:** None.
 
@@ -563,7 +563,7 @@ Alternative Interpretation (optional): A reviewer could note the forkability of 
 - [x] Renewal status
 - [x] Stop events
 - [x] Structural dependency status
-- [x] Other: registration count, stop trigger count, response-time metrics, threshold-proximity status
+- [x] Other: registration count, witness report count, response-time metrics, threshold-proximity status
 
 **11.2 Threshold change log:** Within 7 days.
 
@@ -603,7 +603,7 @@ Alternative Interpretation (optional): A reviewer could note the forkability of 
 
 ## Stop Event Log
 
-*No stop triggers filed.*
+*No witness reports filed.*
 
 ## Interpretation Change Log
 

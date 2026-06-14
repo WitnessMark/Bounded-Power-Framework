@@ -33,7 +33,7 @@ Every Mechanism Record must also declare `produced_by` (`authority`, `ai`, or `h
 
 ## Section II — Aggregate Trigger Threshold
 
-The aggregate trigger threshold defines the number of independent stop triggers, filed within a defined time window against a single authority, that automatically initiate an aggregation review under R34. A record that declares its aggregate threshold at or near the ceiling sets `aggregate_threshold_contestability: high`, mirroring its §10.8 justification, so ceiling-positioned thresholds are queryable and distinguishable from floor-positioned ones at the same numerical value.
+The aggregate trigger threshold defines the number of independent witness reports, filed within a defined time window against a single authority, that automatically initiate an aggregation review under R34. A record that declares its aggregate threshold at or near the ceiling sets `aggregate_threshold_contestability: high`, mirroring its §10.8 justification, so ceiling-positioned thresholds are queryable and distinguishable from floor-positioned ones at the same numerical value.
 
 Authorities declare their aggregate threshold at registration. The threshold must be expressed as `X triggers in Y days`.
 
@@ -77,7 +77,7 @@ The 90-day window above is the structural default. Authorities may declare diffe
 
 ## Section III — Response Time Window
 
-The response time window defines how long the authority has to respond publicly after a stop trigger is filed against it.
+The response time window defines how long the authority has to respond publicly after a witness report is filed against it.
 
 ### Floor and ceiling
 
@@ -91,7 +91,7 @@ The response time window defines how long the authority has to respond publicly 
 
 7 days is the floor because shorter windows are not realistic for any authority larger than an individual. 90 days is the ceiling because longer windows defeat the purpose of the response clock — by the time response is due, the precipitating concern may have already produced irreversible effects.
 
-The default of 30 days matches the value declared in the existing stop-trigger form. Authorities may declare a shorter window as a public commitment to faster response. Authorities may declare a longer window only with explicit justification recorded in the Mechanism Record.
+The default of 30 days matches the value declared in the existing witness-report form. Authorities may declare a shorter window as a public commitment to faster response. Authorities may declare a longer window only with explicit justification recorded in the Mechanism Record.
 
 ---
 

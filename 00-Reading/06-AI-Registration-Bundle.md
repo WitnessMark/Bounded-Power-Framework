@@ -337,11 +337,11 @@ Handing back a script, only the YAML, or a partial record — when the full reco
    - **Date field handling on re-evaluation.** `registered_date` never changes — it is the immutable date the record first entered the registry. `last_reviewed_date` always moves to today on any review, even one that finds no changes (this distinguishes "checked and stable" from "never re-checked"). `snapshot_date` moves to today only if the body content is materially updated. `record_version` increments only if the body content is materially updated (v1 → v2). A review that finds no changes updates only `last_reviewed_date`.
    - If a substantive update is warranted, the update is recorded inside the file per the Registry Charter's append-only convention — a dated note in the record describing what changed and why, with prior versions preserved in git history.
 
-## A note about Violation Reports
+## A note about Witness Reports
 
-If the user's interest is in documenting a specific incident (something the authority did, failed to do, or threatened to do on a specific date) rather than analyzing the authority's overall structure, the appropriate artifact is a Violation Report, not a Mechanism Record. Violation Reports are shorter, focused on a single incident, and use a different form (canonical path `02-Forms/02-Stop-Trigger.md`).
+If the user's interest is in documenting a specific incident (something the authority did, failed to do, or threatened to do on a specific date) rather than analyzing the authority's overall structure, the appropriate artifact is a Witness Report, not a Mechanism Record. Witness Reports are shorter, focused on a single incident, and use a different form (canonical path `02-Forms/02-Witness-Report.md`).
 
-Do not ask the user which they want. Default to a **Mechanism Record** whenever the user has named an authority to analyze. Produce a **Violation Report** instead only when the user has explicitly asked for one, or has clearly described a single dated incident and nothing broader. If it is genuinely ambiguous, produce the Mechanism Record and add an `ANNOTATION` at the top noting that a Violation Report may fit better, and why. Note that this bundle contains only the Registration Form (for Mechanism Records), not the Violation Report form. So: if you have access to the repository, produce a Violation Report by working from `02-Forms/02-Stop-Trigger.md`. If you are working only from this bundle — the common case, where the file was pasted or attached with no repository access — do **not** attempt a Violation Report from a form you cannot see; instead produce the Mechanism Record and add an `ANNOTATION` at the top stating that a Violation Report may be the better fit and can be produced from `02-Forms/02-Stop-Trigger.md` in the repository.
+Do not ask the user which they want. Default to a **Mechanism Record** whenever the user has named an authority to analyze. Produce a **Witness Report** instead only when the user has explicitly asked for one, or has clearly described a single dated incident and nothing broader. If it is genuinely ambiguous, produce the Mechanism Record and add an `ANNOTATION` at the top noting that a Witness Report may fit better, and why. Note that this bundle contains only the Registration Form (for Mechanism Records), not the Witness Report form. So: if you have access to the repository, produce a Witness Report by working from `02-Forms/02-Witness-Report.md`. If you are working only from this bundle — the common case, where the file was pasted or attached with no repository access — do **not** attempt a Witness Report from a form you cannot see; instead produce the Mechanism Record and add an `ANNOTATION` at the top stating that a Witness Report may be the better fit and can be produced from `02-Forms/02-Witness-Report.md` in the repository.
 
 ---
 
@@ -903,7 +903,7 @@ Alternative Interpretation (optional):
 >
 > *Example of an unmeasurable threshold:* "If enforcement becomes unfair." Untestable, judgment-dependent, cannot trigger anything reliably.
 >
-> *Example of "not applicable" done well:* "Bodily harm — not applicable. The Bureau's authority is limited to civil citations, vehicle immobilization, and towing. None of these actions involve direct physical contact with persons. If a stop trigger contests this, the contesting party may file a Challenge under SCBP-08." Justified, structural, appealable.
+> *Example of "not applicable" done well:* "Bodily harm — not applicable. The Bureau's authority is limited to civil citations, vehicle immobilization, and towing. None of these actions involve direct physical contact with persons. If a witness report contests this, the contesting party may file a Challenge under SCBP-08." Justified, structural, appealable.
 
 ```
 4.1 — Bodily harm threshold:
@@ -1542,7 +1542,7 @@ Alternative Interpretation (optional):
        SCBP-09 §II ceiling; sets the aggregate_threshold_contestability flag):
 
 10.9 — Response time window:
-       Days from a stop trigger filing to required public response: ___
+       Days from a witness report filing to required public response: ___
        Min 7, max 90, default 30 per SCBP-09 §III.
 
 10.10 — Response window justification (required if longer than 30
@@ -1585,7 +1585,7 @@ Alternative Interpretation (optional):
        [ ] Committed
 
 11.5 — Stop event log:
-       All stop triggers filed against this authority, all responses,
+       All witness reports filed against this authority, all responses,
        and all findings will be permanently recorded in the public
        Mechanism Record.
        [ ] Acknowledged (note: this is a registry-side commitment,
@@ -2110,7 +2110,7 @@ Every Mechanism Record must also declare `produced_by` (`authority`, `ai`, or `h
 
 ## Section II — Aggregate Trigger Threshold
 
-The aggregate trigger threshold defines the number of independent stop triggers, filed within a defined time window against a single authority, that automatically initiate an aggregation review under R34. A record that declares its aggregate threshold at or near the ceiling sets `aggregate_threshold_contestability: high`, mirroring its §10.8 justification, so ceiling-positioned thresholds are queryable and distinguishable from floor-positioned ones at the same numerical value.
+The aggregate trigger threshold defines the number of independent witness reports, filed within a defined time window against a single authority, that automatically initiate an aggregation review under R34. A record that declares its aggregate threshold at or near the ceiling sets `aggregate_threshold_contestability: high`, mirroring its §10.8 justification, so ceiling-positioned thresholds are queryable and distinguishable from floor-positioned ones at the same numerical value.
 
 Authorities declare their aggregate threshold at registration. The threshold must be expressed as `X triggers in Y days`.
 
@@ -2144,7 +2144,7 @@ The 90-day window above is the structural default. Authorities may declare diffe
 
 ## Section III — Response Time Window
 
-The response time window defines how long the authority has to respond publicly after a stop trigger is filed against it.
+The response time window defines how long the authority has to respond publicly after a witness report is filed against it.
 
 ### Floor and ceiling
 

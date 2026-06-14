@@ -261,7 +261,7 @@ Threshold: any policy change with substantial cumulative effects (formulary rest
 - *Restrictions on member communication with providers about coverage:* — finding
 - *Provider gag clauses* (historical concern; addressed by federal law but persistent practice in some configurations) — finding for each documented instance
 - *Restrictions on patient sharing of denial information:* — review
-- *Suppression of mental-health-parity violation reporting:* — finding
+- *Suppression of mental-health-parity witness reporting:* — finding
 
 **4.6 Informational sovereignty threshold:**
 - HIPAA violations — finding per applicable law

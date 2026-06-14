@@ -320,7 +320,7 @@ Alternative Interpretation (optional):
 >
 > *Example of an unmeasurable threshold:* "If enforcement becomes unfair." Untestable, judgment-dependent, cannot trigger anything reliably.
 >
-> *Example of "not applicable" done well:* "Bodily harm — not applicable. The Bureau's authority is limited to civil citations, vehicle immobilization, and towing. None of these actions involve direct physical contact with persons. If a stop trigger contests this, the contesting party may file a Challenge under SCBP-08." Justified, structural, appealable.
+> *Example of "not applicable" done well:* "Bodily harm — not applicable. The Bureau's authority is limited to civil citations, vehicle immobilization, and towing. None of these actions involve direct physical contact with persons. If a witness report contests this, the contesting party may file a Challenge under SCBP-08." Justified, structural, appealable.
 
 ```
 4.1 — Bodily harm threshold:
@@ -959,7 +959,7 @@ Alternative Interpretation (optional):
        SCBP-09 §II ceiling; sets the aggregate_threshold_contestability flag):
 
 10.9 — Response time window:
-       Days from a stop trigger filing to required public response: ___
+       Days from a witness report filing to required public response: ___
        Min 7, max 90, default 30 per SCBP-09 §III.
 
 10.10 — Response window justification (required if longer than 30
@@ -1002,7 +1002,7 @@ Alternative Interpretation (optional):
        [ ] Committed
 
 11.5 — Stop event log:
-       All stop triggers filed against this authority, all responses,
+       All witness reports filed against this authority, all responses,
        and all findings will be permanently recorded in the public
        Mechanism Record.
        [ ] Acknowledged (note: this is a registry-side commitment,

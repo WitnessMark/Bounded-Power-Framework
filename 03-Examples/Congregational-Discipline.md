@@ -234,7 +234,7 @@ Religious institutions face a structural challenge in providing formal stop path
 
 | Metric | Source | Role | Public? |
 |---|---|---|---|
-| Doctrinal violation reports | Member or leader complaints | Initial investigation trigger | No (confidential) |
+| Doctrinal witness reports | Member or leader complaints | Initial investigation trigger | No (confidential) |
 | Hearing testimony | Council proceedings | Determination | Aggregate yes; individual no |
 | Past disciplinary record | Council records | Pattern of conduct | Aggregate yes |
 | Doctrinal interpretation | Leadership / scripture | Standard against which conduct evaluated | Doctrine published; specific interpretations no |

@@ -184,19 +184,19 @@ To analyze a class of authority (e.g., all police departments in a state, all ho
 
 ---
 
-## Filing a Stop Trigger (Violation Report)
+## Filing a Witness Report
 
-A Mechanism Record and a Stop Trigger are two halves of the same picture, not an either/or:
+A Mechanism Record and a Witness Report are two halves of the same picture, not an either/or:
 
 - A **Mechanism Record** (what this guide produces) analyzes *how an authority is structured* — its scope, harms, stop paths, and oversight gaps.
-- A **Stop Trigger / Violation Report** documents *a specific incident* — something the authority did, failed to do, or threatened to do.
+- A **Witness Report** documents *a specific incident* — something the authority did, failed to do, or threatened to do.
 
-**Where the directions are:** the full how-to and the fill-in template live in the [Stop Trigger / Violation Report Form](../02-Forms/02-Stop-Trigger.md). The protocol behind it is [SCBP-08 — Civic Trigger Protocol](../01-Framework/SCBP-08-Civic-Trigger-Protocol.md). Filed reports live in [04-Registry/Violations/](../04-Registry/Violations/).
+**Where the directions are:** the full how-to and the fill-in template live in the [Witness Report Form](../02-Forms/02-Witness-Report.md). The protocol behind it is [SCBP-08 — Civic Trigger Protocol](../01-Framework/SCBP-08-Civic-Trigger-Protocol.md). Filed reports live in [04-Registry/Witness-Reports/](../04-Registry/Witness-Reports/).
 
-**You can file a Stop Trigger against any authority — with or without a record.** If no Mechanism Record exists yet, you have two good options:
+**You can file a Witness Report against any authority — with or without a record.** If no Mechanism Record exists yet, you have two good options:
 
-- File the Stop Trigger now with `mechanism_id: NONE` — quick, and always allowed.
-- Or, better, **run this inquiry first to create the authority's record**, then reference it from your Stop Trigger. The record's ID — e.g. `SCBP-NNNN-SHPD-OH` — identifies the authority even before the maintainer assigns a number, so it works as a handle right away. The Stop Trigger form walks you through this under "If no record exists yet."
+- File the Witness Report now with `mechanism_id: NONE` — quick, and always allowed.
+- Or, better, **run this inquiry first to create the authority's record**, then reference it from your Witness Report. The record's ID — e.g. `SCBP-NNNN-SHPD-OH` — identifies the authority even before the maintainer assigns a number, so it works as a handle right away. The Witness Report form walks you through this under "If no record exists yet."
 
 If you got this far, you can do either. Both become part of the public record only once accepted, and both then contribute to the same structural picture.
 
