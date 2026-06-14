@@ -1,0 +1,33 @@
+name: Name lint
+
+# Runs the personal-name scan automatically on every change to a record (and on
+# every pull request), so a name can never slip into the registry unnoticed.
+# name_lint.py uses only the Python standard library — no dependencies to install.
+#
+# Result: a green check = no personal names found; a red X = a name to review.
+# Click the red X to see which record and which line. Fix it by replacing the
+# name with a role/title (rule 5.5), or — if it is a building/company namesake or
+# a published case-law citation — add that exact string to ALLOWLIST in
+# 05-Reference/Tools/name_lint.py.
+
+on:
+  push:
+    paths:
+      - '04-Registry/**'
+      - '05-Reference/Tools/name_lint.py'
+  pull_request:
+    paths:
+      - '04-Registry/**'
+      - '05-Reference/Tools/name_lint.py'
+  workflow_dispatch:
+
+jobs:
+  name-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Scan records for personal names (rule 5.5 — no natural persons named)
+        run: python 05-Reference/Tools/name_lint.py 04-Registry
