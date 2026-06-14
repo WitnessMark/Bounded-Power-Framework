@@ -186,6 +186,7 @@ Parts 2–5 of this bundle contain everything you need:
    - **Do not invent thresholds or commitments.** In a third-party record every §4 threshold, stop path, and justification is your reconstruction, not the authority's commitment. Mark reconstructed thresholds as candidates and rely on `produced_by: ai` to signal authorship; never present a reconstructed value as something the authority has declared.
    - **Verify cross-references.** Before referencing another record (`SCBP-REG-NNNN`), confirm against the registry as filed what that record actually covers. If you cannot see the registry, do not assert specifics about other records — name which references you could not verify so a maintainer can check them.
    - **Re-ground at scale.** After every third record in a session, and after any context compaction or session resume, re-read SCBP-04 and confirm your accumulating practice still matches the binding rules rather than a fluent drift from them. Set `production_continuity` to `compacted` or `session_resumed` if either occurred.
+   - **Geounded tags.** Every statute number, case citation, docket, date, dollar figure, and proper-noun fact must be tagged Grounded with the source it came from, or Asserted. If you cannot point to a source you actually saw, it is Asserted — never Grounded. A reader treats Asserted factual claims as unverified by default. When in doubt, downgrade to Asserted or write UNKNOWN.
 
 7. **Run a self-verification pass before declaring done.** Confirm:
    - All 13 sections present
