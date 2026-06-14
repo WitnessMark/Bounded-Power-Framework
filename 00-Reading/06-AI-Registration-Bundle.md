@@ -59,11 +59,11 @@ generated bundle.
 
 `>
 > *Build provenance (SHA-256 of FULL canonical sources, first 12 hex):*
->   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `41329a9a2e4c`
+>   - Part 1 shell `05-Reference/Tools/bundle-part1-shell.md` — `90042d95f996`
 >   - `05-Reference/02-Registry-Governance/02-Registration-Process-Methodology.md` — `291fa8ff85fb`
->   - `02-Forms/01-Registration.md` — `1da2b1ba2314`
+>   - `02-Forms/01-Registration.md` — `2ce71dd8b5d8`
 >   - `01-Framework/SCBP-04-Structural-Constitution.md` — `299690edae59`
->   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `261e339b7160``
+>   - `01-Framework/SCBP-09-Registry-Acceptance-Standards.md` — `c7ae0ae78085``
 
 ---
 
