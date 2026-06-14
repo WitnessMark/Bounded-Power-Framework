@@ -103,7 +103,8 @@ don't apply.
 ```
 ---
 vr_id: SCBP-VR-{IDENTIFIER}-{YYYY-MM-DD}
-mechanism_id: SCBP-REG-#### | NONE
+mechanism_id: SCBP-REG-#### | SCBP-NNNN-{SUFFIX} (pending record) | NONE
+pending_record_issue: #<issue number if you opened one> | NONE
 authority_name: [The authority being reported]
 trigger_class: tripwire | challenge        # see Section 2
 incident_date: YYYY-MM-DD
@@ -119,10 +120,13 @@ status: ongoing | resolved | unknown
 
 # Violation Report — [Authority Name] — [Incident Date]
 
-## SECTION 1 — The authority
-- Authority name:
-- Location / jurisdiction:
-- Mechanism Record reference: [SCBP-REG-####, or NONE]
+## SECTION 1 — The authority (identify it precisely — you are attesting to this)
+- Full legal name:
+- Common name / acronym (e.g., SHPD):
+- Jurisdiction — country / region (state) / locality:
+- Address or official URL:
+- Mechanism Record reference: [SCBP-REG-#### if one exists; or the pending record ID
+  SCBP-NNNN-{SUFFIX}, e.g. SCBP-NNNN-SHPD-OH; or NONE — see "If no record exists yet" below]
 
 ## SECTION 2 — Trigger class
 Mark one (see SCBP-08 §I):
@@ -229,11 +233,31 @@ registry automatically initiates an Aggregate-class review. With no Mechanism Re
 no declared threshold — affected stakeholders may convene a review at any count, and the
 absence of a threshold is itself a finding under R69 (burden of proof on the authority).
 
-## Filing against an authority with no Mechanism Record
+## If no record exists yet for this authority
 
-You can still file. Use `mechanism_id: NONE` and include whatever identifying detail you have.
-The report cites SCBP-04 rules directly. The absence of a Mechanism Record is itself a
-structural finding: the authority operates without disclosed scope, thresholds, or stop paths.
+**You can still file immediately** — use `mechanism_id: NONE`. The report cites SCBP-04 rules
+directly, and the absence of a record is itself a structural finding: the authority operates
+without disclosed scope, thresholds, or stop paths.
+
+**But creating the record first makes your report much stronger — and it's encouraged.** A
+Mechanism Record pins down exactly *which* authority this is — which "police force," in which
+jurisdiction — attested by you, and it lets future reports aggregate against it. If you got
+this far on GitHub, you can do this:
+
+1. Follow the **Citizen Inquiry Guide** (`../00-Reading/05-Citizen-Inquiry-Guide.md`). It
+   walks you through using the **AI Registration Bundle**
+   (`../00-Reading/06-AI-Registration-Bundle.md`) to generate the record from public sources.
+2. The record's filename is `SCBP-NNNN-{SUFFIX}.md` — e.g. `SCBP-NNNN-SHPD-OH.md`. **You do
+   not assign a number — leave `NNNN` exactly as written.** The descriptive suffix (`SHPD-OH`)
+   already identifies the authority, so the ID works as a handle even before a number exists.
+3. Submit the record as a GitHub issue (or pull request).
+4. In your Stop Trigger, set `mechanism_id: SCBP-NNNN-SHPD-OH (pending record)` and, if you
+   opened an issue, fill in `pending_record_issue: #<issue number>`.
+5. The maintainer assigns the real `SCBP-REG-####` when the record is filed and links your
+   Stop Trigger to it (the authority-after-citizen rule).
+
+The bundle enforces public-sources-only and the no-names rule, so a record you generate
+follows the same discipline as every other record in the registry.
 
 ---
 
