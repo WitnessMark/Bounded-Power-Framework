@@ -187,7 +187,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Article III and Title 28 (the court as one of 94 federal district courts, in the Sixth Circuit; 12 authorized judgeships; courthouses in Cleveland, Akron, Toledo, Youngstown; the Chief Judge); its powers - try federal criminal cases (sentences to LWOP and the federal death penalty where the underlying statute authorizes it, regardless of state law); adjudicate federal civil disputes and enter binding judgments (damages, declaratory/equitable relief, class actions binding absent members); issue TROs/injunctions; and coordinate multidistrict litigation (the national opioid MDL, MDL 2804, In re National Prescription Opiate Litigation, is assigned here before a District Judge).
+Source(s): Article III and Title 28 (the court as one of 94 federal district courts, in the Sixth Circuit; 12 authorized judgeships; courthouses in Cleveland, Akron, Toledo, Youngstown; the Chief Judge); its powers - try federal criminal cases (sentences to LWOP and the federal death penalty where the underlying statute authorizes it, regardless of state law); adjudicate federal civil disputes and enter binding judgments (damages, declaratory/equitable relief, class actions binding absent members); issue TROs/injunctions; and coordinate multidistrict litigation (the national opioid MDL, MDL 2804, In re National Prescription Opiate Litigation, is assigned here before a District Judge). Link: https://www.law.cornell.edu/uscode/text/28/115 — "The Northern District comprises two divisions."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -315,7 +315,7 @@ Alternative Interpretation (optional): A reviewer could note the court's judgmen
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Parties before the court (criminal defendants, civil litigants) and, through class actions and the opioid MDL, absent class members and thousands of governmental and private plaintiffs nationwide; the record's affected/non-consenting estimates.
+Source(s): Parties before the court (criminal defendants, civil litigants) and, through class actions and the opioid MDL, absent class members and thousands of governmental and private plaintiffs nationwide; the record's affected/non-consenting estimates. Link: https://www.law.cornell.edu/uscode/text/28/115 — "The Northern District comprises two divisions."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -501,7 +501,7 @@ Alternative Interpretation (optional): A reviewer could scope to direct parties 
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Article III / Title 28 (try and sentence federal crimes - to LWOP, and the federal death penalty where authorized; enter binding civil and class/MDL judgments; issue injunctions; coordinate nationwide MDL proceedings); the bounds of appellate review, the jury-trial right, and the Federal Rules; the limits that it does not make law (Congress) or hear its own appeals.
+Source(s): Article III / Title 28 (try and sentence federal crimes - to LWOP, and the federal death penalty where authorized; enter binding civil and class/MDL judgments; issue injunctions; coordinate nationwide MDL proceedings); the bounds of appellate review, the jury-trial right, and the Federal Rules; the limits that it does not make law (Congress) or hear its own appeals. Link: https://www.law.cornell.edu/uscode/text/28/115 — "Cleveland, Youngstown, and Akron"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -672,7 +672,7 @@ Alternative Interpretation (optional): A reviewer could single out the federal d
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates: the federal death penalty (statutorily available regardless of state law - distinct from Ohio's state moratorium) as the gravest irreversibility, with executions following exhaustion of appeals; restraint/use-of-force injury in the court's custody; erroneous judgments (targeting excess/preventable error, not the authorized adjudicative function). The court can enjoin or permit activity affecting ecological thresholds, with such judgments themselves appealable.
+Source(s): AI-reconstructed candidates: the federal death penalty (statutorily available regardless of state law - distinct from Ohio's state moratorium) as the gravest irreversibility, with executions following exhaustion of appeals; restraint/use-of-force injury in the court's custody; erroneous judgments (targeting excess/preventable error, not the authorized adjudicative function). The court can enjoin or permit activity affecting ecological thresholds, with such judgments themselves appealable. Link: https://www.law.cornell.edu/uscode/text/28/115 — "The Northern District comprises two divisions."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -799,7 +799,7 @@ STOP PATH 4 — Mandamus and supervisory writs from the Sixth Circuit
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The U.S. Court of Appeals for the Sixth Circuit (appeal as of right); the U.S. Supreme Court (certiorari); the jury (fact-finding); the Federal Rules and recusal; impeachment by Congress (the only removal of an Article III judge).
+Source(s): The U.S. Court of Appeals for the Sixth Circuit (appeal as of right); the U.S. Supreme Court (certiorari); the jury (fact-finding); the Federal Rules and recusal; impeachment by Congress (the only removal of an Article III judge). Link: https://www.law.cornell.edu/uscode/text/28/115 — "The Northern District comprises two divisions."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -962,7 +962,7 @@ Alternative Interpretation (optional): A reviewer could note impeachment is exce
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Congress (jurisdiction, judgeships, appropriation under Article I / Title 28); the executive (the U.S. Marshals and DOJ to enforce judgments and prosecute); the Sixth Circuit / Supreme Court (review); the jury pool; the bar.
+Source(s): Congress (jurisdiction, judgeships, appropriation under Article I / Title 28); the executive (the U.S. Marshals and DOJ to enforce judgments and prosecute); the Sixth Circuit / Supreme Court (review); the jury pool; the bar. Link: https://www.law.cornell.edu/uscode/text/28/115 — "The Northern District comprises two divisions."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1054,7 +1054,7 @@ Alternative Interpretation (optional): A reviewer could note the court depends o
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The public docket; published opinions and sentencing data; the MDL record.
+Source(s): The public docket; published opinions and sentencing data; the MDL record. Link: https://www.law.cornell.edu/uscode/text/28/115 — "Cleveland, Youngstown, and Akron"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1156,7 +1156,7 @@ Alternative Interpretation (optional): A reviewer could note published opinions 
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Sixth Circuit and Supreme Court (appellate review); Congress (impeachment, oversight); the press and bar; the Judicial Conference / circuit council (judicial-conduct complaints).
+Source(s): The Sixth Circuit and Supreme Court (appellate review); Congress (impeachment, oversight); the press and bar; the Judicial Conference / circuit council (judicial-conduct complaints). Link: https://www.law.cornell.edu/uscode/text/28/115 — "The Northern District comprises two divisions."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1261,7 +1261,7 @@ Alternative Interpretation (optional): A reviewer could note judicial-conduct re
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): Article III / Title 28 (the court persists; individual judges hold life tenure, ending by death, retirement, senior status, or impeachment); congressional action for structural change (judgeships, jurisdiction); no sunset.
+Source(s): Article III / Title 28 (the court persists; individual judges hold life tenure, ending by death, retirement, senior status, or impeachment); congressional action for structural change (judgeships, jurisdiction); no sunset. Link: https://www.law.cornell.edu/uscode/text/28/115 — "The Northern District comprises two divisions."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

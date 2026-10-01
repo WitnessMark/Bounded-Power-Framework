@@ -109,7 +109,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The Centers for Medicare & Medicaid Services (an HHS agency; the Administrator) administering Medicare and overseeing state Medicaid/CHIP and the ACA Marketplace; framework - the Social Security Act (Titles XVIII Medicare, XIX Medicaid, XXI CHIP), the ACA, 42 CFR; functionally it sets conditions of participation, reimbursement methods/rates, and binding program rules, and can deny/suspend reimbursement, impose conditions, and exclude providers from federal health programs; it covers ~160 million people.
+Source(s): The Centers for Medicare & Medicaid Services (an HHS agency; the Administrator) administering Medicare and overseeing state Medicaid/CHIP and the ACA Marketplace; framework - the Social Security Act (Titles XVIII Medicare, XIX Medicaid, XXI CHIP), the ACA, 42 CFR; functionally it sets conditions of participation, reimbursement methods/rates, and binding program rules, and can deny/suspend reimbursement, impose conditions, and exclude providers from federal health programs; it covers ~160 million people. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -162,7 +162,7 @@ Alternative Interpretation (optional): A reviewer could split CMS into per-progr
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The ~160 million Medicare/Medicaid/CHIP/Marketplace beneficiaries, plus the providers, facilities, insurers, and contractors it pays and regulates; the record's estimates.
+Source(s): The ~160 million Medicare/Medicaid/CHIP/Marketplace beneficiaries, plus the providers, facilities, insurers, and contractors it pays and regulates; the record's estimates. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -222,7 +222,7 @@ Alternative Interpretation (optional): A reviewer could distinguish beneficiarie
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The Social Security Act / ACA (set conditions of participation, reimbursement methods and rates, and binding program rules; deny/suspend reimbursement; exclude providers from federal programs; and, under the IRA, negotiate Medicare drug prices); the bounds of the statutes, congressional appropriation, the APA rulemaking process, and the courts; the limits that it does not legislate (Congress) or itself deliver care.
+Source(s): The Social Security Act / ACA (set conditions of participation, reimbursement methods and rates, and binding program rules; deny/suspend reimbursement; exclude providers from federal programs; and, under the IRA, negotiate Medicare drug prices); the bounds of the statutes, congressional appropriation, the APA rulemaking process, and the courts; the limits that it does not legislate (Congress) or itself deliver care. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -308,7 +308,7 @@ Alternative Interpretation (optional): A reviewer could rank provider exclusion 
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates: coverage/eligibility changes reducing access (e.g., the 2025 OBBBA Medicaid work-requirement and eligibility changes; the expiration of ACA enhanced premium tax credits, projected to affect millions); reimbursement/exclusion decisions that destabilize providers or access; and the indirect effects of its pricing benchmarks on the whole market.
+Source(s): AI-reconstructed candidates: coverage/eligibility changes reducing access (e.g., the 2025 OBBBA Medicaid work-requirement and eligibility changes; the expiration of ACA enhanced premium tax credits, projected to affect millions); reimbursement/exclusion decisions that destabilize providers or access; and the indirect effects of its pricing benchmarks on the whole market. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -371,7 +371,7 @@ STOP PATH 3 — Executive/independent oversight
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Congress (the authorizing statutes and appropriations - the OBBBA and IRA are recent examples); the courts (APA review; a noted setback to CMS's Medicare Advantage audit effort); HHS and OMB; the notice-and-comment rulemaking process; and provider/beneficiary administrative appeals.
+Source(s): Congress (the authorizing statutes and appropriations - the OBBBA and IRA are recent examples); the courts (APA review; a noted setback to CMS's Medicare Advantage audit effort); HHS and OMB; the notice-and-comment rulemaking process; and provider/beneficiary administrative appeals. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -439,7 +439,7 @@ Alternative Interpretation (optional): A reviewer could note CMS's direction shi
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Congress (authority and appropriations); the states (which administer Medicaid under CMS oversight); the providers/insurers/contractors that deliver and process care; the Treasury; the data and payment systems.
+Source(s): Congress (authority and appropriations); the states (which administer Medicaid under CMS oversight); the providers/insurers/contractors that deliver and process care; the Treasury; the data and payment systems. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -486,7 +486,7 @@ Alternative Interpretation (optional): A reviewer could note CMS depends on the 
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Enrollment and spending data; payment rates and the Medicare Trustees report; quality/conditions-of-participation metrics; drug-negotiation outcomes; audit findings.
+Source(s): Enrollment and spending data; payment rates and the Medicare Trustees report; quality/conditions-of-participation metrics; drug-negotiation outcomes; audit findings. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -543,7 +543,7 @@ Alternative Interpretation (optional): A reviewer could note the Trustees' solve
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Congress (and the GAO, CBO, HHS OIG, MedPAC/MACPAC); the courts; the states; providers and beneficiaries; the press.
+Source(s): Congress (and the GAO, CBO, HHS OIG, MedPAC/MACPAC); the courts; the states; providers and beneficiaries; the press. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -598,7 +598,7 @@ Alternative Interpretation (optional): A reviewer could note the specialized adv
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): CMS persists under the Social Security Act; the Administrator turns over by appointment; programs are continuously re-authorized and re-appropriated (and reshaped, as by the OBBBA); structural change requires congressional action; no sunset.
+Source(s): CMS persists under the Social Security Act; the Administrator turns over by appointment; programs are continuously re-authorized and re-appropriated (and reshaped, as by the OBBBA); structural change requires congressional action; no sunset. Link: https://www.cms.gov/about-cms — "provides health coverage to more than 160 million through Medicare, Medicaid, the Children"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

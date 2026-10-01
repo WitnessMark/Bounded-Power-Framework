@@ -158,7 +158,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The Golden Gate Bridge, Highway and Transportation District (a California special district created by the Golden Gate Bridge and Highway District Act, 1928; renamed 1969 when regional transit was added; ~19-member Board representing San Francisco and five North Bay counties); it owns/operates/maintains/finances the Golden Gate Bridge (US-101), sets the toll by Board ordinance, collects southbound only (northbound and pedestrian/bicycle free), runs all-electronic tolling (since March 2013; FasTrak, pay-by-plate, or invoice to the registered owner), and operates Golden Gate Transit (bus) and Golden Gate Ferry.
+Source(s): The Golden Gate Bridge, Highway and Transportation District (a California special district created by the Golden Gate Bridge and Highway District Act, 1928; renamed 1969 when regional transit was added; ~19-member Board representing San Francisco and five North Bay counties); it owns/operates/maintains/finances the Golden Gate Bridge (US-101), sets the toll by Board ordinance, collects southbound only (northbound and pedestrian/bicycle free), runs all-electronic tolling (since March 2013; FasTrak, pay-by-plate, or invoice to the registered owner), and operates Golden Gate Transit (bus) and Golden Gate Ferry. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "The District was incorporated on December 4, 1928, as the Golden Gate Bridge and Highway District"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -236,7 +236,7 @@ Alternative Interpretation (optional): A reviewer could split the bridge-toll an
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Every southbound vehicle's registered owner (toll and penalty liability) and the transit riders the District serves; the record's affected/non-consenting estimates.
+Source(s): Every southbound vehicle's registered owner (toll and penalty liability) and the transit riders the District serves; the record's affected/non-consenting estimates. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "The District's primary revenue source is tolling on the southbound lanes of the Golden Gate Bridge."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -351,7 +351,7 @@ Alternative Interpretation (optional): A reviewer could distinguish toll-payers 
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The District's toll/transit authority (set and collect the toll by ordinance; image license plates and bill registered owners; escalate unpaid tolls through penalties - roughly $25, then $70 - to a California DMV registration hold and collections; operate regional transit); the bounds of the Board's ordinance process, California law, the BATA/DMV-coordinated penalty framework (incl. a first-time waiver), and the courts.
+Source(s): The District's toll/transit authority (set and collect the toll by ordinance; image license plates and bill registered owners; escalate unpaid tolls through penalties - roughly $25, then $70 - to a California DMV registration hold and collections; operate regional transit); the bounds of the Board's ordinance process, California law, the BATA/DMV-coordinated penalty framework (incl. a first-time waiver), and the courts. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "The District's primary revenue source is tolling on the southbound lanes of the Golden Gate Bridge."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -485,7 +485,7 @@ Alternative Interpretation (optional): A reviewer could note the penalty/registr
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates: escalating toll penalties and the DMV registration hold operating against registered owners (incl. out-of-state owners, or where invoices reach an old address) - a financial-coercion pathway; license-plate imaging and registered-owner data (the informational dimension of all-electronic tolling); transit-service decisions. The toll funds capital projects including seismic retrofit and a suicide-deterrent net.
+Source(s): AI-reconstructed candidates: escalating toll penalties and the DMV registration hold operating against registered owners (incl. out-of-state owners, or where invoices reach an old address) - a financial-coercion pathway; license-plate imaging and registered-owner data (the informational dimension of all-electronic tolling); transit-service decisions. The toll funds capital projects including seismic retrofit and a suicide-deterrent net. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "The District's primary revenue source is tolling on the southbound lanes of the Golden Gate Bridge."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -582,7 +582,7 @@ STOP PATH 3 — External land, highway, and waterway authorities with jurisdicti
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Board's public ordinance process; California law and the legislative/regulatory framework for districts; the toll-violation appeal and first-time-waiver process; the courts; the BATA/DMV coordination rules.
+Source(s): The Board's public ordinance process; California law and the legislative/regulatory framework for districts; the toll-violation appeal and first-time-waiver process; the courts; the BATA/DMV coordination rules. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "The District was incorporated on December 4, 1928, as the Golden Gate Bridge and Highway District"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -699,7 +699,7 @@ Alternative Interpretation (optional): A reviewer could note the waiver/appeal p
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Its enabling act and the Board; toll and transit revenue (and the bond market) for the bridge and transit; the California DMV (registered-owner data and registration holds); BATA/FasTrak systems; Caltrans (US-101 is a state highway); the five-county/San Francisco constituency.
+Source(s): Its enabling act and the Board; toll and transit revenue (and the bond market) for the bridge and transit; the California DMV (registered-owner data and registration holds); BATA/FasTrak systems; Caltrans (US-101 is a state highway); the five-county/San Francisco constituency. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "the Golden Gate Bridge, the Golden Gate Ferry system and the Golden Gate Transit system"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -758,7 +758,7 @@ Alternative Interpretation (optional): A reviewer could note the District depend
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The toll schedule and traffic/transit ridership data; toll-evasion and penalty data; the capital program.
+Source(s): The toll schedule and traffic/transit ridership data; toll-evasion and penalty data; the capital program. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "The District's primary revenue source is tolling on the southbound lanes of the Golden Gate Bridge."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -824,7 +824,7 @@ Alternative Interpretation (optional): A reviewer could note toll/transit cross-
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Board and its constituent counties; California oversight; the courts; BATA/MTC (regional toll coordination); the press.
+Source(s): The Board and its constituent counties; California oversight; the courts; BATA/MTC (regional toll coordination); the press. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "the Golden Gate Bridge, the Golden Gate Ferry system and the Golden Gate Transit system"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -904,7 +904,7 @@ Alternative Interpretation (optional): A reviewer could note regional toll coord
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The District persists under its enabling act; the Board turns over by appointment from the constituent jurisdictions; the toll continues as long as bridge/transit financing requires (it has long outlasted the original construction debt); California legislative action for structural change; no sunset.
+Source(s): The District persists under its enabling act; the Board turns over by appointment from the constituent jurisdictions; the toll continues as long as bridge/transit financing requires (it has long outlasted the original construction debt); California legislative action for structural change; no sunset. Link: https://en.wikipedia.org/wiki/Golden_Gate_Bridge%2C_Highway_and_Transportation_District — "at which time it was given its current name"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

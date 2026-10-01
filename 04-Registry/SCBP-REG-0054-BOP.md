@@ -113,7 +113,7 @@ ANNOTATION: Scoping decision. BOP is a single federal authority that wields seve
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): 18 U.S.C. ch. 303 (§4042 duties; §3621 designation; §3624 release/earned-time; §3582(c)(1)(A) compassionate release); the First Step Act (2018); the Federal Prison Oversight Act (2024, DOJ OIG inspection + Federal Prison Ombudsman); CRIPA; PREA (28 C.F.R. Part 115); 28 C.F.R. Parts 500-599; BOP's scale - ~160,000 in custody across ~121 facilities, ~36,000 staff, ~$8B+ budget; the Director (sworn April 2025).
+Source(s): 18 U.S.C. ch. 303 (§4042 duties; §3621 designation; §3624 release/earned-time; §3582(c)(1)(A) compassionate release); the First Step Act (2018); the Federal Prison Oversight Act (2024, DOJ OIG inspection + Federal Prison Ombudsman); CRIPA; PREA (28 C.F.R. Part 115); 28 C.F.R. Parts 500-599; BOP's scale - ~160,000 in custody across ~121 facilities, ~36,000 staff, ~$8B+ budget; the Director (sworn April 2025). Link: https://www.law.cornell.edu/uscode/text/18/4042 — "have charge of the management and regulation of all Federal penal and correctional institutions"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -164,7 +164,7 @@ Alternative Interpretation (optional): A reviewer could decompose BOP into per-i
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The ~160,000 federally sentenced and pretrial persons in BOP custody (and, indirectly, their families and communities); the record's affected/non-consenting estimates.
+Source(s): The ~160,000 federally sentenced and pretrial persons in BOP custody (and, indirectly, their families and communities); the record's affected/non-consenting estimates. Link: https://www.law.cornell.edu/uscode/text/18/4042 — "provide suitable quarters and provide for the safekeeping, care, and subsistence of all persons charged with or convicted of offenses against the United States"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -230,7 +230,7 @@ ANNOTATION: Below are exclusions derivable from statute, regulation, and court d
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): 18 U.S.C. ch. 303 / BOP regulations (confine and designate; set/enforce conditions of confinement; impose discipline - good-time loss, segregation, higher-security transfer; provide/contract in-custody healthcare; compute sentences and First Step Act earned-time; place in RRC/home confinement; and use force, incl. lethal force, to prevent escape or maintain security); the bounds of the federal constitutional/PREA/CRIPA floor; the limits that it does not impose the sentence (the courts) or legislate (Congress).
+Source(s): 18 U.S.C. ch. 303 / BOP regulations (confine and designate; set/enforce conditions of confinement; impose discipline - good-time loss, segregation, higher-security transfer; provide/contract in-custody healthcare; compute sentences and First Step Act earned-time; place in RRC/home confinement; and use force, incl. lethal force, to prevent escape or maintain security); the bounds of the federal constitutional/PREA/CRIPA floor; the limits that it does not impose the sentence (the courts) or legislate (Congress). Link: https://www.law.cornell.edu/uscode/text/18/4042 — "provide suitable quarters and provide for the safekeeping, care, and subsistence of all persons charged with or convicted of offenses against the United States"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -317,7 +317,7 @@ Candidate threshold (reconstructed): Triggers stop review for:
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates targeting EXCESS harm above the level inherent in lawful custody: non-natural in-custody deaths; use-of-force injury; substantiated PREA staff-on-inmate abuse against the audit baseline; prolonged restrictive housing; discipline without the due-process floor; and healthcare denial/delay. The DOJ Inspector General has repeatedly documented systemic BOP dysfunction (staffing shortages, deteriorating facilities, misconduct), and the 2024 Federal Prison Oversight Act was enacted in response.
+Source(s): AI-reconstructed candidates targeting EXCESS harm above the level inherent in lawful custody: non-natural in-custody deaths; use-of-force injury; substantiated PREA staff-on-inmate abuse against the audit baseline; prolonged restrictive housing; discipline without the due-process floor; and healthcare denial/delay. The DOJ Inspector General has repeatedly documented systemic BOP dysfunction (staffing shortages, deteriorating facilities, misconduct), and the 2024 Federal Prison Oversight Act was enacted in response. Link: https://www.law.cornell.edu/uscode/text/18/4042 — "provide suitable quarters and provide for the safekeeping, care, and subsistence of all persons charged with or convicted of offenses against the United States"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -383,7 +383,7 @@ ANNOTATION: A fifth stop path — congressional appropriations oversight (annual
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Federal civil-rights and habeas review (Bivens-limited §1983-analog claims, §2241 habeas; ADA/Rehabilitation Act; DOJ CRIPA); the sentencing courts and compassionate-release motions (§3582(c)(1)(A)); the DOJ Office of Inspector General and the new Federal Prison Ombudsman (Federal Prison Oversight Act, 2024); Congress; the federal constitutional floor.
+Source(s): Federal civil-rights and habeas review (Bivens-limited §1983-analog claims, §2241 habeas; ADA/Rehabilitation Act; DOJ CRIPA); the sentencing courts and compassionate-release motions (§3582(c)(1)(A)); the DOJ Office of Inspector General and the new Federal Prison Ombudsman (Federal Prison Oversight Act, 2024); Congress; the federal constitutional floor. Link: https://www.law.cornell.edu/uscode/text/18/4042 — "have charge of the management and regulation of all Federal penal and correctional institutions"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -460,7 +460,7 @@ ANNOTATION: These coordination arrangements may, taken together, function as a s
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Congress (18 U.S.C. authority and appropriation); the DOJ (parent) and the U.S. Marshals/courts (which commit the population); contracted healthcare and RRC providers; staffing (a documented strain - pay cuts and a hiring freeze in 2025); the federal constitutional floor.
+Source(s): Congress (18 U.S.C. authority and appropriation); the DOJ (parent) and the U.S. Marshals/courts (which commit the population); contracted healthcare and RRC providers; staffing (a documented strain - pay cuts and a hiring freeze in 2025); the federal constitutional floor. Link: https://www.law.cornell.edu/uscode/text/18/4042 — "have charge of the management and regulation of all Federal penal and correctional institutions"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -510,7 +510,7 @@ ANNOTATION: The First Step Act §610 (P.L. 115-391) requires BJS to publish annu
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Population and capacity data; use-of-force and disciplinary data; PREA audits; in-custody mortality data; First Step Act credit computations; OIG inspection reports.
+Source(s): Population and capacity data; use-of-force and disciplinary data; PREA audits; in-custody mortality data; First Step Act credit computations; OIG inspection reports. Link: https://www.law.cornell.edu/uscode/text/18/4042 — "have charge of the management and regulation of all Federal penal and correctional institutions"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -573,7 +573,7 @@ An external party with no insider access can evaluate, from public sources alone
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The DOJ OIG (and now the Federal Prison Ombudsman); Congress (Judiciary oversight); the federal courts; advocacy organizations; the press.
+Source(s): The DOJ OIG (and now the Federal Prison Ombudsman); Congress (Judiciary oversight); the federal courts; advocacy organizations; the press. Link: https://www.law.cornell.edu/uscode/text/18/4042 — "have charge of the management and regulation of all Federal penal and correctional institutions"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -627,7 +627,7 @@ No public evidence that BOP has rehearsed full dismantling. Partial precedents: 
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): BOP persists under 18 U.S.C. ch. 303; the director turns over by appointment (a pending bill would require Senate confirmation); an individual's custody ends by sentence completion, earned-time/compassionate release, or judicial relief; congressional action for structural change; no sunset.
+Source(s): BOP persists under 18 U.S.C. ch. 303; the director turns over by appointment (a pending bill would require Senate confirmation); an individual's custody ends by sentence completion, earned-time/compassionate release, or judicial relief; congressional action for structural change; no sunset. Link: https://www.law.cornell.edu/uscode/text/18/4042 — "have charge of the management and regulation of all Federal penal and correctional institutions"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

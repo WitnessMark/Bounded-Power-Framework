@@ -101,7 +101,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The Internal Revenue Code (26 U.S.C.); the IRS as the Treasury bureau administering and enforcing the Code; the executive/coordinating layer (bureau-wide policy, sub-regulatory guidance - revenue rulings/procedures/notices, inter-agency information-sharing, budget, reorganizations, supervision of operating divisions).
+Source(s): The Internal Revenue Code (26 U.S.C.); the IRS as the Treasury bureau administering and enforcing the Code; the executive/coordinating layer (bureau-wide policy, sub-regulatory guidance - revenue rulings/procedures/notices, inter-agency information-sharing, budget, reorganizations, supervision of operating divisions). Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -150,7 +150,7 @@ Alternative Interpretation (optional): A reviewer could mark "both," counting th
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): All U.S. taxpayers and filers (individuals and entities) subject to the Internal Revenue Code; the record's affected/non-consenting estimates.
+Source(s): All U.S. taxpayers and filers (individuals and entities) subject to the Internal Revenue Code; the record's affected/non-consenting estimates. Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -208,7 +208,7 @@ Alternative Interpretation (optional): A reviewer could scope to those subject t
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The Code (the executive's direct ceiling - bureau-wide policy and priorities, sub-regulatory guidance, inter-agency arrangements, division leadership, budget, and reorganizations); the operationalized coercive ceiling (audit, assessment, lien, levy, seizure, summons, criminal referral, penalties) handed off to the per-instrument records; the limits that it does not write tax law (Congress) or adjudicate disputes (the Tax Court/courts).
+Source(s): The Code (the executive's direct ceiling - bureau-wide policy and priorities, sub-regulatory guidance, inter-agency arrangements, division leadership, budget, and reorganizations); the operationalized coercive ceiling (audit, assessment, lien, levy, seizure, summons, criminal referral, penalties) handed off to the per-instrument records; the limits that it does not write tax law (Congress) or adjudicate disputes (the Tax Court/courts). Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -273,7 +273,7 @@ ANNOTATION: third-party record; the authority has not made this commitment in fr
          [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — Congressional statutory amendment or appropriations action.**; Federal-court judicial review.**; Treasury Inspector General for Tax Administration (TIGTA) and related oversight bodies.**; none may rely on an emergency/necessity exception (R83).
 
 ```text
-Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers: collection-driven financial distress (bodily-indirect, Collection record); due-process gaps in collection/exam (Examination/Appeals records); 26 U.S.C. § 6103 return-information confidentiality and its breaches (Disclosure & Criminal Investigation records); indefinite retention of return information (Records record).
+Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers: collection-driven financial distress (bodily-indirect, Collection record); due-process gaps in collection/exam (Examination/Appeals records); 26 U.S.C. § 6103 return-information confidentiality and its breaches (Disclosure & Criminal Investigation records); indefinite retention of return information (Records record). Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -333,7 +333,7 @@ Alternative Interpretation (optional): A reviewer could attach more accountabili
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Congress (Article I statutory amendment and appropriations - the bureau cannot block legislation directed at it); federal-court review (U.S. Tax Court, District Courts, Court of Federal Claims, Courts of Appeals, Supreme Court - Article III independence; demonstrated in Center for Taxpayer Rights v. IRS, D.D.C. Nov. 21, 2025, which enjoined the IRS-ICE address-sharing arrangement); the National Taxpayer Advocate and the IRS Independent Office of Appeals; the Taxpayer Bill of Rights (26 U.S.C. § 7803(a)(3)).
+Source(s): Congress (Article I statutory amendment and appropriations - the bureau cannot block legislation directed at it); federal-court review (U.S. Tax Court, District Courts, Court of Federal Claims, Courts of Appeals, Supreme Court - Article III independence; demonstrated in Center for Taxpayer Rights v. IRS, D.D.C. Nov. 21, 2025, which enjoined the IRS-ICE address-sharing arrangement); the National Taxpayer Advocate and the IRS Independent Office of Appeals; the Taxpayer Bill of Rights (26 U.S.C. § 7803(a)(3)). Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -394,7 +394,7 @@ Also operating as Type 1 in narrower function: Office of Professional Responsibi
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Congress (the Code, jurisdiction, appropriation); Treasury (the IRS is a Treasury bureau); the operating divisions as Type 1 extensions; the federal courts (to enforce summonses and liens); information systems and inter-agency data flows.
+Source(s): Congress (the Code, jurisdiction, appropriation); Treasury (the IRS is a Treasury bureau); the operating divisions as Type 1 extensions; the federal courts (to enforce summonses and liens); information systems and inter-agency data flows. Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -430,7 +430,7 @@ ANNOTATION: third-party record. The bureau publishes annual Data Book outcomes b
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Published guidance and the Internal Revenue Manual; enforcement and collection statistics; the Data Book; National Taxpayer Advocate reports.
+Source(s): Published guidance and the Internal Revenue Manual; enforcement and collection statistics; the Data Book; National Taxpayer Advocate reports. Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -478,7 +478,7 @@ Alternative Interpretation (optional): A reviewer could note § 6103 confidentia
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Congress (the tax-writing committees, GAO, and TIGTA - the Treasury Inspector General for Tax Administration); the federal courts; the National Taxpayer Advocate; the press.
+Source(s): Congress (the tax-writing committees, GAO, and TIGTA - the Treasury Inspector General for Tax Administration); the federal courts; the National Taxpayer Advocate; the press. Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -520,7 +520,7 @@ Alternative Interpretation (optional): A reviewer could note TIGTA is a dedicate
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The bureau persists under the Code and Treasury; leadership turns over by appointment (the recent acting-Commissioner / CEO configuration illustrates the instability of the top layer); congressional action for structural change; no sunset.
+Source(s): The bureau persists under the Code and Treasury; leadership turns over by appointment (the recent acting-Commissioner / CEO configuration illustrates the instability of the top layer); congressional action for structural change; no sunset. Link: https://www.law.cornell.edu/uscode/text/26/7803 — "There shall be in the Department of the Treasury a Commissioner of Internal Revenue who shall be appointed by the President"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

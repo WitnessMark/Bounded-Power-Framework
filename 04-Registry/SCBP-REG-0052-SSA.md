@@ -118,7 +118,7 @@ The coercive force experienced by people — disability denials, benefit cessati
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The Social Security Act; the SSA as the agency administering OASDI (Title II) and SSI (Title XVI); the executive/coordinating layer (the Commissioner) - agency-wide policy, regulations/rulings/POMS binding every component and the state DDS offices, SSN-issuance standards, budget (LAE allocation), leadership designation, the agency's data-sharing posture (Privacy Act, Social Security Act, IRC), and litigation.
+Source(s): The Social Security Act; the SSA as the agency administering OASDI (Title II) and SSI (Title XVI); the executive/coordinating layer (the Commissioner) - agency-wide policy, regulations/rulings/POMS binding every component and the state DDS offices, SSN-issuance standards, budget (LAE allocation), leadership designation, the agency's data-sharing posture (Privacy Act, Social Security Act, IRC), and litigation. Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -172,7 +172,7 @@ Protective measures publicly documented include: representative payee designatio
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): OASDI and SSI beneficiaries and applicants nationwide (tens of millions), plus SSN holders; the record's affected/non-consenting estimates.
+Source(s): OASDI and SSI beneficiaries and applicants nationwide (tens of millions), plus SSN holders; the record's affected/non-consenting estimates. Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -248,7 +248,7 @@ At the coordinating-layer scope, the executive layer commits structurally to the
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The Social Security Act (the executive's direct ceiling - agency-wide policy, binding regulations/POMS, SSN-issuance standards, budget allocation, leadership designation, and data-sharing posture); the operationalized coercive ceiling (benefit determination/termination, overpayment recovery, SSN issuance, OIG investigation, ALJ adjudication) handed off to the per-instrument records. A coordinating-layer policy choice with direct downstream effect is the overpayment-recovery rate - the default clawback was returned to 100% in 2025 (reversing the 2024 cap at 10%).
+Source(s): The Social Security Act (the executive's direct ceiling - agency-wide policy, binding regulations/POMS, SSN-issuance standards, budget allocation, leadership designation, and data-sharing posture); the operationalized coercive ceiling (benefit determination/termination, overpayment recovery, SSN issuance, OIG investigation, ALJ adjudication) handed off to the per-instrument records. A coordinating-layer policy choice with direct downstream effect is the overpayment-recovery rate - the default clawback was returned to 100% in 2025 (reversing the 2024 cap at 10%). Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -338,7 +338,7 @@ Alternative Interpretation (optional): A reviewer could treat the clawback-rate 
          [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — Congressional action.**; Federal court order.**; Presidential removal of the Commissioner; presidential redirection.**; none may rely on an emergency/necessity exception (R83).
 
 ```text
-Source(s): Most §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers (benefit denial/termination linked in research to adverse health outcomes - bodily-indirect, per-dept). The coordinating layer directly governs administrative-process design: a candidate agency-impairment threshold is the 800-number average speed of answer exceeding 30 minutes for two consecutive months, or the initial disability-claims pending caseload exceeding 1.0 million for two consecutive quarters (FY2026 figures: ~853,000 backlog, down from 1.27M; ~6.6-minute average wait). Ecological None; communicative-suppression Not applicable (the agency publishes actuary, Trustees, and OIG reports); generational binding handed to a Congress-and-Trustees record.
+Source(s): Most §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers (benefit denial/termination linked in research to adverse health outcomes - bodily-indirect, per-dept). The coordinating layer directly governs administrative-process design: a candidate agency-impairment threshold is the 800-number average speed of answer exceeding 30 minutes for two consecutive months, or the initial disability-claims pending caseload exceeding 1.0 million for two consecutive quarters (FY2026 figures: ~853,000 backlog, down from 1.27M; ~6.6-minute average wait). Ecological None; communicative-suppression Not applicable (the agency publishes actuary, Trustees, and OIG reports); generational binding handed to a Congress-and-Trustees record. Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -400,7 +400,7 @@ Alternative Interpretation (optional): A reviewer could weight the 100% overpaym
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The administrative appeal chain (reconsideration -> ALJ hearing -> Appeals Council -> federal-court review); the SSA Office of the Inspector General; Congress (Social Security Act amendment and appropriation; the Social Security Fairness Act is a recent example); the Privacy Act and the courts (on data-sharing).
+Source(s): The administrative appeal chain (reconsideration -> ALJ hearing -> Appeals Council -> federal-court review); the SSA Office of the Inspector General; Congress (Social Security Act amendment and appropriation; the Social Security Fairness Act is a recent example); the Privacy Act and the courts (on data-sharing). Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -479,7 +479,7 @@ Affected parties can usually distinguish only with effort — the agency's commu
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Congress (the Social Security Act, the trust funds, the LAE appropriation); the state DDS offices (initial disability determinations under federal direction); the Treasury disbursement system; the data systems and inter-agency data; the OIG.
+Source(s): Congress (the Social Security Act, the trust funds, the LAE appropriation); the state DDS offices (initial disability determinations under federal direction); the Treasury disbursement system; the data systems and inter-agency data; the OIG. Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -533,7 +533,7 @@ At the coordinating-layer scope, the following influences are documented or reas
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Published performance data (800-number speed of answer, disability backlog and hearing wait times, my Social Security usage); the Trustees Report; OIG audits; the Statistical Supplement.
+Source(s): Published performance data (800-number speed of answer, disability backlog and hearing wait times, my Social Security usage); the Trustees Report; OIG audits; the Statistical Supplement. Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -588,7 +588,7 @@ The following are documented from public sources:
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Congress (and the GAO); the SSA Office of the Inspector General; the federal courts (via the appeal chain); the Office of the Chief Actuary and the Trustees; the press.
+Source(s): Congress (and the GAO); the SSA Office of the Inspector General; the federal courts (via the appeal chain); the Office of the Chief Actuary and the Trustees; the press. Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -641,7 +641,7 @@ No public record of a rehearsed dismantling, simulated shutdown, or other revers
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The agency persists under the Social Security Act; the Commissioner serves a fixed statutory term and turns over by appointment; programs are continuously authorized by statute and the trust funds; congressional action for structural change; no sunset.
+Source(s): The agency persists under the Social Security Act; the Commissioner serves a fixed statutory term and turns over by appointment; programs are continuously authorized by statute and the trust funds; congressional action for structural change; no sunset. Link: https://www.law.cornell.edu/uscode/text/42/901 — "There is hereby established, as an independent agency in the executive branch of the Government, a Social Security Administration"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

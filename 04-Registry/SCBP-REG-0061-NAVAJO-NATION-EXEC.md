@@ -147,7 +147,7 @@ ANNOTATION: The named target — "Navajo Nation" — is a whole sovereign govern
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The Navajo Nation Executive Branch - the Office of the President and Vice President (OPVP; the President since Jan 10, 2023; the Vice President), the executive coordinating layer created in the 1991 governmental restructuring (constituting instruments: the Navajo Nation Code, 2 N.N.C. 1001-1006, and the Treaty of 1868); its direct acts - appoint/remove Division directors and executive officers, propose and execute the Comprehensive Budget and exercise the line-item veto, sign or veto Council legislation, issue executive orders/proclamations/emergency declarations (e.g., fire restrictions, drought emergencies), and represent the Nation; it directs the ten executive Divisions but does not itself wield their coercive instruments.
+Source(s): The Navajo Nation Executive Branch - the Office of the President and Vice President (OPVP; the President since Jan 10, 2023; the Vice President), the executive coordinating layer created in the 1991 governmental restructuring (constituting instruments: the Navajo Nation Code, 2 N.N.C. 1001-1006, and the Treaty of 1868); its direct acts - appoint/remove Division directors and executive officers, propose and execute the Comprehensive Budget and exercise the line-item veto, sign or veto Council legislation, issue executive orders/proclamations/emergency declarations (e.g., fire restrictions, drought emergencies), and represent the Nation; it directs the ten executive Divisions but does not itself wield their coercive instruments. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "being created during the 1991 restructuring of the Navajo national government"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -249,7 +249,7 @@ Alternative Interpretation (optional): A reviewer could scope the whole Nation a
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Directly, the executive officers and Divisions the President appoints/directs and the budget recipients; indirectly, all members and residents of the Navajo Nation reached through the Divisions' operations; the record's estimates.
+Source(s): Directly, the executive officers and Divisions the President appoints/directs and the budget recipients; indirectly, all members and residents of the Navajo Nation reached through the Divisions' operations; the record's estimates. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "being created during the 1991 restructuring of the Navajo national government"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -387,7 +387,7 @@ Alternative Interpretation (optional): A reviewer could scope to the directly-di
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The executive's coordinating powers (appoint/remove Division leadership; execute the budget and exercise the line-item veto; sign/veto Council legislation; issue executive orders and emergency declarations directing executive operations; represent the Nation); the bounds of the Navajo Nation Council (legislation, appropriations, veto override), the Judicial Branch, the Navajo Nation Code, and the four-year, two-term electoral limit; the fact that it does not itself police, tax, or adjudicate.
+Source(s): The executive's coordinating powers (appoint/remove Division leadership; execute the budget and exercise the line-item veto; sign/veto Council legislation; issue executive orders and emergency declarations directing executive operations; represent the Nation); the bounds of the Navajo Nation Council (legislation, appropriations, veto override), the Judicial Branch, the Navajo Nation Code, and the four-year, two-term electoral limit; the fact that it does not itself police, tax, or adjudicate. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "being created during the 1991 restructuring of the Navajo national government"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -517,7 +517,7 @@ ANNOTATION: At the coordinating-layer scope, bodily-harm and detention threshold
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): At the coordinating layer, the directly attributable harms are appointment/budget/veto and direction decisions (e.g., misallocation, politicized removals, or directives that misdirect the Divisions); the coercive harms (policing, taxation, resource/grazing enforcement, child-welfare action) are properly assessed in the excluded Division records, to which this record points. The instrument-level coercive harm is UNKNOWN at the executive level by design.
+Source(s): At the coordinating layer, the directly attributable harms are appointment/budget/veto and direction decisions (e.g., misallocation, politicized removals, or directives that misdirect the Divisions); the coercive harms (policing, taxation, resource/grazing enforcement, child-welfare action) are properly assessed in the excluded Division records, to which this record points. The instrument-level coercive harm is UNKNOWN at the executive level by design. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "being created during the 1991 restructuring of the Navajo national government"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -619,7 +619,7 @@ STOP PATH 4 (federal)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Navajo Nation Council (legislative check: appropriations, veto override, lawmaking); the Judicial Branch (courts); the Navajo electorate (four-year term, two-term limit); the Navajo Nation Code; and the federal-tribal relationship. The 1989-91 restructuring that created this three-branch system was itself a structural correction following the concentration of power under the prior chairman model - a bounded-power reform embedded in the Nation's governance.
+Source(s): The Navajo Nation Council (legislative check: appropriations, veto override, lawmaking); the Judicial Branch (courts); the Navajo electorate (four-year term, two-term limit); the Navajo Nation Code; and the federal-tribal relationship. The 1989-91 restructuring that created this three-branch system was itself a structural correction following the concentration of power under the prior chairman model - a bounded-power reform embedded in the Nation's governance. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "The Navajo Nation president may serve no more than two consecutive terms."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -731,7 +731,7 @@ Alternative Interpretation (optional): A reviewer could note the three-branch se
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The Navajo Nation Code and the three-branch structure; the Council's appropriations; the Divisions and executive workforce that carry out direction; the federal funding and trust relationship; and the electorate's mandate.
+Source(s): The Navajo Nation Code and the three-branch structure; the Council's appropriations; the Divisions and executive workforce that carry out direction; the federal funding and trust relationship; and the electorate's mandate. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "being created during the 1991 restructuring of the Navajo national government"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -795,7 +795,7 @@ Alternative Interpretation (optional): A reviewer could note federal funding dep
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The Comprehensive Budget and its execution; executive orders/proclamations; appointment decisions; and the State of the Navajo Nation address.
+Source(s): The Comprehensive Budget and its execution; executive orders/proclamations; appointment decisions; and the State of the Navajo Nation address. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "being created during the 1991 restructuring of the Navajo national government"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -868,7 +868,7 @@ Alternative Interpretation (optional): A reviewer could note the budget is the e
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Navajo Nation Council; the Judicial Branch; the Navajo electorate and press; and (in the federal-tribal relation) federal oversight of funded programs.
+Source(s): The Navajo Nation Council; the Judicial Branch; the Navajo electorate and press; and (in the federal-tribal relation) federal oversight of funded programs. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "The Navajo Nation president may serve no more than two consecutive terms."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -946,7 +946,7 @@ Alternative Interpretation (optional): A reviewer could note the Council is the 
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The office persists under the Navajo Nation Code; the President's term ends by election (four years, two-term limit); structural change requires Council/constitutional action; no sunset of the executive branch.
+Source(s): The office persists under the Navajo Nation Code; the President's term ends by election (four years, two-term limit); structural change requires Council/constitutional action; no sunset of the executive branch. Link: https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation — "The Navajo Nation president may serve no more than two consecutive terms."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

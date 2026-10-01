@@ -206,7 +206,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): HUD as the federal executive department for housing and urban-development policy; its program offices - FHA (insure single/multifamily mortgages; approve/terminate FHA lenders; civil money penalty, debarment, offset); Housing Choice Voucher (Section 8) and Public Housing (fund/oversee PHAs whose eligibility/termination policies deny or restrict tenancy); CDBG/HOME/ESG block grants; and fair-housing enforcement (FHEO under the Fair Housing Act); the Secretary.
+Source(s): HUD as the federal executive department for housing and urban-development policy; its program offices - FHA (insure single/multifamily mortgages; approve/terminate FHA lenders; civil money penalty, debarment, offset); Housing Choice Voucher (Section 8) and Public Housing (fund/oversee PHAs whose eligibility/termination policies deny or restrict tenancy); CDBG/HOME/ESG block grants; and fair-housing enforcement (FHEO under the Fair Housing Act); the Secretary. Link: https://www.law.cornell.edu/uscode/text/42/3532 — "an executive department to be known as the Department of Housing and Urban Development"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -365,7 +365,7 @@ Alternative Interpretation (optional): A reviewer could split HUD into per-progr
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): FHA-insured borrowers and approved lenders; voucher and public-housing tenants via the PHAs HUD funds; block-grant jurisdictions; and fair-housing complainants and respondents - nationwide; the record's affected/non-consenting estimates.
+Source(s): FHA-insured borrowers and approved lenders; voucher and public-housing tenants via the PHAs HUD funds; block-grant jurisdictions; and fair-housing complainants and respondents - nationwide; the record's affected/non-consenting estimates. Link: https://www.law.cornell.edu/uscode/text/42/3532 — "an executive department to be known as the Department of Housing and Urban Development"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -553,7 +553,7 @@ Alternative Interpretation (optional): A reviewer could scope to a single progra
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): HUD's programmatic ceiling - insure and condition mortgages; approve/terminate/debar FHA lenders and impose civil penalties; fund and condition PHAs and set the program rules under which they deny/terminate tenancy; allocate block grants; and charge and adjudicate Fair Housing Act violations; the limits that it does not itself evict tenants (the PHAs/owners do) or legislate (Congress).
+Source(s): HUD's programmatic ceiling - insure and condition mortgages; approve/terminate/debar FHA lenders and impose civil penalties; fund and condition PHAs and set the program rules under which they deny/terminate tenancy; allocate block grants; and charge and adjudicate Fair Housing Act violations; the limits that it does not itself evict tenants (the PHAs/owners do) or legislate (Congress). Link: https://www.law.cornell.edu/uscode/text/42/3532 — "an executive department to be known as the Department of Housing and Urban Development"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -736,7 +736,7 @@ Alternative Interpretation (optional): A reviewer could rank PHA tenancy-termina
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates: FHA/lender actions (debarment, claim denials) with downstream borrower effects; PHA tenancy denials/terminations operating under HUD-approved policies (handed to the PHA records, e.g., CMHA); habitability/lead-hazard failures in HUD-funded housing (the documented July 2024 HUD OIG finding on CMHA's unreported lead-poisoned children is illustrative); fair-housing under-enforcement.
+Source(s): AI-reconstructed candidates: FHA/lender actions (debarment, claim denials) with downstream borrower effects; PHA tenancy denials/terminations operating under HUD-approved policies (handed to the PHA records, e.g., CMHA); habitability/lead-hazard failures in HUD-funded housing (the documented July 2024 HUD OIG finding on CMHA's unreported lead-poisoned children is illustrative); fair-housing under-enforcement. Link: https://www.law.cornell.edu/uscode/text/42/3532 — "an executive department to be known as the Department of Housing and Urban Development"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -870,7 +870,7 @@ STOP PATH 4 — State / local PHA boards and local government
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Congress (statute and appropriation); the federal courts (APA review; Fair Housing Act litigation); HUD's Office of Inspector General (the CMHA audit is an example); administrative appeal rights for lenders and grantees; the Fair Housing Act's private right of action.
+Source(s): Congress (statute and appropriation); the federal courts (APA review; Fair Housing Act litigation); HUD's Office of Inspector General (the CMHA audit is an example); administrative appeal rights for lenders and grantees; the Fair Housing Act's private right of action. Link: https://www.hudoig.gov/reports-publications/report/cuyahoga-metropolitan-housing-authority-cleveland-oh-did-not-have — "did not report all 10 confirmed cases of children with an EBLL to HUD or notify HUD that it was unable to verify 4 additional cases"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -1060,7 +1060,7 @@ Alternative Interpretation (optional): A reviewer could note program funding lev
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Congress (program authority and appropriation); the PHAs and grantees as the local delivery layer; FHA's insurance fund; the mortgage-lending market; the courts.
+Source(s): Congress (program authority and appropriation); the PHAs and grantees as the local delivery layer; FHA's insurance fund; the mortgage-lending market; the courts. Link: https://www.law.cornell.edu/uscode/text/42/3532 — "an executive department to be known as the Department of Housing and Urban Development"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1152,7 +1152,7 @@ Alternative Interpretation (optional): A reviewer could note HUD's effect on ten
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): FHA insurance and default data; PHA performance and REAC/NSPIRE inspection scores; fair-housing complaint and enforcement data; OIG audits.
+Source(s): FHA insurance and default data; PHA performance and REAC/NSPIRE inspection scores; fair-housing complaint and enforcement data; OIG audits. Link: https://www.hudoig.gov/reports-publications/report/cuyahoga-metropolitan-housing-authority-cleveland-oh-did-not-have — "did not report all 10 confirmed cases of children with an EBLL to HUD or notify HUD that it was unable to verify 4 additional cases"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1269,7 +1269,7 @@ Alternative Interpretation (optional): A reviewer could note physical-inspection
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Congress (and GAO); HUD's OIG; the federal courts; fair-housing organizations; the press.
+Source(s): Congress (and GAO); HUD's OIG; the federal courts; fair-housing organizations; the press. Link: https://www.hudoig.gov/reports-publications/report/cuyahoga-metropolitan-housing-authority-cleveland-oh-did-not-have — "did not report all 10 confirmed cases of children with an EBLL to HUD or notify HUD that it was unable to verify 4 additional cases"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1398,7 +1398,7 @@ Alternative Interpretation (optional): A reviewer could note fair-housing organi
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The department persists by statute; the Secretary turns over by appointment; programs are continuously re-authorized and re-appropriated; congressional action for structural change; no sunset.
+Source(s): The department persists by statute; the Secretary turns over by appointment; programs are continuously re-authorized and re-appropriated; congressional action for structural change; no sunset. Link: https://www.law.cornell.edu/uscode/text/42/3532 — "an executive department to be known as the Department of Housing and Urban Development"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

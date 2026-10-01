@@ -5,6 +5,7 @@ on:
     paths:
       - '04-Registry/**'
       - '05-Reference/Tools/**'
+      - '.github/workflows/registry-check.yml'
   pull_request:
     paths:
       - '04-Registry/**'
@@ -61,7 +62,7 @@ jobs:
       - name: Commit regenerated index back to the repo
         # Runs even when validation fails, so the check report is always saved. The index
         # files are only added if the regenerate step actually ran (i.e. validation passed).
-        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: always() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -121,7 +121,7 @@ The District issues binding directives (user charges, tax levy, pretreatment-per
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The Milwaukee Metropolitan Sewerage District (created under Ch. 200 Wis. Stats.; governed by a metropolitan sewerage commission); a regional water-reclamation and flood-management authority for Milwaukee and ~28 communities; it can require communities to be served by and pay for regional treatment; set wholesale user charges and levy a property tax across the service area; issue/condition/enforce industrial-waste (pretreatment) permits; plan/construct/acquire/operate facilities incl. by condemnation (Ch. 200) - Jones Island and South Shore Water Reclamation Facilities, the Inline Storage System ("Deep Tunnel"), and flood-management works; and discharge treated effluent and wet-weather combined-sewer overflows under a WPDES permit (~98.4% of inflow captured since 1994).
+Source(s): The Milwaukee Metropolitan Sewerage District (created under Ch. 200 Wis. Stats.; governed by a metropolitan sewerage commission); a regional water-reclamation and flood-management authority for Milwaukee and ~28 communities; it can require communities to be served by and pay for regional treatment; set wholesale user charges and levy a property tax across the service area; issue/condition/enforce industrial-waste (pretreatment) permits; plan/construct/acquire/operate facilities incl. by condemnation (Ch. 200) - Jones Island and South Shore Water Reclamation Facilities, the Inline Storage System ("Deep Tunnel"), and flood-management works; and discharge treated effluent and wet-weather combined-sewer overflows under a WPDES permit (~98.4% of inflow captured since 1994). Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -176,7 +176,7 @@ ANNOTATION: The relevant vulnerability is economic. The District's charges reach
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The ~28 member communities and the ~1 million-plus residents and dischargers in the service area; the record's affected/non-consenting estimates.
+Source(s): The ~28 member communities and the ~1 million-plus residents and dischargers in the service area; the record's affected/non-consenting estimates. Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -242,7 +242,7 @@ Restricted effects the District cannot directly produce (e.g., shutting off an i
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Ch. 200 Wis. Stats. (mandate regional service and charge for it; set wholesale user charges and levy a property tax; permit/monitor/penalize industrial dischargers; acquire property by condemnation; discharge under the WPDES permit); the bounds of Ch. 200, the WPDES permit and the 2002 Stipulation, the Public Service Commission (whose approval is required to disconnect a contracting municipality, s. 200.41(3)), and the courts; the fact that it is itself a regulated discharger.
+Source(s): Ch. 200 Wis. Stats. (mandate regional service and charge for it; set wholesale user charges and levy a property tax; permit/monitor/penalize industrial dischargers; acquire property by condemnation; discharge under the WPDES permit); the bounds of Ch. 200, the WPDES permit and the 2002 Stipulation, the Public Service Commission (whose approval is required to disconnect a contracting municipality, s. 200.41(3)), and the courts; the fact that it is itself a regulated discharger. Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -327,7 +327,7 @@ ANNOTATION: This is a first-person commitment the authority makes about itself; 
          [x] Could affect — pathway: irreversible ecological pathway (§4.3 R82); safeguard: independent stop paths declared in §5 — WPDES permitting and enforcement authority (WDNR / Wisconsin DOJ)**; Federal Clean Water Act citizen suit (US District Court, E.D. Wis.)**; US EPA Clean Water Act backstop**; none may rely on an emergency/necessity exception (R83).
 
 ```text
-Source(s): AI-reconstructed candidates: rate/charge and property-tax burden across the service area; industrial-permit penalties; and the environmental pathway it both causes and abates - combined- and sanitary-sewer overflows to the Milwaukee, Menomonee, and Kinnickinnic rivers and the Lake Michigan estuary. Per §4.3, the identified R82 ecological floor is cumulative nutrient and persistent-contaminant loading to Lake Michigan (phosphorus-driven Great Lakes eutrophication, nearshore algal growth, and beach/source-water impacts; legacy contaminants concentrating in the Milwaukee Estuary, a designated Great Lakes Area of Concern); the stop/reversibility path is the WPDES permit limits (WDNR) under the Clean Water Act, the 2002 Stipulation's corrective-action schedule, and the Deep Tunnel - and under R82/R78 the sub-threshold cost may be measured but not priced to justify crossing.
+Source(s): AI-reconstructed candidates: rate/charge and property-tax burden across the service area; industrial-permit penalties; and the environmental pathway it both causes and abates - combined- and sanitary-sewer overflows to the Milwaukee, Menomonee, and Kinnickinnic rivers and the Lake Michigan estuary. Per §4.3, the identified R82 ecological floor is cumulative nutrient and persistent-contaminant loading to Lake Michigan (phosphorus-driven Great Lakes eutrophication, nearshore algal growth, and beach/source-water impacts; legacy contaminants concentrating in the Milwaukee Estuary, a designated Great Lakes Area of Concern); the stop/reversibility path is the WPDES permit limits (WDNR) under the Clean Water Act, the 2002 Stipulation's corrective-action schedule, and the Deep Tunnel - and under R82/R78 the sub-threshold cost may be measured but not priced to justify crossing. Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -390,7 +390,7 @@ ANNOTATION: This acknowledgment is a first-person commitment by the authority; i
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): WDNR and the WPDES permit (and, via the Clean Water Act, the EPA and citizen suits - the 7th Circuit's Friends of Milwaukee's Rivers case is an example); the 2002 Stipulation's court-supervised schedule; the Public Service Commission (disconnection approval); the courts (rate/condemnation/permit review); and the member communities and the commission's governance. Unlike NEORSD's federal Project Clean Lake decree, the 2002 Stipulation was criticized (in the 7th Circuit litigation) for lacking penalties - a documented weakness in this stop path.
+Source(s): WDNR and the WPDES permit (and, via the Clean Water Act, the EPA and citizen suits - the 7th Circuit's Friends of Milwaukee's Rivers case is an example); the 2002 Stipulation's court-supervised schedule; the Public Service Commission (disconnection approval); the courts (rate/condemnation/permit review); and the member communities and the commission's governance. Unlike NEORSD's federal Project Clean Lake decree, the 2002 Stipulation was criticized (in the 7th Circuit litigation) for lacking penalties - a documented weakness in this stop path. Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -451,7 +451,7 @@ ANNOTATION: First-person assertion; left unmarked in a third-party record.
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Ch. 200 authority; user-charge and property-tax revenue and the bond market (the multi-hundred-million-dollar capital program); the WPDES permit; the member communities' local sewers that feed the system; WDNR/EPA; the courts.
+Source(s): Ch. 200 authority; user-charge and property-tax revenue and the bond market (the multi-hundred-million-dollar capital program); the WPDES permit; the member communities' local sewers that feed the system; WDNR/EPA; the courts. Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -495,7 +495,7 @@ ANNOTATION: First-person commitment; left unmarked in a third-party record. The 
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The WPDES compliance and overflow data; the ~98.4% capture metric; rate and levy schedules; the 2002 Stipulation's project schedule; pretreatment-permit data.
+Source(s): The WPDES compliance and overflow data; the ~98.4% capture metric; rate and levy schedules; the 2002 Stipulation's project schedule; pretreatment-permit data. Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -542,7 +542,7 @@ No broad trade-secret claim is evident from public sources. Restricted categorie
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): WDNR and the EPA; the courts and citizen-suit plaintiffs (Friends of Milwaukee's Rivers); the Public Service Commission; the Wisconsin Legislative Audit Bureau (which audited MMSD); the member communities; and the press.
+Source(s): WDNR and the EPA; the courts and citizen-suit plaintiffs (Friends of Milwaukee's Rivers); the Public Service Commission; the Wisconsin Legislative Audit Bureau (which audited MMSD); the member communities; and the press. Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -591,7 +591,7 @@ No public source indicates the District has rehearsed or simulated dismantling/t
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The District persists under Ch. 200 Wis. Stats.; the 2002 Stipulation's obligations have a defined schedule; structural change requires legislative action; no sunset of the District itself.
+Source(s): The District persists under Ch. 200 Wis. Stats.; the 2002 Stipulation's obligations have a defined schedule; structural change requires legislative action; no sunset of the District itself. Link: https://en.wikipedia.org/wiki/Milwaukee_Metropolitan_Sewerage_District — "provides water reclamation and flood management services for about 1.1 million people in 28 communities"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

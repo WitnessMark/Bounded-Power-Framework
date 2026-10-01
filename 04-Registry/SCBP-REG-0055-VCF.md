@@ -145,7 +145,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The VCF's authorizing statutes - Title IV of the Air Transportation Safety and System Stabilization Act (P.L. 107-42, 2001; original VCF administered by a Special Master); the James Zadroga 9/11 Health and Compensation Act of 2010 (reactivated the VCF, opened Oct 2011); the 2015 Reauthorization (caps on noneconomic loss; WTC Health Program to 2090); and the 2019 "Never Forget the Heroes" Permanent Authorization Act (P.L. 116-34; full funding; claim deadline Oct 1, 2090); administered by DOJ via a Special Master.
+Source(s): The VCF's authorizing statutes - Title IV of the Air Transportation Safety and System Stabilization Act (P.L. 107-42, 2001; original VCF administered by a Special Master); the James Zadroga 9/11 Health and Compensation Act of 2010 (reactivated the VCF, opened Oct 2011); the 2015 Reauthorization (caps on noneconomic loss; WTC Health Program to 2090); and the 2019 "Never Forget the Heroes" Permanent Authorization Act (P.L. 116-34; full funding; claim deadline Oct 1, 2090); administered by DOJ via a Special Master. Link: https://www.vcf.gov/about — "appropriates such funds as may be necessary to pay all eligible claims"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -217,7 +217,7 @@ Alternative Interpretation (optional): A reviewer could classify the VCF as pure
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Eligible 9/11 responders, survivors, and the representatives of the deceased who file claims; the record's affected estimates.
+Source(s): Eligible 9/11 responders, survivors, and the representatives of the deceased who file claims; the record's affected estimates. Link: https://www.vcf.gov/about — "extends the VCF's claim filing deadline from December 18, 2020, to October 1, 2090"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -307,7 +307,7 @@ Alternative Interpretation (optional): A reviewer could note the universe expand
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The authorizing statutes (determine eligibility and compensation amount; reduce awards by collateral offsets and statutory caps; require, as a condition of any award, a waiver of the right to sue for 9/11-related damages); the bounds of the statute, the Special Master's published procedures, and an appeal process; the limits that it cannot award punitive damages or compensate outside the statutory criteria.
+Source(s): The authorizing statutes (determine eligibility and compensation amount; reduce awards by collateral offsets and statutory caps; require, as a condition of any award, a waiver of the right to sue for 9/11-related damages); the bounds of the statute, the Special Master's published procedures, and an appeal process; the limits that it cannot award punitive damages or compensate outside the statutory criteria. Link: https://www.vcf.gov/about — "appropriates such funds as may be necessary to pay all eligible claims"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -415,7 +415,7 @@ Alternative Interpretation (optional): A reviewer could rank the tort waiver as 
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates, in the administrative register: erroneous eligibility denials or under-compensation; the tort-waiver tradeoff (a claimant surrenders the right to sue to receive compensation); and funding-driven award reductions - documented in Feb 2019, when a funding shortfall forced announced cuts of 50% (pending) and 70% (future) before the 2019 Act restored full funding. No bodily/liberty harm; the harm register is economic/procedural.
+Source(s): AI-reconstructed candidates, in the administrative register: erroneous eligibility denials or under-compensation; the tort-waiver tradeoff (a claimant surrenders the right to sue to receive compensation); and funding-driven award reductions - documented in Feb 2019, when a funding shortfall forced announced cuts of 50% (pending) and 70% (future) before the 2019 Act restored full funding. No bodily/liberty harm; the harm register is economic/procedural. Link: https://www.vcf.gov/about — "appropriates such funds as may be necessary to pay all eligible claims"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -495,7 +495,7 @@ STOP PATH 3 — Internal appeal and amendment (claimant-level)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The authorizing statutes and Congress (which set the criteria and the funding - the 2019 Act being the decisive example); the Special Master's published procedures and the claim-appeal process; judicial review (limited); the WTC Health Program's independent medical certification (a gatekeeping check on eligibility).
+Source(s): The authorizing statutes and Congress (which set the criteria and the funding - the 2019 Act being the decisive example); the Special Master's published procedures and the claim-appeal process; judicial review (limited); the WTC Health Program's independent medical certification (a gatekeeping check on eligibility). Link: https://www.vcf.gov/about — "extends the VCF's claim filing deadline from December 18, 2020, to October 1, 2090"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -580,7 +580,7 @@ Alternative Interpretation (optional): A reviewer could note the 2019 funding fi
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Congressional authorization and funding; DOJ administration and the Special Master; the WTC Health Program (medical certification); claimant documentation; the Treasury.
+Source(s): Congressional authorization and funding; DOJ administration and the Special Master; the WTC Health Program (medical certification); claimant documentation; the Treasury. Link: https://www.vcf.gov/about — "appropriates such funds as may be necessary to pay all eligible claims"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -633,7 +633,7 @@ Alternative Interpretation (optional): A reviewer could note eligibility depends
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The VCF's published policies and procedures; award and claim-volume data; the Special Master's reports; administrative-cost ratios.
+Source(s): The VCF's published policies and procedures; award and claim-volume data; the Special Master's reports; administrative-cost ratios. Link: https://www.vcf.gov/about — "appropriates such funds as may be necessary to pay all eligible claims"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -696,7 +696,7 @@ Alternative Interpretation (optional): A reviewer could note the published award
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Congress (which reauthorizes and funds); the DOJ; the Special Master's transparency reporting; advocates and the press; the courts.
+Source(s): Congress (which reauthorizes and funds); the DOJ; the Special Master's transparency reporting; advocates and the press; the courts. Link: https://www.vcf.gov/about — "extends the VCF's claim filing deadline from December 18, 2020, to October 1, 2090"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -764,7 +764,7 @@ Alternative Interpretation (optional): A reviewer could note responder/survivor 
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The VCF is permanently authorized with claims accepted through Oct 1, 2090; it would "end" only by that sunset or by Congressional action; no near-term sunset.
+Source(s): The VCF is permanently authorized with claims accepted through Oct 1, 2090; it would "end" only by that sunset or by Congressional action; no near-term sunset. Link: https://www.vcf.gov/about — "extends the VCF's claim filing deadline from December 18, 2020, to October 1, 2090"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

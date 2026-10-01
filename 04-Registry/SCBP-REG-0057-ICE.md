@@ -115,7 +115,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): U.S. Immigration and Customs Enforcement (a DHS agency created by the Homeland Security Act of 2002; Acting Director, 2026); two lines - Enforcement and Removal Operations (ERO: arrest, detain, remove noncitizens, issue detainers) and Homeland Security Investigations (HSI: cross-border criminal investigations); it operates/contracts a civil immigration-detention system (over 200 facilities), executes removal orders, conducts worksite/field enforcement, and runs investigative/surveillance systems; framework - the INA (8 U.S.C. 1101 et seq.), the Homeland Security Act, 8 CFR Parts 1003/241.
+Source(s): U.S. Immigration and Customs Enforcement (a DHS agency created by the Homeland Security Act of 2002; Acting Director, 2026); two lines - Enforcement and Removal Operations (ERO: arrest, detain, remove noncitizens, issue detainers) and Homeland Security Investigations (HSI: cross-border criminal investigations); it operates/contracts a civil immigration-detention system (over 200 facilities), executes removal orders, conducts worksite/field enforcement, and runs investigative/surveillance systems; framework - the INA (8 U.S.C. 1101 et seq.), the Homeland Security Act, 8 CFR Parts 1003/241. Link: https://www.ice.gov/about-ice — "ICE was created in 2003 through a merger of the investigative and interior enforcement elements"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -178,7 +178,7 @@ Alternative Interpretation (optional): A reviewer could split ERO (enforcement) 
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The noncitizens subject to its enforcement - as of Feb 26, 2026, ~66,978 in detention and a non-detained docket of ~7.3 million (including ~1.6 million with final removal orders) - plus their families and communities; the record's estimates.
+Source(s): The noncitizens subject to its enforcement - as of Feb 26, 2026, ~66,978 in detention and a non-detained docket of ~7.3 million (including ~1.6 million with final removal orders) - plus their families and communities; the record's estimates. Link: https://www.ice.gov/about-ice — "The ERO directorate upholds U.S. immigration law at, within, and beyond our borders."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -248,7 +248,7 @@ Alternative Interpretation (optional): A reviewer could scope to the detained do
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The INA/HSA framework (arrest and detain noncitizens - mandatory for some categories, discretionary for others; execute removal orders; issue detainers; conduct worksite/field enforcement; investigate cross-border crime via HSI); the bounds of the INA, the Constitution (due process), the EOIR immigration courts and the BIA, and Article III review (the 2025 Supreme Court decision Smith v. DHS required periodic 90-day custody reviews to limit prolonged detention); the fact that it is civil, not criminal, detention.
+Source(s): The INA/HSA framework (arrest and detain noncitizens - mandatory for some categories, discretionary for others; execute removal orders; issue detainers; conduct worksite/field enforcement; investigate cross-border crime via HSI); the bounds of the INA, the Constitution (due process), the EOIR immigration courts and the BIA, and Article III review (the 2025 Supreme Court decision Smith v. DHS required periodic 90-day custody reviews to limit prolonged detention); the fact that it is civil, not criminal, detention. Link: https://www.ice.gov/about-ice — "The ERO directorate upholds U.S. immigration law at, within, and beyond our borders."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -339,7 +339,7 @@ Alternative Interpretation (optional): A reviewer could note mandatory-detention
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates targeting EXCESS harm above the lawful enforcement floor: detention conditions and in-custody deaths (2025 was described, in congressional correspondence, as a record year for ICE-detention deaths, including reported suicides and documented medical-care and provider-payment failures); wrongful detention (including of citizens); family separation; and due-process compression (e.g., EOIR's Feb 2026 streamlined hearings as short as ~30 minutes). Measured against the constitutional/statutory floor, not the authorized enforcement function.
+Source(s): AI-reconstructed candidates targeting EXCESS harm above the lawful enforcement floor: detention conditions and in-custody deaths (2025 was described, in congressional correspondence, as a record year for ICE-detention deaths, including reported suicides and documented medical-care and provider-payment failures); wrongful detention (including of citizens); family separation; and due-process compression (e.g., EOIR's Feb 2026 streamlined hearings as short as ~30 minutes). Measured against the constitutional/statutory floor, not the authorized enforcement function. Link: https://www.ice.gov/about-ice — "The ERO directorate upholds U.S. immigration law at, within, and beyond our borders."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -410,7 +410,7 @@ STOP PATH 3 — Executive/independent oversight + state/local non-cooperation
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The EOIR immigration courts and the BIA (adjudication, bond, appeal); Article III courts via habeas and review (Smith v. DHS the recent example); the DHS Office of Inspector General; Congress (funding and oversight); and litigation by detainees and advocates. Oversight bodies and congressional members have, in 2025-26, raised documented concerns about reduced internal oversight and restricted inspections amid expanded enforcement.
+Source(s): The EOIR immigration courts and the BIA (adjudication, bond, appeal); Article III courts via habeas and review (Smith v. DHS the recent example); the DHS Office of Inspector General; Congress (funding and oversight); and litigation by detainees and advocates. Oversight bodies and congressional members have, in 2025-26, raised documented concerns about reduced internal oversight and restricted inspections amid expanded enforcement. Link: https://www.ice.gov/about-ice — "ICE was created in 2003 through a merger of the investigative and interior enforcement elements"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -480,7 +480,7 @@ Alternative Interpretation (optional): A reviewer could note the immigration cou
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Congressional authorization and appropriations (e.g., the 2025 OBBBA funding); the INA framework; DHS direction and DOJ's EOIR; detention contractors and facilities; and data/enforcement infrastructure.
+Source(s): Congressional authorization and appropriations (e.g., the 2025 OBBBA funding); the INA framework; DHS direction and DOJ's EOIR; detention contractors and facilities; and data/enforcement infrastructure. Link: https://www.ice.gov/about-ice — "ICE was created in 2003 through a merger of the investigative and interior enforcement elements"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -526,7 +526,7 @@ Alternative Interpretation (optional): A reviewer could note ICE's reliance on c
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Detention-population and removal data; the non-detained docket; in-custody death reports; OIG findings; and EOIR caseload data.
+Source(s): Detention-population and removal data; the non-detained docket; in-custody death reports; OIG findings; and EOIR caseload data. Link: https://www.ice.gov/about-ice — "The ERO directorate upholds U.S. immigration law at, within, and beyond our borders."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -587,7 +587,7 @@ Alternative Interpretation (optional): A reviewer could note in-custody death an
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The EOIR/BIA and Article III courts; the DHS OIG; Congress (with recent oversight-access disputes); advocacy organizations and the press; and detainee litigation.
+Source(s): The EOIR/BIA and Article III courts; the DHS OIG; Congress (with recent oversight-access disputes); advocacy organizations and the press; and detainee litigation. Link: https://www.ice.gov/about-ice — "The ERO directorate upholds U.S. immigration law at, within, and beyond our borders."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -648,7 +648,7 @@ Alternative Interpretation (optional): A reviewer could note the contested overs
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ICE persists under the Homeland Security Act; its leadership turns over by appointment; enforcement priorities shift markedly by administration; structural change requires congressional action; no sunset.
+Source(s): ICE persists under the Homeland Security Act; its leadership turns over by appointment; enforcement priorities shift markedly by administration; structural change requires congressional action; no sunset. Link: https://www.ice.gov/about-ice — "ICE was created in 2003 through a merger of the investigative and interior enforcement elements"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

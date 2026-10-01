@@ -164,7 +164,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The Colorado Library Law (C.R.S. 24-90-101 et seq.); BPLD as a Colorado library district (a political subdivision of the state, operational since Jan 2, 2024, spun off from the City of Boulder), governed by an appointed Board of Trustees (the Boulder City Council and Boulder County Commissioners appoint up to seven trustees and may remove them); its powers - levy a voter-approved 3.5-mill property tax (~$17.5M/yr, collected via Boulder County); lend materials (no overdue fines) and bill replacement cost for unreturned items (after 21 days; processing fee; collections referral); suspend borrowing privileges for unresolved bills; and suspend library access for conduct.
+Source(s): The Colorado Library Law (C.R.S. 24-90-101 et seq.); BPLD as a Colorado library district (a political subdivision of the state, operational since Jan 2, 2024, spun off from the City of Boulder), governed by an appointed Board of Trustees (the Boulder City Council and Boulder County Commissioners appoint up to seven trustees and may remove them); its powers - levy a voter-approved 3.5-mill property tax (~$17.5M/yr, collected via Boulder County); lend materials (no overdue fines) and bill replacement cost for unreturned items (after 21 days; processing fee; collections referral); suspend borrowing privileges for unresolved bills; and suspend library access for conduct. Link: https://boulderlibrary.org/library-district/ — "A library district is a political subdivision of the state"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -236,7 +236,7 @@ Alternative Interpretation (optional): A reviewer could note a library is among 
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Taxable-property owners within the District boundaries (the levy) and library patrons (services, bills, access); the record's affected/non-consenting estimates.
+Source(s): Taxable-property owners within the District boundaries (the levy) and library patrons (services, bills, access); the record's affected/non-consenting estimates. Link: https://boulderlibrary.org/library-district/ — "A library district is a political subdivision of the state"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -345,7 +345,7 @@ Alternative Interpretation (optional): A reviewer could distinguish taxpayers fr
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The Colorado Library Law (levy the voter-approved property tax; lend and price replacement of unreturned items; refer unpaid bills to collections; suspend borrowing privileges; exclude a person from the premises for conduct); the bounds of the voter-approval requirement (TABOR), the Board's public process, and the courts; the limit that it does not arrest, fine punitively, or act beyond library functions.
+Source(s): The Colorado Library Law (levy the voter-approved property tax; lend and price replacement of unreturned items; refer unpaid bills to collections; suspend borrowing privileges; exclude a person from the premises for conduct); the bounds of the voter-approval requirement (TABOR), the Board's public process, and the courts; the limit that it does not arrest, fine punitively, or act beyond library functions. Link: https://boulderlibrary.org/library-district/ — "A library district is a political subdivision of the state"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -467,7 +467,7 @@ Alternative Interpretation (optional): A reviewer could rank the involuntary pro
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates: the collections referral for unreturned-item bills (a credit-record/debt pathway, especially regressive for low-income patrons); access suspensions/bans applied in error or disproportion; the property-tax burden. The no-overdue-fines policy is a documented mitigation.
+Source(s): AI-reconstructed candidates: the collections referral for unreturned-item bills (a credit-record/debt pathway, especially regressive for low-income patrons); access suspensions/bans applied in error or disproportion; the property-tax burden. The no-overdue-fines policy is a documented mitigation. Link: https://boulderlibrary.org/library-district/ — "A library district is a political subdivision of the state"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -555,7 +555,7 @@ STOP PATH 3 — The Colorado Legislature / state library-law framework
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The voter-approval/TABOR requirement for taxes; the appointing bodies (City Council and County Commissioners, who appoint and can remove trustees); the Board's public meetings; the courts; library due-process/appeal for access suspensions.
+Source(s): The voter-approval/TABOR requirement for taxes; the appointing bodies (City Council and County Commissioners, who appoint and can remove trustees); the Board's public meetings; the courts; library due-process/appeal for access suspensions. Link: https://boulderlibrary.org/library-district/ — "Trustees are selected by a committee whose members are from the Boulder City Council and the Boulder County Board of County Commissioners"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -654,7 +654,7 @@ Alternative Interpretation (optional): A reviewer could note the appointing-body
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The Colorado Library Law and voter approval; the Boulder County tax system (levy collection); the appointing jurisdictions (trustee appointments); patrons and the community; the collections agency (for unpaid bills).
+Source(s): The Colorado Library Law and voter approval; the Boulder County tax system (levy collection); the appointing jurisdictions (trustee appointments); patrons and the community; the collections agency (for unpaid bills). Link: https://boulderlibrary.org/library-district/ — "Trustees are selected by a committee whose members are from the Boulder City Council and the Boulder County Board of County Commissioners"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -713,7 +713,7 @@ Alternative Interpretation (optional): A reviewer could note the District depend
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The levy/budget; circulation and cardholder data; unreturned-item and collections data; access-suspension records; Board minutes.
+Source(s): The levy/budget; circulation and cardholder data; unreturned-item and collections data; access-suspension records; Board minutes. Link: https://boulderlibrary.org/library-district/ — "Boulder Public Library staff members become Boulder Public Library District Employees"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -779,7 +779,7 @@ Alternative Interpretation (optional): A reviewer could note collections referra
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The appointing City Council and County Commissioners; the Colorado State Library; the Board's public process; patrons; the press.
+Source(s): The appointing City Council and County Commissioners; the Colorado State Library; the Board's public process; patrons; the press. Link: https://boulderlibrary.org/library-district/ — "Trustees are selected by a committee whose members are from the Boulder City Council and the Boulder County Board of County Commissioners"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -857,7 +857,7 @@ Alternative Interpretation (optional): A reviewer could note voter control over 
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The District persists under the Colorado Library Law; trustees turn over by appointment (initial five-year term caps); dissolution would require the statutory process; the levy continues at the voter-approved rate; no sunset.
+Source(s): The District persists under the Colorado Library Law; trustees turn over by appointment (initial five-year term caps); dissolution would require the statutory process; the levy continues at the voter-approved rate; no sunset. Link: https://boulderlibrary.org/library-district/ — "A library district is a political subdivision of the state"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
