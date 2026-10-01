@@ -6,7 +6,7 @@ Purpose:
 This exercise demonstrated that a registration can be challenged, reviewed, and amended without requiring a full rewrite of the record.
 
 Test Record:
-SCBP-REG-0092 — FICO Score (Consumer Credit Scoring Function)
+SCBP-REG-EXAMPLE — Consumer Credit Scoring Vendor (illustrative example)
 
 Outcome:
 - Challenge filed

@@ -325,7 +325,7 @@ The authority operates with approximately 38 Type 1 dependencies, including:
 - Translation and interpretation contractors
 - Records and case-management technology vendors
 - Biometric and identity-verification vendors
-- Commercial data brokers (LexisNexis Risk Solutions, Thomson Reuters, others — providing person-locator and financial data)
+- Commercial data brokers ([COMMERCIAL DATA BROKER VENDORS] — providing person-locator and financial data)
 - License-plate-recognition vendors (commercial LPR network access)
 - Social media monitoring contractors
 - Foreign-government coordination contractors and arrangements
@@ -425,7 +425,7 @@ The authority coordinates with:
 [x] Yes. Multiple systems with substantial R67/R81 implications:
 
 - *Risk Classification Assessment (RCA) and similar tools:* Used in detention-bond and parole decisions; methodology partially restricted; documented disparate-impact concerns. R67 partial gap acknowledged
-- *Person-locator and risk-scoring from commercial data brokers (LexisNexis Risk Solutions, Thomson Reuters CLEAR, others):* Used in targeting; vendor methodology not transparent. R67 substantial gap
+- *Person-locator and risk-scoring from commercial data brokers ([COMMERCIAL DATA BROKER VENDORS]):* Used in targeting; vendor methodology not transparent. R67 substantial gap
 - *Social media monitoring tools:* Used in identification and targeting; vendor methodology partially restricted
 - *License-plate-recognition databases (commercial):* Used in person-tracking; matching algorithm vendor IP. R67 partial gap
 - *Facial recognition (where used):* Subject to evolving policy; usage in immigration enforcement raises substantial R66 concerns. R67 floor commitments where used

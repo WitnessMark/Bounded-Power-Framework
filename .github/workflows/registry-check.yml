@@ -23,7 +23,10 @@ concurrency:
 #   ERROR  - blocks the merge (exit 1): missing/locked field, filename<->id mismatch,
 #            duplicate id, out-of-bounds value, missing SECTION, or a third-party
 #            record missing the PUBLIC SOURCES ONLY banner.
-#   WARN   - advisory, does NOT block: status/filed_by mismatch, possible duplicate.
+#   WARN   - advisory, does NOT block: status/filed_by mismatch, possible duplicate,
+#            and missing/dead source links while STRICT_SOURCE_LINKS is False.
+#            (Set it to True in validate_registry.py once all records have links;
+#            missing or dead links then become ERRORs.)
 #   REVIEW - advisory legal-discipline screen, does NOT block.
 # Only ERROR fails the job. If validation fails, the regenerate + commit steps below
 # do NOT run, so a broken registry never gets a refreshed index committed on top of it.
@@ -39,9 +42,9 @@ jobs:
         with:
           python-version: '3.x'
       - name: Install dependencies
-        run: python -m pip install pyyaml
+        run: python -m pip install pyyaml pypdf
       - name: Validate registry records (errors block; warnings + reviews are advisory)
-        run: python 05-Reference/Tools/validate_registry.py
+        run: python 05-Reference/Tools/validate_registry.py --check-links
       - name: Regenerate registry index, summary, and README
         run: python 05-Reference/Tools/generate_registry_index.py
       # Save the three regenerated files back to the repo, but only on a real push to

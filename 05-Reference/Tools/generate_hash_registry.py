@@ -45,7 +45,7 @@ CANONICAL = [
     "01-Framework/SCBP-08-Civic-Trigger-Protocol.md",
     "01-Framework/SCBP-09-Registry-Acceptance-Standards.md",
     "02-Forms/01-Registration.md",
-    "02-Forms/02-Stop-Trigger.md",
+    "02-Forms/02-Witness-Report.md",
     "04-Registry/SCBP-REG-0001-BPF.md",
     "05-Reference/02-Registry-Governance/01-Registry-Charter.md",
 ]

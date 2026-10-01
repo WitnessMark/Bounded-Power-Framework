@@ -10,13 +10,103 @@ Forms: [`../02-Forms/01-Registration.md`](../02-Forms/01-Registration.md) · AI 
 
 ## Records filed
 
-Total accepted records: **1**
+Total accepted records: **61**
 
 ### Meta — framework self-registration (1)
 
 | ID | Mechanism | Filed by | Status |
 |---|---|---|---|
 | [SCBP-REG-0001](SCBP-REG-0001-BPF.md) | WitnessMark — Bounded Power Framework Registry | authority | ACTIVE |
+
+### Tier 1 — Shaker Heights, OH (10)
+
+| ID | Mechanism | Filed by | Status |
+|---|---|---|---|
+| [SCBP-REG-0002](SCBP-REG-0002-COSH-OH.md) | City of Shaker Heights — Office of the Mayor | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0003](SCBP-REG-0003-SHCNCL-OH.md) | Shaker Heights City Council | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0004](SCBP-REG-0004-SHBH-OH.md) | Shaker Heights Department of Building & Housing | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0005](SCBP-REG-0005-SHCPC-OH.md) | Shaker Heights City Planning Commission | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0006](SCBP-REG-0006-ABR-OH.md) | Shaker Heights Architectural Board of Review | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0007](SCBP-REG-0007-SHPD-OH.md) | Shaker Heights Police Department | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0008](SCBP-REG-0008-SHFD-OH.md) | Shaker Heights Fire Department | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0009](SCBP-REG-0009-SHMC-OH.md) | Shaker Heights Municipal Court | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0010](SCBP-REG-0010-SHCSD-OH.md) | Shaker Heights City School District | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0011](SCBP-REG-0011-SHPW-OH.md) | City of Shaker Heights Department of Public Works | third_party | PUBLIC_SOURCES |
+
+### Tier 2 — City of Cleveland, OH (11)
+
+| ID | Mechanism | Filed by | Status |
+|---|---|---|---|
+| [SCBP-REG-0012](SCBP-REG-0012-COC-OH.md) | City of Cleveland — Office of the Mayor | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0013](SCBP-REG-0013-CCL-OH.md) | Cleveland City Council | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0014](SCBP-REG-0014-CDP-OH.md) | Cleveland Division of Police | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0015](SCBP-REG-0015-CFD-OH.md) | Cleveland Division of Fire — Class B / AFFF (PFAS-containing aqueous film-forming foam) instrument | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0016](SCBP-REG-0016-CMC-OH.md) | Cleveland Municipal Court | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0017](SCBP-REG-0017-CHOC-OH.md) | Cleveland House of Correction (City of Cleveland Division of Correction) | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0018](SCBP-REG-0018-CDW-OH.md) | City of Cleveland Division of Water (Cleveland Water) | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0019](SCBP-REG-0019-CPP-OH.md) | Cleveland Public Power | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0020](SCBP-REG-0020-CMSD-OH-DISCIPLINE.md) | Cleveland Metropolitan School District — Student Discipline and Exclusion Authority | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0021](SCBP-REG-0021-CMSD-OH-ATTENDANCE.md) | Cleveland Metropolitan School District — Compulsory Attendance and Truancy Enforcement Authority | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0022](SCBP-REG-0022-CMSD-OH-SAFETY.md) | Cleveland Metropolitan School District — School Safety and Policing Authority | third_party | PUBLIC_SOURCES |
+
+### Tier 3 — Cuyahoga County and regional, OH (17)
+
+| ID | Mechanism | Filed by | Status |
+|---|---|---|---|
+| [SCBP-REG-0023](SCBP-REG-0023-CCEX-OH.md) | Cuyahoga County Executive | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0024](SCBP-REG-0024-CCCL-OH.md) | Cuyahoga County Council | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0025](SCBP-REG-0025-CCBOE-OH.md) | Cuyahoga County Board of Elections | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0026](SCBP-REG-0026-CCDCFS-OH.md) | Cuyahoga County Division of Children and Family Services | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0027](SCBP-REG-0027-CCBH-OH.md) | Cuyahoga County Board of Health | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0028](SCBP-REG-0028-CCSO-OH.md) | Cuyahoga County Sheriff's Office | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0029](SCBP-REG-0029-CCPO-OH.md) | Cuyahoga County Prosecutor's Office — Criminal Prosecution Function | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0030](SCBP-REG-0030-CCCP-OH.md) | Cuyahoga County Court of Common Pleas — General Division | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0031](SCBP-REG-0031-CCJC-OH.md) | Cuyahoga County Court of Common Pleas, Juvenile Division | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0032](SCBP-REG-0032-CCCC-OH.md) | Cuyahoga County Corrections Center | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0033](SCBP-REG-0033-CCJDC-OH.md) | Cuyahoga County Juvenile Detention Center | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0034](SCBP-REG-0034-CCCPA-OH.md) | Cleveland-Cuyahoga County Port Authority | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0035](SCBP-REG-0035-GCRTA.md) | Greater Cleveland Regional Transit Authority | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0036](SCBP-REG-0036-CMHA-OH.md) | Cuyahoga Metropolitan Housing Authority | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0037](SCBP-REG-0037-RITA-OH.md) | Regional Income Tax Agency | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0038](SCBP-REG-0038-CCSE-OH.md) | Cuyahoga County Sanitary Engineer (Sanitary Engineering Division, Cuyahoga County Department of Public Works) | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0039](SCBP-REG-0039-NEORSD.md) | Northeast Ohio Regional Sewer District | third_party | PUBLIC_SOURCES |
+
+### Tier 4 — State of Ohio (10)
+
+| ID | Mechanism | Filed by | Status |
+|---|---|---|---|
+| [SCBP-REG-0040](SCBP-REG-0040-OHGOV.md) | Office of the Governor of the State of Ohio | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0041](SCBP-REG-0041-OHGA.md) | Ohio General Assembly | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0042](SCBP-REG-0042-OHSC.md) | Supreme Court of Ohio | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0043](SCBP-REG-0043-OHAG.md) | Office of the Ohio Attorney General | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0044](SCBP-REG-0044-PUCO.md) | Public Utilities Commission of Ohio | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0045](SCBP-REG-0045-OHEPA-OH.md) | Ohio Environmental Protection Agency — Director's Office (coordinating layer) | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0046](SCBP-REG-0046-ODJFS.md) | Ohio Department of Job and Family Services | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0047](SCBP-REG-0047-OHBMV-OH.md) | Ohio Bureau of Motor Vehicles | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0048](SCBP-REG-0048-ODRC-OH-INCARCERATION.md) | Ohio Department of Rehabilitation and Correction — Custodial Incarceration Authority | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0049](SCBP-REG-0049-SMBO-OH.md) | State Medical Board of Ohio | third_party | PUBLIC_SOURCES |
+
+### Tier 5 — Federal (8)
+
+| ID | Mechanism | Filed by | Status |
+|---|---|---|---|
+| [SCBP-REG-0050](SCBP-REG-0050-USDC-NDOH.md) | United States District Court for the Northern District of Ohio | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0051](SCBP-REG-0051-IRS.md) | Internal Revenue Service | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0052](SCBP-REG-0052-SSA.md) | United States Social Security Administration | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0053](SCBP-REG-0053-HUD.md) | United States Department of Housing and Urban Development | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0054](SCBP-REG-0054-BOP.md) | Federal Bureau of Prisons | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0055](SCBP-REG-0055-VCF.md) | September 11th Victim Compensation Fund | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0056](SCBP-REG-0056-CMS.md) | Centers for Medicare & Medicaid Services | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0057](SCBP-REG-0057-ICE.md) | U.S. Immigration and Customs Enforcement | third_party | PUBLIC_SOURCES |
+
+### Other — U.S. public authorities outside Ohio, and later records (4)
+
+| ID | Mechanism | Filed by | Status |
+|---|---|---|---|
+| [SCBP-REG-0058](SCBP-REG-0058-GGBHTD-CA.md) | Golden Gate Bridge, Highway and Transportation District | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0059](SCBP-REG-0059-BPLD-CO.md) | Boulder Public Library District | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0060](SCBP-REG-0060-MMSD.md) | Milwaukee Metropolitan Sewerage District | third_party | PUBLIC_SOURCES |
+| [SCBP-REG-0061](SCBP-REG-0061-NAVAJO-NATION-EXEC.md) | Navajo Nation Executive Branch (Office of the President and Vice President) | third_party | PUBLIC_SOURCES |
 
 
 *Registry index generated from YAML frontmatter. Regenerate after filing or updating records.*

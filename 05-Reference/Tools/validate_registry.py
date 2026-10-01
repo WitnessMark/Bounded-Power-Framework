@@ -24,6 +24,17 @@ REG = ROOT / '04-Registry'
 # all fail before retrofit.
 STRICT_EVIDENCE_BASIS = False
 
+# Source-link rule (bundle step 5.6): every "Source(s):" line must carry at least
+# one full https:// link, or say UNKNOWN. While False, missing links are warnings
+# so existing records do not fail before they are retrofitted with links. Set to
+# True once every record has links; missing or dead links then block filing.
+STRICT_SOURCE_LINKS = False
+
+# Run with --check-links to also open every source link and confirm it resolves.
+# Dead links (404/410, unknown host, refused) follow STRICT_SOURCE_LINKS. Sites that
+# block automated checks (401/403/405/429, 5xx, timeouts) go to human REVIEW.
+CHECK_LINKS = '--check-links' in sys.argv
+
 required = [
     'mechanism_id', 'mechanism_name', 'authority_acronym', 'status', 'filed_by',
     'produced_by', 'production_continuity', 'domain', 'authority_classification',
@@ -120,6 +131,122 @@ THRESHOLD_SIGNAL = re.compile(r'\b(threshold|not applicable|R82|harm)\b', re.I)
 STOP_SIGNAL = re.compile(r'\b(STOP PATH|stop path|independence justification)\b', re.I)
 DEPENDENCY_SIGNAL = re.compile(r'\b(Type 1|Type 2|Type 3|dependency|dependencies|capture risk|R72)\b', re.I)
 REVERSIBILITY_SIGNAL = re.compile(r'\b(reversib|dismantl|entrench|replacement|wind-down|shutdown)\b', re.I)
+
+
+URL_RE = re.compile(r'https?://[^\s)\]>"`\'|,;]+')
+# A quote-anchored link: URL, a dash, then the exact words from that page in "double quotes".
+PAIR_RE = re.compile(r'(https?://[^\s)\]>"`\'|,;]+)\s*[—–-]+\s*"([^"]{8,})"')
+SOURCE_LINE = re.compile(r'Source\(s\):(.*?)(?=\n\s*\n|\n\s*(?:Claim Type|Basis Type|Evidence Notes|Alternative Interpretation|```)|\Z)', re.S)
+_page_cache = {}
+
+
+def _strict(path_name, msg):
+    (errors if STRICT_SOURCE_LINKS else warnings).append((path_name, msg))
+
+
+def check_source_links(path, text):
+    """Every Source(s) entry needs an https link plus a short exact quote, or an explicit UNKNOWN."""
+    missing, unquoted, total = 0, 0, 0
+    for m in SOURCE_LINE.finditer(text):
+        body = m.group(1).strip()
+        if not body:
+            continue  # blank template line
+        total += 1
+        if 'UNKNOWN' in body and not URL_RE.search(body):
+            continue
+        if not URL_RE.search(body):
+            missing += 1
+        elif not PAIR_RE.search(body):
+            unquoted += 1
+    if missing:
+        _strict(path.name, f'{missing} of {total} Source(s) entries have no link (bundle step 5.6)')
+    if unquoted:
+        _strict(path.name, f'{unquoted} of {total} Source(s) entries have a link but no quote (bundle step 5.6)')
+
+
+def _normalize(s):
+    import html, unicodedata
+    s = html.unescape(s)
+    s = unicodedata.normalize('NFKC', s)
+    for a, b in (('\u2018', "'"), ('\u2019', "'"), ('\u201c', '"'), ('\u201d', '"'),
+                 ('\u2013', '-'), ('\u2014', '-'), ('\u00ad', ''), ('\u00a0', ' ')):
+        s = s.replace(a, b)
+    return re.sub(r'\s+', ' ', s).strip().lower()
+
+
+def _page_text(raw, content_type):
+    if 'pdf' in content_type or raw[:5] == b'%PDF-':
+        try:
+            import io
+            from pypdf import PdfReader
+            return ' '.join((pg.extract_text() or '') for pg in PdfReader(io.BytesIO(raw)).pages)
+        except Exception:
+            return None  # cannot read PDF text here; quote goes to human review
+    text = raw.decode('utf-8', errors='ignore')
+    text = re.sub(r'(?is)<(script|style)[^>]*>.*?</\1>', ' ', text)
+    return re.sub(r'<[^>]+>', ' ', text)
+
+
+def fetch_page(url):
+    """Return (status, normalized_text). status is 'ok', 'dead', or 'unverified'."""
+    if url in _page_cache:
+        return _page_cache[url]
+    import urllib.request, urllib.error, socket
+    result = ('unverified', None)
+    headers = {'User-Agent': 'Mozilla/5.0 (BPF registry link check)'}
+    try:
+        req = urllib.request.Request(url.split('#')[0], headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            raw = r.read(30_000_000)
+            body = _page_text(raw, r.headers.get('Content-Type', ''))
+            result = ('ok', _normalize(body) if body is not None else None)
+    except urllib.error.HTTPError as e:
+        result = ('dead', None) if e.code in (404, 410) else ('unverified', None)
+    except urllib.error.URLError as e:
+        reason = getattr(e, 'reason', None)
+        if isinstance(reason, (socket.gaierror, ConnectionRefusedError)):
+            result = ('dead', None)
+    except Exception:
+        pass
+    _page_cache[url] = result
+    return result
+
+
+def link_status(url):
+    return fetch_page(url)[0]
+
+
+def check_link_targets(records):
+    """Open every source link; confirm it resolves and that its quote appears on the page."""
+    from concurrent.futures import ThreadPoolExecutor
+    per_file = {}
+    for p in records:
+        text = p.read_text(encoding='utf-8', errors='ignore')
+        urls, pairs = set(), set()
+        for m in SOURCE_LINE.finditer(text):
+            body = m.group(1)
+            urls.update(u.rstrip('.') for u in URL_RE.findall(body))
+            pairs.update((u.rstrip('.'), q) for u, q in PAIR_RE.findall(body))
+        per_file[p.name] = (urls, pairs)
+    all_urls = sorted(set().union(*(u for u, _ in per_file.values()))) if per_file else []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        list(ex.map(fetch_page, all_urls))
+    for name, (urls, pairs) in per_file.items():
+        for u in sorted(urls):
+            status, _ = _page_cache.get(u, ('unverified', None))
+            if status == 'dead':
+                _strict(name, f'dead source link: {u}')
+            elif status == 'unverified':
+                add_review(name, 'LINK_UNVERIFIED', f'could not open link automatically — open it by hand: {u}')
+        for u, q in sorted(pairs):
+            status, page = _page_cache.get(u, ('unverified', None))
+            if status != 'ok':
+                continue  # already reported above
+            if page is None or len(page) < 1500:
+                add_review(name, 'QUOTE_UNVERIFIED', f'page text not readable automatically — check the quote by hand: {u} "{q[:60]}"')
+            elif _normalize(q) not in page:
+                _strict(name, f'quote not found on its source page: {u} "{q[:80]}"')
+    print(f'Checked {len(all_urls)} source links')
 
 
 def add_review(filename, category, message):
@@ -299,6 +426,8 @@ def check(path):
 
     # Banner is the one hard legal-discipline gate: a third_party record without it
     # is returned for correction (escalated from a warning).
+    check_source_links(path, text)
+
     if data.get('filed_by') == 'third_party' and 'PUBLIC SOURCES ONLY' not in text:
         errors.append((path.name, 'third_party record missing PUBLIC SOURCES ONLY banner'))
 
@@ -423,6 +552,8 @@ def main():
     records = list(sorted(REG.glob('SCBP-REG-*.md')))
     for p in records:
         check(p)
+    if CHECK_LINKS:
+        check_link_targets(records)
 
     print(f'Checked {len(records)} records')
 

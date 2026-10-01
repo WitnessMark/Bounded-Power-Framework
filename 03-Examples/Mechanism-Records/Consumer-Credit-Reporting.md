@@ -125,7 +125,7 @@ The functional ceiling: outputs shape access decisions affecting essentially any
 
 Outputs materially influencing decisions made by others:
 - *Credit reports:* Used by lenders for credit decisions, by landlords for rental decisions, by employers for employment decisions (in jurisdictions where permitted), by insurers for pricing, by some government agencies for benefits eligibility.
-- *Credit scores (FICO and proprietary scores):* Used as primary or substantial inputs in essentially all consumer credit decisions; thresholds used by lenders to automatically approve, manually review, or auto-deny applications.
+- *Credit scores (licensed vendor scores and proprietary scores):* Used as primary or substantial inputs in essentially all consumer credit decisions; thresholds used by lenders to automatically approve, manually review, or auto-deny applications.
 - *Classifications and indicators:* "Subprime" classification; "thin file" indicator; "fraud alert" status; "identity verified" status; "delinquency" markers; "charge-off" markers; "bankruptcy" markers; "collections" markers — each materially influences downstream decisions.
 - *Pre-screening lists:* The authority sells pre-screened consumer lists to lenders and marketers; these determine who receives credit offers.
 
@@ -226,7 +226,7 @@ The authority operates with approximately 47 Type 1 dependencies, including:
 - Data furnishers (~3,400 — categorized: banks, credit unions, mortgage servicers, auto lenders, collection agencies, courts, utilities, landlords, employers using payroll-based reporting). Compensation: data furnishing is typically uncompensated; furnishers report data as part of the credit reporting ecosystem.
 - Dispute investigation contractors (3 firms handling ~25% of dispute volume). Compensation: per-dispute flat fee; not revenue-share.
 - Identity verification vendors (5 firms providing fraud detection services). Compensation: per-verification flat fee.
-- Algorithm vendor (FICO Score License) — primary FICO scoring algorithm licensed from FICO Corporation. Compensation: per-score license fee.
+- Algorithm vendor (score license) — primary scoring algorithm licensed from [PRIMARY SCORING ALGORITHM VENDOR]. Compensation: per-score license fee.
 - Cloud infrastructure (3 major providers; multi-cloud architecture).
 - ~35 specialized data processing and analytics firms providing supplemental services.
 
@@ -240,13 +240,13 @@ The authority operates with approximately 47 Type 1 dependencies, including:
 - State Attorneys General (50 + DC + territories) — concurrent enforcement authority
 - The two other major credit reporting agencies — coordinate on certain industry standards via consortium; R55 finding addressed in §6.6
 - Credit reporting industry trade association — represents the authority in policy advocacy
-- FICO Corporation — provides the primary scoring algorithm; structural codependence
+- [PRIMARY SCORING ALGORITHM VENDOR] — provides the primary scoring algorithm; structural codependence
 - US Treasury — certain data is reported to Treasury for tax compliance purposes
 
 **6.3 Type 3 dependencies (infrastructure compromising stop paths):**
 
 - *Data furnisher network:* if all furnishers ceased reporting, the authority could not maintain current records — but stop paths against the authority would still function
-- *FICO scoring license:* if FICO terminated the license, FICO scores could not be produced — but core records would remain, and stop paths would still function
+- *Scoring license:* if the vendor terminated the license, its scores could not be produced — but core records would remain, and stop paths would still function
 - *Federal regulatory infrastructure (CFPB, FTC, courts, state AGs):* if federal regulatory infrastructure were dismantled or captured, stop path 1 and significantly stop path 3 would be compromised. Acknowledged: this is a structural fragility outside the authority's control.
 - *Cloud infrastructure providers:* outages would prevent operation but would not compromise stop paths against the authority
 - *Multi-state legal counsel network:* compliance with 50+ jurisdictions' varying requirements depends on legal infrastructure — but compliance failure is itself a witness report, not a compromise of stop paths
@@ -258,7 +258,7 @@ The authority operates with approximately 47 Type 1 dependencies, including:
 - *Regulatory capture risk:* As a major regulated entity, the authority employs former CFPB staff and former state regulators; CFPB and state regulator staff sometimes move to the authority. Mitigation: 12-month cooling-off period for any new employee who served in CFPB/FTC/state regulator role.
 - *Lobbying:* Approximately $4M annually on federal lobbying. Disclosure: required by federal lobbying law; the authority commits to making lobbying activity public quarterly via citizen ledger (§11).
 - *Customer concentration:* No single user >18% of revenue currently; capture threshold set at 25%.
-- *Algorithmic capture:* The authority licenses FICO scoring; FICO is itself a separately-incorporated entity with its own incentives. The authority does not solely control its own primary output.
+- *Algorithmic capture:* The authority licenses its primary score from [PRIMARY SCORING ALGORITHM VENDOR], a separately-incorporated entity with its own incentives. The authority does not solely control its own primary output.
 
 **6.5 Reversibility-affecting dependencies:**
 - The 28 billion historical records would need to be archived (per FCRA, in some form) or destroyed.
@@ -308,7 +308,7 @@ The authority coordinates with the other two major credit reporting agencies via
 
 [x] Yes. Multiple algorithmic systems:
 
-- *Primary FICO scoring algorithm:* Licensed from FICO Corporation. Used in approximately 80% of consumer credit decisions in the US. **Decisions influenced:** essentially every consumer credit decision. **Vendor:** FICO Corporation. **Auditability:** the authority does not own the algorithm and cannot fully expose its internals. Commitments: (a) advocating for FICO to publish algorithm methodology; (b) reporting fair-lending disparity testing results regardless of FICO's disclosure; (c) noting that this is a R67/R81 partial gap.
+- *Primary scoring algorithm:* Licensed from [PRIMARY SCORING ALGORITHM VENDOR]. Used in approximately 80% of consumer credit decisions in the US. **Decisions influenced:** essentially every consumer credit decision. **Vendor:** [PRIMARY SCORING ALGORITHM VENDOR]. **Auditability:** the authority does not own the algorithm and cannot fully expose its internals. Commitments: (a) advocating for the vendor to publish algorithm methodology; (b) reporting fair-lending disparity testing results regardless of the vendor's disclosure; (c) noting that this is a R67/R81 partial gap.
 - *Proprietary supplementary scores:* Approximately 12 supplementary scoring systems for specific use cases (auto lending, mortgage, insurance, etc.). **Vendor:** in-house. **Auditability:** commitment to publishing methodology within next reporting year.
 - *Fraud detection algorithms:* Mix of in-house and licensed. **Auditability:** internal model auditing; commitment to publishing aggregate effectiveness statistics.
 - *Dispute prioritization algorithm:* (See §7.2)
@@ -338,11 +338,11 @@ The authority coordinates with the other two major credit reporting agencies via
 **8.3 Audit interfaces:**
 - *Proactively published:* Annual report (financial), quarterly transparency report, dispute resolution statistics, regulator submissions where law permits, citizen ledger (committed).
 - *Available on request:* Individual record dispute investigations (to subject); fair-lending disparity test results (to regulators and litigants); specific algorithm methodologies (committed for future disclosure).
-- *Restricted:* Trade secret algorithmic details (FICO Corporation's intellectual property is not the authority's to disclose); pending litigation strategy; specific business data.
+- *Restricted:* Trade secret algorithmic details (the vendor's intellectual property is not the authority's to disclose); pending litigation strategy; specific business data.
 
 **8.4 Adversarial exposure (R81):**
 - An external party can evaluate: scope (declared); effect at population level (regulator data, audit results, litigation findings); harm thresholds (declared and measurable); dependencies (declared); reversibility (declared); stop capability (regulatory and judicial avenues).
-- An external party *cannot* fully evaluate: individual algorithmic decisions (without subject's specific records); FICO Corporation's algorithm internals (the authority does not own); some pricing details.
+- An external party *cannot* fully evaluate: individual algorithmic decisions (without subject's specific records); the vendor's algorithm internals (the authority does not own); some pricing details.
 - *Substantial gaps acknowledged:*
   - Trade secret restrictions limit some algorithm disclosure (R67 floor)
   - Individual records are private (necessarily)
@@ -436,7 +436,7 @@ Acknowledged tension between scale and the framework's reversibility requirement
 
 **11.3 Interpretation change log:** Continuous.
 
-**11.4 Renewal process visibility:** [x] Committed. Renewal review will be conducted by parties drawn from affected-party categories (consumers, civil rights organizations, financial regulators serving in personal capacity, academic researchers, affected-population advocacy organizations) — *not* by the authority, FICO, the trade association, or any party with material business relationship.
+**11.4 Renewal process visibility:** [x] Committed. Renewal review will be conducted by parties drawn from affected-party categories (consumers, civil rights organizations, financial regulators serving in personal capacity, academic researchers, affected-population advocacy organizations) — *not* by the authority, the scoring vendor, the trade association, or any party with material business relationship.
 
 **11.5 Stop event log:** [x] Acknowledged.
 

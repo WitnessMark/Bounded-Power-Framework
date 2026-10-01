@@ -1,6 +1,6 @@
 # Next Actions
 
-You do NOT need to edit SCBP-REG-0092.
+You do NOT need to edit SCBP-REG-EXAMPLE.
 
 Upload the Challenge Workflow example files into:
 

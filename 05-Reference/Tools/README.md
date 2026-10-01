@@ -26,6 +26,20 @@ The important part: **the smoke alarm never decides anything.** It does not judg
 
 Only ERROR stops a filing. WARN and REVIEW are printed for you to act on with judgment.
 
+### Source links and quotes
+
+Every `Source(s):` entry in a record must end with a link and a short exact quote from that page, or say `UNKNOWN`:
+
+`Link: https://codes.ohio.gov/ohio-revised-code/section-121.22 — "All meetings of any public body are declared to be public meetings open to the public at all times."`
+
+- Run `python3 validate_registry.py --check-links` to open every link and search the page for its quote. You'll see:
+  - **dead source link**: the page doesn't exist.
+  - **quote not found on its source page**: the link works but the words aren't there. Either the quote was changed or the fact came from somewhere else.
+  - **LINK_UNVERIFIED / QUOTE_UNVERIFIED** (REVIEW): the site blocked the check or the page can't be read automatically. Open it by hand.
+- PDFs are read if `pypdf` is installed (`pip install pypdf`). The GitHub check installs it.
+- For now these are **WARN**, so records don't fail before they're retrofitted. Once every record has links and quotes, open `validate_registry.py` and set `STRICT_SOURCE_LINKS = True`. They then become **ERROR** and block filing.
+- A found quote shows the source contains those words. It doesn't prove the record's sentence fairly matches them, so spot-check by hand.
+
 ### The four REVIEW flags, in everyday terms
 
 - **Wrongdoing with no status word.** A crime word (bribery, embezzlement, racketeering, kickback, extortion) sits in a section that never says whether the matter was *proven, admitted, alleged, charged, or settled*. Go check that the record makes that clear. (On the current registry this fires on nothing — the records already say it.)

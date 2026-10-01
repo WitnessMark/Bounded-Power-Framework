@@ -1,0 +1,73 @@
+name: Authority Response / Correction
+description: For the organization described in a registry record — respond to it or correct it.
+title: "Authority response: [Record ID] [Organization name]"
+labels: ["authority-response", "correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form if you represent the organization described in a Mechanism Record and want to respond to it or correct it.
+
+        Corrections are made in place. The record's history is kept, so earlier versions remain visible.
+        If you prefer email, write to WitnessMarkGitHub@proton.me.
+
+  - type: input
+    id: record_id
+    attributes:
+      label: Record ID
+      description: The ID at the top of the record.
+      placeholder: SCBP-REG-0012
+    validations:
+      required: true
+
+  - type: input
+    id: organization
+    attributes:
+      label: Organization name
+    validations:
+      required: true
+
+  - type: input
+    id: role
+    attributes:
+      label: Your role at the organization
+      description: A job title is enough. You do not need to give your name.
+      placeholder: Communications Director
+    validations:
+      required: true
+
+  - type: dropdown
+    id: response_type
+    attributes:
+      label: What would you like to do?
+      options:
+        - Correct a factual error
+        - Add missing information
+        - Respond to the record as a whole
+        - File the record as the organization itself (replace the third-party version)
+    validations:
+      required: true
+
+  - type: textarea
+    id: statements
+    attributes:
+      label: Statement(s) at issue
+      description: Quote the section number and the exact text you are responding to.
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: Your correction or response
+      description: Include a public source (link to an official document) wherever possible.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I am authorized to respond on behalf of this organization.
+          required: true
