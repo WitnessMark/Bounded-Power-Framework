@@ -82,6 +82,20 @@ COMMON = {
 }
 
 
+# Exact institution names that contain a person's name (rule 5.5 exception).
+# A human confirmed each one. Add new building/company namesakes here.
+ALLOWLIST = [
+    'Carl B. Stokes Public Utilities Building',
+    'Thomas J. Moyer Ohio Judicial Center',
+    'John F. Seiberling Federal Building',
+    'Robert C. Weaver Federal Building',
+]
+
+
+def _allowlisted(hit, line):
+    return any(a in line and hit in a for a in ALLOWLIST)
+
+
 def _is_org_phrase(hit):
     """True if the trailing two capitalized tokens look like common nouns, not a name."""
     toks = re.findall(r'[A-Z][a-z]+', hit)
@@ -96,7 +110,7 @@ def scan(path):
                 hit = m.group(0)
                 if FALSE_POSITIVE.search(hit):
                     continue
-                if _is_org_phrase(hit):
+                if _is_org_phrase(hit) or _allowlisted(hit, line):
                     continue
                 out.append((i, hit.strip()))
     # de-dup while keeping first line seen
