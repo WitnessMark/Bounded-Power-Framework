@@ -104,7 +104,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The State Medical Board of Ohio (ORC Ch. 4731, the Medical Practice Act; a ~12-member board of physicians and consumer members appointed by the Governor); it licenses physicians, PAs, podiatrists, and other regulated health professions, investigates complaints, and imposes discipline - reprimand, probation, practice limitation, suspension, and revocation (ORC 4731.22, by an affirmative vote of not fewer than six members) - thereby granting, conditioning, suspending, or ending a person's lawful ability to practice in Ohio.
+Source(s): The State Medical Board of Ohio (ORC Ch. 4731, the Medical Practice Act; a ~12-member board of physicians and consumer members appointed by the Governor); it licenses physicians, PAs, podiatrists, and other regulated health professions, investigates complaints, and imposes discipline - reprimand, probation, practice limitation, suspension, and revocation (ORC 4731.22, by an affirmative vote of not fewer than six members) - thereby granting, conditioning, suspending, or ending a person's lawful ability to practice in Ohio. Link: https://codes.ohio.gov/ohio-revised-code/section-4731.01 — "shall appoint a state medical board consisting of twelve members, eight of whom shall be physicians and surgeons licensed to practice in Ohio"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -159,7 +159,7 @@ Alternative Interpretation (optional): A reviewer could scope to physicians only
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The physicians and other licensed professionals it regulates (and, indirectly, their patients, who depend on the Board's gatekeeping); the record's estimates.
+Source(s): The physicians and other licensed professionals it regulates (and, indirectly, their patients, who depend on the Board's gatekeeping); the record's estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-4731.22 — "by an affirmative vote of not fewer than six of its members, may limit, revoke, or suspend a license"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -219,7 +219,7 @@ Alternative Interpretation (optional): A reviewer could scope to licensees only;
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 4731 (grant, condition, suspend, or revoke a license to practice; investigate complaints; subpoena and compel cooperation; impose the full range of discipline); the bounds of the six-vote requirement, ORC 119 administrative due process, and judicial review; the limits that it does not impose criminal penalties (it refers to prosecutors) or award damages.
+Source(s): ORC Ch. 4731 (grant, condition, suspend, or revoke a license to practice; investigate complaints; subpoena and compel cooperation; impose the full range of discipline); the bounds of the six-vote requirement, ORC 119 administrative due process, and judicial review; the limits that it does not impose criminal penalties (it refers to prosecutors) or award damages. Link: https://codes.ohio.gov/ohio-revised-code/section-4731.22 — "by an affirmative vote of not fewer than six of its members, may limit, revoke, or suspend a license"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -301,7 +301,7 @@ Alternative Interpretation (optional): A reviewer could rank revocation (ending 
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates running in BOTH directions: over-enforcement (wrongful or disproportionate discipline ending a livelihood without adequate process); and the documented Ohio failure mode of under-enforcement - in 1996 the Board investigated an Ohio State physician, found he had been performing inappropriate exams "for years," yet took no action to revoke his license or notify police; the case "fell into a black hole." the Governor's 2019 working group confirmed the failure; the Board has since reported reforms (streamlined intake, highest-priority triage of sexual-boundary violations).
+Source(s): AI-reconstructed candidates running in BOTH directions: over-enforcement (wrongful or disproportionate discipline ending a livelihood without adequate process); and the documented Ohio failure mode of under-enforcement - in 1996 the Board investigated an Ohio State physician, found he had been performing inappropriate exams "for years," yet took no action to revoke his license or notify police; the case "fell into a black hole." the Governor's 2019 working group confirmed the failure; the Board has since reported reforms (streamlined intake, highest-priority triage of sexual-boundary violations). Link: https://codes.ohio.gov/ohio-revised-code/section-4731.22 — "by an affirmative vote of not fewer than six of its members, may limit, revoke, or suspend a license"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -367,7 +367,7 @@ STOP PATH 3 — Executive appointment/oversight + administrative due process
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): ORC 119 administrative due process and the courts (appeal of Board orders); the six-member-vote requirement; the Governor (appointment) and the legislature; external review (the 2019 the Governor working group is an example of after-the-fact oversight); and public/press scrutiny.
+Source(s): ORC 119 administrative due process and the courts (appeal of Board orders); the six-member-vote requirement; the Governor (appointment) and the legislature; external review (the Governor's 2019 working group is an example of after-the-fact oversight); and public/press scrutiny. Link: https://codes.ohio.gov/ohio-revised-code/section-4731.22 — "by an affirmative vote of not fewer than six of its members, may limit, revoke, or suspend a license"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -432,7 +432,7 @@ Alternative Interpretation (optional): A reviewer could note the Strauss case sh
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): ORC Ch. 4731 authority and appropriation; complaint inputs (from patients, institutions, and mandatory reporters); the courts (to enforce/uphold orders); investigative staff; the Governor's appointments.
+Source(s): ORC Ch. 4731 authority and appropriation; complaint inputs (from patients, institutions, and mandatory reporters); the courts (to enforce/uphold orders); investigative staff; the Governor's appointments. Link: https://codes.ohio.gov/ohio-revised-code/section-4731.22 — "by an affirmative vote of not fewer than six of its members, may limit, revoke, or suspend a license"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -477,7 +477,7 @@ Alternative Interpretation (optional): A reviewer could note the Board depends o
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Complaint and disciplinary-action data; the National Practitioner Data Bank; license-status records; the reasons for action (impairment and criminal conduct being most common).
+Source(s): Complaint and disciplinary-action data; the National Practitioner Data Bank; license-status records; the reasons for action (impairment and criminal conduct being most common). Link: https://codes.ohio.gov/ohio-revised-code/section-4731.22 — "by an affirmative vote of not fewer than six of its members, may limit, revoke, or suspend a license"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -534,7 +534,7 @@ Alternative Interpretation (optional): A reviewer could note cases closed withou
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The courts; the Governor and legislature; external review panels (as in 2019); the press; and the professions.
+Source(s): The courts; the Governor and legislature; external review panels (as in 2019); the press; and the professions. Link: https://codes.ohio.gov/ohio-revised-code/section-4731.22 — "by an affirmative vote of not fewer than six of its members, may limit, revoke, or suspend a license"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -593,7 +593,7 @@ Alternative Interpretation (optional): A reviewer could note confidentiality (OR
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The Board persists under ORC Ch. 4731; members turn over by appointment; an individual's regulated status ends by revocation, surrender, or non-renewal; structural change requires legislative action; no sunset.
+Source(s): The Board persists under ORC Ch. 4731; members turn over by appointment; an individual's regulated status ends by revocation, surrender, or non-renewal; structural change requires legislative action; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-4731.01 — "shall appoint a state medical board consisting of twelve members, eight of whom shall be physicians and surgeons licensed to practice in Ohio"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

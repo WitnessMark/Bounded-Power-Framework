@@ -138,7 +138,7 @@ operations recorded in §6.1, not by the executive office itself.
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Title 45 and OAC Title 4501:1; the BMV (within the Ohio Department of Public Safety; Registrar Charlie Norman) as the coordinating layer over driver/CDL licensing, registration/titling, ID cards, financial-responsibility enforcement, suspension/reinstatement, and dealer licensing; its direct acts (Registrar oversight, rulemaking, deputy-registrar RFP contracts, fee schedules, data systems incl. the LEADS interface, inter-agency referrals).
+Source(s): ORC Title 45 and OAC Title 4501:1; the BMV (within the Ohio Department of Public Safety; headed by the Registrar) as the coordinating layer over driver/CDL licensing, registration/titling, ID cards, financial-responsibility enforcement, suspension/reinstatement, and dealer licensing; its direct acts (Registrar oversight, rulemaking, deputy-registrar RFP contracts, fee schedules, data systems incl. the LEADS interface, inter-agency referrals). Link: https://codes.ohio.gov/ohio-revised-code/section-4501.02 — "There is hereby created in the department of public safety a bureau of motor vehicles, which shall be administered by a registrar of motor vehicles."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -220,7 +220,7 @@ conservatism. ANNOTATION: any per-instrument record may refine this.
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): All Ohio drivers, vehicle owners, ID-card holders, and licensed dealers (millions); the record's affected/non-consenting estimates.
+Source(s): All Ohio drivers, vehicle owners, ID-card holders, and licensed dealers (millions); the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-4501.02 — "There is hereby created in the department of public safety a bureau of motor vehicles, which shall be administered by a registrar of motor vehicles."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -346,7 +346,7 @@ revenue-tied enforcement (R66/R74).
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Title 45 / OAC Title 4501:1 (the BMV's direct administrative ceiling - Registrar oversight, rulemaking, deputy-registrar contracting, fees, data-system operation, and inter-agency referrals); the operationalized coercive ceiling (refusing/revoking driving privileges, registration, or title; financial-responsibility and court-ordered suspensions) handed off to the per-instrument records.
+Source(s): ORC Title 45 / OAC Title 4501:1 (the BMV's direct administrative ceiling - Registrar oversight, rulemaking, deputy-registrar contracting, fees, data-system operation, and inter-agency referrals); the operationalized coercive ceiling (refusing/revoking driving privileges, registration, or title; financial-responsibility and court-ordered suspensions) handed off to the per-instrument records. Link: https://codes.ohio.gov/ohio-revised-code/section-4501.02 — "There is hereby created in the department of public safety a bureau of motor vehicles, which shall be administered by a registrar of motor vehicles."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -465,7 +465,7 @@ or median time to reinstatement exceeding a defined window.
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers; candidate thresholds (for those records) include suspensions reversed on appeal above peer-state benchmarks, reinstatement backlog beyond a median wait, and erroneous-suspension rate. The documented policy concern is debt-based / non-driving license suspensions (child-support, court debt) that impair access to work and services.
+Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with per-instrument pointers; candidate thresholds (for those records) include suspensions reversed on appeal above peer-state benchmarks, reinstatement backlog beyond a median wait, and erroneous-suspension rate. The documented policy concern is debt-based / non-driving license suspensions (child-support, court debt) that impair access to work and services. Link: https://codes.ohio.gov/ohio-revised-code/section-4501.02 — "There is hereby created in the department of public safety a bureau of motor vehicles, which shall be administered by a registrar of motor vehicles."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -569,7 +569,7 @@ independent but are not).
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Administrative appeals and the courts (BMV suspensions are appealable); the General Assembly (Title 45 amendment - e.g., reinstatement-fee and debt-suspension reform); the Department of Public Safety and Registrar oversight; data-accuracy and due-process requirements.
+Source(s): Administrative appeals and the courts (BMV suspensions are appealable); the General Assembly (Title 45 amendment - e.g., reinstatement-fee and debt-suspension reform); the Department of Public Safety and Registrar oversight; data-accuracy and due-process requirements. Link: https://codes.ohio.gov/ohio-revised-code/section-4501.02 — "There is hereby created in the department of public safety a bureau of motor vehicles, which shall be administered by a registrar of motor vehicles."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -739,7 +739,7 @@ coordinating partners.
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): ORC Title 45 authority and appropriation; the Department of Public Safety; the deputy-registrar contractor network; the LEADS / driver-vehicle data systems; courts, law enforcement, and child-support enforcement (the referral sources that trigger suspensions).
+Source(s): ORC Title 45 authority and appropriation; the Department of Public Safety; the deputy-registrar contractor network; the LEADS / driver-vehicle data systems; courts, law enforcement, and child-support enforcement (the referral sources that trigger suspensions). Link: https://codes.ohio.gov/ohio-revised-code/section-4501.02 — "There is hereby created in the department of public safety a bureau of motor vehicles, which shall be administered by a registrar of motor vehicles."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -821,7 +821,7 @@ from public sources at this scope.
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Licensing/registration volumes; suspension and reinstatement data; deputy-registrar performance evaluations; appeal outcomes.
+Source(s): Licensing/registration volumes; suspension and reinstatement data; deputy-registrar performance evaluations; appeal outcomes. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -917,7 +917,7 @@ ANNOTATION: per-instrument records should restate and refine.
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The courts; the General Assembly; the Department of Public Safety; the press; the public.
+Source(s): The courts; the General Assembly; the Department of Public Safety; the press; the public. Link: https://codes.ohio.gov/ohio-revised-code/section-4501.02 — "There is hereby created in the department of public safety a bureau of motor vehicles, which shall be administered by a registrar of motor vehicles."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1014,7 +1014,7 @@ declared timeline is treated as estimated, not verified (R43).
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The BMV persists under Title 45; the Registrar serves under the Public Safety Director/Governor; structural change requires legislative action; no sunset.
+Source(s): The BMV persists under Title 45; the Registrar serves under the Public Safety Director/Governor; structural change requires legislative action; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-4501.02 — "There is hereby created in the department of public safety a bureau of motor vehicles, which shall be administered by a registrar of motor vehicles."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

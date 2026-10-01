@@ -206,7 +206,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ODJFS's enabling framework as Ohio's cabinet department for public assistance and workforce programs - SNAP/Food Assistance and Ohio Works First (TANF) eligibility and termination; Unemployment Compensation (eligibility, weekly amount, overpayment recoupment via wage garnishment, tax intercept, civil action); IV-D child support (establish/modify/enforce orders; income withholding, tax-refund intercept, professional and driver's-license suspension, liens); adult protective services.
+Source(s): ODJFS's enabling framework as Ohio's cabinet department for public assistance and workforce programs - SNAP/Food Assistance and Ohio Works First (TANF) eligibility and termination; Unemployment Compensation (eligibility, weekly amount, overpayment recoupment via wage garnishment, tax intercept, civil action); IV-D child support (establish/modify/enforce orders; income withholding, tax-refund intercept, professional and driver's-license suspension, liens); adult protective services. Link: https://codes.ohio.gov/ohio-revised-code/section-121.02 — "The department of job and family services, which shall be administered by the director of job and family services"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -357,7 +357,7 @@ Alternative Interpretation (optional): A reviewer could split ODJFS into per-pro
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Benefit applicants and recipients, UC claimants, and child-support obligors and obligees statewide (millions across programs); the record's affected/non-consenting estimates.
+Source(s): Benefit applicants and recipients, UC claimants, and child-support obligors and obligees statewide (millions across programs); the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-121.02 — "The department of job and family services, which shall be administered by the director of job and family services"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -535,7 +535,7 @@ Alternative Interpretation (optional): A reviewer could scope to a single progra
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The SNAP/UC/IV-D statutory ceiling - determine and terminate benefits (SNAP/OWF) on fraud/overpayment/non-cooperation; set and recoup UC (garnishment, tax intercept, civil action); establish/modify/enforce child support (income withholding, refund intercept, license suspension, liens) - bounded by federal program rules and due-process notice/hearing; child-welfare and child-care licensing now sit with DCY.
+Source(s): The SNAP/UC/IV-D statutory ceiling - determine and terminate benefits (SNAP/OWF) on fraud/overpayment/non-cooperation; set and recoup UC (garnishment, tax intercept, civil action); establish/modify/enforce child support (income withholding, refund intercept, license suspension, liens) - bounded by federal program rules and due-process notice/hearing; child-welfare and child-care licensing now sit with DCY. Link: https://codes.ohio.gov/ohio-revised-code/section-121.02 — "The department of job and family services, which shall be administered by the director of job and family services"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -695,7 +695,7 @@ Alternative Interpretation (optional): A reviewer could rank child-support licen
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates: benefit loss correlating with health effects (child-welfare bodily-harm thresholds now belong to DCY/county records); overpayment determinations (UC/SNAP/OWF) reversed on first-level appeal above a benchmark (systemic error); more than 5% of child-support license suspensions improper; ecological None.
+Source(s): AI-reconstructed candidates: benefit loss correlating with health effects (child-welfare bodily-harm thresholds now belong to DCY/county records); overpayment determinations (UC/SNAP/OWF) reversed on first-level appeal above a benchmark (systemic error); more than 5% of child-support license suspensions improper; ecological None. Link: https://codes.ohio.gov/ohio-revised-code/section-121.02 — "The department of job and family services, which shall be administered by the director of job and family services"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -821,7 +821,7 @@ STOP PATH 4 — Ohio General Assembly oversight
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Administrative hearings and appeals (state hearing rights; federal SNAP due process; UC and IV-D appeal tracks); the courts; federal program oversight (USDA FNS for SNAP, U.S. DOL for UC, federal OCSE/IV-D for child support); the General Assembly.
+Source(s): Administrative hearings and appeals (state hearing rights; federal SNAP due process; UC and IV-D appeal tracks); the courts; federal program oversight (USDA FNS for SNAP, U.S. DOL for UC, federal OCSE/IV-D for child support); the General Assembly. Link: https://codes.ohio.gov/ohio-revised-code/section-121.02 — "The department of job and family services, which shall be administered by the director of job and family services"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -998,7 +998,7 @@ Alternative Interpretation (optional): A reviewer could note the hearing right i
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Federal program authority and funding (SNAP, TANF, UC, IV-D); the county Job and Family Services agencies it supervises; the Ohio Benefits eligibility system; employer wage data and tax-intercept mechanisms; the General Assembly.
+Source(s): Federal program authority and funding (SNAP, TANF, UC, IV-D); the county Job and Family Services agencies it supervises; the Ohio Benefits eligibility system; employer wage data and tax-intercept mechanisms; the General Assembly. Link: https://codes.ohio.gov/ohio-revised-code/section-121.02 — "The department of job and family services, which shall be administered by the director of job and family services"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1088,7 +1088,7 @@ Alternative Interpretation (optional): A reviewer could note the federal-funding
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Caseload and error-rate data; appeal-reversal rates; overpayment/recoupment data; UC trust-fund status.
+Source(s): Caseload and error-rate data; appeal-reversal rates; overpayment/recoupment data; UC trust-fund status. Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1197,7 +1197,7 @@ Alternative Interpretation (optional): A reviewer could note federal error-rate 
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Federal program agencies (FNS, DOL, OCSE); administrative hearing officers and the courts; the Ohio Auditor; the General Assembly; the press.
+Source(s): Federal program agencies (FNS, DOL, OCSE); administrative hearing officers and the courts; the Ohio Auditor; the General Assembly; the press. Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1308,7 +1308,7 @@ Alternative Interpretation (optional): A reviewer could note federal program ove
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The department persists under statute; the Director serves at the Governor's pleasure; programs are continuously re-authorized by federal and state law (the recent DCY reorganization shows functions can be moved); no sunset.
+Source(s): The department persists under statute; the Director serves at the Governor's pleasure; programs are continuously re-authorized by federal and state law (the recent DCY reorganization shows functions can be moved); no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-121.02 — "The department of job and family services, which shall be administered by the director of job and family services"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

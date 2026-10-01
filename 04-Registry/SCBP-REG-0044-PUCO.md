@@ -146,7 +146,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Title 49 of the Ohio Revised Code; PUCO as a five-member commission (governor-appointed via a Nominating Council with Senate advice-and-consent; staggered five-year terms; the Chair also chairs the Ohio Power Siting Board); its binding powers - set/approve/suspend/disapprove utility rates and tariffs and order refunds; order service-quality/facility changes; grant/deny/condition/revoke certificates and operating authority (utilities and intrastate motor carriers); enforce intrastate rail/crossing/hazmat safety; adjudicate consumer and inter-utility complaints (exclusive jurisdiction over rate/billing/shutoff/service disputes); adopt OAC rules; assess forfeitures.
+Source(s): Title 49 of the Ohio Revised Code; PUCO as a five-member commission (governor-appointed via a Nominating Council with Senate advice-and-consent; staggered five-year terms; the Chair also chairs the Ohio Power Siting Board); its binding powers - set/approve/suspend/disapprove utility rates and tariffs and order refunds; order service-quality/facility changes; grant/deny/condition/revoke certificates and operating authority (utilities and intrastate motor carriers); enforce intrastate rail/crossing/hazmat safety; adjudicate consumer and inter-utility complaints (exclusive jurisdiction over rate/billing/shutoff/service disputes); adopt OAC rules; assess forfeitures. Link: https://codes.ohio.gov/ohio-revised-code/section-4901.02 — "The commission shall consist of five public utilities commissioners appointed by the governor with the advice and consent of the senate."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -220,7 +220,7 @@ Alternative Interpretation (optional): A reviewer could note PUCO's deregulated-
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The customers of every investor-owned utility and regulated carrier in Ohio (millions of accounts), plus the utilities and carriers themselves; the record's affected/non-consenting estimates.
+Source(s): The customers of every investor-owned utility and regulated carrier in Ohio (millions of accounts), plus the utilities and carriers themselves; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-4901.02 — "The commission shall consist of five public utilities commissioners appointed by the governor with the advice and consent of the senate."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -320,7 +320,7 @@ Alternative Interpretation (optional): A reviewer could scope to a specific util
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Title 49 (bind utilities and carriers by order: rates/tariffs and refunds, service and facility requirements, certificates and operating authority, safety enforcement, complaint adjudication with exclusive jurisdiction over rate/billing/shutoff disputes, rulemaking, and forfeitures); the bounds set by Title 49 and Ohio Supreme Court review; the limit that it does not set competitive generation prices or operate utilities.
+Source(s): Title 49 (bind utilities and carriers by order: rates/tariffs and refunds, service and facility requirements, certificates and operating authority, safety enforcement, complaint adjudication with exclusive jurisdiction over rate/billing/shutoff disputes, rulemaking, and forfeitures); the bounds set by Title 49 and Ohio Supreme Court review; the limit that it does not set competitive generation prices or operate utilities. Link: https://codes.ohio.gov/ohio-revised-code/section-4901.02 — "The commission shall consist of five public utilities commissioners appointed by the governor with the advice and consent of the senate."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -440,7 +440,7 @@ Alternative Interpretation (optional): A reviewer could single out rate-setting 
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates: utility-safety incidents in a rolling window; residential complaints closed without resolution above a benchmark; approving environmental impact above a permitted level (siting/permitting independent of PUCO; orders reviewable by the Ohio Supreme Court); and - most consequentially - approving riders/securitization/cost-recovery that bind ratepayers across years (generational binding). The documented HB 6 scandal is the realized form of this harm and of capture: then-chair Randazzo was implicated and resigned after an FBI raid while the HB 6 rider extracted a ratepayer-funded bailout; PUCO later ordered FirstEnergy's Ohio utilities (incl. CEI) to pay ~$250M+ in refunds/forfeitures (Nov 2025/Jan 2026).
+Source(s): AI-reconstructed candidates: utility-safety incidents in a rolling window; residential complaints closed without resolution above a benchmark; approving environmental impact above a permitted level (siting/permitting independent of PUCO; orders reviewable by the Ohio Supreme Court); and - most consequentially - approving riders/securitization/cost-recovery that bind ratepayers across years (generational binding). The documented HB 6 scandal is the realized form of this harm and of capture: then-chair Randazzo was implicated and resigned after an FBI raid while the HB 6 rider extracted a ratepayer-funded bailout; PUCO later ordered FirstEnergy's Ohio utilities (incl. CEI) to pay ~$250M+ in refunds/forfeitures (Nov 2025/Jan 2026). Link: https://codes.ohio.gov/ohio-revised-code/section-4901.02 — "The commission shall consist of five public utilities commissioners appointed by the governor with the advice and consent of the senate."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -540,7 +540,7 @@ STOP PATH 4 — Federal preemption (FERC / STB / FMCSA / PHMSA)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Ohio Supreme Court (direct appeal of PUCO orders - Stop Path 2); the Office of the Ohio Consumers' Counsel (residential advocate); the General Assembly (Title 49 amendment, appropriation); the Nominating Council and Governor (appointment/qualification); federal regulators (FERC for wholesale/transmission).
+Source(s): The Ohio Supreme Court (direct appeal of PUCO orders - Stop Path 2); the Office of the Ohio Consumers' Counsel (residential advocate); the General Assembly (Title 49 amendment, appropriation); the Nominating Council and Governor (appointment/qualification); federal regulators (FERC for wholesale/transmission). Link: https://codes.ohio.gov/ohio-revised-code/section-4903.13 — "A final order made by the public utilities commission shall be reversed, vacated, or modified by the supreme court on appeal"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -639,7 +639,7 @@ Alternative Interpretation (optional): A reviewer could note the appointment pro
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Title 49 authority and appropriation; the Nominating Council/Governor (commissioner appointments); the utilities it regulates (for the data it rules on); the Ohio Supreme Court (review); FERC (jurisdictional boundary).
+Source(s): Title 49 authority and appropriation; the Nominating Council/Governor (commissioner appointments); the utilities it regulates (for the data it rules on); the Ohio Supreme Court (review); FERC (jurisdictional boundary). Link: https://codes.ohio.gov/ohio-revised-code/section-4901.02 — "The commission shall consist of five public utilities commissioners appointed by the governor with the advice and consent of the senate."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -700,7 +700,7 @@ Alternative Interpretation (optional): A reviewer could note PUCO depends on the
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Rate-case filings and orders; complaint data; safety-incident reports; the HB 6 audit and restitution record.
+Source(s): Rate-case filings and orders; complaint data; safety-incident reports; the HB 6 audit and restitution record. Link: https://www.justice.gov/usao-sdoh/pr/former-ohio-house-speaker-sentenced-20-years-prison-leading-racketeering-conspiracy — "to receive nearly $61 million in bribes to pass and uphold a billion-dollar nuclear plant bailout"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -783,7 +783,7 @@ Alternative Interpretation (optional): A reviewer could note adjudicatory procee
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Ohio Supreme Court; the Ohio Consumers' Counsel; the General Assembly; federal prosecutors and the SEC (HB 6); the press.
+Source(s): The Ohio Supreme Court; the Ohio Consumers' Counsel; the General Assembly; federal prosecutors and the SEC (HB 6); the press. Link: https://www.justice.gov/usao-sdoh/pr/former-ohio-house-speaker-sentenced-20-years-prison-leading-racketeering-conspiracy — "to receive nearly $61 million in bribes to pass and uphold a billion-dollar nuclear plant bailout"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -861,7 +861,7 @@ Alternative Interpretation (optional): A reviewer could note the HB 6 oversight 
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): Title 49 (PUCO persists; commissioners serve staggered five-year terms and are re-appointed); legislative change for structural reform; no sunset.
+Source(s): Title 49 (PUCO persists; commissioners serve staggered five-year terms and are re-appointed); legislative change for structural reform; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-4901.02 — "The terms of office of public utilities commissioners shall be for five years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

@@ -183,7 +183,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Ohio Constitution Art. III §5 (supreme executive power) and §6 (executive orders/written information); Art. II §16 (veto/line-item veto, override by 3/5 of each chamber); the office's direct acts - sign/veto legislation, propose the biennial executive budget, appoint department heads/boards (Senate advice-and-consent for some), issue executive orders, grant clemency (reprieves/commutations/pardons, except impeachment); the directed executive branch.
+Source(s): Ohio Constitution Art. III §5 (supreme executive power) and §6 (executive orders/written information); Art. II §16 (veto/line-item veto, override by 3/5 of each chamber); the office's direct acts - sign/veto legislation, propose the biennial executive budget, appoint department heads/boards (Senate advice-and-consent for some), issue executive orders, grant clemency (reprieves/commutations/pardons, except impeachment); the directed executive branch. Link: https://codes.ohio.gov/ohio-constitution/section-3.5 — "The supreme executive power of this state shall be vested in the governor."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -263,7 +263,7 @@ Alternative Interpretation (optional): A reviewer could mark "both," counting cl
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The Ohio Constitution (the office's statewide executive reach); all Ohioans subject to its policy, appointment, and budget decisions; the record's affected/non-consenting estimates.
+Source(s): The Ohio Constitution (the office's statewide executive reach); all Ohioans subject to its policy, appointment, and budget decisions; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-constitution/section-3.5 — "The supreme executive power of this state shall be vested in the governor."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -393,7 +393,7 @@ Alternative Interpretation (optional): A reviewer could scope to those reached b
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Ohio Constitution Art. II/III (the office's direct ceiling - veto/line-item veto subject to 3/5 override, budget proposal, appointment/removal, executive orders, and clemency, incl. emergency powers under a declared emergency); the operationalized coercive ceiling handed off to the directed per-department records.
+Source(s): Ohio Constitution Art. II/III (the office's direct ceiling - veto/line-item veto subject to 3/5 override, budget proposal, appointment/removal, executive orders, and clemency, incl. emergency powers under a declared emergency); the operationalized coercive ceiling handed off to the directed per-department records. Link: https://codes.ohio.gov/ohio-constitution/section-2.16 — "If three-fifths of the members elected to the house of origin vote to repass the bill"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -527,7 +527,7 @@ Alternative Interpretation (optional): A reviewer could emphasize the emergency-
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): The office's own-output thresholds (emergency executive orders restricting movement/assembly; clemency decisions; budget/appointment choices that accumulate toward irreversible outcomes, e.g., the Lake Erie watershed via DNR/EPA appointments); force/detention harms produced by directed bodies (National Guard, Highway Patrol, corrections) and handed off to those records.
+Source(s): The office's own-output thresholds (emergency executive orders restricting movement/assembly; clemency decisions; budget/appointment choices that accumulate toward irreversible outcomes, e.g., the Lake Erie watershed via DNR/EPA appointments); force/detention harms produced by directed bodies (National Guard, Highway Patrol, corrections) and handed off to those records. Link: https://codes.ohio.gov/ohio-constitution/section-3.5 — "The supreme executive power of this state shall be vested in the governor."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -632,7 +632,7 @@ STOP PATH 3 — The electorate
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The General Assembly (veto override by 3/5, impeachment, appropriation); the Ohio Supreme Court (judicial review of executive action); the electorate (election; the two-consecutive-term limit); the Ohio Constitution; the federal Constitution and courts.
+Source(s): The General Assembly (veto override by 3/5, impeachment, appropriation); the Ohio Supreme Court (judicial review of executive action); the electorate (election; the two-consecutive-term limit); the Ohio Constitution; the federal Constitution and courts. Link: https://codes.ohio.gov/ohio-constitution/section-2.16 — "If three-fifths of the members elected to the house of origin vote to repass the bill"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -762,7 +762,7 @@ Alternative Interpretation (optional): A reviewer could note the current officeh
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The General Assembly (appropriations, statutory authority); the directed agencies as Type 1 extensions; the electorate (the mandate); federal funding/cooperation; the Ohio Constitution.
+Source(s): The General Assembly (appropriations, statutory authority); the directed agencies as Type 1 extensions; the electorate (the mandate); federal funding/cooperation; the Ohio Constitution. Link: https://codes.ohio.gov/ohio-constitution/section-3.5 — "The supreme executive power of this state shall be vested in the governor."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -829,7 +829,7 @@ Alternative Interpretation (optional): A reviewer could note the office's power 
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The executive budget, executive orders, appointments, clemency decisions, and agency directives - published through the official record; agency-level operational metrics handed off to the per-department records.
+Source(s): The executive budget, executive orders, appointments, clemency decisions, and agency directives - published through the official record; agency-level operational metrics handed off to the per-department records. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -912,7 +912,7 @@ Alternative Interpretation (optional): A reviewer could note executive influence
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The General Assembly; the Ohio Supreme Court; the electorate; the press; the Ohio Inspector General and Auditor (executive-branch oversight).
+Source(s): The General Assembly; the Ohio Supreme Court; the electorate; the press; the Ohio Inspector General and Auditor (executive-branch oversight). Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1005,7 +1005,7 @@ Alternative Interpretation (optional): A reviewer could note inter-branch checks
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The Ohio Constitution (the office persists; the officeholder serves a four-year term with a two-consecutive-term limit); elections; constitutional amendment for structural change; no sunset.
+Source(s): The Ohio Constitution (the office persists; the officeholder serves a four-year term with a two-consecutive-term limit); elections; constitutional amendment for structural change; no sunset. Link: https://codes.ohio.gov/ohio-constitution/section-3.2 — "No person shall hold the office of governor for a period longer than two successive terms of four years."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

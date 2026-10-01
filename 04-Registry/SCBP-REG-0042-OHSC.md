@@ -157,7 +157,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Ohio Constitution Art. IV (judicial power; §2 jurisdiction; §2(B)(1) attorney/judicial discipline); the Court as Ohio's court of last resort (7 justices, six-year elected terms; the Chief Justice); its powers - final binding judgments on Ohio law/constitution (reviewable only by the U.S. Supreme Court on federal questions); review of the 12 district courts of appeals plus the Board of Tax Appeals and PUCO; mandatory death-penalty direct appeals; extraordinary writs; admit/suspend/disbar attorneys and discipline judges; promulgate court rules binding statewide (procedural rules effective unless both houses disapprove).
+Source(s): Ohio Constitution Art. IV (judicial power; §2 jurisdiction; §2(B)(1) attorney/judicial discipline); the Court as Ohio's court of last resort (7 justices, six-year elected terms; the Chief Justice); its powers - final binding judgments on Ohio law/constitution (reviewable only by the U.S. Supreme Court on federal questions); review of the 12 district courts of appeals plus the Board of Tax Appeals and PUCO; mandatory death-penalty direct appeals; extraordinary writs; admit/suspend/disbar attorneys and discipline judges; promulgate court rules binding statewide (procedural rules effective unless both houses disapprove). Link: https://codes.ohio.gov/ohio-constitution/section-4.2 — "The Supreme Court shall, until otherwise provided by law, consist of seven judges, who shall be known as the chief justice and justices."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -245,7 +245,7 @@ Alternative Interpretation (optional): A reviewer could classify the Court direc
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Parties before the Court; all Ohioans bound by its precedent and rules; the Ohio bar and judiciary it regulates; the record's affected/non-consenting estimates.
+Source(s): Parties before the Court; all Ohioans bound by its precedent and rules; the Ohio bar and judiciary it regulates; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-constitution/section-4.2 — "The Supreme Court shall, until otherwise provided by law, consist of seven judges, who shall be known as the chief justice and justices."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -360,7 +360,7 @@ Alternative Interpretation (optional): A reviewer could distinguish direct parti
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Ohio Constitution Art. IV (final binding Ohio-law judgments, decisive absent a federal question; affirm a death sentence on mandatory review; extraordinary writs; disbar attorneys and discipline judges; promulgate binding statewide court rules); the bounds set by the U.S. Supreme Court (federal questions), constitutional amendment, and the General Assembly's narrow rule-disapproval power.
+Source(s): Ohio Constitution Art. IV (final binding Ohio-law judgments, decisive absent a federal question; affirm a death sentence on mandatory review; extraordinary writs; disbar attorneys and discipline judges; promulgate binding statewide court rules); the bounds set by the U.S. Supreme Court (federal questions), constitutional amendment, and the General Assembly's narrow rule-disapproval power. Link: https://codes.ohio.gov/ohio-constitution/section-4.2 — "Admission to the practice of law, the discipline of persons so admitted, and all other matters relating to the practice of law"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -483,7 +483,7 @@ Alternative Interpretation (optional): A reviewer could single out the capital-a
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates targeting excess error (not the authorized adjudicative function): capital convictions/sentences vacated or reversed on federal habeas within a rolling window; appeal-disposition patterns; records sealed (communicative suppression); identifying-information exposure (informational sovereignty). The authorized deprivations (incarceration, and in capital cases life) are the function, with federal habeas review preceding any irreversible execution.
+Source(s): AI-reconstructed candidates targeting excess error (not the authorized adjudicative function): capital convictions/sentences vacated or reversed on federal habeas within a rolling window; appeal-disposition patterns; records sealed (communicative suppression); identifying-information exposure (informational sovereignty). The authorized deprivations (incarceration, and in capital cases life) are the function, with federal habeas review preceding any irreversible execution. Link: https://codes.ohio.gov/ohio-constitution/section-4.2 — "The Supreme Court shall, until otherwise provided by law, consist of seven judges, who shall be known as the chief justice and justices."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -575,7 +575,7 @@ STOP PATH 4 — Legislative control of jurisdiction and appropriations
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The U.S. Supreme Court (federal questions); constitutional amendment; the General Assembly (concurrent resolution disapproving procedural rules; proposing amendments); federal habeas corpus; the electorate (justices are elected).
+Source(s): The U.S. Supreme Court (federal questions); constitutional amendment; the General Assembly (concurrent resolution disapproving procedural rules; proposing amendments); federal habeas corpus; the electorate (justices are elected). Link: https://codes.ohio.gov/ohio-constitution/section-4.5 — "the supreme court shall have general superintendence over all courts in the state"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -683,7 +683,7 @@ Alternative Interpretation (optional): A reviewer could note federal review reac
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The lower courts (which generate the cases/appeals); the General Assembly (jurisdiction/funding; rule disapproval); the executive (to enforce judgments); the electorate (the mandate); the Ohio Constitution.
+Source(s): The lower courts (which generate the cases/appeals); the General Assembly (jurisdiction/funding; rule disapproval); the executive (to enforce judgments); the electorate (the mandate); the Ohio Constitution. Link: https://codes.ohio.gov/ohio-constitution/section-4.5 — "the supreme court shall have general superintendence over all courts in the state"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -743,7 +743,7 @@ Alternative Interpretation (optional): A reviewer could note the Court depends o
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Published opinions and the docket; disciplinary decisions; rule promulgations; case-disposition data.
+Source(s): Published opinions and the docket; disciplinary decisions; rule promulgations; case-disposition data. Link: https://codes.ohio.gov/ohio-constitution/section-4.2 — "Admission to the practice of law, the discipline of persons so admitted, and all other matters relating to the practice of law"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -817,7 +817,7 @@ Alternative Interpretation (optional): A reviewer could note dissents and concur
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The U.S. Supreme Court (federal review); the electorate (judicial elections); the bar and academy (precedent critique); the General Assembly (rule disapproval); the press.
+Source(s): The U.S. Supreme Court (federal review); the electorate (judicial elections); the bar and academy (precedent critique); the General Assembly (rule disapproval); the press. Link: https://codes.ohio.gov/ohio-constitution/section-4.2 — "Admission to the practice of law, the discipline of persons so admitted, and all other matters relating to the practice of law"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -898,7 +898,7 @@ Alternative Interpretation (optional): A reviewer could note Ohio Supreme Court 
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The Ohio Constitution (the Court persists; justices are term-bounded - six-year elected - and re-authorized by election); constitutional amendment for structural change; no sunset.
+Source(s): The Ohio Constitution (the Court persists; justices are term-bounded - six-year elected - and re-authorized by election); constitutional amendment for structural change; no sunset. Link: https://codes.ohio.gov/ohio-constitution/section-4.2 — "The Supreme Court shall, until otherwise provided by law, consist of seven judges, who shall be known as the chief justice and justices."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

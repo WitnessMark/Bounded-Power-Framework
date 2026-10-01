@@ -154,7 +154,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 3745 and Ohio EPA's framework; the Director's Office (the Director) - appoints/supervises the five regulatory divisions (DAPC air, DSW surface water, DDAGW drinking/ground water, DMWM materials/waste, DERR remediation) and four district offices; proposes the biennial budget; adopts/approves OAC Ch. 3745 rules (JCARR review, APA procedures); issues final agency orders, settles civil cases, signs consent decrees/findings-and-orders, exercises prosecutorial discretion over referrals to the AG; maintains federal primacy delegations from U.S. EPA (Clean Air Act, Clean Water Act, SDWA, RCRA).
+Source(s): ORC Ch. 3745 and Ohio EPA's framework; the Director's Office (the Director) - appoints/supervises the five regulatory divisions (DAPC air, DSW surface water, DDAGW drinking/ground water, DMWM materials/waste, DERR remediation) and four district offices; proposes the biennial budget; adopts/approves OAC Ch. 3745 rules (JCARR review, APA procedures); issues final agency orders, settles civil cases, signs consent decrees/findings-and-orders, exercises prosecutorial discretion over referrals to the AG; maintains federal primacy delegations from U.S. EPA (Clean Air Act, Clean Water Act, SDWA, RCRA). Link: https://codes.ohio.gov/ohio-revised-code/section-3745.01 — "There is hereby created the environmental protection agency, headed by the director of environmental protection."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -243,7 +243,7 @@ Alternative Interpretation (optional): A reviewer could mark "both," counting th
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): All Ohioans within the agency's environmental jurisdiction (statewide) and the regulated entities it permits; the record's affected/non-consenting estimates.
+Source(s): All Ohioans within the agency's environmental jurisdiction (statewide) and the regulated entities it permits; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-3745.01 — "There is hereby created the environmental protection agency, headed by the director of environmental protection."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -390,7 +390,7 @@ Alternative Interpretation (optional): A reviewer could scope to those affected 
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 3745 (the Director's direct ceiling - appointment/supervision of divisions, budget, rule adoption/approval, final agency orders, consent decrees/findings-and-orders, enforcement-referral discretion, and primacy maintenance); the operationalized coercive ceiling (permits, civil penalties, enforcement orders) handed off to the per-division records.
+Source(s): ORC Ch. 3745 (the Director's direct ceiling - appointment/supervision of divisions, budget, rule adoption/approval, final agency orders, consent decrees/findings-and-orders, enforcement-referral discretion, and primacy maintenance); the operationalized coercive ceiling (permits, civil penalties, enforcement orders) handed off to the per-division records. Link: https://codes.ohio.gov/ohio-revised-code/section-3745.01 — "There is hereby created the environmental protection agency, headed by the director of environmental protection."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -537,7 +537,7 @@ ANNOTATION: at the coordinating-layer scope, harm thresholds resolve to `UNKNOWN
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with pointers to the per-division records (DAPC air-quality, DSW/DDAGW water, DMWM waste, DERR remediation), which carry the substantive thresholds; the office's own-output threshold is the accessibility of its rulemaking and permit-comment processes (reviewable by the Ohio Court of Claims or via AG referral).
+Source(s): At the coordinating layer, §4 thresholds resolve to UNKNOWN at the executive level with pointers to the per-division records (DAPC air-quality, DSW/DDAGW water, DMWM waste, DERR remediation), which carry the substantive thresholds; the office's own-output threshold is the accessibility of its rulemaking and permit-comment processes (reviewable by the Ohio Court of Claims or via AG referral). Link: https://codes.ohio.gov/ohio-revised-code/section-3745.01 — "There is hereby created the environmental protection agency, headed by the director of environmental protection."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -666,7 +666,7 @@ STOP PATH 3 — Ohio Environmental Review Appeals Commission
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): JCARR (legislative rule review); the U.S. EPA (primacy oversight and withdrawal); the Ohio Attorney General (the office's enforcement runs through AG referral) and the courts; the Ohio Court of Claims; the General Assembly (ORC amendment, appropriation); the Governor (who appoints/removes the Director).
+Source(s): JCARR (legislative rule review); the U.S. EPA (primacy oversight and withdrawal); the Ohio Attorney General (the office's enforcement runs through AG referral) and the courts; the Ohio Court of Claims; the General Assembly (ORC amendment, appropriation); the Governor (who appoints/removes the Director). Link: https://codes.ohio.gov/ohio-revised-code/section-3745.04 — "may participate in an appeal to the environmental review appeals commission for an order vacating or modifying the action of the director"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -897,7 +897,7 @@ Alternative Interpretation (optional): A reviewer could note U.S. EPA primacy wi
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The Governor (appointment); the General Assembly (ORC authority, appropriation); the U.S. EPA (primacy delegations and funding); the AG (to litigate referrals); the divisions and district offices as Type 1 operational extensions.
+Source(s): The Governor (appointment); the General Assembly (ORC authority, appropriation); the U.S. EPA (primacy delegations and funding); the AG (to litigate referrals); the divisions and district offices as Type 1 operational extensions. Link: https://codes.ohio.gov/ohio-revised-code/section-3745.01 — "There is hereby created the environmental protection agency, headed by the director of environmental protection."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -983,7 +983,7 @@ Alternative Interpretation (optional): A reviewer could note the federal-primacy
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The budget request; adopted rules; final orders and consent decrees; primacy-program reports; division-level permitting/enforcement metrics handed off to the per-division records.
+Source(s): The budget request; adopted rules; final orders and consent decrees; primacy-program reports; division-level permitting/enforcement metrics handed off to the per-division records. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1087,7 +1087,7 @@ Alternative Interpretation (optional): A reviewer could note the coordinating la
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): JCARR and the General Assembly; the U.S. EPA; the AG and the courts; the press; the public-comment process.
+Source(s): JCARR and the General Assembly; the U.S. EPA; the AG and the courts; the press; the public-comment process. Link: https://codes.ohio.gov/ohio-revised-code/section-3745.04 — "may participate in an appeal to the environmental review appeals commission for an order vacating or modifying the action of the director"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1201,7 +1201,7 @@ Alternative Interpretation (optional): A reviewer could note federal primacy ove
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 3745 (the agency persists; the Director serves at the Governor's pleasure, appointment-based); legislative change for structural reform; no sunset.
+Source(s): ORC Ch. 3745 (the agency persists; the Director serves at the Governor's pleasure, appointment-based); legislative change for structural reform; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-3745.01 — "There is hereby created the environmental protection agency, headed by the director of environmental protection."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

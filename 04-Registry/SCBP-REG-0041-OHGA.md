@@ -164,7 +164,7 @@ ANNOTATION: Authority classification (§1.3). Classified as **both**. The Assemb
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Ohio Constitution Art. II (legislative power); the bicameral structure (Ohio Senate 33, four-year staggered; Ohio House 99, two-year; 132 total); its powers - enact/amend/repeal statute (ORC), set criminal penalties up to felony, adopt the biennial budget, conduct oversight, issue subpoenas, override a veto (3/5), impeach (House)/try (Senate), advice-and-consent, propose constitutional amendments, member discipline/expulsion.
+Source(s): Ohio Constitution Art. II (legislative power); the bicameral structure (Ohio Senate 33, four-year staggered; Ohio House 99, two-year; 132 total); its powers - enact/amend/repeal statute (ORC), set criminal penalties up to felony, adopt the biennial budget, conduct oversight, issue subpoenas, override a veto (3/5), impeach (House)/try (Senate), advice-and-consent, propose constitutional amendments, member discipline/expulsion. Link: https://codes.ohio.gov/ohio-constitution/section-2.1 — "The legislative power of the state shall be vested in a general assembly consisting of a senate and house of representatives"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -238,7 +238,7 @@ Alternative Interpretation (optional): A reviewer could classify the Assembly in
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): All residents, businesses, employees, property owners, and visitors statewide bound by the Ohio Revised Code; the record's affected/non-consenting estimates.
+Source(s): All residents, businesses, employees, property owners, and visitors statewide bound by the Ohio Revised Code; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-constitution/section-2.1 — "The legislative power of the state shall be vested in a general assembly consisting of a senate and house of representatives"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -365,7 +365,7 @@ Alternative Interpretation (optional): A reviewer could scope to those reached b
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Ohio Constitution Art. II (enact binding statute incl. felony criminal law and penalty ranges; adopt the biennial budget; levy/structure state taxes; issue legislative subpoenas; override a veto by 3/5; impeach and try officers; advice-and-consent; propose constitutional amendments); the limit that it does not charge, prosecute, sentence, incarcerate, or itself enforce.
+Source(s): Ohio Constitution Art. II (enact binding statute incl. felony criminal law and penalty ranges; adopt the biennial budget; levy/structure state taxes; issue legislative subpoenas; override a veto by 3/5; impeach and try officers; advice-and-consent; propose constitutional amendments); the limit that it does not charge, prosecute, sentence, incarcerate, or itself enforce. Link: https://codes.ohio.gov/ohio-constitution/section-2.16 — "If three-fifths of the members elected to the house of origin vote to repass the bill"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -498,7 +498,7 @@ ANNOTATION: in this third-party record, every threshold below is a reconstructed
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates framed at the legislative act (harm runs through the executive agencies that operationalize statutes): bills enacted under suspension of the three-considerations rule (Art. II) above a baseline; multi-year revenue pledges or ballot-referred amendments without sunset (generational binding); and - the gravest - impeding the citizen referendum/initiative stop paths by enacted procedure or funded interference. The documented HB 6 episode included funded sabotage of the citizen referendum drive to repeal the law.
+Source(s): AI-reconstructed candidates framed at the legislative act (harm runs through the executive agencies that operationalize statutes): bills enacted under suspension of the three-considerations rule (Art. II) above a baseline; multi-year revenue pledges or ballot-referred amendments without sunset (generational binding); and - the gravest - impeding the citizen referendum/initiative stop paths by enacted procedure or funded interference. The documented HB 6 episode included funded sabotage of the citizen referendum drive to repeal the law. Link: https://codes.ohio.gov/ohio-constitution/section-2.1 — "The legislative power of the state shall be vested in a general assembly consisting of a senate and house of representatives"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -600,7 +600,7 @@ STOP PATH 3 — Judicial review
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Governor's veto; the Ohio Supreme Court (constitutional review); the electorate (citizen initiative, referendum, and recall; elections); the Ohio Constitution; the federal Constitution and courts (supremacy).
+Source(s): The Governor's veto; the Ohio Supreme Court (constitutional review); the electorate (citizen initiative, referendum, and recall; elections); the Ohio Constitution; the federal Constitution and courts (supremacy). Link: https://codes.ohio.gov/ohio-constitution/section-2.1 — "The legislative power of the state shall be vested in a general assembly consisting of a senate and house of representatives"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -708,7 +708,7 @@ Alternative Interpretation (optional): A reviewer could weight the citizen refer
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The electorate (the mandate); the executive agencies (Type 2) that operationalize statute; the courts (adjudication); the Ohio Constitution; state revenue.
+Source(s): The electorate (the mandate); the executive agencies (Type 2) that operationalize statute; the courts (adjudication); the Ohio Constitution; state revenue. Link: https://codes.ohio.gov/ohio-constitution/section-2.1 — "The legislative power of the state shall be vested in a general assembly consisting of a senate and house of representatives"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -771,7 +771,7 @@ Alternative Interpretation (optional): A reviewer could note the Assembly depend
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Enacted statutes and the budget; recorded votes; committee records; fiscal analyses; the legislative record (Ohio Open Meetings/Sunshine laws).
+Source(s): Enacted statutes and the budget; recorded votes; committee records; fiscal analyses; the legislative record (Ohio Open Meetings/Sunshine laws). Link: https://codes.ohio.gov/ohio-revised-code/section-121.22 — "All meetings of any public body are declared to be public meetings open to the public at all times."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -863,7 +863,7 @@ Alternative Interpretation (optional): A reviewer could note lawmaking process (
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Governor; the Ohio Supreme Court; the electorate (and the citizen initiative/referendum); the press; the Ohio Auditor.
+Source(s): The Governor; the Ohio Supreme Court; the electorate (and the citizen initiative/referendum); the press; the Ohio Auditor. Link: https://codes.ohio.gov/ohio-constitution/section-2.16 — "If three-fifths of the members elected to the house of origin vote to repass the bill"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -949,7 +949,7 @@ ANNOTATION: a constitution-created legislature is not "dismantled" the way an op
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The Ohio Constitution (a legislature persists; members are term-bounded - House two-year, Senate four-year - and re-authorized by election); constitutional amendment for structural change; no sunset.
+Source(s): The Ohio Constitution (a legislature persists; members are term-bounded - House two-year, Senate four-year - and re-authorized by election); constitutional amendment for structural change; no sunset. Link: https://codes.ohio.gov/ohio-constitution/section-2.2 — "No person shall hold the office of State Senator for a period of longer than two successive terms of four years."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

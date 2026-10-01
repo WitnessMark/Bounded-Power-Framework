@@ -165,7 +165,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The Ohio Constitution (the AG as the State's chief legal officer; four-year term, two-term limit); the statutory framework - civil representation of the State and criminal appeals; the Bureau of Criminal Investigation (BCI: sworn peace officers executing warrants, seizing evidence, making arrests; state crime labs; criminal-history/fingerprint/DNA databases; ~350 staff, Supt. Pijanowski); Consumer Sales Practices Act enforcement (ORC Ch. 1345 - CIDs, injunctions, civil penalties, restitution); charitable-trust oversight (ORC 109.23-109.33, Ch. 1716); charitable-gaming regulation.
+Source(s): The Ohio Constitution (the AG as the State's chief legal officer; four-year term, two-term limit); the statutory framework - civil representation of the State and criminal appeals; the Bureau of Criminal Investigation (BCI: sworn peace officers executing warrants, seizing evidence, making arrests; state crime labs; criminal-history/fingerprint/DNA databases; ~350 staff, Supt. Pijanowski); Consumer Sales Practices Act enforcement (ORC Ch. 1345 - CIDs, injunctions, civil penalties, restitution); charitable-trust oversight (ORC 109.23-109.33, Ch. 1716); charitable-gaming regulation. Link: https://codes.ohio.gov/ohio-revised-code/section-109.02 — "The attorney general is the chief law officer for the state and all its departments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -242,7 +242,7 @@ Alternative Interpretation (optional): A reviewer could classify the AG direct-o
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The State and its agencies the office represents; criminal suspects/defendants reached by BCI; consumers and charities it regulates; the record's affected/non-consenting estimates.
+Source(s): The State and its agencies the office represents; criminal suspects/defendants reached by BCI; consumers and charities it regulates; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-109.51 — "There is hereby created in the office of the attorney general, a bureau of criminal identification and investigation"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -371,7 +371,7 @@ Alternative Interpretation (optional): A reviewer could scope to those subject t
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The AG's statutory ceiling - represent the State in civil and criminal-appellate litigation; investigate and arrest through BCI; issue CIDs and seek injunctions/penalties/restitution under the consumer statutes; oversee and enforce charitable trusts; regulate charitable gaming - and the limit that it does not adjudicate (courts decide) or set rates/permits (other agencies).
+Source(s): The AG's statutory ceiling - represent the State in civil and criminal-appellate litigation; investigate and arrest through BCI; issue CIDs and seek injunctions/penalties/restitution under the consumer statutes; oversee and enforce charitable trusts; regulate charitable gaming - and the limit that it does not adjudicate (courts decide) or set rates/permits (other agencies). Link: https://codes.ohio.gov/ohio-revised-code/section-109.51 — "There is hereby created in the office of the attorney general, a bureau of criminal identification and investigation"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -497,7 +497,7 @@ Alternative Interpretation (optional): A reviewer could rank BCI's arrest/use-of
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): AI-reconstructed candidates: death/serious injury from a BCI operation, arrest, or use of force; mishandled consumer/charitable complaints above a benchmark; the ecological prong is None (the office holds no permitting authority - that lies with Ohio EPA/ODNR). The office's documented HB 6 role was as a stop-path actor (recovering tens of millions for ratepayers and bringing state charges against Householder), not a harm source.
+Source(s): AI-reconstructed candidates: death/serious injury from a BCI operation, arrest, or use of force; mishandled consumer/charitable complaints above a benchmark; the ecological prong is None (the office holds no permitting authority - that lies with Ohio EPA/ODNR). The office's documented HB 6 role was as a stop-path actor (recovering tens of millions for ratepayers and bringing state charges against Householder), not a harm source. Link: https://codes.ohio.gov/ohio-revised-code/section-109.51 — "There is hereby created in the office of the attorney general, a bureau of criminal identification and investigation"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -607,7 +607,7 @@ STOP PATH 4 — Impeachment and removal
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The courts (the AG litigates but courts decide; the Ohio Supreme Court reviews); the electorate (the AG is elected; two-term limit); the General Assembly (statutory authority and appropriation); federal courts; internal professional-conduct rules.
+Source(s): The courts (the AG litigates but courts decide; the Ohio Supreme Court reviews); the electorate (the AG is elected; two-term limit); the General Assembly (statutory authority and appropriation); federal courts; internal professional-conduct rules. Link: https://codes.ohio.gov/ohio-constitution/section-3.2 — "No person shall hold any one of the offices of lieutenant governor, secretary of state, treasurer of state, attorney general, or auditor of state for a period longer than two successive terms of four years."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -731,7 +731,7 @@ Alternative Interpretation (optional): A reviewer could note an elected AG's enf
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The General Assembly (statutory authority, appropriation); the courts (to grant the relief it seeks); BCI's sworn-officer status and laboratories; the electorate (the mandate); cooperating local law enforcement and agencies.
+Source(s): The General Assembly (statutory authority, appropriation); the courts (to grant the relief it seeks); BCI's sworn-officer status and laboratories; the electorate (the mandate); cooperating local law enforcement and agencies. Link: https://codes.ohio.gov/ohio-revised-code/section-109.02 — "The attorney general is the chief law officer for the state and all its departments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -794,7 +794,7 @@ Alternative Interpretation (optional): A reviewer could note the AG depends on c
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Filed cases and settlements; BCI casework and lab data; consumer-complaint and charitable-registration data; published opinions.
+Source(s): Filed cases and settlements; BCI casework and lab data; consumer-complaint and charitable-registration data; published opinions. Link: https://codes.ohio.gov/ohio-revised-code/section-109.02 — "The attorney general is the chief law officer for the state and all its departments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -872,7 +872,7 @@ Alternative Interpretation (optional): A reviewer could note enforcement-discret
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The courts; the electorate; the General Assembly; the press; the bar (professional conduct).
+Source(s): The courts; the electorate; the General Assembly; the press; the bar (professional conduct). Link: https://codes.ohio.gov/ohio-constitution/section-3.2 — "No person shall hold any one of the offices of lieutenant governor, secretary of state, treasurer of state, attorney general, or auditor of state for a period longer than two successive terms of four years."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -956,7 +956,7 @@ Alternative Interpretation (optional): A reviewer could note judicial losses are
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The Ohio Constitution (the office persists; four-year term, two-term limit; gubernatorial appointment fills a mid-term vacancy, as with the June 2026 interim appointment); elections; legislative change; no sunset.
+Source(s): The Ohio Constitution (the office persists; four-year term, two-term limit; gubernatorial appointment fills a mid-term vacancy, as with the June 2026 interim appointment); elections; legislative change; no sunset. Link: https://codes.ohio.gov/ohio-constitution/section-3.2 — "No person shall hold any one of the offices of lieutenant governor, secretary of state, treasurer of state, attorney general, or auditor of state for a period longer than two successive terms of four years."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

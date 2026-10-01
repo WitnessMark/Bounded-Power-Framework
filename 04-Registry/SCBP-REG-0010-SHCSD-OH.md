@@ -495,7 +495,7 @@ ANNOTATION: left unmarked (first-person commitment). Observable: ODEW's annual r
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Ohio School Report Cards (achievement, progress, gap-closing, graduation, early-literacy components, district 044750); Ohio Auditor ACFR (enrollment and financial metrics); board budget and levy disclosures. Link: https://ohioauditor.gov/AuditSearch/Reports/2025/Shaker_Heights_City_School_District_2024_Cuyahoga_FINAL.pdf — "The School District is the 72nd largest in student enrollment in Ohio, with an enrollment of 4,366"
+Source(s): Ohio School Report Cards (achievement, progress, gap-closing, graduation, early-literacy components, district 044750); Ohio Auditor ACFR (enrollment and financial metrics); board budget and levy disclosures. Link: https://ohioauditor.gov/AuditSearch/Reports/2025/Shaker_Heights_City_School_District_2024_Cuyahoga_FINAL.pdf — "including all of the City of Shaker Heights and a portion of the City of Cleveland in the Shaker Square area"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

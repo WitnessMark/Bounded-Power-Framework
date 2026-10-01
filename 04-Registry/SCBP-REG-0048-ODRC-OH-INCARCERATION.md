@@ -105,7 +105,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 5120 and OAC Ch. 5120-9 (the director's custody, classification, transfer, use-of-force, discipline, restrictive-housing, and execution authorities); the federal floor (8th/14th Amendments, CRIPA, PLRA, PREA, ADA Title II); ODRC's scale - ~26 institutions, ~45,833 incarcerated (Dec 2025), 11,627 employees, ~$2.55B FY2026 budget, ~18,000 released/year; an interim Director (succeeding the prior Director, who left for the Governor's office in March 2026).
+Source(s): ORC Ch. 5120 and OAC Ch. 5120-9 (the director's custody, classification, transfer, use-of-force, discipline, restrictive-housing, and execution authorities); the federal floor (8th/14th Amendments, CRIPA, PLRA, PREA, ADA Title II); ODRC's scale - ~26 institutions, ~45,833 incarcerated (Dec 2025), 11,627 employees, ~$2.55B FY2026 budget, ~18,000 released/year; an interim Director (succeeding the prior Director, who left for the Governor's office in March 2026). Link: https://codes.ohio.gov/ohio-revised-code/section-5120.01 — "The director of rehabilitation and correction is the executive head of the department of rehabilitation and correction."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -148,7 +148,7 @@ ANNOTATION: Protective measures present in public sources are statutory and regu
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The ~45,833 adults in ODRC custody (and, indirectly, their families and communities); the record's affected/non-consenting estimates.
+Source(s): The ~45,833 adults in ODRC custody (and, indirectly, their families and communities); the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-5120.01 — "The director of rehabilitation and correction is the executive head of the department of rehabilitation and correction."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -206,7 +206,7 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a department pledge not to place p
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 5120 / OAC Ch. 5120-9 (confine, classify, transfer, control movement; authorize use of force and restraints; impose discipline; place in restrictive housing or lockdown; control mail/visitation/phone/media/grooming; and execute a death sentence where imposed, OAC 5120-9-12) - bounded by the federal constitutional/PREA/CRIPA/ADA floor. The capital-execution power exists in law but is dormant in practice - Ohio's last execution was July 2018, under a de facto gubernatorial moratorium tied to lethal-injection drug unavailability.
+Source(s): ORC Ch. 5120 / OAC Ch. 5120-9 (confine, classify, transfer, control movement; authorize use of force and restraints; impose discipline; place in restrictive housing or lockdown; control mail/visitation/phone/media/grooming; and execute a death sentence where imposed, OAC 5120-9-12) - bounded by the federal constitutional/PREA/CRIPA/ADA floor. The capital-execution power exists in law but is dormant in practice - Ohio's last execution was July 2018, under a de facto gubernatorial moratorium tied to lethal-injection drug unavailability. Link: https://codes.ohio.gov/ohio-revised-code/section-5120.01 — "The director of rehabilitation and correction is the executive head of the department of rehabilitation and correction."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -275,7 +275,7 @@ Alternative Interpretation (optional): A reviewer could treat the dormant execut
          [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — Federal civil-rights and habeas review**; State judicial review (habeas, mandamus, declaratory)**; Independent oversight: Disability Rights Ohio, PREA auditors, federal monitors, Ohio Attorney General (post-2025 transfer)**; none may rely on an emergency/necessity exception (R83).
 
 ```text
-Source(s): AI-reconstructed candidates explicitly targeting EXCESS harm above the level inherent in lawful custody: non-natural in-custody deaths against the BJS national median; use-of-force injuries requiring outside hospitalization; substantiated PREA staff-on-inmate abuse against ODRC's audit baseline (the 2024 PREA report figures are illustrative); restrictive housing beyond the Mandela Rules' 15-day threshold (or any duration for serious mental illness, ORC 5120.171); discipline without the Wolff/Sandin procedural floor; mail/media/counsel restrictions outside the rules; and the ORC 5120.21(E) records exemption as a standing visibility gap.
+Source(s): AI-reconstructed candidates explicitly targeting EXCESS harm above the level inherent in lawful custody: non-natural in-custody deaths against the BJS national median; use-of-force injuries requiring outside hospitalization; substantiated PREA staff-on-inmate abuse against ODRC's audit baseline (the 2024 PREA report figures are illustrative); restrictive housing beyond the Mandela Rules' 15-day threshold (or any duration for serious mental illness, ORC 5120.171); discipline without the Wolff/Sandin procedural floor; mail/media/counsel restrictions outside the rules; and the ORC 5120.21(E) records exemption as a standing visibility gap. Link: https://codes.ohio.gov/ohio-revised-code/section-5120.01 — "The director of rehabilitation and correction is the executive head of the department of rehabilitation and correction."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -333,7 +333,7 @@ Alternative Interpretation (optional): A reviewer could treat the entire custodi
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Federal civil-rights and habeas review (42 U.S.C. §1983, §2254; ADA/Rehabilitation Act; DOJ CRIPA pattern-or-practice; Disability Rights Ohio under the federal P&A statute); the state courts; the Ohio Supreme Court (mandatory capital review); the Governor (clemency, and the de facto execution moratorium); the federal constitutional floor.
+Source(s): Federal civil-rights and habeas review (42 U.S.C. §1983, §2254; ADA/Rehabilitation Act; DOJ CRIPA pattern-or-practice; Disability Rights Ohio under the federal P&A statute); the state courts; the Ohio Supreme Court (mandatory capital review); the Governor (clemency, and the de facto execution moratorium); the federal constitutional floor. Link: https://codes.ohio.gov/ohio-revised-code/section-5120.01 — "The director of rehabilitation and correction is the executive head of the department of rehabilitation and correction."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -398,7 +398,7 @@ The affected party's ability to distinguish department decisions from these exte
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): ORC Ch. 5120 authority and appropriation (~$2.55B); the Governor (who appoints the director); the courts (which commit the population); contracted medical and mental-health providers; the General Assembly; staffing (a documented strain, per the pending "Andy's Law" / HB 338 reform).
+Source(s): ORC Ch. 5120 authority and appropriation (~$2.55B); the Governor (who appoints the director); the courts (which commit the population); contracted medical and mental-health providers; the General Assembly; staffing (a documented strain, per the pending "Andy's Law" / HB 338 reform). Link: https://codes.ohio.gov/ohio-revised-code/section-5120.01 — "The director of rehabilitation and correction is the executive head of the department of rehabilitation and correction."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -440,7 +440,7 @@ Alternative Interpretation (optional): A reviewer could note the staffing depend
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The inmate count and capacity (22% overcapacity); use-of-force and disciplinary data; PREA audit results; in-custody mortality data; grievance dispositions.
+Source(s): The inmate count and capacity (22% overcapacity); use-of-force and disciplinary data; PREA audit results; in-custody mortality data; grievance dispositions. Link: https://codes.ohio.gov/ohio-revised-code/section-5120.01 — "The director of rehabilitation and correction is the executive head of the department of rehabilitation and correction."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -480,7 +480,7 @@ Alternative Interpretation (optional): A reviewer could note the records exempti
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Federal courts and the DOJ (CRIPA); the Ohio Supreme Court (capital); Disability Rights Ohio; the press; and the General Assembly. NOTE the recent loss of the independent CIIC (June 2025), which moved inspection duties to the Attorney General - a structural narrowing of independent oversight.
+Source(s): Federal courts and the DOJ (CRIPA); the Ohio Supreme Court (capital); Disability Rights Ohio; the press; and the General Assembly. NOTE the recent loss of the independent CIIC (June 2025), which moved inspection duties to the Attorney General - a structural narrowing of independent oversight. Link: https://ohioattorneygeneral.gov/Files/Reports/CFIS-Annual-Reports/2025-Reports/2025-CFIS-AR_WEB — "In the most recent budget bill, the General Assembly abolished CIIC and re-constituted it within the AGO as CFIS."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -523,7 +523,7 @@ Alternative Interpretation (optional): A reviewer could weight the CIIC's loss a
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ODRC persists under ORC Ch. 5120; the director serves at the Governor's pleasure; an individual's confinement ends by sentence completion, judicial relief, parole/release, or (in capital cases) execution - currently dormant under the moratorium; structural change requires legislative action; no sunset.
+Source(s): ODRC persists under ORC Ch. 5120; the director serves at the Governor's pleasure; an individual's confinement ends by sentence completion, judicial relief, parole/release, or (in capital cases) execution - currently dormant under the moratorium; structural change requires legislative action; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-5120.01 — "The director of rehabilitation and correction is the executive head of the department of rehabilitation and correction."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
