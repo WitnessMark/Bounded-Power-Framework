@@ -236,12 +236,20 @@ def browser_retry(urls):
     except Exception:
         print('Browser retry skipped (playwright not installed)')
         return
+    import time
     fixed = 0
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
         ctx = browser.new_context(user_agent=UA, locale='en-US')
         page = ctx.new_page()
-        for url in urls:
+        todo = list(urls) + ['__PAUSE__'] + list(urls)  # second round after a pause
+        for url in todo:
+            if url == '__PAUSE__':
+                time.sleep(20)
+                continue
+            if _page_cache.get(url, ('', None))[0] == 'ok' and (_page_cache[url][1] or '') and len(_page_cache[url][1]) >= MIN_TEXT:
+                continue  # already opened
+            time.sleep(3)
             clean = url.split('#')[0]
             try:
                 if clean.lower().endswith('.pdf'):
@@ -267,6 +275,9 @@ def browser_retry(urls):
                 continue
         browser.close()
     print(f'Browser retry: opened {fixed} of {len(urls)} pages that blocked the plain check')
+    still = [u for u in urls if not (_page_cache.get(u, ('', None))[0] == 'ok' and len(_page_cache[u][1] or '') >= MIN_TEXT)]
+    for u in still:
+        print(f'  still blocked: {u}')
 
 
 def link_status(url):
@@ -286,8 +297,21 @@ def check_link_targets(records):
             pairs.update((u.rstrip('.'), q) for u, q in PAIR_RE.findall(body))
         per_file[p.name] = (urls, pairs)
     all_urls = sorted(set().union(*(u for u, _ in per_file.values()))) if per_file else []
+    # Fetch each website's pages one at a time with a short pause, so busy sites
+    # (e.g. codes.ohio.gov) don't rate-limit the check; different sites run in parallel.
+    import time
+    from urllib.parse import urlparse
+    by_host = {}
+    for u in all_urls:
+        by_host.setdefault(urlparse(u).netloc, []).append(u)
+
+    def _host_worker(urls):
+        for u in urls:
+            fetch_page(u)
+            time.sleep(1.5)
+
     with ThreadPoolExecutor(max_workers=8) as ex:
-        list(ex.map(fetch_page, all_urls))
+        list(ex.map(_host_worker, by_host.values()))
     retry = [u for u in all_urls
              if _page_cache[u][0] == 'unverified'
              or (_page_cache[u][0] == 'ok' and (_page_cache[u][1] is None or len(_page_cache[u][1]) < MIN_TEXT))]

@@ -43,7 +43,7 @@ jobs:
           python-version: '3.x'
       - name: Install dependencies
         run: |
-          python -m pip install pyyaml pypdf playwright
+          python -m pip install pyyaml "pypdf[crypto]" playwright
           python -m playwright install --with-deps chromium
       - name: Validate registry records (errors block; warnings + reviews are advisory)
         run: python 05-Reference/Tools/validate_registry.py --check-links
