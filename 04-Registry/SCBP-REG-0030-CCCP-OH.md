@@ -156,7 +156,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): The court's general-jurisdiction trial authority (felony-criminal + major-civil) through 34 elected judges; sentencing up to LWOP and, in aggravated murder, death (R.C. 2929.03-2929.04, mandatory Ohio Supreme Court review); pretrial detention/bond/conditions incl. GPS (R.C. 2937; Crim.R. 46); the Justice Center, 1200 Ontario St.
+Source(s): The court's general-jurisdiction trial authority (felony-criminal + major-civil) through 34 elected judges; sentencing up to LWOP and, in aggravated murder, death (R.C. 2929.03-2929.04, mandatory Ohio Supreme Court review); pretrial detention/bond/conditions incl. GPS (R.C. 2937; Crim.R. 46); the Justice Center, 1200 Ontario St. Link: https://codes.ohio.gov/ohio-constitution/section-4.1 — "such other courts inferior to the Supreme Court as may from time to time be established by law"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -246,7 +246,7 @@ Alternative Interpretation (optional): A reviewer could note the court's coercio
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Parties before the court (criminal defendants, civil litigants) for Cuyahoga County; the record's affected/non-consenting estimates.
+Source(s): Parties before the court (criminal defendants, civil litigants) for Cuyahoga County; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-constitution/section-4.1 — "such other courts inferior to the Supreme Court as may from time to time be established by law"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -368,7 +368,7 @@ Alternative Interpretation (optional): A reviewer could distinguish criminal fro
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): R.C. 2929.03-2929.04 (sentencing incl. LWOP and capital, with mandatory Ohio Supreme Court review of death sentences); R.C. 2937 / Crim.R. 46 (detention, bond, conditions, GPS); the court's fine/restitution/community-control/protection-order powers; the limit that sentences are executed by ODRC/the State.
+Source(s): R.C. 2929.03-2929.04 (sentencing incl. LWOP and capital, with mandatory Ohio Supreme Court review of death sentences); R.C. 2937 / Crim.R. 46 (detention, bond, conditions, GPS); the court's fine/restitution/community-control/protection-order powers; the limit that sentences are executed by ODRC/the State. Link: https://codes.ohio.gov/ohio-revised-code/section-2929.03 — "Life imprisonment without parole"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -494,7 +494,7 @@ Alternative Interpretation (optional): A reviewer could single out the capital s
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): In-custody death/serious-harm rates among pretrial detainees held on the court's detention/bond decisions (the county jail's documented record); felony convictions/civil judgments reversed or vacated on appeal for due-process error vs the peer Ohio common-pleas rate; defendants proceeding without counsel at a critical stage; felony collateral consequences (generational binding).
+Source(s): In-custody death/serious-harm rates among pretrial detainees held on the court's detention/bond decisions (the county jail's documented record); felony convictions/civil judgments reversed or vacated on appeal for due-process error vs the peer Ohio common-pleas rate; defendants proceeding without counsel at a critical stage; felony collateral consequences (generational binding). Link: https://www.themarshallproject.org/2026/02/02/cuyahoga-county-jail-deaths-conditions — "Medical neglect, poor monitoring and botched intake screenings have contributed to at least half the jail's 20 deaths since 2020."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -611,7 +611,7 @@ STOP PATH 4 — Electoral non-renewal and removal
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Appellate review (the Ohio Eighth District Court of Appeals; the Supreme Court of Ohio, with mandatory review in capital cases); recusal/disqualification; the jury; habeas corpus; the Ohio judicial-conduct system; the electorate (judges are elected).
+Source(s): Appellate review (the Ohio Eighth District Court of Appeals; the Supreme Court of Ohio, with mandatory review in capital cases); recusal/disqualification; the jury; habeas corpus; the Ohio judicial-conduct system; the electorate (judges are elected). Link: https://codes.ohio.gov/ohio-constitution/section-4.3 — "Courts of appeals shall have such jurisdiction as may be provided by law to review and affirm, modify, or reverse judgments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -738,7 +738,7 @@ Alternative Interpretation (optional): A reviewer could note appellate review co
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The prosecutor and defense bar (the adversarial inputs); ODRC and the sheriff (which execute sentences/detention); county and state funding; the jury pool; the appellate courts.
+Source(s): The prosecutor and defense bar (the adversarial inputs); ODRC and the sheriff (which execute sentences/detention); county and state funding; the jury pool; the appellate courts. Link: https://codes.ohio.gov/ohio-revised-code/section-341.01 — "The sheriff shall have charge of the county jail and all persons confined therein."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -806,7 +806,7 @@ Alternative Interpretation (optional): A reviewer could treat ODRC/sheriff as do
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The public docket and case records; sentencing data; appellate reversal rates; pretrial-detention/bond data; capital-case review records.
+Source(s): The public docket and case records; sentencing data; appellate reversal rates; pretrial-detention/bond data; capital-case review records. Link: https://codes.ohio.gov/ohio-constitution/section-4.5 — "the supreme court shall have general superintendence over all courts in the state"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -883,7 +883,7 @@ Alternative Interpretation (optional): A reviewer could note sentencing disparit
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The appellate courts (incl. mandatory capital review); the Ohio judicial-conduct/disciplinary system; the public and press (open courts); the electorate; Ohio Public Records.
+Source(s): The appellate courts (incl. mandatory capital review); the Ohio judicial-conduct/disciplinary system; the public and press (open courts); the electorate; Ohio Public Records. Link: https://codes.ohio.gov/ohio-constitution/section-4.3 — "Courts of appeals shall have such jurisdiction as may be provided by law to review and affirm, modify, or reverse judgments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -979,7 +979,7 @@ Alternative Interpretation (optional): A reviewer could note elected judges face
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): Ohio law (the court persists by statute; judges serve six-year elected terms; no sunset); elections; legislative change to the judgeship count.
+Source(s): Ohio law (the court persists by statute; judges serve six-year elected terms; no sunset); elections; legislative change to the judgeship count. Link: https://codes.ohio.gov/ohio-constitution/section-4.1 — "such other courts inferior to the Supreme Court as may from time to time be established by law"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

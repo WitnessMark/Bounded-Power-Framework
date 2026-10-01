@@ -370,7 +370,7 @@ Alternative Interpretation (optional): A reviewer could note the intervention re
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): ORC Ch. 3321 authority; the absence-intervention teams; the Cuyahoga County Juvenile Court and the BMV (to operationalize referrals); attendance data systems; the CMSD board/CEO. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "'chronically absent' means missing at least ten per cent of the minimum number of hours"
+Source(s): ORC Ch. 3321 authority; the absence-intervention teams; the Cuyahoga County Juvenile Court and the BMV (to operationalize referrals); attendance data systems; the CMSD board/CEO. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "means missing at least ten per cent of the minimum number of hours required in the school year"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -407,7 +407,7 @@ Alternative Interpretation (optional): A reviewer could note the function cannot
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Attendance and absence-hour data; habitual-truancy designations; intervention-plan completion; court-referral and license-suspension counts. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "'chronically absent' means missing at least ten per cent of the minimum number of hours"
+Source(s): Attendance and absence-hour data; habitual-truancy designations; intervention-plan completion; court-referral and license-suspension counts. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "means missing at least ten per cent of the minimum number of hours required in the school year"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -447,7 +447,7 @@ Alternative Interpretation (optional): A reviewer could note disaggregated enfor
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The juvenile court (which sees the referrals); the Ohio Department of Education (attendance reporting and HB 410 compliance); the board; the press and advocacy groups. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "'chronically absent' means missing at least ten per cent of the minimum number of hours"
+Source(s): The juvenile court (which sees the referrals); the Ohio Department of Education (attendance reporting and HB 410 compliance); the board; the press and advocacy groups. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "means missing at least ten per cent of the minimum number of hours required in the school year"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

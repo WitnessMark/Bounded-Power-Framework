@@ -148,7 +148,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC 2152.41 (establishment/operation of a county detention center); OAC Ch. 5139-37 (Detention Centers standards, administered by ODYS - incl. room-confinement and restraint limits); ORC 2152.02(C) (child definition); the constitutional floor (juvenile due process; U.S. Const. amends. VIII/XIV); the 180-bed ACA-accredited facility operated by the Juvenile Court.
+Source(s): ORC 2152.41 (establishment/operation of a county detention center); OAC Ch. 5139-37 (Detention Centers standards, administered by ODYS - incl. room-confinement and restraint limits); ORC 2152.02(C) (child definition); the constitutional floor (juvenile due process; U.S. Const. amends. VIII/XIV); the 180-bed ACA-accredited facility operated by the Juvenile Court. Link: https://codes.ohio.gov/ohio-revised-code/section-2152.41 — "a detention facility that shall be within a convenient distance of the juvenile court"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -230,7 +230,7 @@ Alternative Interpretation (optional): The record keeps "direct" because confine
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Children held per court order (alleged delinquents pending adjudication/disposition plus short dispositional terms); the 180-bed capacity and recent average daily population (up ~38% 2020-2023 per Marshall Project reporting).
+Source(s): Children held per court order (alleged delinquents pending adjudication/disposition plus short dispositional terms); the 180-bed capacity and recent average daily population (up ~38% 2020-2023 per Marshall Project reporting). Link: https://en.wikipedia.org/wiki/Cuyahoga_County_Juvenile_Detention_Center — "CCJDC is the oldest detention center for youths in the United States."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -356,7 +356,7 @@ Alternative Interpretation (optional): A reviewer could distinguish capacity fro
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC 2152.41 and OAC Ch. 5139-37 (the custodial powers and their standards); the limit that the facility does not adjudicate guilt or impose sentences (court functions).
+Source(s): ORC 2152.41 and OAC Ch. 5139-37 (the custodial powers and their standards); the limit that the facility does not adjudicate guilt or impose sentences (court functions). Link: https://codes.ohio.gov/ohio-administrative-code/chapter-5139-37 — "Behavior management of children"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -489,7 +489,7 @@ Alternative Interpretation (optional): A reviewer could single out room confinem
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): The documented conditions record - between Jan 2020 and June 2021, 611 incidents of violence (~34/month; ~70% of all incidents), with youth-on-staff assaults up ~80% in the first half of 2021 (the administrative judge's figures, FOX 8 reporting); staffing shortages driving increased room confinement (a developmental-harm and OAC-limit concern); the court's use of private placements (Marshall Project 2024) with documented compliance failures at some; OAC 5139-37 room-confinement and restraint limits.
+Source(s): The documented conditions record - between Jan 2020 and June 2021, 611 incidents of violence (~34/month; ~70% of all incidents), with youth-on-staff assaults up ~80% in the first half of 2021 (the administrative judge's figures, FOX 8 reporting); staffing shortages driving increased room confinement (a developmental-harm and OAC-limit concern); the court's use of private placements (Marshall Project 2024) with documented compliance failures at some; OAC 5139-37 room-confinement and restraint limits. Link: https://en.wikipedia.org/wiki/Cuyahoga_County_Juvenile_Detention_Center — "there were 611 reported instances of violence at the Cuyahoga County Juvenile Detention Center"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -600,7 +600,7 @@ population
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): ODYS (detention-standards inspection under OAC 5139-37); the Juvenile Court (which orders and ends detention); the courts (§1983, habeas); ACA accreditation; counsel and the guardian ad litem; the constitutional floor.
+Source(s): ODYS (detention-standards inspection under OAC 5139-37); the Juvenile Court (which orders and ends detention); the courts (§1983, habeas); ACA accreditation; counsel and the guardian ad litem; the constitutional floor. Link: https://codes.ohio.gov/ohio-administrative-code/chapter-5139-37 — "Behavior management of children"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -728,7 +728,7 @@ Alternative Interpretation (optional): A reviewer could note ODYS standards are 
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The Juvenile Court (the admit/hold/release decision); county and state funding; adequate trained staffing (the documented failure point - a $4.5M overtime deficit and a $2M hiring push); medical/mental-health and education services; ODYS standards.
+Source(s): The Juvenile Court (the admit/hold/release decision); county and state funding; adequate trained staffing (the documented failure point - a $4.5M overtime deficit and a $2M hiring push); medical/mental-health and education services; ODYS standards. Link: https://codes.ohio.gov/ohio-revised-code/section-2152.41 — "a detention facility that shall be within a convenient distance of the juvenile court"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -803,7 +803,7 @@ Alternative Interpretation (optional): A reviewer could foreground staffing as t
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Incident/violence logs; room-confinement and use-of-force records; ADP and staffing ratios; ODYS inspection findings; grievance data.
+Source(s): Incident/violence logs; room-confinement and use-of-force records; ADP and staffing ratios; ODYS inspection findings; grievance data. Link: https://codes.ohio.gov/ohio-administrative-code/chapter-5139-37 — "Behavior management of children"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -901,7 +901,7 @@ Alternative Interpretation (optional): A reviewer could note much of what is kno
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): ODYS inspection; the Juvenile Court; the courts; ACA accreditation; the press; county council (which toured the facility over safety concerns).
+Source(s): ODYS inspection; the Juvenile Court; the courts; ACA accreditation; the press; county council (which toured the facility over safety concerns). Link: https://codes.ohio.gov/ohio-administrative-code/chapter-5139-37 — "Behavior management of children"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -989,7 +989,7 @@ Alternative Interpretation (optional): A reviewer could note oversight intensifi
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC 2152.41 (the county detention center persists by statute, operated by the court; no sunset); reform/staffing/population change as the operative levers; the facility is the oldest U.S. youth detention center and remains operational.
+Source(s): ORC 2152.41 (the county detention center persists by statute, operated by the court; no sunset); reform/staffing/population change as the operative levers; the facility is the oldest U.S. youth detention center and remains operational. Link: https://en.wikipedia.org/wiki/Cuyahoga_County_Juvenile_Detention_Center — "CCJDC is the oldest detention center for youths in the United States."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

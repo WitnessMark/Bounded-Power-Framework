@@ -157,7 +157,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC felony-prosecution authority (the county prosecutor charges on behalf of the State; grand jury / bill of information; plea, immunity, diversion, disclosure, and sentence-recommendation powers); the current officeholder (D, in office since 2017, re-elected 2024, term to Jan 2029).
+Source(s): ORC felony-prosecution authority (the county prosecutor charges on behalf of the State; grand jury / bill of information; plea, immunity, diversion, disclosure, and sentence-recommendation powers); the current officeholder (D, in office since 2017, re-elected 2024, term to Jan 2029). Link: https://codes.ohio.gov/ohio-revised-code/section-309.08 — "The prosecuting attorney may inquire into the commission of crimes within the county."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -248,7 +248,7 @@ Alternative Interpretation (optional): A reviewer could classify the office dire
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Persons subject to felony charging decisions in Cuyahoga County (defendants, victims, witnesses); the record's affected/non-consenting estimates.
+Source(s): Persons subject to felony charging decisions in Cuyahoga County (defendants, victims, witnesses); the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-309.08 — "The prosecuting attorney may inquire into the commission of crimes within the county."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -365,7 +365,7 @@ Alternative Interpretation (optional): A reviewer could scope to charged defenda
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Ohio criminal procedure (the charging, grand-jury, plea, immunity, diversion, disclosure, and sentence-recommendation powers); the limit that the office does not convict, set bond, or sentence.
+Source(s): Ohio criminal procedure (the charging, grand-jury, plea, immunity, diversion, disclosure, and sentence-recommendation powers); the limit that the office does not convict, set bond, or sentence. Link: https://codes.ohio.gov/ohio-revised-code/section-309.08 — "The prosecuting attorney may inquire into the commission of crimes within the county."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -494,7 +494,7 @@ Alternative Interpretation (optional): A reviewer could note charging discretion
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Wrongful-conviction and prosecutorial-error records (convictions/charges vacated, reversed, or dismissed for disclosure/Brady or other error); conviction-integrity review; the "excess" framing (preventable error vs lawful prosecution).
+Source(s): Wrongful-conviction and prosecutorial-error records (convictions/charges vacated, reversed, or dismissed for disclosure/Brady or other error); conviction-integrity review; the "excess" framing (preventable error vs lawful prosecution). Link: https://codes.ohio.gov/ohio-constitution/section-4.3 — "Courts of appeals shall have such jurisdiction as may be provided by law to review and affirm, modify, or reverse judgments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -599,7 +599,7 @@ ADDITIONAL PATHS (declared beyond the required three):
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The grand jury; the trial court and jury; appellate and post-conviction review (incl. conviction-integrity processes); the disciplinary bar (professional-conduct rules, incl. Brady duties); the electorate (the office is elective).
+Source(s): The grand jury; the trial court and jury; appellate and post-conviction review (incl. conviction-integrity processes); the disciplinary bar (professional-conduct rules, incl. Brady duties); the electorate (the office is elective). Link: https://codes.ohio.gov/ohio-constitution/section-4.3 — "Courts of appeals shall have such jurisdiction as may be provided by law to review and affirm, modify, or reverse judgments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -705,7 +705,7 @@ Alternative Interpretation (optional): A reviewer could note pre-indictment char
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Law-enforcement agencies (which investigate and refer cases); the courts (which adjudicate); the grand jury; county appropriation; the cooperation of victims and witnesses.
+Source(s): Law-enforcement agencies (which investigate and refer cases); the courts (which adjudicate); the grand jury; county appropriation; the cooperation of victims and witnesses. Link: https://codes.ohio.gov/ohio-revised-code/section-309.08 — "The prosecuting attorney may inquire into the commission of crimes within the county."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -766,7 +766,7 @@ Alternative Interpretation (optional): A reviewer could treat police referral as
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Charging/declination and disposition data; plea and diversion rates; conviction-integrity and exoneration outcomes; appellate reversal rates; the public docket.
+Source(s): Charging/declination and disposition data; plea and diversion rates; conviction-integrity and exoneration outcomes; appellate reversal rates; the public docket. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -842,7 +842,7 @@ Alternative Interpretation (optional): A reviewer could note charging discretion
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The courts and appellate review; the disciplinary bar; the electorate; the grand jury; Ohio Public Records (case dockets); any conviction-integrity unit.
+Source(s): The courts and appellate review; the disciplinary bar; the electorate; the grand jury; Ohio Public Records (case dockets); any conviction-integrity unit. Link: https://codes.ohio.gov/ohio-constitution/section-4.3 — "Courts of appeals shall have such jurisdiction as may be provided by law to review and affirm, modify, or reverse judgments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -928,7 +928,7 @@ Alternative Interpretation (optional): A reviewer could note conviction-integrit
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): Ohio law (the elected prosecutor serves a four-year term; the office persists by statute, not sunset); elections.
+Source(s): Ohio law (the elected prosecutor serves a four-year term; the office persists by statute, not sunset); elections. Link: https://codes.ohio.gov/ohio-revised-code/section-309.08 — "The prosecuting attorney may inquire into the commission of crimes within the county."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

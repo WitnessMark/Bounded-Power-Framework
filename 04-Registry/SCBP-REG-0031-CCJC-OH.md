@@ -153,7 +153,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 2152 (delinquency - detention, probation, residential placement, ODYS commitment to age 21, Serious Youthful Offender blended disposition, bindover of children 14+ under R.C. 2152.10/2152.12); ORC Ch. 2151 (abuse/neglect/dependency - emergency removal, temporary/legal/permanent custody and TPR under R.C. 2151.413/2151.414; parentage/support/contempt); the Division operates CCJDC (180-bed) plus shelter/home detention.
+Source(s): ORC Ch. 2152 (delinquency - detention, probation, residential placement, ODYS commitment to age 21, Serious Youthful Offender blended disposition, bindover of children 14+ under R.C. 2152.10/2152.12); ORC Ch. 2151 (abuse/neglect/dependency - emergency removal, temporary/legal/permanent custody and TPR under R.C. 2151.413/2151.414; parentage/support/contempt); the Division operates CCJDC (180-bed) plus shelter/home detention. Link: https://codes.ohio.gov/ohio-revised-code/section-2152.12 — "the juvenile court at a hearing shall transfer the case if either of the following applies"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -239,7 +239,7 @@ Alternative Interpretation (optional): The record's own scoping note invites per
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Persons under 18 and their families within Cuyahoga County subject to the Division's delinquency, dependency, and parentage/support jurisdiction; the record's affected/non-consenting estimates.
+Source(s): Persons under 18 and their families within Cuyahoga County subject to the Division's delinquency, dependency, and parentage/support jurisdiction; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-2151.314 — "shall release the child unless it appears that the child's detention or shelter care is warranted or required"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -362,7 +362,7 @@ Alternative Interpretation (optional): A reviewer could scope separately to deli
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 2151/2152 (the Division's powers - secure detention, ODYS commitment to 21, SYO blended disposition, bindover to adult court, emergency removal, permanent custody/TPR, and contempt incarceration in support matters); juvenile due process (In re Gault); the limit that commitments/detention are executed by ODYS / the detention center.
+Source(s): ORC Ch. 2151/2152 (the Division's powers - secure detention, ODYS commitment to 21, SYO blended disposition, bindover to adult court, emergency removal, permanent custody/TPR, and contempt incarceration in support matters); juvenile due process (In re Gault); the limit that commitments/detention are executed by ODYS / the detention center. Link: https://codes.ohio.gov/ohio-revised-code/section-2152.12 — "the juvenile court at a hearing shall transfer the case if either of the following applies"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -488,7 +488,7 @@ Alternative Interpretation (optional): A reviewer could rank bindover and TPR as
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Secure detention of children (developmental-harm concern; room-confinement limits under OAC 5139-37 at the CCJDC it operates, where 611 incidents of violence were recorded Jan 2020-June 2021 amid staffing shortages); bindover (an irreversible shift to adult prosecution; R63/R78); permanent custody/TPR (irreversible family severance); contempt incarceration; documented racial-disparity concerns.
+Source(s): Secure detention of children (developmental-harm concern; room-confinement limits under OAC 5139-37 at the CCJDC it operates, where 611 incidents of violence were recorded Jan 2020-June 2021 amid staffing shortages); bindover (an irreversible shift to adult prosecution; R63/R78); permanent custody/TPR (irreversible family severance); contempt incarceration; documented racial-disparity concerns. Link: https://en.wikipedia.org/wiki/Cuyahoga_County_Juvenile_Detention_Center — "there were 611 reported instances of violence at the Cuyahoga County Juvenile Detention Center"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -596,7 +596,7 @@ STOP PATH 4 — Electoral non-retention and statutory removal
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Appellate review (the Ohio Eighth District Court of Appeals; the Supreme Court of Ohio); juvenile due-process guarantees (In re Gault - notice, counsel, confrontation); ODYS standards for detention; the guardian ad litem and counsel for the child; judicial-conduct discipline; the electorate (judges are elected).
+Source(s): Appellate review (the Ohio Eighth District Court of Appeals; the Supreme Court of Ohio); juvenile due-process guarantees (In re Gault - notice, counsel, confrontation); ODYS standards for detention; the guardian ad litem and counsel for the child; judicial-conduct discipline; the electorate (judges are elected). Link: https://codes.ohio.gov/ohio-constitution/section-4.3 — "Courts of appeals shall have such jurisdiction as may be provided by law to review and affirm, modify, or reverse judgments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -742,7 +742,7 @@ Alternative Interpretation (optional): A reviewer could note In re Gault establi
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): ODYS and the detention center (to execute commitments/detention); county and state funding; the placement-provider network (incl. the private centers the court uses); counsel/GAL availability; the appellate structure.
+Source(s): ODYS and the detention center (to execute commitments/detention); county and state funding; the placement-provider network (incl. the private centers the court uses); counsel/GAL availability; the appellate structure. Link: https://codes.ohio.gov/ohio-revised-code/section-2152.41 — "a detention facility that shall be within a convenient distance of the juvenile court"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -811,7 +811,7 @@ Alternative Interpretation (optional): A reviewer could foreground the private-p
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Docket/disposition data; detention average daily population; bindover and TPR counts; racial-disparity data; ODYS and detention inspection findings.
+Source(s): Docket/disposition data; detention average daily population; bindover and TPR counts; racial-disparity data; ODYS and detention inspection findings. Link: https://codes.ohio.gov/ohio-administrative-code/chapter-5139-37 — "Behavior management of children"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -897,7 +897,7 @@ Alternative Interpretation (optional): A reviewer could note confidentiality lim
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Appellate review; ODYS oversight of the detention center; judicial-conduct discipline; the press (the Marshall Project's juvenile-justice reporting); the electorate.
+Source(s): Appellate review; ODYS oversight of the detention center; judicial-conduct discipline; the press (the Marshall Project's juvenile-justice reporting); the electorate. Link: https://codes.ohio.gov/ohio-administrative-code/chapter-5139-37 — "Behavior management of children"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -977,7 +977,7 @@ Alternative Interpretation (optional): A reviewer could note confidentiality and
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): Ohio law (the juvenile division of Common Pleas persists by statute; judges serve six-year elected terms; no sunset); elections; legislative change.
+Source(s): Ohio law (the juvenile division of Common Pleas persists by statute; judges serve six-year elected terms; no sunset); elections; legislative change. Link: https://codes.ohio.gov/ohio-constitution/section-4.1 — "such other courts inferior to the Supreme Court as may from time to time be established by law"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

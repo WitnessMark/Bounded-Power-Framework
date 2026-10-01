@@ -164,7 +164,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 306 (regional transit authority); GCRTA's five-mode system (bus, paratransit, heavy rail/Red Line, light rail/Blue & Green Lines, BRT/HealthLine); ~35 million annual users; the Transit Police (created 1977; OPOTC-certified statutory peace officers, ~125 officers, the 4th-largest department in the county); fare enforcement.
+Source(s): ORC Ch. 306 (regional transit authority); GCRTA's five-mode system (bus, paratransit, heavy rail/Red Line, light rail/Blue & Green Lines, BRT/HealthLine); ~35 million annual users; the Transit Police (created 1977; OPOTC-certified statutory peace officers, ~125 officers, the 4th-largest department in the county); fare enforcement. Link: https://codes.ohio.gov/ohio-revised-code/section-306.31 — "A regional transit authority may be created in the manner provided in section 306.32 of the Revised Code"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -252,7 +252,7 @@ Alternative Interpretation (optional): A reviewer could treat the agency as prim
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The county population and the ~35M annual users, with the transit-dependent (carless) subset most acutely affected by service decisions; the record's affected/non-consenting estimates.
+Source(s): The county population and the ~35M annual users, with the transit-dependent (carless) subset most acutely affected by service decisions; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-306.31 — "A regional transit authority may be created in the manner provided in section 306.32 of the Revised Code"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -382,7 +382,7 @@ Alternative Interpretation (optional): A reviewer could scope narrowly to riders
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 306 and the OPOTC framework (service-allocation power; Transit-Police arrest/force/exclusion within peace-officer limits; fare-enforcement proof-of-payment violations referred to municipal court under state law); the limits that it cannot tax (it is sales-tax funded) or adjudicate.
+Source(s): ORC Ch. 306 and the OPOTC framework (service-allocation power; Transit-Police arrest/force/exclusion within peace-officer limits; fare-enforcement proof-of-payment violations referred to municipal court under state law); the limits that it cannot tax (it is sales-tax funded) or adjudicate. Link: https://www.riderta.com/transitpolice — "every police officer is certified by the Ohio Peace Officers Training Commission"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -508,7 +508,7 @@ Alternative Interpretation (optional): A reviewer could rank the service-allocat
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Transit-Police use of force; fare-enforcement disparity (the 2017 Cleveland Municipal Court decision, the Judge, struck down RTA's fare-enforcement policy as unconstitutional; advocates note criminal exposure over a ~$2.50 fare); service cuts dropping a population below an access threshold; rider-PII retention (fare-card/CCTV/violation/incident records, with retention windows UNKNOWN); ORC 149.43 public-records denial.
+Source(s): Transit-Police use of force; fare-enforcement disparity (a 2017 Cleveland Municipal Court decision struck down RTA's fare-enforcement policy as unconstitutional; advocates note criminal exposure over a ~$2.50 fare); service cuts dropping a population below an access threshold; rider-PII retention (fare-card/CCTV/violation/incident records, with retention windows UNKNOWN); ORC 149.43 public-records denial. Link: https://www.clevescene.com/scene-and-heard/archives/2017/11/02/cleveland-judge-has-ruled-rtas-proof-of-payment-fare-enforcement-method-unconstitutional — "The court rejects RTA's policy of utilizing its law enforcement officers to perform fare enforcement functions"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -518,7 +518,7 @@ Basis:
 [ ] Observed
 [X] Reported
 [X] Inferred
-Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess - Transit-Police use of force, fare-enforcement disparity (calibrated to the documented 2017 the Judge ruling), service reductions that drop access below a threshold, rider-data retention beyond a purpose-bound window, and public-records denial. The Judge decision is the documented calibration point for fare-enforcement harm. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
+Evidence Notes: Harm thresholds are AI-reconstructed candidates targeting excess - Transit-Police use of force, fare-enforcement disparity (calibrated to the documented 2017 municipal court ruling), service reductions that drop access below a threshold, rider-data retention beyond a purpose-bound window, and public-records denial. The Judge decision is the documented calibration point for fare-enforcement harm. (Sources are ORC Ch. 306 and the agency's public materials incl. the 2017 fare-enforcement ruling, verified against public sources; classification AI-assembled, pending human verification.)
 Alternative Interpretation (optional): A reviewer could treat fare enforcement as a minor function (citations are low relative to ridership); the record records the constitutional ruling and the disparate-impact concern.
 ```
 
@@ -614,7 +614,7 @@ STOP PATH 3 — Authorizing and funding governments (Cuyahoga County; City of
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The courts (the 2017 the Judge ruling); the GCRTA board; ORC 306 and the OPOTC framework for its police; the FTA and ODOT (federal/state funding conditions, incl. Title VI service-equity review); ORC 149.43 public-records law; the electorate (the county sales tax funding RTA is voter-approved).
+Source(s): The courts (the 2017 municipal court ruling); the GCRTA board; ORC 306 and the OPOTC framework for its police; the FTA and ODOT (federal/state funding conditions, incl. Title VI service-equity review); ORC 149.43 public-records law; the electorate (the county sales tax funding RTA is voter-approved). Link: https://www.clevescene.com/scene-and-heard/archives/2017/11/02/cleveland-judge-has-ruled-rtas-proof-of-payment-fare-enforcement-method-unconstitutional — "The court rejects RTA's policy of utilizing its law enforcement officers to perform fare enforcement functions"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -736,7 +736,7 @@ Alternative Interpretation (optional): A reviewer could weight FTA Title VI serv
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The voter-approved county sales tax (primary funding); FTA and ODOT grants; the GCRTA board; fuel/energy and the vehicle fleet; the municipal courts (to prosecute fare violations).
+Source(s): The voter-approved county sales tax (primary funding); FTA and ODOT grants; the GCRTA board; fuel/energy and the vehicle fleet; the municipal courts (to prosecute fare violations). Link: https://codes.ohio.gov/ohio-revised-code/section-306.31 — "A regional transit authority may be created in the manner provided in section 306.32 of the Revised Code"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -809,7 +809,7 @@ Alternative Interpretation (optional): A reviewer could foreground the sales-tax
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Ridership and service data; Transit-Police use-of-force and fare-citation data; FTA Title VI service-equity analyses; on-time and safety metrics.
+Source(s): Ridership and service data; Transit-Police use-of-force and fare-citation data; FTA Title VI service-equity analyses; on-time and safety metrics. Link: https://www.riderta.com/transitpolice — "Transit Police Department was created on July 5, 1977"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -899,7 +899,7 @@ Alternative Interpretation (optional): A reviewer could note rider-data governan
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The GCRTA board; the courts; FTA and ODOT (incl. Title VI); the press and advocates (Clevelanders for Public Transit); ORC 149.43 public records; the electorate.
+Source(s): The GCRTA board; the courts; FTA and ODOT (incl. Title VI); the press and advocates (Clevelanders for Public Transit); ORC 149.43 public records; the electorate. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -982,7 +982,7 @@ Alternative Interpretation (optional): A reviewer could note rider advocacy has 
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 306 (the authority persists by statute); the voter-approved sales tax subject to renewal; service (not the authority) is what is added or cut; dissolution would require state/voter action.
+Source(s): ORC Ch. 306 (the authority persists by statute); the voter-approved sales tax subject to renewal; service (not the authority) is what is added or cut; dissolution would require state/voter action. Link: https://codes.ohio.gov/ohio-revised-code/section-306.31 — "A regional transit authority may be created in the manner provided in section 306.32 of the Revised Code"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

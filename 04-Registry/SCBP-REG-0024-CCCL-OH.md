@@ -193,7 +193,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Cuyahoga County Charter §3.09 (legislative power vested in the 11-member Council; co-equal with the Executive; created by the 2009 charter reform); the Cuyahoga County Code; Ohio home-rule county authority.
+Source(s): Cuyahoga County Charter §3.09 (legislative power vested in the 11-member Council; co-equal with the Executive; created by the 2009 charter reform); the Cuyahoga County Code; Ohio home-rule county authority. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "The legislative power of the County, including the power to introduce, enact and amend ordinances and resolutions"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -283,7 +283,7 @@ Alternative Interpretation (optional): A reviewer could classify Council purely 
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): 2020 U.S. Census (~1,264,817; the record uses ~1,240,000); the Charter (ordinances bind classes of persons within the county).
+Source(s): 2020 U.S. Census (~1,264,817; the record uses ~1,240,000); the Charter (ordinances bind classes of persons within the county). Link: https://www.census.gov/quickfacts/fact/table/cuyahogacountyohio/POP010220 — "Population, Census, April 1, 2020 1,264,817"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -441,7 +441,7 @@ Alternative Interpretation (optional): Counting only those reached by specific o
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): County Charter (legislative/fiscal powers - ordinances, budget adoption/reduction, taxation within Ohio law, levy placement on the ballot, veto override); the ~$1.94B all-funds / ~$634M general-fund budget; the Health & Human Services levies.
+Source(s): County Charter (legislative/fiscal powers - ordinances, budget adoption/reduction, taxation within Ohio law, levy placement on the ballot, veto override); the ~$1.94B all-funds / ~$634M general-fund budget; the Health & Human Services levies. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "The legislative power of the County, including the power to introduce, enact and amend ordinances and resolutions"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -588,7 +588,7 @@ Alternative Interpretation (optional): A reviewer could pull department ceilings
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Ohio Open Meetings/Public Records; the Ohio Auditor; the budget and tax/levy structure; the coercive departments the Council funds (harm pathways handed off).
+Source(s): Ohio Open Meetings/Public Records; the Ohio Auditor; the budget and tax/levy structure; the coercive departments the Council funds (harm pathways handed off). Link: https://codes.ohio.gov/ohio-revised-code/section-121.22 — "All meetings of any public body are declared to be public meetings open to the public at all times."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -694,7 +694,7 @@ STOP PATH 3 — Charter amendment or repeal by the electorate
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The electorate (referendum, initiative, recall, charter amendment); the County Executive (veto); the courts; the Ohio Auditor; the County Inspector General.
+Source(s): The electorate (referendum, initiative, recall, charter amendment); the County Executive (veto); the courts; the Ohio Auditor; the County Inspector General. Link: https://codes.ohio.gov/ohio-constitution/section-10.3 — "the right of the initiative and referendum is reserved to the people of each county"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -825,7 +825,7 @@ Alternative Interpretation (optional): A reviewer could weight the Executive's v
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): County Charter (executive departments as Type 2 dependencies the Council funds/empowers); the Executive/administration (operationalization); the courts; voter-approved levies (funding dependency).
+Source(s): County Charter (executive departments as Type 2 dependencies the Council funds/empowers); the Executive/administration (operationalization); the courts; voter-approved levies (funding dependency). Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "It shall consist of eleven members"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -891,7 +891,7 @@ Alternative Interpretation (optional): A reviewer could treat the departments as
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The adopted budget and published ordinances/agendas/minutes (Ohio Open Meetings); the Cuyahoga County Code; legislative-oversight hearings.
+Source(s): The adopted budget and published ordinances/agendas/minutes (Ohio Open Meetings); the Cuyahoga County Code; legislative-oversight hearings. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -981,7 +981,7 @@ Alternative Interpretation (optional): A reviewer could note the Council is meas
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Ohio Open Meetings/Public Records; the Ohio Auditor; the County Inspector General; elections; published agendas/minutes; the Council's oversight powers.
+Source(s): Ohio Open Meetings/Public Records; the Ohio Auditor; the County Inspector General; elections; published agendas/minutes; the Council's oversight powers. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "The Inspector General shall serve as the County's chief ethics officer"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1070,7 +1070,7 @@ Alternative Interpretation (optional): A reviewer could note formal transparency
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): County Charter (charter amendment by voters; recall); the election cycle; the electorate's initiative/referendum power.
+Source(s): County Charter (charter amendment by voters; recall); the election cycle; the electorate's initiative/referendum power. Link: https://codes.ohio.gov/ohio-constitution/section-10.3 — "the right of the initiative and referendum is reserved to the people of each county"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

@@ -154,7 +154,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Title 35 (esp. 3501.06: a four-member county board appointed by the Secretary of State, two from each major party; 3501.11 director/deputy of opposite parties; SOS tie-break); HAVA; the Voting Rights Act; the Cuyahoga BOE's public materials.
+Source(s): ORC Title 35 (esp. 3501.06: a four-member county board appointed by the Secretary of State, two from each major party; 3501.11 director/deputy of opposite parties; SOS tie-break); HAVA; the Voting Rights Act; the Cuyahoga BOE's public materials. Link: https://codes.ohio.gov/ohio-revised-code/section-3501.06 — "a board of elections consisting of four qualified electors of the county, who shall be appointed by the secretary of state"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -238,7 +238,7 @@ Alternative Interpretation (optional): A reviewer could treat the board as an in
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Cuyahoga County registered-voter rolls (~900,000) and the eligible-elector population; the record's ~1,000,000 affected / ~900,000 non-consenting estimates.
+Source(s): Cuyahoga County registered-voter rolls (~900,000) and the eligible-elector population; the record's ~1,000,000 affected / ~900,000 non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-3501.11 — "Each board of elections shall exercise by a majority vote all powers granted to the board by Title XXXV of the Revised Code"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -342,7 +342,7 @@ Alternative Interpretation (optional): A reviewer could scope to voters actually
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Title 35 (the board's enumerated powers - registration, ballot validity, candidate/question qualification under R.C. 3501.39/3513.05/Ch. 3515, canvass/certification, recount/audit); the limit that it does not adjudicate, fine, detain, or use force.
+Source(s): ORC Title 35 (the board's enumerated powers - registration, ballot validity, candidate/question qualification under R.C. 3501.39/3513.05/Ch. 3515, canvass/certification, recount/audit); the limit that it does not adjudicate, fine, detain, or use force. Link: https://codes.ohio.gov/ohio-revised-code/section-3501.11 — "Each board of elections shall exercise by a majority vote all powers granted to the board by Title XXXV of the Revised Code"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -466,7 +466,7 @@ Alternative Interpretation (optional): A reviewer could treat the disenfranchise
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): The disenfranchisement pathways - erroneous registration cancellation (with the restoration/appeal process), wrongful absentee/provisional rejection, and materially wrong voter information (polling locations, deadlines, ballot status); HAVA's provisional-ballot safeguard.
+Source(s): The disenfranchisement pathways - erroneous registration cancellation (with the restoration/appeal process), wrongful absentee/provisional rejection, and materially wrong voter information (polling locations, deadlines, ballot status); HAVA's provisional-ballot safeguard. Link: https://codes.ohio.gov/ohio-revised-code/section-3501.11 — "Each board of elections shall exercise by a majority vote all powers granted to the board by Title XXXV of the Revised Code"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -557,7 +557,7 @@ STOP PATH 3 — The bipartisan board structure (internal adversarial check)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Ohio Secretary of State (directives, tie-break, removal of members/employees); the courts (election challenges, R.C. Ch. 3515 recounts, ballot-access litigation); the bipartisan 2-2 board structure itself; HAVA/VRA.
+Source(s): The Ohio Secretary of State (directives, tie-break, removal of members/employees); the courts (election challenges, R.C. Ch. 3515 recounts, ballot-access litigation); the bipartisan 2-2 board structure itself; HAVA/VRA. Link: https://codes.ohio.gov/ohio-revised-code/section-3501.06 — "a board of elections consisting of four qualified electors of the county, who shall be appointed by the secretary of state"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -655,7 +655,7 @@ Alternative Interpretation (optional): A reviewer could note the SOS tie-break m
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The Secretary of State (directives, certification, statewide systems); the statewide voter-registration database; County Council/Executive (county funding); poll workers and vendors (election infrastructure).
+Source(s): The Secretary of State (directives, certification, statewide systems); the statewide voter-registration database; County Council/Executive (county funding); poll workers and vendors (election infrastructure). Link: https://codes.ohio.gov/ohio-revised-code/section-3501.06 — "a board of elections consisting of four qualified electors of the county, who shall be appointed by the secretary of state"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -719,7 +719,7 @@ Alternative Interpretation (optional): A reviewer could treat the SOS relationsh
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Voter-registration and turnout data; provisional/absentee acceptance and rejection rates; recount and post-election audit results; the certified canvass.
+Source(s): Voter-registration and turnout data; provisional/absentee acceptance and rejection rates; recount and post-election audit results; the certified canvass. Link: https://codes.ohio.gov/ohio-revised-code/section-3501.11 — "Each board of elections shall exercise by a majority vote all powers granted to the board by Title XXXV of the Revised Code"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -791,7 +791,7 @@ Alternative Interpretation (optional): A reviewer could note individual ballot-a
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Secretary of State (oversight, directives, audits); the courts; the bipartisan board structure; party/public observers at the count; Ohio Public Records and Open Meetings law.
+Source(s): The Secretary of State (oversight, directives, audits); the courts; the bipartisan board structure; party/public observers at the count; Ohio Public Records and Open Meetings law. Link: https://codes.ohio.gov/ohio-revised-code/section-121.22 — "All meetings of any public body are declared to be public meetings open to the public at all times."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -865,7 +865,7 @@ Alternative Interpretation (optional): A reviewer could note partisan contestati
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Title 35 (the board persists by statute; members serve four-year terms appointed/removable by the SOS); no sunset.
+Source(s): ORC Title 35 (the board persists by statute; members serve four-year terms appointed/removable by the SOS); no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-3501.06 — "a board of elections consisting of four qualified electors of the county, who shall be appointed by the secretary of state"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

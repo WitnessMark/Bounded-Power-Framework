@@ -120,7 +120,7 @@ ANNOTATION: classified `both`. Direct acts (emergency custody, safety/case plans
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 5153 (County Children Services - 5153.16 duties; 5153.05 advisory committee; 5153.11 director; 5153.17 confidential records); the 696-KIDS 24/7 hotline; ORC 5153.16(A)(2) (permanent custody requires Juvenile Court consent).
+Source(s): ORC Ch. 5153 (County Children Services - 5153.16 duties; 5153.05 advisory committee; 5153.11 director; 5153.17 confidential records); the 696-KIDS 24/7 hotline; ORC 5153.16(A)(2) (permanent custody requires Juvenile Court consent). Link: https://codes.ohio.gov/ohio-revised-code/section-5153.16 — "the public children services agency shall do all of the following"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -175,7 +175,7 @@ ANNOTATION (threshold band): the §10.7 aggregate-trigger range is set by this n
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The county child population and families subject to investigation/custody; the record's ~40,000 affected / ~25,000 non-consenting estimates.
+Source(s): The county child population and families subject to investigation/custody; the record's ~40,000 affected / ~25,000 non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-5153.16 — "the public children services agency shall do all of the following"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -236,7 +236,7 @@ ANNOTATION (reconstructed): the principal proxy concern in this domain is the us
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 5153 and 2151 (emergency custody, protective supervision, safety/case plans, placement; petitions to the Juvenile Court); ORC 2151.314 (shelter-care/probable-cause hearing); the limit that the court, not the agency, adjudicates custody and terminates parental rights.
+Source(s): ORC Ch. 5153 and 2151 (emergency custody, protective supervision, safety/case plans, placement; petitions to the Juvenile Court); ORC 2151.314 (shelter-care/probable-cause hearing); the limit that the court, not the agency, adjudicates custody and terminates parental rights. Link: https://codes.ohio.gov/ohio-revised-code/section-2151.314 — "shall release the child unless it appears that the child's detention or shelter care is warranted or required"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -317,7 +317,7 @@ ANNOTATION: left unchecked. This is a first-person commitment only the authority
          [x] Could affect — pathway: generational-binding pathway (§4.4); safeguard: independent stop paths declared in §5 — Cuyahoga County Juvenile Court**; Ohio Department of Children and Youth (state oversight)**; Cuyahoga County Council and County Executive**; none may rely on an emergency/necessity exception (R83).
 
 ```text
-Source(s): The federal Child and Family Services Review maltreatment-in-care standard; the county Child Fatality Review Board (Ohio-required review of deaths of children with an open or recently-closed case - the 2018 ODJFS administrative review of a child-death case found systemic procedural failures); documented housing of children in non-licensed agency office space (the Jane Edna Hunter building, 2023-2024); ORC 2151.314 (removals not sustained at the shelter-care hearing); permanent custody/TPR (irreversible after adoption; R63/R78); documented racial over-representation (the agency's own mission and the Child Fatality Review Board's findings).
+Source(s): The federal Child and Family Services Review maltreatment-in-care standard; the county Child Fatality Review Board (Ohio-required review of deaths of children with an open or recently-closed case - the 2018 ODJFS administrative review of a child-death case found systemic procedural failures); documented housing of children in non-licensed agency office space (the Jane Edna Hunter building, 2023-2024); ORC 2151.314 (removals not sustained at the shelter-care hearing); permanent custody/TPR (irreversible after adoption; R63/R78); documented racial over-representation (the agency's own mission and the Child Fatality Review Board's findings). Link: https://codes.ohio.gov/ohio-revised-code/section-5153.16 — "the public children services agency shall do all of the following"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -378,7 +378,7 @@ ANNOTATION: left unchecked — a first-person acknowledgment only the authority 
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Cuyahoga County Juvenile Court (Stop Path 1 - adjudicates custody/TPR, holds shelter-care hearings, appoints counsel/GAL); appellate review; ODJFS (state oversight and case review); the Child Fatality Review Board; the DCFS advisory committee (ORC 5153.05).
+Source(s): The Cuyahoga County Juvenile Court (Stop Path 1 - adjudicates custody/TPR, holds shelter-care hearings, appoints counsel/GAL); appellate review; ODJFS (state oversight and case review); the Child Fatality Review Board; the DCFS advisory committee (ORC 5153.05). Link: https://codes.ohio.gov/ohio-revised-code/section-5153.16 — "the permanent custody of a child shall not be transferred by a parent to the public children services agency without the consent of the juvenile court"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -440,7 +440,7 @@ ANNOTATION: left unasserted — a first-person assertion only the authority can 
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The Juvenile Court (which must order the gravest outcomes); County appropriation and the Department of Health and Human Services; foster/kinship/adoptive placement providers; the state child-welfare information system; ODJFS funding/rules.
+Source(s): The Juvenile Court (which must order the gravest outcomes); County appropriation and the Department of Health and Human Services; foster/kinship/adoptive placement providers; the state child-welfare information system; ODJFS funding/rules. Link: https://codes.ohio.gov/ohio-revised-code/section-5153.16 — "the permanent custody of a child shall not be transferred by a parent to the public children services agency without the consent of the juvenile court"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -487,7 +487,7 @@ ANNOTATION: left unchecked (a first-person commitment). Observed externally: the
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The state child-welfare information system (case records/dispositions); CFSR and federal outcome measures; Child Fatality Review Board findings; caseload/staffing data; the racial-disproportionality data the agency itself tracks.
+Source(s): The state child-welfare information system (case records/dispositions); CFSR and federal outcome measures; Child Fatality Review Board findings; caseload/staffing data; the racial-disproportionality data the agency itself tracks. Link: https://codes.ohio.gov/ohio-revised-code/section-5153.16 — "the public children services agency shall do all of the following"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -538,7 +538,7 @@ An external party can evaluate the authority's scope, budget, custody counts, an
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Juvenile Court; ODJFS (administrative case review, esp. after a child fatality); the Child Fatality Review Board; the county expert panel convened after the 2018 case; the advisory committee; the courts on appeal.
+Source(s): The Juvenile Court; ODJFS (administrative case review, esp. after a child fatality); the Child Fatality Review Board; the county expert panel convened after the 2018 case; the advisory committee; the courts on appeal. Link: https://codes.ohio.gov/ohio-revised-code/section-5153.16 — "the permanent custody of a child shall not be transferred by a parent to the public children services agency without the consent of the juvenile court"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -587,7 +587,7 @@ Not rehearsed or simulated; not applicable to a mandated standing authority. Per
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 5153 (the PCSA is statutorily required in every county; it persists by statute, not sunset); the possibility of state reassignment of functions for neglect; no ordinary termination.
+Source(s): ORC Ch. 5153 (the PCSA is statutorily required in every county; it persists by statute, not sunset); the possibility of state reassignment of functions for neglect; no ordinary termination. Link: https://codes.ohio.gov/ohio-revised-code/section-5153.16 — "the public children services agency shall do all of the following"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

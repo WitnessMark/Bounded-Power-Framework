@@ -147,7 +147,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 718 (municipal income tax); RITA, operated by the Regional Council of Governments (RCOG), formed 1971, headquartered in Brecksville; serves ~360+ member municipalities (~45-50% of Ohio's income-tax municipalities), collecting/distributing >$1.5B annually; the Board of Trustees administers each member's tax laws (members retain concurrent enforcement).
+Source(s): ORC Ch. 718 (municipal income tax); RITA, operated by the Regional Council of Governments (RCOG), formed 1971, headquartered in Brecksville; serves ~360+ member municipalities (~45-50% of Ohio's income-tax municipalities), collecting/distributing >$1.5B annually; the Board of Trustees administers each member's tax laws (members retain concurrent enforcement). Link: https://www.ritaohio.com/About/Home/Governance — "In 1971, thirty-eight municipalities joined together to organize a Regional Council of Governments (RCOG)"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -236,7 +236,7 @@ Alternative Interpretation (optional): A reviewer could treat RITA as the member
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Taxpayers and employers across the ~360+ member municipalities statewide (millions of persons); the record's affected/non-consenting estimates.
+Source(s): Taxpayers and employers across the ~360+ member municipalities statewide (millions of persons); the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-718.04 — "no municipal corporation shall levy a tax on income at a rate in excess of one per cent without having obtained the approval of the excess by a majority of the electors"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -375,7 +375,7 @@ Alternative Interpretation (optional): A reviewer could note RITA's reach is sta
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 718 (require registration/filing/withholding; audit; issue binding assessments and deny refunds; impose statutorily capped interest and penalties under 718.27; pursue civil collection under 718.12); the limits that it cannot itself imprison (incarceration arises only via a court on contempt) and that each member retains concurrent enforcement.
+Source(s): ORC Ch. 718 (require registration/filing/withholding; audit; issue binding assessments and deny refunds; impose statutorily capped interest and penalties under 718.27; pursue civil collection under 718.12); the limits that it cannot itself imprison (incarceration arises only via a court on contempt) and that each member retains concurrent enforcement. Link: https://codes.ohio.gov/ohio-revised-code/section-718.11 — "shall maintain a local board of tax review to hear appeals as provided in this section"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -515,7 +515,7 @@ Alternative Interpretation (optional): A reviewer could note the practical coerc
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Erroneous assessment as the agency-impairment pathway (a candidate trigger if more than 10% of RITA assessments appealed to Local Boards of Tax Review under ORC 718.11 are reversed or modified, signaling assessment-accuracy/notice problems); accessibility of the Local Board appeal process (communicative-suppression concern); the economic burden of penalties/interest (capped by 718.27).
+Source(s): Erroneous assessment as the agency-impairment pathway (a candidate trigger if more than 10% of RITA assessments appealed to Local Boards of Tax Review under ORC 718.11 are reversed or modified, signaling assessment-accuracy/notice problems); accessibility of the Local Board appeal process (communicative-suppression concern); the economic burden of penalties/interest (capped by 718.27). Link: https://codes.ohio.gov/ohio-revised-code/section-718.11 — "shall maintain a local board of tax review to hear appeals as provided in this section"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -625,7 +625,7 @@ STOP PATH 3 — Ohio General Assembly (statutory)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Local Boards of Tax Review (ORC 718.11); the Ohio Board of Tax Appeals and the courts (assessment appeals); ORC Ch. 718's statutory penalty caps and notice/appeal requirements; the member municipalities (which can withdraw from the RCOG) and the RCOG board.
+Source(s): The Local Boards of Tax Review (ORC 718.11); the Ohio Board of Tax Appeals and the courts (assessment appeals); ORC Ch. 718's statutory penalty caps and notice/appeal requirements; the member municipalities (which can withdraw from the RCOG) and the RCOG board. Link: https://codes.ohio.gov/ohio-revised-code/section-718.11 — "shall maintain a local board of tax review to hear appeals as provided in this section"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -751,7 +751,7 @@ Alternative Interpretation (optional): A reviewer could weight the statutory pen
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The member municipalities (which delegate collection and can withdraw) and their tax ordinances; the RCOG governance; employer withholding; state law (ORC 718); federal tax information received under agreement.
+Source(s): The member municipalities (which delegate collection and can withdraw) and their tax ordinances; the RCOG governance; employer withholding; state law (ORC 718); federal tax information received under agreement. Link: https://www.ritaohio.com/About/Home/Governance — "In 1971, thirty-eight municipalities joined together to organize a Regional Council of Governments (RCOG)"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -832,7 +832,7 @@ Alternative Interpretation (optional): A reviewer could note RITA's authority is
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Filing/compliance and collection data; assessment and appeal-reversal rates; refund-denial data; revenue-distribution reports to members.
+Source(s): Filing/compliance and collection data; assessment and appeal-reversal rates; refund-denial data; revenue-distribution reports to members. Link: https://codes.ohio.gov/ohio-revised-code/section-718.11 — "shall maintain a local board of tax review to hear appeals as provided in this section"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -909,7 +909,7 @@ Alternative Interpretation (optional): A reviewer could note individual assessme
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Local Boards of Tax Review and the Ohio Board of Tax Appeals; the courts; the member municipalities and the RCOG board; the Ohio Auditor; public-records law.
+Source(s): The Local Boards of Tax Review and the Ohio Board of Tax Appeals; the courts; the member municipalities and the RCOG board; the Ohio Auditor; public-records law. Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -997,7 +997,7 @@ Alternative Interpretation (optional): A reviewer could note member municipaliti
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): RITA persists as an RCOG agency (formed 1971; no sunset); a member municipality can withdraw from the RCOG, and the agency changes only by RCOG/member action - not ordinary termination.
+Source(s): RITA persists as an RCOG agency (formed 1971; no sunset); a member municipality can withdraw from the RCOG, and the agency changes only by RCOG/member action - not ordinary termination. Link: https://www.ritaohio.com/About/Home/Governance — "In 1971, thirty-eight municipalities joined together to organize a Regional Council of Governments (RCOG)"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

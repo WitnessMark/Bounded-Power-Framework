@@ -172,7 +172,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC ss.3735.27-3735.50 (metropolitan housing authority; a political subdivision of Ohio); the federal public-housing and Housing Choice Voucher framework (24 CFR Parts 966/982) administered for HUD; CMHA serves Cuyahoga County (excluding Chagrin Falls Township) - ~6,500 public-housing units (HUD OIG figure) / >10,500 affordable units plus ~15,500 vouchers, ~55,000 residents; founded 1933 as the nation's first PHA.
+Source(s): ORC ss.3735.27-3735.50 (metropolitan housing authority; a political subdivision of Ohio); the federal public-housing and Housing Choice Voucher framework (24 CFR Parts 966/982) administered for HUD; CMHA serves Cuyahoga County (excluding Chagrin Falls Township) - ~6,500 public-housing units (HUD OIG figure) / >10,500 affordable units plus ~15,500 vouchers, ~55,000 residents; founded 1933 as the nation's first PHA. Link: https://codes.ohio.gov/ohio-revised-code/section-3735.27 — "a metropolitan housing authority shall be declared to exist"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -286,7 +286,7 @@ Alternative Interpretation (optional): A reviewer could note CMHA allocates a be
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The ~55,000 residents served (public housing plus vouchers) and the applicants on its waiting lists; the record's affected/non-consenting estimates.
+Source(s): The ~55,000 residents served (public housing plus vouchers) and the applicants on its waiting lists; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-3735.27 — "a metropolitan housing authority shall be declared to exist"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -440,7 +440,7 @@ Alternative Interpretation (optional): A reviewer could distinguish current resi
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 3735 and the federal framework (admit/deny from waiting lists; set/enforce lease and voucher terms; HQS/NSPIRE inspection and HAP withholding; terminate tenancy/voucher for cause under 24 CFR 966/982); the limit that the eviction itself is a court judgment.
+Source(s): ORC Ch. 3735 and the federal framework (admit/deny from waiting lists; set/enforce lease and voucher terms; HQS/NSPIRE inspection and HAP withholding; terminate tenancy/voucher for cause under 24 CFR 966/982); the limit that the eviction itself is a court judgment. Link: https://codes.ohio.gov/ohio-revised-code/section-3735.27 — "a metropolitan housing authority shall be declared to exist"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -596,7 +596,7 @@ Alternative Interpretation (optional): A reviewer could separate the allocation 
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): The July 16, 2024 HUD Office of Inspector General audit (CMHA did not adequately oversee lead-based paint in its public housing - it failed to report 10 confirmed cases of children with elevated blood lead levels (and 4 unverified) to HUD, did not follow up on the source in 6, and in some cases painted over deteriorated lead paint, compromising the investigation; sample of 77 units, 67 with lead-based paint); life-safety inspection (NSPIRE/HQS) failures; termination/eviction without the offered grievance hearing (24 CFR 966) or informal hearing (24 CFR 982).
+Source(s): The July 16, 2024 HUD Office of Inspector General audit (CMHA did not adequately oversee lead-based paint in its public housing - it failed to report 10 confirmed cases of children with elevated blood lead levels (and 4 unverified) to HUD, did not follow up on the source in 6, and in some cases painted over deteriorated lead paint, compromising the investigation; sample of 77 units, 67 with lead-based paint); life-safety inspection (NSPIRE/HQS) failures; termination/eviction without the offered grievance hearing (24 CFR 966) or informal hearing (24 CFR 982). Link: https://www.hudoig.gov/reports-publications/report/cuyahoga-metropolitan-housing-authority-cleveland-oh-did-not-have — "did not report all 10 confirmed cases of children with an EBLL to HUD or notify HUD that it was unable to verify 4 additional cases"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -717,7 +717,7 @@ STOP PATH 3
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): HUD (oversight, the OIG audit, funding conditions, the Lead Safe Housing Rule); the grievance hearing (24 CFR 966) and voucher informal hearing (24 CFR 982); the courts (eviction due process); the CMHA board.
+Source(s): HUD (oversight, the OIG audit, funding conditions, the Lead Safe Housing Rule); the grievance hearing (24 CFR 966) and voucher informal hearing (24 CFR 982); the courts (eviction due process); the CMHA board. Link: https://www.hudoig.gov/reports-publications/report/cuyahoga-metropolitan-housing-authority-cleveland-oh-did-not-have — "did not report all 10 confirmed cases of children with an EBLL to HUD or notify HUD that it was unable to verify 4 additional cases"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -877,7 +877,7 @@ Alternative Interpretation (optional): A reviewer could note the grievance/infor
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): HUD funding (Capital Fund, operating subsidy, Housing Assistance Payments) and rules; the CMHA board; private landlords (for the voucher program); the courts (for eviction); the outside firm conducting HQS inspections.
+Source(s): HUD funding (Capital Fund, operating subsidy, Housing Assistance Payments) and rules; the CMHA board; private landlords (for the voucher program); the courts (for eviction); the outside firm conducting HQS inspections. Link: https://codes.ohio.gov/ohio-revised-code/section-3735.27 — "a metropolitan housing authority shall be declared to exist"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -960,7 +960,7 @@ Alternative Interpretation (optional): A reviewer could foreground HUD funding a
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Waiting-list and admission data; inspection (NSPIRE/HQS) results; termination and eviction counts; HUD/REAC scores; the HUD OIG audit findings.
+Source(s): Waiting-list and admission data; inspection (NSPIRE/HQS) results; termination and eviction counts; HUD/REAC scores; the HUD OIG audit findings. Link: https://www.hudoig.gov/reports-publications/report/cuyahoga-metropolitan-housing-authority-cleveland-oh-did-not-have — "did not report all 10 confirmed cases of children with an EBLL to HUD or notify HUD that it was unable to verify 4 additional cases"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1059,7 +1059,7 @@ Alternative Interpretation (optional): A reviewer could note that the documented
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): HUD and its Office of Inspector General (the documented July 2024 audit); the courts; the grievance/informal-hearing process; the CMHA board; the Ohio Auditor; the press.
+Source(s): HUD and its Office of Inspector General (the documented July 2024 audit); the courts; the grievance/informal-hearing process; the CMHA board; the Ohio Auditor; the press. Link: https://www.hudoig.gov/reports-publications/report/cuyahoga-metropolitan-housing-authority-cleveland-oh-did-not-have — "did not report all 10 confirmed cases of children with an EBLL to HUD or notify HUD that it was unable to verify 4 additional cases"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1159,7 +1159,7 @@ Alternative Interpretation (optional): A reviewer could note federal oversight i
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 3735 (an Ohio political subdivision; persists by statute); HUD receivership for substantial default as the intervention path; no ordinary sunset.
+Source(s): ORC Ch. 3735 (an Ohio political subdivision; persists by statute); HUD receivership for substantial default as the intervention path; no ordinary sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-3735.27 — "a metropolitan housing authority shall be declared to exist"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

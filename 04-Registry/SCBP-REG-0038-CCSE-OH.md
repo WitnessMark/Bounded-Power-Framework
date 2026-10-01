@@ -165,7 +165,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 6117 (county sewer districts; the county sanitary engineer/department - 6117.01) and Ch. 6103 (county water supply); the Sanitary Engineering Division of the Cuyahoga County Department of Public Works; serves ~39 contracting communities (publicly reported 1,500+ mi sanitary sewer, 1,100+ mi storm sewer, 65 pumping stations); powers - fix/collect rates and tap-in charges (6117.02), special assessments (6117.012/6117.06, <=15 yr, <=10% interest), certify unpaid amounts to the County Auditor as a tax-list lien (6117.02/6117.012), require connection, and regulate discharges.
+Source(s): ORC Ch. 6117 (county sewer districts; the county sanitary engineer/department - 6117.01) and Ch. 6103 (county water supply); the Sanitary Engineering Division of the Cuyahoga County Department of Public Works; serves ~39 contracting communities (publicly reported 1,500+ mi sanitary sewer, 1,100+ mi storm sewer, 65 pumping stations); powers - fix/collect rates and tap-in charges (6117.02), special assessments (6117.012/6117.06, <=15 yr, <=10% interest), certify unpaid amounts to the County Auditor as a tax-list lien (6117.02/6117.012), require connection, and regulate discharges. Link: https://codes.ohio.gov/ohio-revised-code/section-6117.02 — "The board of county commissioners shall fix reasonable rates, including penalties for late payments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -263,7 +263,7 @@ Alternative Interpretation (optional): A reviewer could decompose the water and 
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Property owners and ratepayers in the ~39 contracting communities and county service districts; the record's affected/non-consenting estimates.
+Source(s): Property owners and ratepayers in the ~39 contracting communities and county service districts; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-6117.02 — "The board of county commissioners shall fix reasonable rates, including penalties for late payments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -377,7 +377,7 @@ Alternative Interpretation (optional): A reviewer could scope to ratepayers actu
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 6103/6117 (fix/collect rates and tap-in charges under 6117.02; levy special assessments under 6117.012/6117.06, <=15 yr and <=10% interest; certify unpaid amounts to the Auditor as a property-tax-list lien collected as taxes; require connection to available public sewer; regulate/permit discharges); the limit that it does not treat or finally discharge wastewater (NEORSD does).
+Source(s): ORC Ch. 6103/6117 (fix/collect rates and tap-in charges under 6117.02; levy special assessments under 6117.012/6117.06, <=15 yr and <=10% interest; certify unpaid amounts to the Auditor as a property-tax-list lien collected as taxes; require connection to available public sewer; regulate/permit discharges); the limit that it does not treat or finally discharge wastewater (NEORSD does). Link: https://codes.ohio.gov/ohio-revised-code/section-6117.02 — "The board of county commissioners shall fix reasonable rates, including penalties for late payments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -518,7 +518,7 @@ Alternative Interpretation (optional): A reviewer could single out the tax-list 
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Bodily: sanitary sewer overflow (SSO)/basement-backup events exposing residents to raw sewage per maintenance failure; agency impairment: water disconnection or lien certification lacking documented process/notice; ecological: SSO/wet-weather discharge above the Ohio EPA NPDES-permit-implied baseline (treatment/final discharge being NEORSD's, with the Ohio EPA NPDES/consent-decree apparatus as the stop).
+Source(s): Bodily: sanitary sewer overflow (SSO)/basement-backup events exposing residents to raw sewage per maintenance failure; agency impairment: water disconnection or lien certification lacking documented process/notice; ecological: SSO/wet-weather discharge above the Ohio EPA NPDES-permit-implied baseline (treatment/final discharge being NEORSD's, with the Ohio EPA NPDES/consent-decree apparatus as the stop). Link: https://codes.ohio.gov/ohio-revised-code/section-6117.02 — "The board of county commissioners shall fix reasonable rates, including penalties for late payments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -623,7 +623,7 @@ STOP PATH 4 — Contracting municipalities (contractual exit)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Ohio EPA (NPDES permits, consent decrees); the courts and the ORC 6117.20 assessment-appeal process; the County (the board/council, via the charter); documented notice/process requirements for disconnection and lien certification.
+Source(s): Ohio EPA (NPDES permits, consent decrees); the courts and the ORC 6117.20 assessment-appeal process; the County (the board/council, via the charter); documented notice/process requirements for disconnection and lien certification. Link: https://codes.ohio.gov/ohio-revised-code/section-2506.01 — "may be reviewed by the court of common pleas of the county in which the principal office of the political subdivision is located"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -751,7 +751,7 @@ Alternative Interpretation (optional): A reviewer could weight the Ohio EPA NPDE
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): NEORSD (treatment/final discharge of collected wastewater); the contracting communities (service contracts); county funding and the County Auditor (lien collection); Ohio EPA permits; the physical collection infrastructure.
+Source(s): NEORSD (treatment/final discharge of collected wastewater); the contracting communities (service contracts); county funding and the County Auditor (lien collection); Ohio EPA permits; the physical collection infrastructure. Link: https://codes.ohio.gov/ohio-revised-code/section-6117.02 — "The board of county commissioners shall fix reasonable rates, including penalties for late payments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -814,7 +814,7 @@ Alternative Interpretation (optional): A reviewer could foreground the NEORSD de
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): SSO and basement-backup event data; NPDES compliance/monitoring; rate/assessment and delinquency data; infrastructure condition.
+Source(s): SSO and basement-backup event data; NPDES compliance/monitoring; rate/assessment and delinquency data; infrastructure condition. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -887,7 +887,7 @@ Alternative Interpretation (optional): A reviewer could note overflow events are
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Ohio EPA (NPDES/consent decree); the courts and the assessment-appeal process; the County; the Ohio Auditor; public-records law.
+Source(s): Ohio EPA (NPDES/consent decree); the courts and the assessment-appeal process; the County; the Ohio Auditor; public-records law. Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -974,7 +974,7 @@ Alternative Interpretation (optional): A reviewer could note environmental overs
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 6103/6117 (a county function persisting by statute); districts can be reorganized; the operative changes are district/contract reorganization, not dissolution; no sunset.
+Source(s): ORC Ch. 6103/6117 (a county function persisting by statute); districts can be reorganized; the operative changes are district/contract reorganization, not dissolution; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-6117.02 — "The board of county commissioners shall fix reasonable rates, including penalties for late payments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

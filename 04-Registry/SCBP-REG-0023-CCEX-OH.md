@@ -163,7 +163,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Cuyahoga County Charter (post-2009 reform; elected County Executive heads the executive branch; appoints/removes department directors and the Sheriff subject to Council confirmation; Board of Control; veto subject to override); the 2026-2027 recommended budget (~$1.94B all-funds; ~$634M general fund 2026); the 2009 charter-reform history ("Operation Airball").
+Source(s): Cuyahoga County Charter (post-2009 reform; elected County Executive heads the executive branch; appoints/removes department directors and the Sheriff subject to Council confirmation; Board of Control; veto subject to override); the 2026-2027 recommended budget (~$1.94B all-funds; ~$634M general fund 2026); the 2009 charter-reform history ("Operation Airball"). Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "The County Executive shall be the chief executive officer of the County."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -252,7 +252,7 @@ Alternative Interpretation (optional): A reviewer could mark "both," counting ap
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): 2020 U.S. Census (Cuyahoga County 1,264,817); the County Charter (residents and county employees subject to the executive's administration).
+Source(s): 2020 U.S. Census (Cuyahoga County 1,264,817); the County Charter (residents and county employees subject to the executive's administration). Link: https://www.census.gov/quickfacts/fact/table/cuyahogacountyohio/POP010220 — "Population, Census, April 1, 2020 1,264,817"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -394,7 +394,7 @@ Alternative Interpretation (optional): A reviewer could distinguish residents re
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): County Charter (executive powers: appointment/removal incl. the Sheriff, budget submission, Board-of-Control contracting, veto subject to override; no legislation/appropriation/adjudication in its own name); the ~$1.94B all-funds / ~$634M general-fund budget.
+Source(s): County Charter (executive powers: appointment/removal incl. the Sheriff, budget submission, Board-of-Control contracting, veto subject to override; no legislation/appropriation/adjudication in its own name); the ~$1.94B all-funds / ~$634M general-fund budget. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "To appoint, suspend, discipline and remove all County personnel"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -538,7 +538,7 @@ Alternative Interpretation (optional): A reviewer could note the appointment of 
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): County Charter and Ohio public-records law; the Sheriff/Corrections, DCFS, and Board of Health per-department records (where custodial, child-removal, and public-health harms belong).
+Source(s): County Charter and Ohio public-records law; the Sheriff/Corrections, DCFS, and Board of Health per-department records (where custodial, child-removal, and public-health harms belong). Link: https://codes.ohio.gov/ohio-revised-code/section-149.351 — "All records are the property of the public office concerned"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -646,7 +646,7 @@ ADDITIONAL STOP PATH (4) — State oversight
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): County Council (Sheriff confirmation since 2019, budget authority, veto override); the electorate (election, charter amendment); the County Inspector General and Ohio Auditor; the courts.
+Source(s): County Council (Sheriff confirmation since 2019, budget authority, veto override); the electorate (election, charter amendment); the County Inspector General and Ohio Auditor; the courts. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "the measure is approved by at least eight members of Council, it shall then take effect"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -819,7 +819,7 @@ Alternative Interpretation (optional): A reviewer could note the ongoing Executi
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): County Charter (directed departments as Type 1 executive extensions, incl. the appointed Sheriff); County Council (appropriation dependency); the county budget; Health & Human Services property-tax levies (voter-approved funding).
+Source(s): County Charter (directed departments as Type 1 executive extensions, incl. the appointed Sheriff); County Council (appropriation dependency); the county budget; Health & Human Services property-tax levies (voter-approved funding). Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "To appoint, suspend, discipline and remove all County personnel"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -889,7 +889,7 @@ Alternative Interpretation (optional): A reviewer could treat Council as a Type 
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The county budget and Board-of-Control contract records; executive appointments; the published legislative record (Ohio Open Meetings); department-level metrics handed off.
+Source(s): The county budget and Board-of-Control contract records; executive appointments; the published legislative record (Ohio Open Meetings); department-level metrics handed off. Link: https://codes.ohio.gov/ohio-revised-code/section-121.22 — "All meetings of any public body are declared to be public meetings open to the public at all times."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -978,7 +978,7 @@ Alternative Interpretation (optional): A reviewer could note executive influence
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The County Inspector General (created by the post-2009 charter); the Ohio Auditor of State; County Council oversight; Ohio Open Meetings/Public Records; elections; the courts.
+Source(s): The County Inspector General (created by the post-2009 charter); the Ohio Auditor of State; County Council oversight; Ohio Open Meetings/Public Records; elections; the courts. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "The Inspector General shall serve as the County's chief ethics officer"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1062,7 +1062,7 @@ Alternative Interpretation (optional): A reviewer could note the corruption hist
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): County Charter (four-year elected term; the office persists by charter, not by sunset); Ohio election law; the voter-initiated charter-amendment process.
+Source(s): County Charter (four-year elected term; the office persists by charter, not by sunset); Ohio election law; the voter-initiated charter-amendment process. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "shall hold office for a term of four years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

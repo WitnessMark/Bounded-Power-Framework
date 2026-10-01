@@ -113,7 +113,7 @@ The mechanism takes physical custody of, and confines, adults pursuant to lawful
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 341 (county jails; the sheriff has charge of the jail and its prisoners); OAC 5120:1-8 (Minimum Standards for Jails in Ohio, administered by ODRC's Bureau of Adult Detention); the County Charter (appointed sheriff); the constitutional floor (U.S. Const. amends. VIII/XIV, enforceable via 42 U.S.C. §1983 and habeas); PREA standards.
+Source(s): ORC Ch. 341 (county jails; the sheriff has charge of the jail and its prisoners); OAC 5120:1-8 (Minimum Standards for Jails in Ohio, administered by ODRC's Bureau of Adult Detention); the County Charter (appointed sheriff); the constitutional floor (U.S. Const. amends. VIII/XIV, enforceable via 42 U.S.C. §1983 and habeas); PREA standards. Link: https://codes.ohio.gov/ohio-revised-code/section-341.01 — "The sheriff shall have charge of the county jail and all persons confined therein."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -166,7 +166,7 @@ Effectively the entire detained population. Detention is non-consensual by defin
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Persons booked into the facility (anyone arrested in, or committed by a court sitting in, Cuyahoga County, plus Cleveland detainees under the consolidation); the >26,000 annual admissions; the record's affected/non-consenting estimates.
+Source(s): Persons booked into the facility (anyone arrested in, or committed by a court sitting in, Cuyahoga County, plus Cleveland detainees under the consolidation); the >26,000 annual admissions; the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-341.01 — "The sheriff shall have charge of the county jail and all persons confined therein."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -231,7 +231,7 @@ Candidate (reconstructed): the facility should not achieve punitive segregation 
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 341 and OAC 5120:1-8 (the custodial powers and their standards); the limit that the facility does not adjudicate guilt, set sentence, or set bail (court functions).
+Source(s): ORC Ch. 341 and OAC 5120:1-8 (the custodial powers and their standards); the limit that the facility does not adjudicate guilt, set sentence, or set bail (court functions). Link: https://codes.ohio.gov/ohio-administrative-code/rule-5120:1-8-01 — "will adhere to following standards regarding the reception and release of inmates"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -312,7 +312,7 @@ Alternative Interpretation (optional): A reviewer could separate the routine cus
          [x] No effect — basis: §4.3 R82 none and no generational binding.
 
 ```text
-Source(s): The documented in-custody-death record - a Marshall Project-Cleveland analysis (Feb 2026) reporting at least 20 deaths since 2020 (medical neglect, poor monitoring, and botched intake screening contributing to at least half; state-cited failures in at least 10), and a broader count of at least 24 deaths since 2018; the 2018 U.S. Marshals Service report (inhumane conditions, inadequate care, 27+ hour lockdowns); the 2020 state inspection (84 violations leading to monthly inspections); a 2024 in-custody death (20 hours in custody, missed in cell checks); over-detention past a lawful release order.
+Source(s): The documented in-custody-death record - a Marshall Project-Cleveland analysis (Feb 2026) reporting at least 20 deaths since 2020 (medical neglect, poor monitoring, and botched intake screening contributing to at least half; state-cited failures in at least 10), and a broader count of at least 24 deaths since 2018; the 2018 U.S. Marshals Service report (inhumane conditions, inadequate care, 27+ hour lockdowns); the 2020 state inspection (84 violations leading to monthly inspections); a 2024 in-custody death (20 hours in custody, missed in cell checks); over-detention past a lawful release order. Link: https://www.themarshallproject.org/2026/02/02/cuyahoga-county-jail-deaths-conditions — "Medical neglect, poor monitoring and botched intake screenings have contributed to at least half the jail's 20 deaths since 2020."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -371,7 +371,7 @@ Additional candidate stop paths (beyond the required three): criminal prosecutio
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): ODRC's Bureau of Adult Detention (jail-standards inspection - the documented 84-violation citation and reopened reviews); the U.S. Marshals Service (federal-detainee standards); the courts (§1983 conditions litigation, wrongful-death suits, habeas); the Ohio Public Records Act; PREA audits; the County Council/Executive governance chain.
+Source(s): ODRC's Bureau of Adult Detention (jail-standards inspection - the documented 84-violation citation and reopened reviews); the U.S. Marshals Service (federal-detainee standards); the courts (§1983 conditions litigation, wrongful-death suits, habeas); the Ohio Public Records Act; PREA audits; the County Council/Executive governance chain. Link: https://codes.ohio.gov/ohio-administrative-code/rule-5120:1-8-01 — "will adhere to following standards regarding the reception and release of inmates"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -433,7 +433,7 @@ The "regionalization" model — housing detainees committed by multiple municipa
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): MetroHealth (contracted jail medical/mental-health care - central given the medical-neglect findings); the sheriff and county (operational charge and funding); the courts and committing jurisdictions (which supply detainees, incl. Cleveland); ODRC standards; staffing levels.
+Source(s): MetroHealth (contracted jail medical/mental-health care - central given the medical-neglect findings); the sheriff and county (operational charge and funding); the courts and committing jurisdictions (which supply detainees, incl. Cleveland); ODRC standards; staffing levels. Link: https://codes.ohio.gov/ohio-revised-code/section-341.01 — "The sheriff shall have charge of the county jail and all persons confined therein."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -478,7 +478,7 @@ Chronic understaffing and overcrowding (cited repeatedly in 2018–2020 reportin
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): In-custody death and serious-incident records; ODRC inspection reports and violation citations; use-of-force and grievance data; intake-screening records; lockdown logs; the new-facility planning data.
+Source(s): In-custody death and serious-incident records; ODRC inspection reports and violation citations; use-of-force and grievance data; intake-screening records; lockdown logs; the new-facility planning data. Link: https://codes.ohio.gov/ohio-administrative-code/rule-5120:1-8-01 — "will adhere to following standards regarding the reception and release of inmates"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -526,7 +526,7 @@ Documented in public sources: incomplete or non-clinician intake medical screeni
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): ODRC's Bureau of Adult Detention; the U.S. Marshals Service; the courts; PREA auditors; the County Inspector General and Council; the press (the Marshall Project-Cleveland/News 5 investigation); the Ohio Public Records Act.
+Source(s): ODRC's Bureau of Adult Detention; the U.S. Marshals Service; the courts; PREA auditors; the County Inspector General and Council; the press (the Marshall Project-Cleveland/News 5 investigation); the Ohio Public Records Act. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -578,7 +578,7 @@ Not rehearsed or simulated from public knowledge. The §9.1 timeline is therefor
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 341 (the jail function persists by statute under the sheriff's charge; no sunset); the planned replacement facility in Garfield Heights (Gilbane builder, ~$894M guaranteed maximum price, ~$900M bond financing backed by a 40-year 0.25% sales-tax extension, Council vote April 2026, amid a process dispute and the prosecutor's state-audit request) as an entrenchment factor (§9.3).
+Source(s): ORC Ch. 341 (the jail function persists by statute under the sheriff's charge; no sunset); the planned replacement facility in Garfield Heights (Gilbane builder, ~$894M guaranteed maximum price, ~$900M bond financing backed by a 40-year 0.25% sales-tax extension, Council vote April 2026, amid a process dispute and the prosecutor's state-audit request) as an entrenchment factor (§9.3). ANNOTATION: per April 2026 reporting, the new Garfield Heights campus is expected to open in fall 2029; until then this record describes the downtown Justice Center jail. Link: https://www.axios.com/local/cleveland/2026/04/29/cuyahoga-county-jail-saga-crazy — "would open in the fall of 2029"
 Claim Type:
 [X] Fact
 [X] Structural Assessment

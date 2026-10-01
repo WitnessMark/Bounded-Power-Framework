@@ -164,7 +164,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 4582 (port authority; a body corporate and politic / independent political subdivision); the Cleveland-Cuyahoga County Port Authority (joint city-county, formed 1968; 9-member board - 6 city, 3 county appointees); its powers - port real property and leasing, rates/fees/tolls, revenue-bond conduit financing (Common Bond Fund; since 1993 >$5.4B for ~200 projects), a voter-approved 0.13-mill county levy (~$2.8-3.0M/yr), eminent domain (ORC 4582.31(17) via ORC 163), and maritime infrastructure/dredging.
+Source(s): ORC Ch. 4582 (port authority; a body corporate and politic / independent political subdivision); the Cleveland-Cuyahoga County Port Authority (joint city-county, formed 1968; 9-member board - 6 city, 3 county appointees); its powers - port real property and leasing, rates/fees/tolls, revenue-bond conduit financing (Common Bond Fund; since 1993 >$5.4B for ~200 projects), a voter-approved 0.13-mill county levy (~$2.8-3.0M/yr), eminent domain (ORC 4582.31(17) via ORC 163), and maritime infrastructure/dredging. Link: https://codes.ohio.gov/ohio-revised-code/section-4582.02 — "may create a port authority"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -251,7 +251,7 @@ Alternative Interpretation (optional): A reviewer could weight the development-f
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): All taxable property in Cuyahoga County (the county-wide levy); port tenants and users; parties to eminent-domain appropriations; financing beneficiaries; the record's affected/non-consenting estimates.
+Source(s): All taxable property in Cuyahoga County (the county-wide levy); port tenants and users; parties to eminent-domain appropriations; financing beneficiaries; the record's affected/non-consenting estimates. Link: https://case.edu/ech/articles/c/cleveland-cuyahoga-county-port-authority — "the city and county agreed to create a joint port authority"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -376,7 +376,7 @@ Alternative Interpretation (optional): A reviewer could scope to direct port use
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 4582 (own/lease port property; set rates/fees/tolls/rules; issue conduit revenue bonds (borrowers repay; limited-obligation); levy a voter-approved property tax; appropriate property by eminent domain under 4582.31(17) via ORC 163, conditioned on appraised-value funds; dredge and manage sediment).
+Source(s): ORC Ch. 4582 (own/lease port property; set rates/fees/tolls/rules; issue conduit revenue bonds (borrowers repay; limited-obligation); levy a voter-approved property tax; appropriate property by eminent domain under 4582.31(17) via ORC 163, conditioned on appraised-value funds; dredge and manage sediment). Link: https://codes.ohio.gov/ohio-revised-code/section-4582.02 — "may create a port authority"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -508,7 +508,7 @@ Alternative Interpretation (optional): A reviewer could distinguish the eminent-
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Eminent-domain displacement (the ORC 163 court process as the affected party's contest channel); dredging and dredged-sediment disposal with permit exceedances or unauthorized releases (Ohio EPA / U.S. EPA / U.S. Army Corps limits); pre-existing harbor-sediment contamination that predates and exceeds this authority.
+Source(s): Eminent-domain displacement (the ORC 163 court process as the affected party's contest channel); dredging and dredged-sediment disposal with permit exceedances or unauthorized releases (Ohio EPA / U.S. EPA / U.S. Army Corps limits); pre-existing harbor-sediment contamination that predates and exceeds this authority. Link: https://codes.ohio.gov/ohio-revised-code/section-4582.02 — "may create a port authority"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -617,7 +617,7 @@ STOP PATH 4 (additional) — Auditor of State financial oversight
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The courts (ORC 163 appropriation review and the appraised-value condition); Ohio EPA / U.S. EPA / U.S. Army Corps (dredging and disposal permits); the board; the electorate (the periodic levy renewal); the capital markets and bond ratings (for the conduit program).
+Source(s): The courts (ORC 163 appropriation review and the appraised-value condition); Ohio EPA / U.S. EPA / U.S. Army Corps (dredging and disposal permits); the board; the electorate (the periodic levy renewal); the capital markets and bond ratings (for the conduit program). Link: https://case.edu/ech/articles/c/cleveland-cuyahoga-county-port-authority — "with the city appointing 6 directors and the county 3"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -742,7 +742,7 @@ Alternative Interpretation (optional): A reviewer could note the levy renewal is
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The voter-approved levy (~27% of the operating budget) and facility revenues; the capital markets (for the bond program); the U.S. Army Corps (federal channel dredging); the board; terminal operators and tenants.
+Source(s): The voter-approved levy (~27% of the operating budget) and facility revenues; the capital markets (for the bond program); the U.S. Army Corps (federal channel dredging); the board; terminal operators and tenants. Link: https://case.edu/ech/articles/c/cleveland-cuyahoga-county-port-authority — "with the city appointing 6 directors and the county 3"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -808,7 +808,7 @@ Alternative Interpretation (optional): A reviewer could foreground the capital-m
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Financing volume and project data; levy revenue; cargo tonnage and economic-impact figures (~13M tons/year, >23,000 jobs); environmental monitoring at disposal/harbor sites; bond-rating reports.
+Source(s): Financing volume and project data; levy revenue; cargo tonnage and economic-impact figures (~13M tons/year, >23,000 jobs); environmental monitoring at disposal/harbor sites; bond-rating reports. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -890,7 +890,7 @@ Alternative Interpretation (optional): A reviewer could note the Port emphasizes
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The board; the courts; Ohio EPA / U.S. EPA / U.S. Army Corps; the Ohio Auditor (single audit); the electorate; the bond market.
+Source(s): The board; the courts; Ohio EPA / U.S. EPA / U.S. Army Corps; the Ohio Auditor (single audit); the electorate; the bond market. Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -974,7 +974,7 @@ Alternative Interpretation (optional): A reviewer could note the conduit-finance
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 4582 (the authority persists by statute); the voter-approved levy renewable every five years; dissolution would require state or joint city-county action; no sunset.
+Source(s): ORC Ch. 4582 (the authority persists by statute); the voter-approved levy renewable every five years; dissolution would require state or joint city-county action; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-4582.02 — "may create a port authority"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

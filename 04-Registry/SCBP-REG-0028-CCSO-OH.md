@@ -167,7 +167,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Cuyahoga County Charter (the Sheriff is appointed by the Executive, Council-confirmed since 2019); ORC sheriff duties (jail operations, courthouse security, prisoner transport, civil process, sheriff's sales); the two County Jail facilities at the Justice Center (Jail I 1215 W 3rd, Jail II 1300 Ontario); the assumption of City of Cleveland jail operations.
+Source(s): Cuyahoga County Charter (the Sheriff is appointed by the Executive, Council-confirmed since 2019); ORC sheriff duties (jail operations, courthouse security, prisoner transport, civil process, sheriff's sales); the two County Jail facilities at the Justice Center (Jail I 1215 W 3rd, Jail II 1300 Ontario); the assumption of City of Cleveland jail operations. Link: https://codes.ohio.gov/ohio-revised-code/section-341.01 — "The sheriff shall have charge of the county jail and all persons confined therein."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -267,7 +267,7 @@ Alternative Interpretation (optional): A reviewer could fold civil-process and l
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): 2020 U.S. Census (~1,240,000 county residents potentially subject to the Sheriff's process/security); the record's non-consenting estimate (~40,000) of persons taken into custody/detained.
+Source(s): 2020 U.S. Census (~1,240,000 county residents potentially subject to the Sheriff's process/security); the record's non-consenting estimate (~40,000) of persons taken into custody/detained. Link: https://www.census.gov/quickfacts/fact/table/cuyahogacountyohio/POP010220 — "Population, Census, April 1, 2020 1,264,817"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -383,7 +383,7 @@ Alternative Interpretation (optional): A reviewer could use the annual jail-book
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC sheriff/jail authority; misdemeanor jail terms up to 180 days (ORC 2929.24); the custody, civil-process, sheriff's-sale, eviction, and seizure powers; the two Justice Center jail facilities.
+Source(s): ORC sheriff/jail authority; misdemeanor jail terms up to 180 days (ORC 2929.24); the custody, civil-process, sheriff's-sale, eviction, and seizure powers; the two Justice Center jail facilities. Link: https://codes.ohio.gov/ohio-revised-code/section-2929.24 — "not more than one hundred eighty days"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -540,7 +540,7 @@ Alternative Interpretation (optional): A reviewer could separate the custodial c
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): The documented jail-conditions record - the Ohio Attorney General's 2018 investigation; thirteen deaths in the county jails since June 2018 (per Dec 2020 reporting; suicides and accidental overdoses); the U.S. Marshals Service review finding "inhumane" conditions; multiple wrongful-death settlements (e.g., $950,000 to one estate); "red zone" lockdowns impairing access to counsel/courts/grievance.
+Source(s): The documented jail-conditions record - the Ohio Attorney General's 2018 investigation; thirteen deaths in the county jails since June 2018 (per Dec 2020 reporting; suicides and accidental overdoses); the U.S. Marshals Service review finding "inhumane" conditions; multiple wrongful-death settlements (e.g., $950,000 to one estate); "red zone" lockdowns impairing access to counsel/courts/grievance. Link: https://www.themarshallproject.org/2026/02/02/cuyahoga-county-jail-deaths-conditions — "Medical neglect, poor monitoring and botched intake screenings have contributed to at least half the jail's 20 deaths since 2020."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -637,7 +637,7 @@ STOP PATH 3 — County Council (removal for cause and appropriation)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The courts (wrongful-death and conditions litigation; habeas); the Ohio Department of Rehabilitation and Correction (state jail inspection/standards); the U.S. Marshals Service (federal-detainee standards); the Ohio Attorney General; County Council (oversight/budget) and the County Executive (appoints/can remove the Sheriff).
+Source(s): The courts (wrongful-death and conditions litigation; habeas); the Ohio Department of Rehabilitation and Correction (state jail inspection/standards); the U.S. Marshals Service (federal-detainee standards); the Ohio Attorney General; County Council (oversight/budget) and the County Executive (appoints/can remove the Sheriff). Link: https://codes.ohio.gov/ohio-administrative-code/rule-5120:1-8-01 — "will adhere to following standards regarding the reception and release of inmates"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -761,7 +761,7 @@ Alternative Interpretation (optional): A reviewer could note the appointment cha
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The County Executive (appointment) and Council (budget/confirmation); MetroHealth (jail medical/mental-health care); the courts (which commit detainees); the intergovernmental contract housing City of Cleveland detainees; the planned new jail.
+Source(s): The County Executive (appointment) and Council (budget/confirmation); MetroHealth (jail medical/mental-health care); the courts (which commit detainees); the intergovernmental contract housing City of Cleveland detainees; the planned new jail. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "To appoint, suspend, discipline and remove all County personnel"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -827,7 +827,7 @@ Alternative Interpretation (optional): A reviewer could treat MetroHealth's role
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Jail population/booking data; in-custody incident and death records (reported to ODRC, the AG, and via litigation); ODRC inspection reports; the U.S. Marshals review; overtime/staffing data (the subject of the 2026 Executive-Sheriff dispute).
+Source(s): Jail population/booking data; in-custody incident and death records (reported to ODRC, the AG, and via litigation); ODRC inspection reports; the U.S. Marshals review; overtime/staffing data (the subject of the 2026 Executive-Sheriff dispute). Link: https://codes.ohio.gov/ohio-administrative-code/rule-5120:1-8-01 — "will adhere to following standards regarding the reception and release of inmates"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -896,7 +896,7 @@ Alternative Interpretation (optional): A reviewer could note that key conditions
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Ohio Department of Rehabilitation and Correction (jail inspections); the U.S. Marshals Service; the courts; the County Inspector General; County Council oversight; the Ohio Public Records Act.
+Source(s): The Ohio Department of Rehabilitation and Correction (jail inspections); the U.S. Marshals Service; the courts; the County Inspector General; County Council oversight; the Ohio Public Records Act. Link: https://cuyahogacms.blob.core.windows.net/home/docs/default-source/council/legislation/county-charter/countycharter.pdf?sfvrsn=b7e21cbd_3 — "The Inspector General shall serve as the County's chief ethics officer"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -979,7 +979,7 @@ Alternative Interpretation (optional): A reviewer could note oversight intensifi
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The Charter/ORC (the office persists by statute/charter; the Sheriff is appointed/removable); the planned new jail (a facility-level change); the calls to restore an elected sheriff (a governance-change debate).
+Source(s): The Charter/ORC (the office persists by statute/charter; the Sheriff is appointed/removable); the planned new jail (a facility-level change); the calls to restore an elected sheriff (a governance-change debate). Link: https://www.cleveland19.com/2025/09/17/latest-pictures-new-cuyahoga-county-corrections-center/ — "The new jail, which will replace the current Cuyahoga County Justice Center downtown, will be built in Garfield Heights."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

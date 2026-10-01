@@ -121,7 +121,7 @@ The District issues binding directives (rates, fees, discharge-permit conditions
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 6119 (regional water/sewer district); the District serving Cleveland and ~62 communities (the CEO-Wells); its powers - require properties to be served by and pay for regional treatment; set sewer rates and a parcel-based regional stormwater fee and certify delinquent charges as county liens; issue/condition/enforce industrial discharge permits under its Sewer Use Code (monitoring, surcharges, civil penalties, permit suspension/revocation, Board hearings); construct/acquire facilities incl. by eminent domain (ORC Ch. 6119); discharge treated effluent and combined-sewer overflows under federal/state NPDES permits; three plants (Easterly, Southerly, Westerly), ~80-90 billion gal/yr, ~344 mi interceptors, ~489 mi stormwater system.
+Source(s): ORC Ch. 6119 (regional water/sewer district); the District serving Cleveland and ~62 communities (led by a CEO); its powers - require properties to be served by and pay for regional treatment; set sewer rates and a parcel-based regional stormwater fee and certify delinquent charges as county liens; issue/condition/enforce industrial discharge permits under its Sewer Use Code (monitoring, surcharges, civil penalties, permit suspension/revocation, Board hearings); construct/acquire facilities incl. by eminent domain (ORC Ch. 6119); discharge treated effluent and combined-sewer overflows under federal/state NPDES permits; three plants (Easterly, Southerly, Westerly), ~80-90 billion gal/yr, ~344 mi interceptors, ~489 mi stormwater system. Link: https://codes.ohio.gov/ohio-revised-code/section-6119.01 — "may be organized as a regional water and sewer district"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -176,7 +176,7 @@ ANNOTATION: The relevant vulnerability is economic. The District maintains incom
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The properties and ratepayers of Cleveland and the ~62 member communities (plus the industrial dischargers it permits); the record's affected/non-consenting estimates.
+Source(s): The properties and ratepayers of Cleveland and the ~62 member communities (plus the industrial dischargers it permits); the record's affected/non-consenting estimates. Link: https://codes.ohio.gov/ohio-revised-code/section-6119.01 — "may be organized as a regional water and sewer district"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -242,7 +242,7 @@ Restricted effects the District cannot directly produce (e.g., disconnecting a h
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 6119 (mandate connection and charge for regional treatment; set sewer rates and the regional stormwater fee and lien delinquencies to the county; permit/penalize/suspend industrial dischargers under the Sewer Use Code; acquire property by eminent domain; discharge under NPDES permits); the bounds of ORC Ch. 6119, the courts (the stormwater fee was challenged as an unvoted tax and upheld as a lawful fee by the Ohio Supreme Court in 2015), and the federal/state discharge permits. The District is itself a regulated entity - it operates under the Project Clean Lake federal consent decree.
+Source(s): ORC Ch. 6119 (mandate connection and charge for regional treatment; set sewer rates and the regional stormwater fee and lien delinquencies to the county; permit/penalize/suspend industrial dischargers under the Sewer Use Code; acquire property by eminent domain; discharge under NPDES permits); the bounds of ORC Ch. 6119, the courts (the stormwater fee was challenged as an unvoted tax and upheld as a lawful fee by the Ohio Supreme Court in 2015), and the federal/state discharge permits. The District is itself a regulated entity - it operates under the Project Clean Lake federal consent decree. Link: https://codes.ohio.gov/ohio-revised-code/section-6119.01 — "may be organized as a regional water and sewer district"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -327,7 +327,7 @@ ANNOTATION: This is a first-person commitment the authority makes about itself; 
          [x] Could affect — pathway: irreversible ecological pathway (§4.3 R82); safeguard: independent stop paths declared in §5 — Federal consent-decree enforcement (US District Court / US EPA / DOJ / State of Ohio)**; NPDES permitting authority (Ohio EPA)**; Judicial challenge by communities and property owners (Ohio courts)**; none may rely on an emergency/necessity exception (R83).
 
 ```text
-Source(s): AI-reconstructed candidates: rate/fee burden and lien enforcement on properties (a regressive-cost concern); industrial-permit penalties; and the environmental pathway it both causes and remediates - combined-sewer overflows to Lake Erie, the very harm the Project Clean Lake consent decree (a 25-year, ~$3B program; ~2 billion gallons/year of overflow eliminated as of 2023) is reducing under the Clean Water Act.
+Source(s): AI-reconstructed candidates: rate/fee burden and lien enforcement on properties (a regressive-cost concern); industrial-permit penalties; and the environmental pathway it both causes and remediates - combined-sewer overflows to Lake Erie, the very harm the Project Clean Lake consent decree (a 25-year, ~$3B program; ~2 billion gallons/year of overflow eliminated as of 2023) is reducing under the Clean Water Act. Link: https://neorsd.medium.com/10-years-down-a-new-deal-nearly-done-f5f7bf2a5b7d — "the District's $3 billion combined sewer overflow consent decree"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -390,7 +390,7 @@ ANNOTATION: This acknowledgment is a first-person commitment by the authority; i
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The U.S. District Court (N.D. Ohio, REG-0050) and EPA/DOJ/Ohio EPA (enforcing the Project Clean Lake consent decree); the Ohio courts (which tested and upheld the stormwater fee, and review rate/permit/eminent-domain actions); the District's Board and its administrative-hearing process; ratepayers and member communities.
+Source(s): The U.S. District Court (N.D. Ohio, REG-0050) and EPA/DOJ/Ohio EPA (enforcing the Project Clean Lake consent decree); the Ohio courts (which tested and upheld the stormwater fee, and review rate/permit/eminent-domain actions); the District's Board and its administrative-hearing process; ratepayers and member communities. Link: https://neorsd.medium.com/10-years-down-a-new-deal-nearly-done-f5f7bf2a5b7d — "the District's $3 billion combined sewer overflow consent decree"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -451,7 +451,7 @@ ANNOTATION: First-person assertion; left unmarked in a third-party record.
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): ORC Ch. 6119 authority; ratepayer revenue and the bond market (the ~$3B capital program); the EPA/DOJ consent decree and NPDES permits; the member communities' local collection systems that feed the interceptors; the county (lien collection); the U.S. District Court (decree oversight).
+Source(s): ORC Ch. 6119 authority; ratepayer revenue and the bond market (the ~$3B capital program); the EPA/DOJ consent decree and NPDES permits; the member communities' local collection systems that feed the interceptors; the county (lien collection); the U.S. District Court (decree oversight). Link: https://neorsd.medium.com/10-years-down-a-new-deal-nearly-done-f5f7bf2a5b7d — "the District's $3 billion combined sewer overflow consent decree"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -495,7 +495,7 @@ ANNOTATION: First-person commitment; left unmarked in a third-party record. The 
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Rate and fee schedules; NPDES compliance data (>4,700 compliance points/year); consent-decree progress reporting (projects complete, overflow volume reduced); Board proceedings.
+Source(s): Rate and fee schedules; NPDES compliance data (>4,700 compliance points/year); consent-decree progress reporting (projects complete, overflow volume reduced); Board proceedings. Link: https://neorsd.medium.com/10-years-down-a-new-deal-nearly-done-f5f7bf2a5b7d — "Project Clean Lake is a 25-year endeavor of gray and green projects"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -542,7 +542,7 @@ No broad trade-secret claim is evident from public sources. Restricted categorie
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The U.S. District Court and EPA/DOJ/Ohio EPA (consent-decree compliance); the Ohio courts; the Board; ratepayers and member communities; the press.
+Source(s): The U.S. District Court and EPA/DOJ/Ohio EPA (consent-decree compliance); the Ohio courts; the Board; ratepayers and member communities; the press. Link: https://neorsd.medium.com/10-years-down-a-new-deal-nearly-done-f5f7bf2a5b7d — "the District's $3 billion combined sewer overflow consent decree"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -591,7 +591,7 @@ No public source indicates the District has rehearsed or simulated dismantling/t
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The District persists under ORC Ch. 6119; the Project Clean Lake consent decree has a defined ~25-year term (to ~2036), after which that specific federal oversight concludes while the District continues; legislative/charter action for structural change; no sunset of the District itself.
+Source(s): The District persists under ORC Ch. 6119; the Project Clean Lake consent decree has a defined ~25-year term (to ~2036), after which that specific federal oversight concludes while the District continues; legislative/charter action for structural change; no sunset of the District itself. Link: https://neorsd.medium.com/10-years-down-a-new-deal-nearly-done-f5f7bf2a5b7d — "Project Clean Lake is a 25-year endeavor of gray and green projects"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

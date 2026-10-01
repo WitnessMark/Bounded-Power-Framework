@@ -166,7 +166,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 3709 (general health district - a body corporate and politic); ORC Ch. 3717 (food), 3718 (sewage), 3749/3701.344 (water/pools/beaches), 3707 (communicable disease/quarantine), 3707.01/3709.21 (nuisance), the Smoke Free Workplace Act; the Board's public materials (serving most of Cuyahoga County, not Cleveland).
+Source(s): ORC Ch. 3709 (general health district - a body corporate and politic); ORC Ch. 3717 (food), 3718 (sewage), 3749/3701.344 (water/pools/beaches), 3707 (communicable disease/quarantine), 3707.01/3709.21 (nuisance), the Smoke Free Workplace Act; the Board's public materials (serving most of Cuyahoga County, not Cleveland). Link: https://codes.ohio.gov/ohio-revised-code/section-3709.01 — "The state shall be divided into health districts."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -252,7 +252,7 @@ Alternative Interpretation (optional): A reviewer could decompose the instrument
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The Board's jurisdiction (most of Cuyahoga County excluding Cleveland, ~890,000); the licensed-facility and regulated-property populations within it.
+Source(s): The Board's jurisdiction (most of Cuyahoga County excluding Cleveland, ~890,000); the licensed-facility and regulated-property populations within it. Link: https://codes.ohio.gov/ohio-revised-code/section-3709.01 — "The state shall be divided into health districts."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -378,7 +378,7 @@ Alternative Interpretation (optional): A reviewer could scope to regulated parti
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 3709/3717/3718/3749/3707 (licensing, permitting, inspection, order, closure, isolation/quarantine, nuisance abatement); ORC 3707.08/3707.34 (the restrict-to-residence quarantine power and the commissioner's authority to act on the board's behalf); the limit that enforcement is civil/administrative.
+Source(s): ORC Ch. 3709/3717/3718/3749/3707 (licensing, permitting, inspection, order, closure, isolation/quarantine, nuisance abatement); ORC 3707.08/3707.34 (the restrict-to-residence quarantine power and the commissioner's authority to act on the board's behalf); the limit that enforcement is civil/administrative. Link: https://codes.ohio.gov/ohio-revised-code/section-3707.08 — "the board shall at once restrict such person to the person's place of residence or other suitable place"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -521,7 +521,7 @@ Alternative Interpretation (optional): A reviewer could single out isolation/qua
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Foodborne/waterborne outbreak rates in licensed facilities vs peer Ohio general health districts; the isolation/quarantine power (ORC 3707.08); bacterial contamination of waters near household sewage systems; the economic/autonomy cost of sewage-repair and abatement orders.
+Source(s): Foodborne/waterborne outbreak rates in licensed facilities vs peer Ohio general health districts; the isolation/quarantine power (ORC 3707.08); bacterial contamination of waters near household sewage systems; the economic/autonomy cost of sewage-repair and abatement orders. Link: https://codes.ohio.gov/ohio-revised-code/section-3707.08 — "the board shall at once restrict such person to the person's place of residence or other suitable place"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -621,7 +621,7 @@ STOP PATH 3 — Subdivision exit, appointing council, and County fiscal custody
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Administrative appeal and judicial review of orders; the Ohio Department of Health (superior authority - ORC 3701.13 - which can act in local matters or reassign functions if the district neglects/refuses to act); the governing Board and the district advisory council; the courts.
+Source(s): Administrative appeal and judicial review of orders; the Ohio Department of Health (superior authority - ORC 3701.13 - which can act in local matters or reassign functions if the district neglects/refuses to act); the governing Board and the district advisory council; the courts. Link: https://codes.ohio.gov/ohio-revised-code/section-3701.13 — "has neglected or refused to act with sufficient promptness or efficiency"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -736,7 +736,7 @@ Alternative Interpretation (optional): A reviewer could note ODH's reassignment 
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The governing Board and Health Commissioner; county/levy and state funding; ODH rules and laboratory/reporting systems; the district advisory council; licensed facilities and permittees (the regulated base that funds fees).
+Source(s): The governing Board and Health Commissioner; county/levy and state funding; ODH rules and laboratory/reporting systems; the district advisory council; licensed facilities and permittees (the regulated base that funds fees). Link: https://codes.ohio.gov/ohio-revised-code/section-3701.13 — "The department of health shall have supervision of all matters relating to the preservation of the life and health of the people"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -809,7 +809,7 @@ Alternative Interpretation (optional): A reviewer could treat ODH as supervisory
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Inspection results and license/permit data; reportable communicable-disease surveillance; outbreak investigations; isolation/quarantine order records; water/sewage testing data.
+Source(s): Inspection results and license/permit data; reportable communicable-disease surveillance; outbreak investigations; isolation/quarantine order records; water/sewage testing data. Link: https://codes.ohio.gov/ohio-revised-code/section-3707.08 — "the board shall at once restrict such person to the person's place of residence or other suitable place"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -882,7 +882,7 @@ Alternative Interpretation (optional): A reviewer could note individual case/qua
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Ohio Department of Health (supervision, accreditation, reassignment authority); administrative appeal and the courts; the governing Board and district advisory council; Ohio Open Meetings/Public Records; public-health accreditation bodies.
+Source(s): The Ohio Department of Health (supervision, accreditation, reassignment authority); administrative appeal and the courts; the governing Board and district advisory council; Ohio Open Meetings/Public Records; public-health accreditation bodies. Link: https://codes.ohio.gov/ohio-revised-code/section-3701.13 — "The department of health shall have supervision of all matters relating to the preservation of the life and health of the people"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -971,7 +971,7 @@ Alternative Interpretation (optional): A reviewer could note that day-to-day ins
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 3709 (the general health district persists by statute; it can be merged/reorganized or have functions reassigned by ODH, but does not sunset); district-formation/merger provisions.
+Source(s): ORC Ch. 3709 (the general health district persists by statute; it can be merged/reorganized or have functions reassigned by ODH, but does not sunset); district-formation/merger provisions. Link: https://codes.ohio.gov/ohio-revised-code/section-3709.01 — "The state shall be divided into health districts."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
