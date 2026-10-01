@@ -174,30 +174,40 @@ def _normalize(s):
     return re.sub(r'\s+', ' ', s).strip().lower()
 
 
+UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+      '(KHTML, like Gecko) Chrome/124.0 Safari/537.36')
+MIN_TEXT = 1500  # shorter than this = probably a blocked or script-only page
+
+
+def _pdf_text(raw):
+    try:
+        import io
+        from pypdf import PdfReader
+        reader = PdfReader(io.BytesIO(raw), strict=False)
+        return ' '.join((pg.extract_text() or '') for pg in reader.pages)
+    except Exception:
+        return None
+
+
 def _page_text(raw, content_type):
     if 'pdf' in content_type or raw[:5] == b'%PDF-':
-        try:
-            import io
-            from pypdf import PdfReader
-            return ' '.join((pg.extract_text() or '') for pg in PdfReader(io.BytesIO(raw)).pages)
-        except Exception:
-            return None  # cannot read PDF text here; quote goes to human review
+        return _pdf_text(raw)
     text = raw.decode('utf-8', errors='ignore')
     text = re.sub(r'(?is)<(script|style)[^>]*>.*?</\1>', ' ', text)
     return re.sub(r'<[^>]+>', ' ', text)
 
 
 def fetch_page(url):
-    """Return (status, normalized_text). status is 'ok', 'dead', or 'unverified'."""
+    """Plain download. Returns (status, normalized_text); status is 'ok', 'dead', or 'unverified'."""
     if url in _page_cache:
         return _page_cache[url]
     import urllib.request, urllib.error, socket
     result = ('unverified', None)
-    headers = {'User-Agent': 'Mozilla/5.0 (BPF registry link check)'}
+    headers = {'User-Agent': UA, 'Accept': 'text/html,application/pdf,*/*'}
     try:
         req = urllib.request.Request(url.split('#')[0], headers=headers)
-        with urllib.request.urlopen(req, timeout=30) as r:
-            raw = r.read(30_000_000)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read(300_000_000)
             body = _page_text(raw, r.headers.get('Content-Type', ''))
             result = ('ok', _normalize(body) if body is not None else None)
     except urllib.error.HTTPError as e:
@@ -210,6 +220,53 @@ def fetch_page(url):
         pass
     _page_cache[url] = result
     return result
+
+
+def browser_retry(urls):
+    """Re-open blocked or script-only pages in a real (headless) browser.
+
+    Some sites refuse plain downloads or only show their text after running
+    scripts. Needs `pip install playwright` and `python -m playwright install chromium`;
+    if those are missing, this step is skipped and the links stay in REVIEW.
+    """
+    if not urls:
+        return
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception:
+        print('Browser retry skipped (playwright not installed)')
+        return
+    fixed = 0
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        ctx = browser.new_context(user_agent=UA, locale='en-US')
+        page = ctx.new_page()
+        for url in urls:
+            clean = url.split('#')[0]
+            try:
+                if clean.lower().endswith('.pdf'):
+                    resp = ctx.request.get(clean, timeout=90_000)
+                    if resp.status in (404, 410):
+                        _page_cache[url] = ('dead', None); continue
+                    if resp.ok:
+                        body = _pdf_text(resp.body())
+                        if body:
+                            _page_cache[url] = ('ok', _normalize(body)); fixed += 1
+                    continue
+                resp = page.goto(clean, wait_until='domcontentloaded', timeout=60_000)
+                if resp is not None and resp.status in (404, 410):
+                    _page_cache[url] = ('dead', None); continue
+                try:
+                    page.wait_for_load_state('networkidle', timeout=20_000)
+                except Exception:
+                    pass
+                body = page.evaluate('document.body ? document.body.innerText : ""')
+                if body and len(body) >= MIN_TEXT:
+                    _page_cache[url] = ('ok', _normalize(body)); fixed += 1
+            except Exception:
+                continue
+        browser.close()
+    print(f'Browser retry: opened {fixed} of {len(urls)} pages that blocked the plain check')
 
 
 def link_status(url):
@@ -231,6 +288,10 @@ def check_link_targets(records):
     all_urls = sorted(set().union(*(u for u, _ in per_file.values()))) if per_file else []
     with ThreadPoolExecutor(max_workers=8) as ex:
         list(ex.map(fetch_page, all_urls))
+    retry = [u for u in all_urls
+             if _page_cache[u][0] == 'unverified'
+             or (_page_cache[u][0] == 'ok' and (_page_cache[u][1] is None or len(_page_cache[u][1]) < MIN_TEXT))]
+    browser_retry(retry)
     for name, (urls, pairs) in per_file.items():
         for u in sorted(urls):
             status, _ = _page_cache.get(u, ('unverified', None))
@@ -242,7 +303,7 @@ def check_link_targets(records):
             status, page = _page_cache.get(u, ('unverified', None))
             if status != 'ok':
                 continue  # already reported above
-            if page is None or len(page) < 1500:
+            if page is None or len(page) < MIN_TEXT:
                 add_review(name, 'QUOTE_UNVERIFIED', f'page text not readable automatically — check the quote by hand: {u} "{q[:60]}"')
             elif _normalize(q) not in page:
                 _strict(name, f'quote not found on its source page: {u} "{q[:80]}"')

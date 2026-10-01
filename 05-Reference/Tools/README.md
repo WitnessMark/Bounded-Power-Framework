@@ -36,7 +36,7 @@ Every `Source(s):` entry in a record must end with a link and a short exact quot
   - **dead source link**: the page doesn't exist.
   - **quote not found on its source page**: the link works but the words aren't there. Either the quote was changed or the fact came from somewhere else.
   - **LINK_UNVERIFIED / QUOTE_UNVERIFIED** (REVIEW): the site blocked the check or the page can't be read automatically. Open it by hand.
-- PDFs are read if `pypdf` is installed (`pip install pypdf`). The GitHub check installs it.
+- PDFs are read with `pypdf`. Sites that block plain downloads, or only show text after running scripts, are re-opened in a headless browser (Playwright). The GitHub check installs both. To run it on your own computer: `pip install pypdf playwright` then `python -m playwright install chromium`.
 - For now these are **WARN**, so records don't fail before they're retrofitted. Once every record has links and quotes, open `validate_registry.py` and set `STRICT_SOURCE_LINKS = True`. They then become **ERROR** and block filing.
 - A found quote shows the source contains those words. It doesn't prove the record's sentence fairly matches them, so spot-check by hand.
 
