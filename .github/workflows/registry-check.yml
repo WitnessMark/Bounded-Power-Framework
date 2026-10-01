@@ -28,8 +28,9 @@ concurrency:
 #            (Set it to True in validate_registry.py once all records have links;
 #            missing or dead links then become ERRORs.)
 #   REVIEW - advisory legal-discipline screen, does NOT block.
-# Only ERROR fails the job. If validation fails, the regenerate + commit steps below
-# do NOT run, so a broken registry never gets a refreshed index committed on top of it.
+# Only ERROR fails the job. If validation fails, the regenerate step does NOT run, so a
+# broken registry never gets a refreshed index committed on top of it. The check report
+# (05-Reference/Tools/last-check-report.txt) is saved either way.
 
 jobs:
   validate-registry:
@@ -46,22 +47,32 @@ jobs:
           python -m pip install pyyaml "pypdf[crypto]" playwright
           python -m playwright install --with-deps chromium
       - name: Validate registry records (errors block; warnings + reviews are advisory)
-        run: python 05-Reference/Tools/validate_registry.py --check-links
+        # The full output is also saved to 05-Reference/Tools/last-check-report.txt so it
+        # can be read from the repo itself, without opening the Actions log.
+        run: |
+          python 05-Reference/Tools/validate_registry.py --check-links 2>&1 | tee 05-Reference/Tools/last-check-report.txt
+          exit ${PIPESTATUS[0]}
       - name: Regenerate registry index, summary, and README
+        id: regen
         run: python 05-Reference/Tools/generate_registry_index.py
       # Save the three regenerated files back to the repo, but only on a real push to
       # the main branch (not on pull requests). The "[skip ci]" in the commit message
       # stops this commit from re-triggering the workflow, so there is no loop.
       - name: Commit regenerated index back to the repo
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        # Runs even when validation fails, so the check report is always saved. The index
+        # files are only added if the regenerate step actually ran (i.e. validation passed).
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add 04-Registry/README.md 04-Registry/registry-summary.md 04-Registry/registry-index.yml
+          git add 05-Reference/Tools/last-check-report.txt || true
+          if [ "${{ steps.regen.outcome }}" = "success" ]; then
+            git add 04-Registry/README.md 04-Registry/registry-summary.md 04-Registry/registry-index.yml
+          fi
           if git diff --cached --quiet; then
-            echo "Registry index already up to date - nothing to commit."
+            echo "Nothing to commit."
           else
-            git commit -m "Auto: regenerate registry index/README/summary [skip ci]"
+            git commit -m "Auto: check report and registry index [skip ci]"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi
