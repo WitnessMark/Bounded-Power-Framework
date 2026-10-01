@@ -269,8 +269,12 @@ def browser_retry(urls):
                 except Exception:
                     pass
                 body = page.evaluate('document.body ? document.body.innerText : ""')
-                if body and len(body) >= MIN_TEXT:
-                    _page_cache[url] = ('ok', _normalize(body)); fixed += 1
+                if body:
+                    prev = _page_cache.get(url, ('', None))[1] or ''
+                    if len(body) >= len(prev):
+                        _page_cache[url] = ('ok', _normalize(body))
+                    if len(body) >= MIN_TEXT:
+                        fixed += 1
             except Exception:
                 continue
         browser.close()
@@ -327,9 +331,11 @@ def check_link_targets(records):
             status, page = _page_cache.get(u, ('unverified', None))
             if status != 'ok':
                 continue  # already reported above
+            if page and _normalize(q) in page:
+                continue  # quote found (short pages, like one-sentence constitution sections, count too)
             if page is None or len(page) < MIN_TEXT:
                 add_review(name, 'QUOTE_UNVERIFIED', f'page text not readable automatically — check the quote by hand: {u} "{q[:60]}"')
-            elif _normalize(q) not in page:
+            else:
                 _strict(name, f'quote not found on its source page: {u} "{q[:80]}"')
     print(f'Checked {len(all_urls)} source links')
 

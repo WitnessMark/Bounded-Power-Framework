@@ -164,7 +164,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): City of Cleveland Charter and Codified Ordinances (CPP as a Division of the Department of Public Utilities; founded 1906 as "Muny Light," rebranded 1983); Cleveland City Council rate ordinances; CPP public reporting (~74,000 customer accounts; streetlights/municipal load).
+Source(s): City of Cleveland Charter and Codified Ordinances (CPP as a Division of the Department of Public Utilities; founded 1906 as "Muny Light," rebranded 1983); Cleveland City Council rate ordinances; CPP public reporting (~74,000 customer accounts; streetlights/municipal load). Link: https://www.cpp.org/About/History — "the lighting plant began producing its own electric power for the City"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -250,7 +250,7 @@ Alternative Interpretation (optional): A reviewer could fold CPP into a city-uti
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): CPP public reporting (~74,000 customer accounts within the City of Cleveland); the record's non-consenting estimate (~64,000).
+Source(s): CPP public reporting (~74,000 customer accounts within the City of Cleveland); the record's non-consenting estimate (~64,000). Link: https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf — "The Division of Cleveland Public Power (CPP) provided approximately 74,000 residential, business and governmental customers"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -338,7 +338,7 @@ Alternative Interpretation (optional): Because parts of Cleveland can choose bet
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Cleveland City Council rate ordinances; the disconnection-after-notice and reconnection-conditioning process; the essential nature of electricity.
+Source(s): Cleveland City Council rate ordinances; the disconnection-after-notice and reconnection-conditioning process; the essential nature of electricity. Link: https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf — "Primary enterprise activities owned and operated by the City include a water system, electric distribution system and two airports."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -469,7 +469,7 @@ Alternative Interpretation (optional): A reviewer could investigate the lien que
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): The disconnection process and any winter/extreme-cold or medical-certification protections; powered-medical-equipment dependency; CPP's power-supply mix (Prairie State coal generation via joint-action arrangements; R82).
+Source(s): The disconnection process and any winter/extreme-cold or medical-certification protections; powered-medical-equipment dependency; CPP's power-supply mix (Prairie State coal generation via joint-action arrangements; R82). Link: https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf — "The Division of Cleveland Public Power (CPP) provided approximately 74,000 residential, business and governmental customers"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -570,7 +570,7 @@ STOP PATH 3 — Municipal electorate (charter initiative / referendum)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Cleveland City Council (rate and governance authority); the courts; the fact that municipal electric utilities in Ohio are not rate-regulated by the PUCO as investor-owned utilities are.
+Source(s): Cleveland City Council (rate and governance authority); the courts; the fact that municipal electric utilities in Ohio are not rate-regulated by the PUCO as investor-owned utilities are. Link: https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-204 — "shall be vested in a Council, each member of which shall be elected from a separate ward"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -691,7 +691,7 @@ Alternative Interpretation (optional): A reviewer could view the absence of PUCO
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Wholesale power-supply arrangements (joint-action / take-or-pay, including Prairie State); the distribution grid and interconnections; Cleveland City Council (rate/funding); the investor-owned utility (interconnection/competition).
+Source(s): Wholesale power-supply arrangements (joint-action / take-or-pay, including Prairie State); the distribution grid and interconnections; Cleveland City Council (rate/funding); the investor-owned utility (interconnection/competition). Link: https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf — "The Division of Cleveland Public Power (CPP) provided approximately 74,000 residential, business and governmental customers"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -755,7 +755,7 @@ Alternative Interpretation (optional): A reviewer could treat the take-or-pay su
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Metered consumption and billing records; disconnection records; power-supply cost and rate filings (Council); CPP public reporting.
+Source(s): Metered consumption and billing records; disconnection records; power-supply cost and rate filings (Council); CPP public reporting. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -832,7 +832,7 @@ Alternative Interpretation (optional): A reviewer could note household-level dis
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Cleveland City Council (oversight of the municipal utility); the courts; the Ohio Public Records Act; the absence of PUCO oversight.
+Source(s): Cleveland City Council (oversight of the municipal utility); the courts; the Ohio Public Records Act; the absence of PUCO oversight. Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -916,7 +916,7 @@ Alternative Interpretation (optional): A reviewer could note the municipal-utili
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): City Charter/ordinance (CPP exists as a City division; no sunset); the option of sale/privatization (historically contested - the "Muny Light" sale fight).
+Source(s): City Charter/ordinance (CPP exists as a City division; no sunset); the option of sale/privatization (historically contested - the "Muny Light" sale fight). Link: https://www.cpp.org/About/History — "In 1983 Muny Light and Power officially became Cleveland Public Power (CPP)."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

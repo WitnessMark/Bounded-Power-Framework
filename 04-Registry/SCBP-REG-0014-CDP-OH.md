@@ -162,7 +162,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): City of Cleveland Charter and ORC municipal police powers; CDP use-of-force policy and public reporting (less-lethal instruments, K-9, firearms; surveillance/camera systems); records feeding prosecutors/courts; the U.S. v. City of Cleveland consent-decree record.
+Source(s): City of Cleveland Charter and ORC municipal police powers; CDP use-of-force policy and public reporting (less-lethal instruments, K-9, firearms; surveillance/camera systems); records feeding prosecutors/courts; the U.S. v. City of Cleveland consent-decree record. Link: https://codes.ohio.gov/ohio-revised-code/section-737.11 — "The police force of a municipal corporation shall preserve the peace, protect persons and property"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -239,7 +239,7 @@ Alternative Interpretation (optional): A reviewer could classify direct-only; th
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): 2020 U.S. Census (~366,097-372,624 residents); CDP jurisdiction over all persons within the city (residents, non-resident motorists, visitors).
+Source(s): 2020 U.S. Census (~366,097-372,624 residents); CDP jurisdiction over all persons within the city (residents, non-resident motorists, visitors). Link: https://www.census.gov/quickfacts/fact/table/clevelandcityohio/POP010220 — "Population, Census, April 1, 2020 372,624"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -347,7 +347,7 @@ Alternative Interpretation (optional): The true acted-upon population is larger;
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC municipal police/arrest/use-of-force law and constitutional limits; CDP use-of-force policy (as revised under the consent decree); ~1,300 sworn officers (2026 reporting); felony referral to the Cuyahoga County Prosecutor and Common Pleas; misdemeanor adjudication in Cleveland Municipal Court.
+Source(s): ORC municipal police/arrest/use-of-force law and constitutional limits; CDP use-of-force policy (as revised under the consent decree); ~1,300 sworn officers (2026 reporting); felony referral to the Cuyahoga County Prosecutor and Common Pleas; misdemeanor adjudication in Cleveland Municipal Court. Link: https://codes.ohio.gov/ohio-revised-code/section-1901.20 — "The municipal court has jurisdiction to hear misdemeanor cases committed within its territory"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -463,7 +463,7 @@ Alternative Interpretation (optional): A reviewer could treat surveillance/recor
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): The DOJ pattern-or-practice findings (2014) and the consent decree's use-of-force / stop-and-search standards; the Monitoring Team's 2025-2026 compliance assessments (272 force instances reviewed for 2023-2024); CDP's crisis-intervention program; the 2014 fatal police shooting of a 12-year-old and the 2012 pursuit incident that prompted the decree.
+Source(s): The DOJ pattern-or-practice findings (2014) and the consent decree's use-of-force / stop-and-search standards; the Monitoring Team's 2025-2026 compliance assessments (272 force instances reviewed for 2023-2024); CDP's crisis-intervention program; the 2014 fatal police shooting of a 12-year-old and the 2012 pursuit incident that prompted the decree. Link: https://www.justice.gov/opa/pr/justice-department-seeks-terminate-federal-oversight-cleveland-police-department — "CDP now has resolved the DOJ's 2014 findings about constitutional policing."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -577,7 +577,7 @@ STOP PATH 3 — Cleveland City Council
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The U.S. v. City of Cleveland consent decree (the federal Judge; independent Monitoring Team); the Community Police Commission, Civilian Police Review Board, and Office of Professional Standards (Charter §115; voter-enacted Issue 24, 2021); City Council; the courts (including 42 U.S.C. §1983).
+Source(s): The U.S. v. City of Cleveland consent decree (the federal Judge; independent Monitoring Team); the Community Police Commission, Civilian Police Review Board, and Office of Professional Standards (Charter §115; voter-enacted Issue 24, 2021); City Council; the courts (including 42 U.S.C. §1983). Link: https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-49835 — "based on continuing, serial instances of police misconduct"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -688,7 +688,7 @@ Alternative Interpretation (optional): A reviewer could weight the charter-based
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): City funding (Council appropriation); the Cuyahoga County Prosecutor and Cleveland Municipal Court (adjudication dependencies); CDP records/evidence and surveillance systems; the consent-decree Monitoring Team (oversight dependency pending termination).
+Source(s): City funding (Council appropriation); the Cuyahoga County Prosecutor and Cleveland Municipal Court (adjudication dependencies); CDP records/evidence and surveillance systems; the consent-decree Monitoring Team (oversight dependency pending termination). Link: https://www.justice.gov/opa/pr/justice-department-seeks-terminate-federal-oversight-cleveland-police-department — "jointly filed a motion to terminate the 2015 police consent decree in the case of United States v. City of Cleveland"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -756,7 +756,7 @@ Alternative Interpretation (optional): A reviewer could treat the monitor as ove
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Consent-decree-mandated data (use-of-force, stop, and search reporting; the monitor's reviews); CDP incident/arrest/complaint records; OPS/CPRB complaint data; public monitor reports.
+Source(s): Consent-decree-mandated data (use-of-force, stop, and search reporting; the monitor's reviews); CDP incident/arrest/complaint records; OPS/CPRB complaint data; public monitor reports. Link: https://www.justice.gov/opa/pr/justice-department-seeks-terminate-federal-oversight-cleveland-police-department — "CDP now has resolved the DOJ's 2014 findings about constitutional policing."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -825,7 +825,7 @@ Alternative Interpretation (optional): A reviewer could note that the documentat
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The federal court and independent Monitoring Team (consent decree); the Community Police Commission / Civilian Police Review Board / Office of Professional Standards (Charter); City Council; the Ohio Public Records Act; the courts.
+Source(s): The federal court and independent Monitoring Team (consent decree); the Community Police Commission / Civilian Police Review Board / Office of Professional Standards (Charter); City Council; the Ohio Public Records Act; the courts. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -902,7 +902,7 @@ Alternative Interpretation (optional): A reviewer could note that the depth of e
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): City Charter and ORC Ch. 737 (CDP exists by charter/ordinance under the Mayor; the Chief is appointed); the consent decree (a federal-court process whose termination is pending); no sunset.
+Source(s): City Charter and ORC Ch. 737 (CDP exists by charter/ordinance under the Mayor; the Chief is appointed); the consent decree (a federal-court process whose termination is pending); no sunset. Link: https://www.justice.gov/opa/pr/justice-department-seeks-terminate-federal-oversight-cleveland-police-department — "jointly filed a motion to terminate the 2015 police consent decree in the case of United States v. City of Cleveland"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

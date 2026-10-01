@@ -181,7 +181,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): City of Cleveland Division of Correction statement (jail operations closed; the House of Correction stopped receiving inmates March 15, 2018); the 2017 Cleveland-Cuyahoga County consolidation agreement; ORC Ch. 753 and §753.04 (municipal correctional facilities); Cleveland Codified Ordinances.
+Source(s): City of Cleveland Division of Correction statement (jail operations closed; the House of Correction stopped receiving inmates March 15, 2018); the 2017 Cleveland-Cuyahoga County consolidation agreement; ORC Ch. 753 and §753.04 (municipal correctional facilities); Cleveland Codified Ordinances. Link: https://cuyahogacounty.gov/county-news/county-news-detail/2019/03/20/cleveland-prisoners-transfer-to-cuyahoga-county-corrections — "enabling the HOC to officially stop receiving inmates March 15, 2018"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -277,7 +277,7 @@ Alternative Interpretation (optional): A reviewer could question recording a dor
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): The former committing tribunals (Cleveland Municipal Court and others) and the categories of persons confined (misdemeanants, certain pretrial detainees); the current population is UNKNOWN because direct operations are closed.
+Source(s): The former committing tribunals (Cleveland Municipal Court and others) and the categories of persons confined (misdemeanants, certain pretrial detainees); the current population is UNKNOWN because direct operations are closed. Link: https://codes.ohio.gov/ohio-revised-code/section-753.04 — "may sentence the offender to a workhouse"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -392,7 +392,7 @@ Alternative Interpretation (optional): A reviewer could set the population to ze
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 753 / §753.04 (municipal confinement authority); ORC 2929.24 (first-degree-misdemeanor jail term capped at 180 days; aggregate terms for multiple offenses); the mittimus/commitment process.
+Source(s): ORC Ch. 753 / §753.04 (municipal confinement authority); ORC 2929.24 (first-degree-misdemeanor jail term capped at 180 days; aggregate terms for multiple offenses); the mittimus/commitment process. Link: https://codes.ohio.gov/ohio-revised-code/section-2929.24 — "not more than one hundred eighty days"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -495,7 +495,7 @@ Alternative Interpretation (optional): A reviewer could treat the ceiling as eff
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): In-custody death/injury benchmarks for comparable Ohio municipal/county jails; medical-care, mail/phone/visitation, and records-retention standards; the explicit non-attribution of the county facility's conditions to this authority.
+Source(s): In-custody death/injury benchmarks for comparable Ohio municipal/county jails; medical-care, mail/phone/visitation, and records-retention standards; the explicit non-attribution of the county facility's conditions to this authority. Link: https://cuyahogacounty.gov/county-news/county-news-detail/2019/03/20/cleveland-prisoners-transfer-to-cuyahoga-county-corrections — "prisoners / inmates confined at the House of Correction (HOC) began transfer to the County"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -592,7 +592,7 @@ STOP PATH 3 — State jail-standards enforcement (ODRC)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): City of Cleveland legislative/executive action (Council vote / executive decision - observed: the 2017-2018 consolidation actually stopped operations); judicial order (Cleveland Municipal Court, Common Pleas, or a federal court on a conditions/consent-decree basis).
+Source(s): City of Cleveland legislative/executive action (Council vote / executive decision - observed: the 2017-2018 consolidation actually stopped operations); judicial order (Cleveland Municipal Court, Common Pleas, or a federal court on a conditions/consent-decree basis). Link: https://cuyahogacounty.gov/county-news/county-news-detail/2019/03/20/cleveland-prisoners-transfer-to-cuyahoga-county-corrections — "enabling the HOC to officially stop receiving inmates March 15, 2018"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -727,7 +727,7 @@ Alternative Interpretation (optional): A reviewer could note that City self-stop
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The intergovernmental contract with Cuyahoga County (the Cuyahoga County Corrections Center now executes confinement of City detainees, R60); City funding; ORC Ch. 753 authority.
+Source(s): The intergovernmental contract with Cuyahoga County (the Cuyahoga County Corrections Center now executes confinement of City detainees, R60); City funding; ORC Ch. 753 authority. Link: https://cuyahogacounty.gov/county-news/county-news-detail/2019/03/20/cleveland-prisoners-transfer-to-cuyahoga-county-corrections — "prisoners / inmates confined at the House of Correction (HOC) began transfer to the County"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -791,7 +791,7 @@ Alternative Interpretation (optional): A reviewer could treat the county facilit
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The former custody/booking and commitment records; the intergovernmental contract terms; any City reporting on detainees held at the county facility.
+Source(s): The former custody/booking and commitment records; the intergovernmental contract terms; any City reporting on detainees held at the county facility. Link: https://codes.ohio.gov/ohio-revised-code/section-149.351 — "All records are the property of the public office concerned"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -868,7 +868,7 @@ Alternative Interpretation (optional): A reviewer could note that, dormant, the 
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Ohio Department of Rehabilitation and Correction (jail inspection/standards); the courts (conditions litigation; the U.S. Marshals Service report on the county facility); City Council; the intergovernmental contract's oversight terms; the Ohio Public Records Act.
+Source(s): The Ohio Department of Rehabilitation and Correction (jail inspection/standards); the courts (conditions litigation; the U.S. Marshals Service report on the county facility); City Council; the intergovernmental contract's oversight terms; the Ohio Public Records Act. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -962,7 +962,7 @@ Alternative Interpretation (optional): A reviewer could note that consolidation 
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The 2017 consolidation agreement and the March 15, 2018 cessation of inmate intake; ORC Ch. 753 (the authority persists in statute; the City could resume or formally dissolve it).
+Source(s): The 2017 consolidation agreement and the March 15, 2018 cessation of inmate intake; ORC Ch. 753 (the authority persists in statute; the City could resume or formally dissolve it). Link: https://cuyahogacounty.gov/county-news/county-news-detail/2019/03/20/cleveland-prisoners-transfer-to-cuyahoga-county-corrections — "enabling the HOC to officially stop receiving inmates March 15, 2018"
 Claim Type:
 [X] Fact
 [X] Structural Assessment

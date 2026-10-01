@@ -146,7 +146,7 @@ ANNOTATION: Authority classification (§1.3). Classified as **both**. The Counci
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): City of Cleveland Charter (legislative power vested in Council; 15 ward members on four-year terms; two-thirds veto override; ward redistricting); Ohio Const. Art. XVIII (home rule); ORC general municipal law and Ch. 718 (municipal income tax).
+Source(s): City of Cleveland Charter (legislative power vested in Council; 15 ward members on four-year terms; two-thirds veto override; ward redistricting); Ohio Const. Art. XVIII (home rule); ORC general municipal law and Ch. 718 (municipal income tax). Link: https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-204 — "shall be vested in a Council, each member of which shall be elected from a separate ward"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -216,7 +216,7 @@ Alternative Interpretation (optional): A reviewer could classify Council purely 
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): 2020 U.S. Census (372,624 residents); City Charter (ordinances bind all within city limits).
+Source(s): 2020 U.S. Census (372,624 residents); City Charter (ordinances bind all within city limits). Link: https://www.census.gov/quickfacts/fact/table/clevelandcityohio/POP010220 — "Population, Census, April 1, 2020 372,624"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -332,7 +332,7 @@ Alternative Interpretation (optional): Including transient non-residents would r
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): City Charter (legislative/fiscal powers); ORC home-rule misdemeanor ceiling (up to first-degree misdemeanor; no felonies); ORC Ch. 718 (municipal income tax); the appropriation (budget) ordinance (Mayor proposes ~$902M operating for 2026; Council adopts); legislative subpoena; two-thirds veto override.
+Source(s): City Charter (legislative/fiscal powers); ORC home-rule misdemeanor ceiling (up to first-degree misdemeanor; no felonies); ORC Ch. 718 (municipal income tax); the appropriation (budget) ordinance (Mayor proposes ~$902M operating for 2026; Council adopts); legislative subpoena; two-thirds veto override. Link: https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-255 — "approved by the vote of two-thirds of all the members elected to the Council it shall take effect"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -453,7 +453,7 @@ ANNOTATION: in this third-party record, every threshold below is a reconstructed
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Ohio Open Meetings (ORC 121.22) and Public Records (149.43); the appropriation ordinance and tax structure; the executive departments the Council funds (harm pathways handed off).
+Source(s): Ohio Open Meetings (ORC 121.22) and Public Records (149.43); the appropriation ordinance and tax structure; the executive departments the Council funds (harm pathways handed off). Link: https://codes.ohio.gov/ohio-revised-code/section-121.22 — "All meetings of any public body are declared to be public meetings open to the public at all times."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -551,7 +551,7 @@ STOP PATH 3 — Judicial review
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Ohio Const. Art. II §1f and the City Charter (initiative, referendum, recall); Cuyahoga County Board of Elections; the courts; voter charter amendments (e.g., Issue 24, 2021).
+Source(s): Ohio Const. Art. II §1f and the City Charter (initiative, referendum, recall); Cuyahoga County Board of Elections; the courts; voter charter amendments (e.g., Issue 24, 2021). Link: https://codes.ohio.gov/ohio-constitution/section-2.1f — "The initiative and referendum powers are hereby reserved to the people of each municipality"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -651,7 +651,7 @@ Alternative Interpretation (optional): A reviewer could weight courts above the 
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): City Charter (executive departments as Type 2 dependencies the Council funds/empowers); the Mayor/administration (operationalization); the courts (adjudication).
+Source(s): City Charter (executive departments as Type 2 dependencies the Council funds/empowers); the Mayor/administration (operationalization); the courts (adjudication). Link: https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf — "The Charter provides for a mayor-council form of government."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -709,7 +709,7 @@ Alternative Interpretation (optional): A reviewer could treat the departments as
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): The appropriation ordinance and published ordinances/agendas/minutes (Ohio Open Meetings); legislative-oversight hearings; Cuyahoga County (tax/assessment records).
+Source(s): The appropriation ordinance and published ordinances/agendas/minutes (Ohio Open Meetings); legislative-oversight hearings; Cuyahoga County (tax/assessment records). Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -790,7 +790,7 @@ Alternative Interpretation (optional): A reviewer could note the Council is meas
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Ohio Open Meetings/Public Records; Ohio Auditor of State audit; ward elections; published agendas/minutes; the Council's legislative-oversight and subpoena powers.
+Source(s): Ohio Open Meetings/Public Records; Ohio Auditor of State audit; ward elections; published agendas/minutes; the Council's legislative-oversight and subpoena powers. Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -870,7 +870,7 @@ ANNOTATION: a charter-created legislative body is not "dismantled" the way an op
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): City Charter and Ohio Const. Art. XVIII (charter amendment, recall); the election cycle; the electorate's initiative/referendum power.
+Source(s): City Charter and Ohio Const. Art. XVIII (charter amendment, recall); the election cycle; the electorate's initiative/referendum power. Link: https://codes.ohio.gov/ohio-constitution/section-18.9 — "Amendments to any charter framed and adopted as herein provided may be submitted to the electors of a municipality"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

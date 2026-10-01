@@ -135,7 +135,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): City of Cleveland Charter and Codified Ordinances (Division of Fire within the Department of Public Safety; established 1863-04-19); ORC municipal fire-service provisions and the Ohio State Fire Marshal; Ohio's 2022 prohibition on PFAS-AFFF in firefighter training; U.S. EPA PFAS actions (PFOA/PFOS CERCLA designation effective July 8, 2024; drinking-water MCL of 4 ppt, 2024).
+Source(s): City of Cleveland Charter and Codified Ordinances (Division of Fire within the Department of Public Safety; established 1863-04-19); ORC municipal fire-service provisions and the Ohio State Fire Marshal; Ohio's 2022 prohibition on PFAS-AFFF in firefighter training; U.S. EPA PFAS actions (PFOA/PFOS CERCLA designation effective July 8, 2024; drinking-water MCL of 4 ppt, 2024). Link: https://codes.ohio.gov/ohio-revised-code/section-737.21 — "may establish and maintain a fire department"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -219,7 +219,7 @@ Alternative Interpretation (optional): A reviewer could fold this instrument int
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): 2020 U.S. Census (Cleveland 372,624 residents); the dispersal pathways of discharged PFAS (soil, surface water, storm/sanitary sewers, groundwater) and exposure of personnel who apply the foam.
+Source(s): 2020 U.S. Census (Cleveland 372,624 residents); the dispersal pathways of discharged PFAS (soil, surface water, storm/sanitary sewers, groundwater) and exposure of personnel who apply the foam. Link: https://www.census.gov/quickfacts/fact/table/clevelandcityohio/POP010220 — "Population, Census, April 1, 2020 372,624"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -308,7 +308,7 @@ Alternative Interpretation (optional): A reviewer could scope the affected set t
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): The Division's operational authority to store/deploy/discharge AFFF (Charter/ORC); Ohio's 2022 prohibition on PFAS-AFFF in training; the persistence of PFAS (cannot be fully recovered once discharged).
+Source(s): The Division's operational authority to store/deploy/discharge AFFF (Charter/ORC); Ohio's 2022 prohibition on PFAS-AFFF in training; the persistence of PFAS (cannot be fully recovered once discharged). Link: https://codes.ohio.gov/ohio-revised-code/section-3737.52 — "No person shall use a class B firefighting foam containing intentionally added PFAS chemicals for training purposes."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -443,7 +443,7 @@ Alternative Interpretation (optional): A reviewer could treat the availability o
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): U.S. EPA drinking-water MCL of 4 ppt for PFOA and PFOS (2024, retained Sept 2025 with compliance extended to 2031); EPA PFOA/PFOS CERCLA hazardous-substance designation (effective July 2024, retained Sept 2025); Ohio EPA screening/action levels; published PFAS health and persistence science; fluorine-free-foam (F3) substitution.
+Source(s): U.S. EPA drinking-water MCL of 4 ppt for PFOA and PFOS (2024, retained Sept 2025 with compliance extended to 2031); EPA PFOA/PFOS CERCLA hazardous-substance designation (effective July 2024, retained Sept 2025); Ohio EPA screening/action levels; published PFAS health and persistence science; fluorine-free-foam (F3) substitution. Link: https://www.epa.gov/newsreleases/biden-harris-administration-finalizes-first-ever-national-drinking-water-standard — "EPA is setting enforceable Maximum Contaminant Levels at 4.0 parts per trillion for PFOA and PFOS, individually."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -530,7 +530,7 @@ STOP PATH 3 — Cuyahoga County Court of Common Pleas / Ohio courts
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): U.S. EPA / Ohio EPA (CERCLA and drinking-water enforcement; site characterization/cleanup obligations); the Ohio State Fire Marshal; the courts (CERCLA cost-recovery and tort/contamination claims, including the AFFF multidistrict litigation); fluorine-free-foam substitution.
+Source(s): U.S. EPA / Ohio EPA (CERCLA and drinking-water enforcement; site characterization/cleanup obligations); the Ohio State Fire Marshal; the courts (CERCLA cost-recovery and tort/contamination claims, including the AFFF multidistrict litigation); fluorine-free-foam substitution. Link: https://www.epa.gov/newsreleases/biden-harris-administration-finalizes-first-ever-national-drinking-water-standard — "EPA is setting enforceable Maximum Contaminant Levels at 4.0 parts per trillion for PFOA and PFOS, individually."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -633,7 +633,7 @@ Alternative Interpretation (optional): A reviewer could weight F3 substitution a
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): AFFF manufacturers and the held stockpile; the PFAS-disposal pathway (incineration/landfill, itself regulated); fluorine-free-foam suppliers; city funding for any required monitoring/cleanup.
+Source(s): AFFF manufacturers and the held stockpile; the PFAS-disposal pathway (incineration/landfill, itself regulated); fluorine-free-foam suppliers; city funding for any required monitoring/cleanup. Link: https://codes.ohio.gov/ohio-revised-code/section-3737.52 — "No person shall use a class B firefighting foam containing intentionally added PFAS chemicals for training purposes."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -691,7 +691,7 @@ Alternative Interpretation (optional): A reviewer could treat the disposal pathw
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): AFFF inventory and discharge/use records; any PFAS environmental sampling (soil/water/sewer) and personnel biomonitoring; Ohio EPA / U.S. EPA monitoring data.
+Source(s): AFFF inventory and discharge/use records; any PFAS environmental sampling (soil/water/sewer) and personnel biomonitoring; Ohio EPA / U.S. EPA monitoring data. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -766,7 +766,7 @@ Alternative Interpretation (optional): A reviewer could note the absence of syst
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): U.S. EPA / Ohio EPA (environmental monitoring and reporting); the Ohio State Fire Marshal; the Ohio Public Records Act; City Council; the courts (litigation discovery).
+Source(s): U.S. EPA / Ohio EPA (environmental monitoring and reporting); the Ohio State Fire Marshal; the Ohio Public Records Act; City Council; the courts (litigation discovery). Link: https://codes.ohio.gov/ohio-revised-code/section-121.22 — "All meetings of any public body are declared to be public meetings open to the public at all times."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -847,7 +847,7 @@ Alternative Interpretation (optional): A reviewer could note environmental overs
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): Fluorine-free-foam (F3) substitution (ending new PFAS input); Ohio's 2022 training prohibition; depletion/disposal of the AFFF stockpile; the persistence of already-discharged PFAS.
+Source(s): Fluorine-free-foam (F3) substitution (ending new PFAS input); Ohio's 2022 training prohibition; depletion/disposal of the AFFF stockpile; the persistence of already-discharged PFAS. Link: https://codes.ohio.gov/ohio-revised-code/section-3737.52 — "No person shall use a class B firefighting foam containing intentionally added PFAS chemicals for training purposes."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

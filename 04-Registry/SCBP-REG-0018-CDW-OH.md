@@ -154,7 +154,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): City of Cleveland Charter and ORC (municipal waterworks; rate-setting by Council); ORC §743.04 (certification of unpaid balances as property-tax liens); Cleveland Water public reporting (1.4M customers, 80 communities, six counties, ~5,300 mi mains, 4 treatment plants, Lake Erie source; founded 1856; 10th-largest US system).
+Source(s): City of Cleveland Charter and ORC (municipal waterworks; rate-setting by Council); ORC §743.04 (certification of unpaid balances as property-tax liens); Cleveland Water public reporting (1.4M customers, 80 communities, six counties, ~5,300 mi mains, 4 treatment plants, Lake Erie source; founded 1856; 10th-largest US system). Link: https://codes.ohio.gov/ohio-revised-code/section-743.04 — "shall be a lien on the property served from the date placed on the list and duplicate and shall be collected in the same manner as other taxes"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -235,7 +235,7 @@ Alternative Interpretation (optional): A reviewer could note the §743.04 lien c
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Cleveland Water public reporting (~1.4M people across 80 communities / six counties; ~440,000 service connections; retail to 70 communities, wholesale to 7).
+Source(s): Cleveland Water public reporting (~1.4M people across 80 communities / six counties; ~440,000 service connections; retail to 70 communities, wholesale to 7). Link: https://www.clevelandwater.com/your-water — "the more than 1.4 million people in the 80 communities we serve"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -334,7 +334,7 @@ Alternative Interpretation (optional): Wholesale-served residents are reached in
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): Cleveland City Council rate ordinances; ORC §743.04 (lien certification to the county fiscal officer; released on payment); the disconnection-after-notice process; sole-provider status.
+Source(s): Cleveland City Council rate ordinances; ORC §743.04 (lien certification to the county fiscal officer; released on payment); the disconnection-after-notice process; sole-provider status. Link: https://codes.ohio.gov/ohio-revised-code/section-743.04 — "shall be a lien on the property served from the date placed on the list and duplicate and shall be collected in the same manner as other taxes"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -471,7 +471,7 @@ Alternative Interpretation (optional): A reviewer could rank the §743.04 lien a
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): Safe Drinking Water Act / Ohio EPA MCLs and the lead/copper action level (15 ppb 90th percentile; proposed 10 ppb); Cleveland Water's 2024 compliance (unconditioned license; lead below the action level since 1997); the lead-service-line replacement program (BIL-funded, 2023; ~178,000 possible lead lines, ~142,000 city-owned per 2024 reporting); the internal Water Review Board (not independent).
+Source(s): Safe Drinking Water Act / Ohio EPA MCLs and the lead/copper action level (15 ppb 90th percentile; proposed 10 ppb); Cleveland Water's 2024 compliance (unconditioned license; lead below the action level since 1997); the lead-service-line replacement program (BIL-funded, 2023; ~178,000 possible lead lines, ~142,000 city-owned per 2024 reporting); the internal Water Review Board (not independent). Link: https://www.clevelandwater.com/your-water/lead-awareness — "meets all the requirements of the Safe Drinking Water Act"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -561,7 +561,7 @@ STOP PATH 3 — Courts of competent jurisdiction
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Ohio EPA / U.S. EPA (Safe Drinking Water Act enforcement; the operating license); the Cuyahoga County fiscal officer/auditor (review of improperly certified liens); Cleveland City Council (rate authority); the courts.
+Source(s): Ohio EPA / U.S. EPA (Safe Drinking Water Act enforcement; the operating license); the Cuyahoga County fiscal officer/auditor (review of improperly certified liens); Cleveland City Council (rate authority); the courts. Link: https://www.clevelandwater.com/your-water/lead-awareness — "meets all the requirements of the Safe Drinking Water Act"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -667,7 +667,7 @@ Alternative Interpretation (optional): A reviewer could weight Ohio EPA's licens
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Lake Erie as source water (Type 3 dependency); Cleveland City Council (rate-setting); the Cuyahoga County fiscal officer (lien operationalization, R60); capital financing (bonded debt) and the BIL-funded lead-line program.
+Source(s): Lake Erie as source water (Type 3 dependency); Cleveland City Council (rate-setting); the Cuyahoga County fiscal officer (lien operationalization, R60); capital financing (bonded debt) and the BIL-funded lead-line program. Link: https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf — "The Division of Water services not only the City, but also 69 direct service communities"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -730,7 +730,7 @@ Alternative Interpretation (optional): A reviewer could treat Lake Erie source-w
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Water-quality monitoring and the annual Consumer Confidence (water-quality) Report; metered consumption and billing records; lead-service-line inventory data; Ohio EPA compliance reporting.
+Source(s): Water-quality monitoring and the annual Consumer Confidence (water-quality) Report; metered consumption and billing records; lead-service-line inventory data; Ohio EPA compliance reporting. Link: https://www.clevelandwater.com/your-water/lead-awareness — "meets all the requirements of the Safe Drinking Water Act"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -803,7 +803,7 @@ Alternative Interpretation (optional): A reviewer could note household-level bil
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Ohio EPA (Safe Drinking Water Act oversight; annual reporting); the Cuyahoga County auditor (lien review); Cleveland City Council; the Ohio Public Records Act; the courts.
+Source(s): Ohio EPA (Safe Drinking Water Act oversight; annual reporting); the Cuyahoga County auditor (lien review); Cleveland City Council; the Ohio Public Records Act; the courts. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -874,7 +874,7 @@ Alternative Interpretation (optional): A reviewer could note disconnection/affor
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): City Charter/ORC (the utility exists by ordinance as a City division; no sunset); the regionalization debate (suburbs have periodically sought to regionalize the system).
+Source(s): City Charter/ORC (the utility exists by ordinance as a City division; no sunset); the regionalization debate (suburbs have periodically sought to regionalize the system). Link: https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf — "Primary enterprise activities owned and operated by the City include a water system, electric distribution system and two airports."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

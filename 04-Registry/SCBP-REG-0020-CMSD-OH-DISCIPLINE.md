@@ -103,7 +103,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC §3313.66/.661/.662/.668 (suspension, expulsion, permanent exclusion, PreK-3 restrictions); OAC 3301-35-15 (restraint/seclusion; prone-restraint prohibition); Gun-Free Schools Act (20 U.S.C. §7961); IDEA (20 U.S.C. §1415(k)); ORC 3321 (compulsory attendance); governance under HB 269 (1998 mayoral board, reaffirmed 2002) and the 2012 Cleveland Plan (HB 525, CEO model).
+Source(s): ORC §3313.66/.661/.662/.668 (suspension, expulsion, permanent exclusion, PreK-3 restrictions); OAC 3301-35-15 (restraint/seclusion; prone-restraint prohibition); Gun-Free Schools Act (20 U.S.C. §7961); IDEA (20 U.S.C. §1415(k)); ORC 3321 (compulsory attendance); governance under HB 269 (1998 mayoral board, reaffirmed 2002) and the 2012 Cleveland Plan (HB 525, CEO model). Link: https://codes.ohio.gov/ohio-revised-code/section-3313.668 — "no school district or school shall issue an out-of-school suspension or expulsion to a student in grades pre-kindergarten through three"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -124,7 +124,7 @@ Alternative Interpretation (optional): A reviewer could mark "both" given discip
 **2.1 — Affected party categories:**
 - [x] Students / educational participants
 - [x] Children / minors
-- [x] Vulnerable populations — students with disabilities (subject to IDEA discipline protections); students in poverty (district reports ~90% economically disadvantaged / minority enrollment)
+- [x] Vulnerable populations — students with disabilities (subject to IDEA discipline protections); students in poverty (district reports 100% economically disadvantaged / minority enrollment)
 - [x] Non-consenting third parties — parents/guardians, who bear notice, transportation, and care consequences of a removal they do not control
 
 **2.2 — Approximate number of people directly affected:** Approximately 34,000 enrolled students (district figure, 2025–26), down from roughly 70,000 two decades earlier. The function can act on the entire enrolled population.
@@ -146,7 +146,7 @@ ANNOTATION: Protective measures that exist in public sources are statutory rathe
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): CMSD enrollment (~34,000, 2025-26; ~90% economically disadvantaged); ORC 3321 (compulsory attendance, ages 6-18); the function can act on the entire enrolled population.
+Source(s): CMSD enrollment (~34,000; CMSD Fast Facts: 33,399 students, 100% economically disadvantaged); ORC 3321 (compulsory attendance, ages 6-18); the function can act on the entire enrolled population. Link: https://www.clevelandmetroschools.org/about-us/fast-facts — "Students: 33,399"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -198,7 +198,7 @@ ANNOTATION: A genuine §3.4 commitment (e.g., a district pledge not to refer dis
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC 3313.66 (suspension <=10 days; expulsion <=80 days, longer for specified offenses), 3313.662 (permanent exclusion), 3313.668 (PreK-3 restrictions; no exclusion solely for unexcused absence); OAC 3301-35-15 (restraint/seclusion limits; prone restraint prohibited); Gun-Free Schools Act (one-year firearm expulsion, case-by-case reducible).
+Source(s): ORC 3313.66 (suspension <=10 days; expulsion <=80 days, longer for specified offenses), 3313.662 (permanent exclusion), 3313.668 (PreK-3 restrictions; no exclusion solely for unexcused absence); OAC 3301-35-15 (restraint/seclusion limits; prone restraint prohibited); Gun-Free Schools Act (one-year firearm expulsion, case-by-case reducible). Link: https://codes.ohio.gov/ohio-revised-code/section-3313.66 — "the greater of eighty school days or the number of school days remaining in the semester or term"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -266,7 +266,7 @@ Alternative Interpretation (optional): A reviewer could note permanent exclusion
          [x] No effect — basis: §4.3 ecological not applicable and §4.4 generational binding not applicable; no irreversible ecological or generational pathway.
 
 ```text
-Source(s): OAC 3301-35-15 (restraint/seclusion injury; prohibited prone/locked seclusion; ODE/DEW annual reporting); ORC 3313.66 (notice/appeal) and IDEA (20 U.S.C. §1415(k), manifestation determination, 10-day rule); FERPA (20 U.S.C. §1232g, applicable to this public district); documented school-exclusion-to-disengagement/juvenile-justice pathways.
+Source(s): OAC 3301-35-15 (restraint/seclusion injury; prohibited prone/locked seclusion; ODE/DEW annual reporting); ORC 3313.66 (notice/appeal) and IDEA (20 U.S.C. §1415(k), manifestation determination, 10-day rule); FERPA (20 U.S.C. §1232g, applicable to this public district); documented school-exclusion-to-disengagement/juvenile-justice pathways. Link: https://codes.ohio.gov/ohio-administrative-code/rule-3301-35-15 — "Prone restraint, including any physical restraint that obstructs the airway of the student"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -322,7 +322,7 @@ Alternative Interpretation (optional): A reviewer could treat discipline data un
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The courts (Cuyahoga County Common Pleas / federal court; due process under Goss v. Lopez; IDEA); the Ohio Department of Education and Workforce (IDEA state complaints / due-process hearings; OAC 3301-35-15 restraint/seclusion complaints); Disability Rights Ohio (federal protection-and-advocacy entity).
+Source(s): The courts (Cuyahoga County Common Pleas / federal court; due process under Goss v. Lopez; IDEA); the Ohio Department of Education and Workforce (IDEA state complaints / due-process hearings; OAC 3301-35-15 restraint/seclusion complaints); Disability Rights Ohio (federal protection-and-advocacy entity). Link: https://codes.ohio.gov/ohio-revised-code/section-3313.66 — "the greater of eighty school days or the number of school days remaining in the semester or term"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -373,7 +373,7 @@ Alternative Interpretation (optional): A reviewer could note these stops act cas
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): The mayoral-appointed Board of Education and CEO (governance under HB 269 / the Cleveland Plan); state and federal education funding conditioned on IDEA/civil-rights compliance; the ODE/DEW reporting framework.
+Source(s): The mayoral-appointed Board of Education and CEO (governance under HB 269 / the Cleveland Plan); state and federal education funding conditioned on IDEA/civil-rights compliance; the ODE/DEW reporting framework. Link: https://codes.ohio.gov/ohio-revised-code/section-3311.71 — "Members of the new board shall be appointed by the mayor"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -411,7 +411,7 @@ Alternative Interpretation (optional): A reviewer could note the mayoral-appoint
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): ODE/DEW discipline and restraint/seclusion reporting (suspension/expulsion counts, disproportionality data); the Ohio School Report Card; the student disciplinary record; IDEA manifestation-determination records.
+Source(s): ODE/DEW discipline and restraint/seclusion reporting (suspension/expulsion counts, disproportionality data); the Ohio School Report Card; the student disciplinary record; IDEA manifestation-determination records. Link: https://codes.ohio.gov/ohio-administrative-code/rule-3301-35-15 — "Prone restraint, including any physical restraint that obstructs the airway of the student"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -451,7 +451,7 @@ Alternative Interpretation (optional): A reviewer could note subgroup disproport
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Ohio Department of Education and Workforce (discipline/restraint reporting and complaint processes); the courts; Disability Rights Ohio; FERPA/IDEA federal oversight; the mayoral-appointed board (internal governance).
+Source(s): The Ohio Department of Education and Workforce (discipline/restraint reporting and complaint processes); the courts; Disability Rights Ohio; FERPA/IDEA federal oversight; the mayoral-appointed board (internal governance). Link: https://codes.ohio.gov/ohio-administrative-code/rule-3301-35-15 — "Prone restraint, including any physical restraint that obstructs the airway of the student"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -494,7 +494,7 @@ Alternative Interpretation (optional): A reviewer could note the mayoral-appoint
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 3313 / the Cleveland Plan (the district and this function exist by statute; governance set by HB 269/HB 525); no sunset; the function persists as long as the district operates.
+Source(s): ORC Ch. 3313 / the Cleveland Plan (the district and this function exist by statute; governance set by HB 269/HB 525); no sunset; the function persists as long as the district operates. Link: https://codes.ohio.gov/ohio-revised-code/section-3311.71 — "Members of the new board shall be appointed by the mayor"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

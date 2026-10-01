@@ -102,7 +102,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): ORC Ch. 3321 (compulsory attendance, ages 6-18; attendance officers; §3321.13 court/BMV notification and license suspension; §3321.19 intervention duties); §2151.011 ("habitual truant"); HB 410 (2017 - recodified truancy in hours, mandated absence-intervention teams and the 60-day precondition, prohibited exclusion solely for absence); §3313.668 (no suspension/expulsion solely for unexcused absence); §2919.24 (parent liability, first-degree misdemeanor); Cuyahoga County Juvenile Court (2151/2152); CMSD governance (mayoral board, the CEO under the 2012 Cleveland Plan).
+Source(s): ORC Ch. 3321 (compulsory attendance, ages 6-18; attendance officers; §3321.13 court/BMV notification and license suspension; §3321.19 intervention duties); §2151.011 ("habitual truant"); HB 410 (2017 - recodified truancy in hours, mandated absence-intervention teams and the 60-day precondition, prohibited exclusion solely for absence); §3313.668 (no suspension/expulsion solely for unexcused absence); §2919.24 (parent liability, first-degree misdemeanor); Cuyahoga County Juvenile Court (2151/2152); CMSD governance (mayoral board, the CEO under the 2012 Cleveland Plan). Link: https://codes.ohio.gov/ohio-revised-code/section-2151.011 — "absent without legitimate excuse for absence from the public school the child is supposed to attend for thirty or more consecutive hours"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -143,7 +143,7 @@ ANNOTATION: HB 410's design intent was to make court referral a last resort behi
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Compulsory-age enrolled CMSD students and their parents/guardians; the record's affected/non-consenting estimates.
+Source(s): Compulsory-age enrolled CMSD students and their parents/guardians; the record's affected/non-consenting estimates. Link: https://www.clevelandmetroschools.org/about-us/fast-facts — "Students: 33,399"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -197,7 +197,7 @@ In each, the affected family experiences a court/BMV consequence whose factual p
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC Ch. 3321 / §2151.011 (count unexcused hours; designate habitual truancy at 30+ consecutive / 42+ in a month / 72+ in a year; impose an absence-intervention plan; file a juvenile-court complaint on day 61 leading to an "unruly" adjudication; refer to the BMV for license suspension at 60+ consecutive hours in a month or 90+ in a year; refer a parent for a first-degree-misdemeanor charge); the §3313.668 limit barring suspension/expulsion solely for unexcused absence.
+Source(s): ORC Ch. 3321 / §2151.011 (count unexcused hours; designate habitual truancy at 30+ consecutive / 42+ in a month / 72+ in a year; impose an absence-intervention plan; file a juvenile-court complaint on day 61 leading to an "unruly" adjudication; refer to the BMV for license suspension at 60+ consecutive hours in a month or 90+ in a year; refer a parent for a first-degree-misdemeanor charge); the §3313.668 limit barring suspension/expulsion solely for unexcused absence. Link: https://codes.ohio.gov/ohio-revised-code/section-2151.011 — "absent without legitimate excuse for absence from the public school the child is supposed to attend for thirty or more consecutive hours"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -264,7 +264,7 @@ Alternative Interpretation (optional): A reviewer could rank the license suspens
          [x] No effect — basis: §4.3 ecological not applicable and §4.4 generational binding not applicable; no irreversible ecological or generational pathway.
 
 ```text
-Source(s): AI-reconstructed candidates: court referrals/adjudications and license suspensions issued in error or disproportion (the criminalization-of-absence pathway); parental criminal exposure; disparate enforcement across student groups. HB 410 was itself a documented corrective - it ended exclusion-for-absence and front-loaded intervention.
+Source(s): AI-reconstructed candidates: court referrals/adjudications and license suspensions issued in error or disproportion (the criminalization-of-absence pathway); parental criminal exposure; disparate enforcement across student groups. HB 410 was itself a documented corrective - it ended exclusion-for-absence and front-loaded intervention. Link: https://codes.ohio.gov/ohio-revised-code/section-3313.668 — "solely on the basis of the student's absences from school without legitimate excuse"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -320,7 +320,7 @@ Alternative Interpretation (optional): A reviewer could weight the court/BMV con
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): HB 410's mandatory intervention sequence (the 61-day precondition); the juvenile court (which adjudicates and can decline); the BMV appeal/reinstatement process; §3313.668 (the exclusion bar); the board-resolution requirement for license referral; the courts.
+Source(s): HB 410's mandatory intervention sequence (the 61-day precondition); the juvenile court (which adjudicates and can decline); the BMV appeal/reinstatement process; §3313.668 (the exclusion bar); the board-resolution requirement for license referral; the courts. Link: https://codes.ohio.gov/ohio-revised-code/section-3313.668 — "solely on the basis of the student's absences from school without legitimate excuse"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -370,7 +370,7 @@ Alternative Interpretation (optional): A reviewer could note the intervention re
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): ORC Ch. 3321 authority; the absence-intervention teams; the Cuyahoga County Juvenile Court and the BMV (to operationalize referrals); attendance data systems; the CMSD board/CEO.
+Source(s): ORC Ch. 3321 authority; the absence-intervention teams; the Cuyahoga County Juvenile Court and the BMV (to operationalize referrals); attendance data systems; the CMSD board/CEO. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "'chronically absent' means missing at least ten per cent of the minimum number of hours"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -407,7 +407,7 @@ Alternative Interpretation (optional): A reviewer could note the function cannot
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Attendance and absence-hour data; habitual-truancy designations; intervention-plan completion; court-referral and license-suspension counts.
+Source(s): Attendance and absence-hour data; habitual-truancy designations; intervention-plan completion; court-referral and license-suspension counts. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "'chronically absent' means missing at least ten per cent of the minimum number of hours"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -447,7 +447,7 @@ Alternative Interpretation (optional): A reviewer could note disaggregated enfor
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The juvenile court (which sees the referrals); the Ohio Department of Education (attendance reporting and HB 410 compliance); the board; the press and advocacy groups.
+Source(s): The juvenile court (which sees the referrals); the Ohio Department of Education (attendance reporting and HB 410 compliance); the board; the press and advocacy groups. Link: https://codes.ohio.gov/ohio-revised-code/section-3321.191 — "'chronically absent' means missing at least ten per cent of the minimum number of hours"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -490,7 +490,7 @@ Alternative Interpretation (optional): A reviewer could note HB 410 compliance i
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The function persists under ORC Ch. 3321; it changes by statute (as HB 410 reshaped it); a student exits at the compulsory-age ceiling or graduation; no sunset.
+Source(s): The function persists under ORC Ch. 3321; it changes by statute (as HB 410 reshaped it); a student exits at the compulsory-age ceiling or graduation; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-2151.011 — "absent without legitimate excuse for absence from the public school the child is supposed to attend for thirty or more consecutive hours"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

@@ -173,7 +173,7 @@ anti_weaponization_acknowledged: false
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): City of Cleveland Charter (vests executive/administrative powers in the Mayor; strong-mayor form; most appointments without Council confirmation; Board of Control; veto subject to override); City budget (2026 operating ~$902M; total ~$2.3B); public record (the 58th mayor, second term began Jan 2026).
+Source(s): City of Cleveland Charter (vests executive/administrative powers in the Mayor; strong-mayor form; most appointments without Council confirmation; Board of Control; veto subject to override); City budget (2026 operating ~$902M; total ~$2.3B); public record (the 58th mayor, second term began Jan 2026). Link: https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-413 — "The executive and administrative powers of the City shall be vested in the Mayor"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -272,7 +272,7 @@ Alternative Interpretation (optional): A reviewer could mark "both," counting ap
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): 2020 U.S. Census (Cleveland 372,624 residents); City Charter (residents and city employees subject to executive/personnel authority).
+Source(s): 2020 U.S. Census (Cleveland 372,624 residents); City Charter (residents and city employees subject to executive/personnel authority). Link: https://www.census.gov/quickfacts/fact/table/clevelandcityohio/POP010220 — "Population, Census, April 1, 2020 372,624"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -408,7 +408,7 @@ Alternative Interpretation (optional): Counting the daily non-resident populatio
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): City Charter (mayoral powers: appointment/removal, budget proposal, veto subject to override, executive orders, Board-of-Control contract award; no appropriation, legislation, or adjudication); City budget (2026 operating ~$902M / total ~$2.3B).
+Source(s): City Charter (mayoral powers: appointment/removal, budget proposal, veto subject to override, executive orders, Board-of-Control contract award; no appropriation, legislation, or adjudication); City budget (2026 operating ~$902M / total ~$2.3B). Link: https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-423 — "The Mayor shall have power to appoint and remove directors of all departments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -546,7 +546,7 @@ Alternative Interpretation (optional): A reviewer could pull department ceilings
 ### Evidence Basis — Section 4
 
 ```text
-Source(s): City Charter and Ohio public-records law; per-department harm pathways (Police, Water, Building, Fire, Correction) handed off to their own records.
+Source(s): City Charter and Ohio public-records law; per-department harm pathways (Police, Water, Building, Fire, Correction) handed off to their own records. Link: https://codes.ohio.gov/ohio-revised-code/section-149.351 — "All records are the property of the public office concerned"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -650,7 +650,7 @@ STOP PATH 3 — The judiciary (injunction / mandamus / review)
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): Ohio Const. Art. II (initiative/referendum/recall) and the City Charter; Cuyahoga County Board of Elections; City Council (veto override, appropriation); the courts; the four-year elected term.
+Source(s): Ohio Const. Art. II (initiative/referendum/recall) and the City Charter; Cuyahoga County Board of Elections; City Council (veto override, appropriation); the courts; the four-year elected term. Link: https://codes.ohio.gov/ohio-constitution/section-2.1f — "The initiative and referendum powers are hereby reserved to the people of each municipality"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -813,7 +813,7 @@ Alternative Interpretation (optional): A reviewer could weight Council's purse p
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): City Charter (directed departments as Type 1 executive extensions); City Council (appropriation dependency); City budget.
+Source(s): City Charter (directed departments as Type 1 executive extensions); City Council (appropriation dependency); City budget. Link: https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf — "The Charter provides for a mayor-council form of government."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -879,7 +879,7 @@ Alternative Interpretation (optional): A reviewer could treat Council as a Type 
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): City budget and the published legislative/contract record (Ohio Open Meetings, ORC 121.22); executive orders; department-level metrics handed off.
+Source(s): City budget and the published legislative/contract record (Ohio Open Meetings, ORC 121.22); executive orders; department-level metrics handed off. Link: https://codes.ohio.gov/ohio-revised-code/section-121.22 — "All meetings of any public body are declared to be public meetings open to the public at all times."
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -961,7 +961,7 @@ Alternative Interpretation (optional): A reviewer could note the office's influe
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): Ohio Open Meetings (ORC 121.22) and Public Records (149.43); Ohio Auditor of State audit; City Council oversight; elections.
+Source(s): Ohio Open Meetings (ORC 121.22) and Public Records (149.43); Ohio Auditor of State audit; City Council oversight; elections. Link: https://codes.ohio.gov/ohio-revised-code/section-117.11 — "the auditor of state shall audit each public office at least once every two fiscal years"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -1060,7 +1060,7 @@ Alternative Interpretation (optional): A reviewer could note formal transparency
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): City Charter (four-year elected term; office persists by charter, not by sunset); Ohio election law; the charter-amendment process.
+Source(s): City Charter (four-year elected term; office persists by charter, not by sunset); Ohio election law; the charter-amendment process. Link: https://codes.ohio.gov/ohio-constitution/section-18.9 — "Amendments to any charter framed and adopted as herein provided may be submitted to the electors of a municipality"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

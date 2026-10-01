@@ -103,7 +103,7 @@ ANNOTATION: the precise statutory vehicle by which CMSD commissions sworn office
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): CMSD's Department of Safety and Security (sworn, OPOTA-certified police officers - CMSD states it is the only Ohio school district employing sworn police - plus security guards, mobile deputies, metal-detector screening, and surveillance integrated with the City of Cleveland's camera system); its powers on district property/transport - screen, search (the T.L.O. standard), physically intervene, detain, arrest, and use force; referral to the Cleveland Division of Police (REG-0014) and Cuyahoga County Juvenile Court.
+Source(s): CMSD's Department of Safety and Security (sworn, OPOTA-certified police officers - CMSD states it is the only Ohio school district employing sworn police - plus security guards, mobile deputies, metal-detector screening, and surveillance integrated with the City of Cleveland's camera system); its powers on district property/transport - screen, search (the T.L.O. standard), physically intervene, detain, arrest, and use force; referral to the Cleveland Division of Police (REG-0014) and Cuyahoga County Juvenile Court. Link: https://www.clevelandmetroschools.org/safety-and-security — "CMSD is the only school district in Ohio that employs sworn police officers."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -145,7 +145,7 @@ ANNOTATION: protective measures (use-of-force policy, juvenile-contact and Miran
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): Students, staff, and visitors on CMSD property and transportation; the record's affected/non-consenting estimates.
+Source(s): Students, staff, and visitors on CMSD property and transportation; the record's affected/non-consenting estimates. Link: https://www.clevelandmetroschools.org/about-us/fast-facts — "Students: 33,399"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -196,7 +196,7 @@ ANNOTATION: high-value §3.4 commitments this function could make but that canno
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): CMSD's safety authority (screen by metal detector; search persons/belongings under the school-search standard; physically intervene, detain, arrest, and use force through OPOTA-certified officers; operate city-integrated surveillance; and convert in-school conduct into criminal-justice exposure by referral); the bounds of the Fourth Amendment (T.L.O.), use-of-force limits, and juvenile-court jurisdiction.
+Source(s): CMSD's safety authority (screen by metal detector; search persons/belongings under the school-search standard; physically intervene, detain, arrest, and use force through OPOTA-certified officers; operate city-integrated surveillance; and convert in-school conduct into criminal-justice exposure by referral); the bounds of the Fourth Amendment (T.L.O.), use-of-force limits, and juvenile-court jurisdiction. Link: https://www.clevelandmetroschools.org/safety-and-security — "Provide Ohio Peace Officer Training Academy certification."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -262,7 +262,7 @@ Alternative Interpretation (optional): A reviewer could rank the sworn arrest/us
          [x] No effect — basis: §4.3 ecological not applicable and §4.4 generational binding not applicable; no irreversible ecological or generational pathway.
 
 ```text
-Source(s): AI-reconstructed candidates: use-of-force or arrest injury; searches/detentions outside the T.L.O. standard; the school-to-court referral pathway operating in error or disproportion (a documented school-to-prison-pipeline concern); surveillance-data overreach via the city-integrated camera feeds.
+Source(s): AI-reconstructed candidates: use-of-force or arrest injury; searches/detentions outside the T.L.O. standard; the school-to-court referral pathway operating in error or disproportion (a documented school-to-prison-pipeline concern); surveillance-data overreach via the city-integrated camera feeds. Link: https://www.clevelandmetroschools.org/safety-and-security — "connected CMSD surveillance cameras with the City of Cleveland's camera system"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -318,7 +318,7 @@ Alternative Interpretation (optional): A reviewer could weight the sworn-arrest 
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Fourth Amendment and the courts (suppression, civil-rights suits); OPOTA standards and decertification; the juvenile court (which adjudicates referrals); the CMSD board and complaint process; CDP mutual-aid protocols.
+Source(s): The Fourth Amendment and the courts (suppression, civil-rights suits); OPOTA standards and decertification; the juvenile court (which adjudicates referrals); the CMSD board and complaint process; CDP mutual-aid protocols. Link: https://www.clevelandmetroschools.org/safety-and-security — "Provide Ohio Peace Officer Training Academy certification."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -369,7 +369,7 @@ Alternative Interpretation (optional): A reviewer could note sworn school police
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): OPOTA certification and the board's authority; the CMSD board/CEO; the City of Cleveland (camera integration, CDP coordination); the juvenile court; district funding.
+Source(s): OPOTA certification and the board's authority; the CMSD board/CEO; the City of Cleveland (camera integration, CDP coordination); the juvenile court; district funding. Link: https://www.clevelandmetroschools.org/safety-and-security — "connected CMSD surveillance cameras with the City of Cleveland's camera system"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -407,7 +407,7 @@ Alternative Interpretation (optional): A reviewer could note the surveillance in
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Incident, search, use-of-force, arrest, and referral data; the surveillance footprint.
+Source(s): Incident, search, use-of-force, arrest, and referral data; the surveillance footprint. Link: https://www.clevelandmetroschools.org/safety-and-security — "connected CMSD surveillance cameras with the City of Cleveland's camera system"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -447,7 +447,7 @@ Alternative Interpretation (optional): A reviewer could note disaggregated arres
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The courts (constitutional review); OPOTA; the juvenile court; the board; the press and advocacy groups.
+Source(s): The courts (constitutional review); OPOTA; the juvenile court; the board; the press and advocacy groups. Link: https://codes.ohio.gov/ohio-revised-code/section-149.43 — "all public records responsive to the request shall be promptly prepared and made available for inspection"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -490,7 +490,7 @@ Alternative Interpretation (optional): A reviewer could note advocacy scrutiny o
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): The function persists at board discretion under the safety/OPOTA framework; it changes by board decision or statute; no sunset.
+Source(s): The function persists at board discretion under the safety/OPOTA framework; it changes by board decision or statute; no sunset. Link: https://codes.ohio.gov/ohio-revised-code/section-3311.71 — "Members of the new board shall be appointed by the mayor"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment

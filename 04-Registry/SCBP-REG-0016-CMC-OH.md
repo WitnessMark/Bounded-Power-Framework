@@ -113,7 +113,7 @@ What it cannot do: try felonies to verdict; hear civil actions above $15,000 (th
 ### Evidence Basis — Section 1
 
 ```text
-Source(s): Ohio Const. Art. IV (judicial power; Ohio Supreme Court superintendence, Art. IV §5); ORC Ch. 1901 (establishment, territory, jurisdiction; 1901.17 civil to $15,000; 1901.18-.19; 1901.20 criminal/traffic; 1901.181 Housing/Environmental Division); ORC Ch. 2929 (misdemeanor ceilings); the court also serves the Village of Bratenahl; judges by nonpartisan election to six-year terms.
+Source(s): Ohio Const. Art. IV (judicial power; Ohio Supreme Court superintendence, Art. IV §5); ORC Ch. 1901 (establishment, territory, jurisdiction; 1901.17 civil to $15,000; 1901.18-.19; 1901.20 criminal/traffic; 1901.181 Housing/Environmental Division); ORC Ch. 2929 (misdemeanor ceilings); the court also serves the Village of Bratenahl; judges by nonpartisan election to six-year terms. Link: https://codes.ohio.gov/ohio-constitution/section-4.1 — "such other courts inferior to the Supreme Court as may from time to time be established by law"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -157,7 +157,7 @@ ASSUMPTION: substantially all of the standing exposed population (~363,000) is n
 ### Evidence Basis — Section 2
 
 ```text
-Source(s): ORC 1901 (territory: City of Cleveland plus the Village of Bratenahl); 2020 census (~363,000-372,624); the court acts on anyone charged, sued, or holding property within the territory.
+Source(s): ORC 1901 (territory: City of Cleveland plus the Village of Bratenahl); 2020 census (~363,000-372,624); the court acts on anyone charged, sued, or holding property within the territory. Link: https://codes.ohio.gov/ohio-revised-code/section-1901.02 — "The Cleveland municipal court has jurisdiction within the municipal corporation of Bratenahl in Cuyahoga county."
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -222,7 +222,7 @@ Candidate / not declared by the authority. ANNOTATION for reviewer: the framewor
 ### Evidence Basis — Section 3
 
 ```text
-Source(s): ORC 1901.17 ($15,000 civil), 1901.20 (criminal/traffic), 1901.181 (Housing Division), 1901.13/1901.19 (orders, garnishment, attachment, contempt), 1901.32 (bailiff); ORC 2929.24/2929.28 (first-degree misdemeanor max $1,000 / 180 days); the court cannot try felonies (binds over per 1901.20(B)) or hear civil over $15,000.
+Source(s): ORC 1901.17 ($15,000 civil), 1901.20 (criminal/traffic), 1901.181 (Housing Division), 1901.13/1901.19 (orders, garnishment, attachment, contempt), 1901.32 (bailiff); ORC 2929.24/2929.28 (first-degree misdemeanor max $1,000 / 180 days); the court cannot try felonies (binds over per 1901.20(B)) or hear civil over $15,000. Link: https://codes.ohio.gov/ohio-revised-code/section-1901.17 — "does not exceed fifteen thousand dollars"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -292,7 +292,7 @@ Candidate threshold: If, in any rolling 12-month period, the share of defendants
          [x] No effect — basis: §4.3 ecological not applicable and §4.4 generational binding not applicable; no irreversible ecological or generational pathway.
 
 ```text
-Source(s): Pretrial-detention data (the Cuyahoga County Jail is the proximate custodial actor; the court's bond decision is the contribution); eviction/default and pro-se rates; records sealing/expungement law (R22); ORC fines-and-costs and ability-to-pay practices; Ohio HB 29 (registration-hold changes).
+Source(s): Pretrial-detention data (the Cuyahoga County Jail is the proximate custodial actor; the court's bond decision is the contribution); eviction/default and pro-se rates; records sealing/expungement law (R22); ORC fines-and-costs and ability-to-pay practices; Ohio HB 29 (registration-hold changes). Link: https://codes.ohio.gov/ohio-revised-code/section-1901.181 — "if a municipal court has a housing or environmental division, the division has exclusive jurisdiction within the territory of the court"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -349,7 +349,7 @@ ANNOTATION: A court is, by design, primarily stopped at the level of its individ
 ### Evidence Basis — Section 5
 
 ```text
-Source(s): The Court of Appeals of Ohio, Eighth Appellate District, and the Supreme Court of Ohio (appellate reversal); the Supreme Court of Ohio's judicial-discipline process (Office of Disciplinary Counsel / Board of Professional Conduct) and six-year-term elections; the Ohio General Assembly (whole-institution cessation via ORC Ch. 1901).
+Source(s): The Court of Appeals of Ohio, Eighth Appellate District, and the Supreme Court of Ohio (appellate reversal); the Supreme Court of Ohio's judicial-discipline process (Office of Disciplinary Counsel / Board of Professional Conduct) and six-year-term elections; the Ohio General Assembly (whole-institution cessation via ORC Ch. 1901). Link: https://codes.ohio.gov/ohio-constitution/section-4.3 — "Courts of appeals shall have such jurisdiction as may be provided by law to review and affirm, modify, or reverse judgments"
 Claim Type:
 [X] Fact
 [X] Structural Assessment
@@ -412,7 +412,7 @@ The municipal court coordinates operationally with the Common Pleas court and co
 ### Evidence Basis — Section 6
 
 ```text
-Source(s): Case intake from CDP and other police plus private filers; the Clerk of the Cleveland Municipal Court; funding from the City (and Bratenahl); downstream systems (background-check, tenant-screening, credit) that operationalize the court's records (R60).
+Source(s): Case intake from CDP and other police plus private filers; the Clerk of the Cleveland Municipal Court; funding from the City (and Bratenahl); downstream systems (background-check, tenant-screening, credit) that operationalize the court's records (R60). Link: https://codes.ohio.gov/ohio-revised-code/section-1901.31 — "The clerk of a municipal court shall receive, collect, and issue receipts for all costs, fees, fines, bail"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -454,7 +454,7 @@ Case-assignment and docket-scheduling practices, charging decisions by the City 
 ### Evidence Basis — Section 7
 
 ```text
-Source(s): Ohio Supreme Court case statistics and Rules of Superintendence (records, public access); the court's published criminal/traffic/civil dockets and the Housing Division eviction docket.
+Source(s): Ohio Supreme Court case statistics and Rules of Superintendence (records, public access); the court's published criminal/traffic/civil dockets and the Housing Division eviction docket. Link: https://codes.ohio.gov/ohio-constitution/section-4.5 — "the supreme court shall have general superintendence over all courts in the state"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -501,7 +501,7 @@ The principal restricted item is the PSA tool's internal methodology and case-le
 ### Evidence Basis — Section 8
 
 ```text
-Source(s): The Supreme Court of Ohio (superintendence; Rules of Superintendence on public access/records); the Eighth District Court of Appeals; the Board of Professional Conduct / Disciplinary Counsel; judicial elections; the Ohio Public Records Act.
+Source(s): The Supreme Court of Ohio (superintendence; Rules of Superintendence on public access/records); the Eighth District Court of Appeals; the Board of Professional Conduct / Disciplinary Counsel; judicial elections; the Ohio Public Records Act. Link: https://codes.ohio.gov/ohio-constitution/section-4.3 — "Courts of appeals shall have such jurisdiction as may be provided by law to review and affirm, modify, or reverse judgments"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
@@ -552,7 +552,7 @@ Not yet attempted. No public record of a rehearsed or simulated wind-down; the �
 ### Evidence Basis — Section 9
 
 ```text
-Source(s): ORC Ch. 1901 (the court exists by state statute; its territory and existence are set by statute); the Ohio General Assembly (creation, consolidation, or abolition); the six-year judgeships by election.
+Source(s): ORC Ch. 1901 (the court exists by state statute; its territory and existence are set by statute); the Ohio General Assembly (creation, consolidation, or abolition); the six-year judgeships by election. Link: https://codes.ohio.gov/ohio-constitution/section-4.1 — "such other courts inferior to the Supreme Court as may from time to time be established by law"
 Claim Type:
 [ ] Fact
 [X] Structural Assessment
