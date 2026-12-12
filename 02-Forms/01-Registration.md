@@ -1,6 +1,6 @@
 # Registration Form
 
-*Form v1.3 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.4 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
 
 ## What this form is
 
@@ -49,7 +49,9 @@ Then ask what it can actually do to people. Each **yes** below is a separate **p
 
 ## Saving and sharing your record
 
-Save the record as `SCBP-REG-NNNN-{SUFFIX}.md`. Leave `NNNN` exactly as written; a place that publishes records may assign a number later. `{SUFFIX}` is a short tag for the institution and place, such as `CITYPD-XX`. If you publish the record, you may put its web address in `record_url`; otherwise leave it as `NONE`. That field does not mean BPF received, reviewed, or accepted the record. Run the checker (`validate_record.py`) on your file before you share it. The record is yours: you decide whether and where to publish it, and you are responsible for what you publish.
+Save the record as `SCBP-REG-NNNN-{SUFFIX}.md`. Leave `NNNN` exactly as written; a place that publishes records may assign a number later. `{SUFFIX}` is a short tag for the institution and place, such as `CITYPD-XX`. If you publish the record, you may put its web address in `record_url`; otherwise leave it as `NONE`. That field does not mean BPF received, reviewed, or accepted the record. Run the checker (`validate_record.py`) on your file before you share it.
+
+**How a record reads.** A record opens with its front matter, the block between the two `---` lines. The front matter is for the checker and other tools, and a reader can skip it. Reading begins at *At a glance*, a short plain summary. Parts A and B give the detail, Part C the sources, and Part D the preparer's own statements. The record is yours: you decide whether and where to publish it, and you are responsible for what you publish.
 
 ---
 
@@ -72,7 +74,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.3, date: 2026-12-12}
+form: {name: registration, version: v1.4, date: 2026-12-12}
 # The form version used. Leave as written.
 core_requirements: {version: v1, date: 2026-11-05}
 # The Core Requirements version the record is measured against.
@@ -138,6 +140,18 @@ powers:
 > **Structural record.** Based on public sources and/or the preparer's own observation. People are referred to by role or title. This record describes structure, not guilt. Adjudicated or admitted facts are kept separate from allegations.
 
 # [Institution name] — Registration
+
+## At a glance
+
+*A plain summary for a first reading. The parts below give the detail and the sources.*
+
+- **What it is:** one sentence, in plain words.
+- **Powers recorded:** one line for each power: its short name, what it can do to people, and its main finding in words.
+- **What stands out:** the one or two findings that matter most, such as a power that nothing independent can stop, or a power with no end date.
+- **Not yet known:** what the record could not establish, and why.
+- **Status:** a draft until every source in Part C is checked.
+
+Numbers belong in the parts below, with their sources. This summary uses words.
 
 ## PART A — The institution
 

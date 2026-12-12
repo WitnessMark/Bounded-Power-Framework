@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.3 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form v1.3, Vocabulary v1, Core Requirements v1*
+*Bundle v1.4 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form v1.4, Vocabulary v1, Core Requirements v1*
 
 ---
 
@@ -11,7 +11,7 @@ This file is for an AI assistant. Only this section is meant for people.
 1. **Attach this file** to a new conversation in an AI assistant (Claude, ChatGPT or Gemini).
 2. **Name the institution and where it is**, for example "the county jail in [county], [state]" or "the credit bureau that holds my file", and send.
 3. **Choose the powers.** The AI lists what the institution can do to people, such as arresting, fining, collecting data or deciding benefits, and asks which to record: one, a few, or all.
-4. **Read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts.
+4. **Read the short summary first.** Before handing over the record, the AI describes the power in a few plain sentences. The record itself opens with *At a glance*; the block of settings at the very top is for the checker and can be skipped. Then **read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts.
 5. **Work through the checking list** at the end: each source the AI could not read in full, with its link and what to look for. A record with unchecked sources is a draft.
 6. *The record belongs to its author,* who decides whether and where to publish it and answers for what is published.
 
@@ -122,14 +122,16 @@ For each source, record in Part C:
 **Step 8. Fill the front matter.**
 - `prepared_by: ai_assisted`
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
-- `bundle: {version: v1.3, date: 2026-12-12}`
+- `bundle: {version: v1.4, date: 2026-12-12}`
 - `prepared_date` and `sources_checked_date`: today
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
+- Leave out the template's `#` comment lines. The finished front matter holds only the fields and their values.
 - `record_id: SCBP-REG-NNNN-{SUFFIX}`. Leave NNNN as written. SUFFIX is a short uppercase tag for the institution plus an optional place tag the person chooses, such as `CITYPD-XX`. Use a short generic tag; don't add a real place code unless the person asks for one.
 
 **Step 9. Self-check before you hand it over.**
 - [ ] Search your draft for every digit. Each number either has an `[S#]` tag or is a rule reference (like 3.A.5), a power ID, or list numbering.
 - [ ] Every `[S#]` appears in Part C, and every Part C source is cited.
+- [ ] *At a glance* is filled in, in words, with no numbers and no rule numbers, and it agrees with the findings below it.
 - [ ] No Part E. No commitment boxes ticked.
 - [ ] Every listed power has its own "## Power P# — …" section with B1–B10. Use the template's headings exactly: `## PART A`, `## Power P1 — …`, `## PART C`, `## PART D`.
 - [ ] Every finding value matches the vocabulary.
@@ -138,9 +140,12 @@ For each source, record in Part C:
 - [ ] Tone: no loaded words, and no bold text used for emphasis.
 - [ ] If you can run Python, run `validate_record.py` on the file and fix every ERROR.
 
-**Step 10. Hand it over.** Give the person the file, or the full text with the file name to save it under if you can't make files. Leave the Part D boxes **unticked**: they are the person's own statements. Ask the person to read each one and tick it only if it is true. Then give a short plain summary:
+**Step 10. Hand it over.**
+
+First, before the file, give the person a short spoken summary of the power: three to five plain sentences, the kind that could be said aloud in under a minute. Say what the power is and what it can do to people, the finding that matters most, and the main thing that is still unknown. Use no rule numbers, no field names and no finding codes. Write "nothing outside the institution can stop this power", not "stop_paths: not_conforming". Describe structure, not motives (see Tone).
+
+Then give the person the file, or the full text with the file name to save it under if you can't make files. Tell them that the record opens with *At a glance*, and that the block of settings above it is for the checker. Leave the Part D boxes **unticked**: they are the person's own statements. Ask the person to read each one and tick it only if it is true. Then list:
 - which powers you recorded;
-- the three most important findings;
 - what is UNKNOWN and why;
 - which sources you could not verify.
 
@@ -203,10 +208,10 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX A — Registration Form v1.3
+# APPENDIX A — Registration Form v1.4
 ## Registration Form
 
-*Form v1.3 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.4 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
 
 ### What this form is
 
@@ -255,7 +260,9 @@ Then ask what it can actually do to people. Each **yes** below is a separate **p
 
 ### Saving and sharing your record
 
-Save the record as `SCBP-REG-NNNN-{SUFFIX}.md`. Leave `NNNN` exactly as written; a place that publishes records may assign a number later. `{SUFFIX}` is a short tag for the institution and place, such as `CITYPD-XX`. If you publish the record, you may put its web address in `record_url`; otherwise leave it as `NONE`. That field does not mean BPF received, reviewed, or accepted the record. Run the checker (`validate_record.py`) on your file before you share it. The record is yours: you decide whether and where to publish it, and you are responsible for what you publish.
+Save the record as `SCBP-REG-NNNN-{SUFFIX}.md`. Leave `NNNN` exactly as written; a place that publishes records may assign a number later. `{SUFFIX}` is a short tag for the institution and place, such as `CITYPD-XX`. If you publish the record, you may put its web address in `record_url`; otherwise leave it as `NONE`. That field does not mean BPF received, reviewed, or accepted the record. Run the checker (`validate_record.py`) on your file before you share it.
+
+**How a record reads.** A record opens with its front matter, the block between the two `---` lines. The front matter is for the checker and other tools, and a reader can skip it. Reading begins at *At a glance*, a short plain summary. Parts A and B give the detail, Part C the sources, and Part D the preparer's own statements. The record is yours: you decide whether and where to publish it, and you are responsible for what you publish.
 
 ---
 
@@ -278,7 +285,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.3, date: 2026-12-12}
+form: {name: registration, version: v1.4, date: 2026-12-12}
 # The form version used. Leave as written.
 core_requirements: {version: v1, date: 2026-11-05}
 # The Core Requirements version the record is measured against.
@@ -344,6 +351,18 @@ powers:
 > **Structural record.** Based on public sources and/or the preparer's own observation. People are referred to by role or title. This record describes structure, not guilt. Adjudicated or admitted facts are kept separate from allegations.
 
 # [Institution name] — Registration
+
+## At a glance
+
+*A plain summary for a first reading. The parts below give the detail and the sources.*
+
+- **What it is:** one sentence, in plain words.
+- **Powers recorded:** one line for each power: its short name, what it can do to people, and its main finding in words.
+- **What stands out:** the one or two findings that matter most, such as a power that nothing independent can stop, or a power with no end date.
+- **Not yet known:** what the record could not establish, and why.
+- **Status:** a draft until every source in Part C is checked.
+
+Numbers belong in the parts below, with their sources. This summary uses words.
 
 ## PART A — The institution
 
