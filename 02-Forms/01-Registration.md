@@ -1,6 +1,6 @@
 # Registration Form
 
-*Form v1 · 2026-11-05 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.1 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
 
 ## What this form is
 
@@ -72,7 +72,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1, date: 2026-11-05}
+form: {name: registration, version: v1.1, date: 2026-12-12}
 # The form version used. Leave as written.
 core_requirements: {version: v1, date: 2026-11-05}
 # The Core Requirements version the record is measured against.
@@ -174,7 +174,7 @@ Each "Observed" cell holds a `value [S#]`, **UNKNOWN**, or **NONE EXISTS**. "Req
 |---|---|---|---|
 | Authorization | Authorized separately by an independent body that heard affected people, on a public record (3.A.1, 3.A.2) | | |
 | Maximum term | Expires on a set date; 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested, or uncertain powers, and for any first authorization; never over 10 (3.E.1, 7.2) | | |
-| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings (3.A.5) | | |
+| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5) | | |
 | Stop paths | Tested paths, at least one held by a body the institution neither funds, appoints, nor can remove (3.A.7, 3.C.1) | | |
 | Ending plan | A documented way to end the power safely (3.A.9) | | |
 | Remedy | An independent, funded way to get harm corrected and compensated (3.A.10) | | |
@@ -194,6 +194,8 @@ How findings work:
 - Paying, complying, or giving up is not a stop path.
 - Count only paths available under current law. A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count. If only a new law could stop the power as a whole, answer **NONE EXISTS**. The same applies when the only way is to abolish the institution.
 - If a holder is partly independent (for example, appointed by a related body but relying on the institution's data), use `partly_independent` and explain.
+- A body that appoints, directs, funds, or can remove the institution's leadership (a head of government over an agency, a parent company) is part of the same authority system, so its paths are `not_independent`. Removing a leader removes a person, not the power: note it in the text, not in the table.
+- A lapse in required funding, such as an annual appropriation, suspends operations without ending the legal power. Note it in the text as a *suspension path*, not in the table.
 
 | # | Stop path | What it can stop (whole_power / one_practice / one_case) | Held by (role) | Holder independent? (independent / partly_independent / not_independent / UNKNOWN) | Source |
 |---|---|---|---|---|---|
@@ -209,6 +211,8 @@ Statement: *Can anything stop this power as a whole?* — `yes, [path #]` / **NO
 - For an `influence_only` power, write `not_applicable — influence only`.
 
 **B6. Floor checklist.** For each item, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable with a reason (for example, "not_applicable — the power uses no force"). A yes or no needs a source.
+
+The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power causes or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it.
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|

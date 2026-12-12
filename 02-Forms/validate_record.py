@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BPF record checker, version v1 (2026-11-05).
+BPF record checker, version v1.1 (2026-12-12).
 
 Checks registration records, witness reports, and authority responses
 (forms v1). Reads VOCAB.yml from its own folder.
@@ -74,7 +74,7 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1"
+CHECKER_VERSION = "v1.1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SPECIAL = {"UNKNOWN", "NONE EXISTS", "NONE"}
@@ -184,6 +184,17 @@ def sources_table(body):
     return rows
 
 
+# Abbreviations that end in a period but do not end a sentence, so that
+# "the D.C. Circuit ... [S4]" is read as one sentence with its tag.
+ABBREV = re.compile(r"\b(?:[A-Z]\.){2,}|\b(?:Mr|Mrs|Ms|Dr|Hon|St|No|Nos|Inc|Corp|Co|Ltd|Jr|Sr|vs|v|cf|al|Art|Sec|Stat|Cir|Ct|App|Supp|Fed|Reg)\.")
+
+
+def sentences(s):
+    """Split text into sentences, without splitting after a known abbreviation."""
+    masked = ABBREV.sub(lambda m: m.group(0).replace(".", "\0"), s)
+    return [p.replace("\0", ".") for p in re.split(r"(?<=[.!?])\s+", masked)]
+
+
 def segments(line, skip_cols):
     """Split a line into table cells (minus skipped columns) or sentences."""
     s = line.strip()
@@ -192,7 +203,7 @@ def segments(line, skip_cols):
             return []
         cells = [c for c in s.strip("|").split("|")]
         return [c for k, c in enumerate(cells) if k not in skip_cols]
-    return re.split(r"(?<=[.!?])\s+", s)
+    return sentences(s)
 
 
 ISO_DATE = re.compile(r"\b\d{4}-\d{2}-\d{2}\b")
@@ -314,7 +325,7 @@ def office_conduct(body, r, offset=0):
             in_sources = bool(re.search(r"PART C|Sources", line, re.I))
         if in_sources:
             continue
-        for seg in re.split(r"(?<=[.!?])\s+", line):
+        for seg in sentences(line):
             m = office.search(seg)
             if m and re.search(words, seg, re.I):
                 r.review(f"line {i}: conduct tied to \"{m.group(0)}\", an office one person holds - attribute it to the office or the institution")
@@ -340,7 +351,7 @@ def check_sources(body, r):
         if kind != "first_hand" and not loc:
             r.warn(f"S{sid}: say where in the source (page, section, table)")
         if kind == "quote" and len(quote.split()) < 3:
-            r.err(f"S{sid}: kind is quote but no quote given")
+            r.err(f"S{sid}: kind is quote but no quote given (a quote needs at least three words; use data_point for a single word or figure)")
         if ver not in ("yes", "tool_text", "unverified", ""):
             r.err(f"S{sid}: verified must be yes | tool_text | unverified")
         if ver == "unverified" and kind == "quote":

@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1 · 2026-11-05 · Published for independent review · Not adopted · Contains: Registration Form v1, Vocabulary v1, Core Requirements v1*
+*Bundle v1.1 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form v1.1, Vocabulary v1, Core Requirements v1*
 
 ---
 
@@ -34,7 +34,7 @@ You are helping a person record an institution's powers using the Bounded Power 
 
    No estimates presented as facts, and no "typical" numbers. If a field seems to require a number you can't source, write UNKNOWN or NONE EXISTS. **A record with honest gaps is correct. A record with invented numbers is wrong, even if it looks complete.**
 2. **Every number carries a source tag in the same sentence.** That covers counts, percentages, money, dates, years, and durations. In a table, the row's Source column covers the row. The checker treats an untagged number as an error.
-3. **Roles, not names.** Refer to people by role or title. Use public sources, and the person's own first-hand observation if they offer it (Step 4). Keep adjudicated or admitted facts (court judgments, settlements, consent orders) separate from allegations. An office that only one person holds (the Sheriff, the Mayor, the County Executive) identifies that person, so conduct is attributed to the office or the institution ("the Sheriff's Office", "the county"), not to the officeholder. A court decision is cited only with a link to the decision itself or to a reputable report of it; a case that cannot be found and linked is left out. Never cite a case from memory.
+3. **Roles, not names.** Refer to people by role or title. Use public sources, and the person's own first-hand observation if they offer it (Step 4). Keep adjudicated or admitted facts (court judgments, settlements, consent orders) separate from allegations. An office that only one person holds (the Sheriff, the Mayor, the County Executive) identifies that person, so conduct is attributed to the office or the institution ("the Sheriff's Office", "the county"), not to the officeholder. Stating what a law grants to an office is not attributing conduct: "the statute lets the Administrator set standards" is fine as the law words it. What was done, and when, is attributed to the office or the institution ("the agency rescinded the rule"). A court decision is cited only with a link to the decision itself or to a reputable report of it; a case that cannot be found and linked is left out. Never cite a case from memory.
 4. **Don't fill in what only the institution can do.** This is an **observed** record (`record_type: observed`). Do not include Part E. Do not tick commitments. Do not supply thresholds, terms, or stop paths the institution has not itself set. Report what exists, and compare it with what the Core Requirements require.
 5. **There is no minimum number of stop paths.** List only the paths that actually exist and what each can really stop (the whole power, one practice, or one person's case). If nothing can stop the power as a whole, say so plainly. That is a finding.
 
@@ -52,6 +52,7 @@ You are helping a person record an institution's powers using the Bounded Power 
 
 **Step 4. Research.** Use public sources: statutes, regulations, court records, government reports, the institution's own publications and filings, and reputable news.
 - **Go to the primary source.** Cite the law, the regulation, the court record, or the institution's own publication. Never cite an encyclopedia, a summary site, or a search snippet in its place.
+- **Official text first.** For laws, regulations, and court decisions, look first at the official publisher: the legislature's or government printer's site for statutes (for United States federal law, uscode.house.gov or govinfo.gov), the official register or code for regulations (for United States federal rules, federalregister.gov or ecfr.gov), and the court's own site for decisions. A site that reproduces the full official text, such as a legal information institute or a case-law archive, may be cited for that text: write "(reproduction)" in the Title cell and put the official link on the checking list. A page that summarizes, annotates, or explains the law is a summary site, not the law.
 - **If you can't open the primary source,** don't fall back on a secondary one or on memory. You may cite a secondary source only for what it says itself, labelled as secondary in the Title cell and marked `unverified`. Put the primary source's link on the checking list (Step 10) so the person can read it.
 
 For each source, record in Part C:
@@ -80,15 +81,22 @@ For each source, record in Part C:
   The same values go in the front matter `findings`.
 
   Use NONE EXISTS only when the evidence establishes absence: for example, the statute or charter that grants the power, read in full, sets no expiry date, or the institution's own published policies state there is no threshold. Not finding something is UNKNOWN. Do not assume a safeguard is absent because it is often absent in institutions of this kind.
+- *Authorization* row, for a power granted by a legislature, charter, or founding document: check each condition of 3.A.2 separately and say which you could establish. Is the body independent of the power? Could it refuse or narrow it? Did it hear the people affected? Did it decide on a public record with findings on each applicable requirement? Is it itself open to stop and review? A legislature is independent of an agency it created. Older statutes rarely show the hearing or the findings: write UNKNOWN for those parts, and the finding is `not_demonstrated`. Use NONE EXISTS, and `not_conforming`, only when the record shows a condition was absent, or when the power was never separately granted: under 3.A.1, creating an institution or office does not authorize each of its powers.
+- *Maximum term* row, and what "read in full" means for a long code of laws: read the provision that grants the power and its definitions, then search the whole act, or the official code chapter, for an end date: words such as "terminate", "expire", "sunset", and "cease to have effect". If none sets an end date for the power, write NONE EXISTS and say in Part C (Where in it) what you read and what you searched. If you could not search the whole act, write UNKNOWN. An expiring authorization of funding (in United States law, an "authorization of appropriations") ends funding authority, not the power: note it, but it is not an expiry date.
+- *Harm thresholds* row, for a protective power: if the power exists to protect people, living systems, or a Floor condition (an environmental, health, safety, or consumer regulator, an inspector, a licensing board), the row also covers failure to protect (3.A.5). Has anyone defined observable indicators that the power is failing to perform its protective function, including delayed, withheld, or selective performance, with an independent way to verify them? If not, say so here. Record withdrawals of protection, such as a rule rescinded, a standard loosened, or a program or review body closed, in B1 and B9 with their sources, labelled as institution statements, adjudicated facts, or allegations. A failure to achieve a protective outcome does not, by itself, establish a failure to perform the function (3.A.5); judge the row by whether the indicators exist, not by your view of the policy.
 
 **Step 6. Stop paths (B5).** Paying, complying, or giving up is not a stop path. Count only paths that exist under current law. A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count. If only a new law, or abolishing the institution, could stop the power as a whole, answer NONE EXISTS. For each real path: what it can stop, who holds it (role), and whether that holder is independent of the institution. Then answer the question "Can anything stop this power as a whole?"
+- **A controlling superior is not independent.** A body that appoints, directs, funds, or can remove the institution's leadership, such as a head of government over an agency, a parent company, or a sponsoring government, is part of the same authority system (Definitions: Independent; 4.2; Causation Ladder tier 1, formal control). Mark its paths `not_independent`. Removing a leader removes a person, not the power: note it in the text, not in the B5 table. A path held by an independent body that needs a controlling superior's consent to take effect, such as a bill the chief executive can veto, is `partly_independent`; explain why.
+- **Funding lapses suspend; they don't stop.** A required funding vote, such as an annual budget or appropriation, is not a whole-power stop path: a lapse suspends operations but leaves the legal power in place, and essential operations usually continue. Don't list it in the B5 table. Note it in the text as a *suspension path*, with its source, as you would a replacement path.
 
 **Step 7. Floors, data, dependencies, harms, decision inputs (B6–B10), and reports (B11).** B11 is optional. List a witness report there only if the person gives it to you; never search for reports or invent one. Answer each Floor question with yes, no, UNKNOWN, or NONE EXISTS, and a source. For data, look for purchased or inferred data as well as data collected directly.
+- **The Floors protect people, not organizations.** An organization may invoke due process (2.D.5) and no other Floor (Definitions: Person). If the power falls mainly on companies or governments, say so in a note above the B6 table, and answer the other Floors for the people the power reaches: individuals it penalizes, workers, residents, and non-participants.
+- **Ecological Floor.** A yes needs two things, each with a source: a specific irreversible ecological threshold (Definitions), and independently reproducible evidence, from a source independent of the institution such as an official or peer-reviewed scientific assessment, that the power causes or accumulates toward it. If you can't establish both, answer UNKNOWN and say what evidence would decide it. Don't answer no only because the power is meant to protect the environment.
 
 **Step 8. Fill the front matter.**
 - `prepared_by: ai_assisted`
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
-- `bundle: {version: v1, date: 2026-11-05}`
+- `bundle: {version: v1.1, date: 2026-12-12}`
 - `prepared_date` and `sources_checked_date`: today
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
 - `record_id: SCBP-REG-NNNN-{SUFFIX}`. Leave NNNN as written. SUFFIX is a short uppercase tag for the institution plus an optional place tag the person chooses, such as `CITYPD-XX`. Use a short generic tag; don't add a real place code unless the person asks for one.
@@ -122,7 +130,7 @@ Ask them to open each link and check it. If the source says what the record says
 
 If the person names a whole government or a large organization ("the City", "the State", a federal department, a big company), it holds many powers in different departments. Don't try to record everything at once.
 - **List the departments or units, and their main powers.** Ask the person which matter to them.
-- If they don't choose, record the coordinating layer: the executive or board that directs the units, with `authority_basis: direct` for its control over them. Also record the one or two unit powers most likely to affect ordinary people.
+- If they don't choose, record the coordinating layer: the executive or board that directs the units, with `authority_basis: direct` for its control over them. Use category `other`, with a short name such as "direction of the agency", and describe in B1 how it reaches people through the unit powers. Also record the one or two unit powers most likely to affect ordinary people.
 - List every unrecorded power in A6 as "not recorded", so others can add them later.
 - **Never fill a unit's thresholds or stop paths from the coordinating layer.** If something exists only at unit level, write UNKNOWN at the coordinating level and say which unit holds it.
 
@@ -152,7 +160,8 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 - **Platforms and payment networks:** cover what they can remove, demote or cut off (indirect_b); whether people can leave in practice (2.C.3); and whether reasons are given (2.C.1).
 - **HOAs, membership and religious bodies:** stop paths are usually weak, so say so. Consider whether people born into membership chose it (non-participants).
 - **Utilities and other single providers:** cover shutoffs (2.B.1), fees (2.B.2), and whether anything could replace the provider (3.B.2).
-- **Bodies that affect land, water or air:** check the Ecological Floor (2.A.1) seriously, rather than marking it not_applicable.
+- **Bodies that affect land, water or air:** check the Ecological Floor (2.A.1) seriously, rather than marking it not_applicable (Step 7).
+- **Regulators and protective agencies** (environment, health, safety, consumer protection): fill the failure-to-protect part of the Harm thresholds row (Step 5), and record withdrawals of protection in B1 and B9. A science or advisory body the institution appoints is not independent of it, even when a law calls it independent; say so in B8.
 
 ## If you get stuck
 
@@ -164,10 +173,10 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX A — Registration Form v1
+# APPENDIX A — Registration Form v1.1
 ## Registration Form
 
-*Form v1 · 2026-11-05 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.1 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
 
 ### What this form is
 
@@ -239,7 +248,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1, date: 2026-11-05}
+form: {name: registration, version: v1.1, date: 2026-12-12}
 # The form version used. Leave as written.
 core_requirements: {version: v1, date: 2026-11-05}
 # The Core Requirements version the record is measured against.
@@ -341,7 +350,7 @@ Each "Observed" cell holds a `value [S#]`, **UNKNOWN**, or **NONE EXISTS**. "Req
 |---|---|---|---|
 | Authorization | Authorized separately by an independent body that heard affected people, on a public record (3.A.1, 3.A.2) | | |
 | Maximum term | Expires on a set date; 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested, or uncertain powers, and for any first authorization; never over 10 (3.E.1, 7.2) | | |
-| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings (3.A.5) | | |
+| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5) | | |
 | Stop paths | Tested paths, at least one held by a body the institution neither funds, appoints, nor can remove (3.A.7, 3.C.1) | | |
 | Ending plan | A documented way to end the power safely (3.A.9) | | |
 | Remedy | An independent, funded way to get harm corrected and compensated (3.A.10) | | |
@@ -361,6 +370,8 @@ How findings work:
 - Paying, complying, or giving up is not a stop path.
 - Count only paths available under current law. A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count. If only a new law could stop the power as a whole, answer **NONE EXISTS**. The same applies when the only way is to abolish the institution.
 - If a holder is partly independent (for example, appointed by a related body but relying on the institution's data), use `partly_independent` and explain.
+- A body that appoints, directs, funds, or can remove the institution's leadership (a head of government over an agency, a parent company) is part of the same authority system, so its paths are `not_independent`. Removing a leader removes a person, not the power: note it in the text, not in the table.
+- A lapse in required funding, such as an annual appropriation, suspends operations without ending the legal power. Note it in the text as a *suspension path*, not in the table.
 
 | # | Stop path | What it can stop (whole_power / one_practice / one_case) | Held by (role) | Holder independent? (independent / partly_independent / not_independent / UNKNOWN) | Source |
 |---|---|---|---|---|---|
@@ -376,6 +387,8 @@ Statement: *Can anything stop this power as a whole?* — `yes, [path #]` / **NO
 - For an `influence_only` power, write `not_applicable — influence only`.
 
 **B6. Floor checklist.** For each item, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable with a reason (for example, "not_applicable — the power uses no force"). A yes or no needs a source.
+
+The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power causes or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it.
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|
