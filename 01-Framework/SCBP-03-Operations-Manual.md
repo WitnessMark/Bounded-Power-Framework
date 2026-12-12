@@ -1,6 +1,6 @@
 # SCBP-03 — Operations Manual
 
-*v1.1 · 2026-12-12 · Published for independent review · Not adopted by anyone*
+*v1.2 · 2026-12-12 · Published for independent review · Not adopted by anyone · For use with Core Requirements v1.1*
 
 **Status:** Guidance. It explains how to meet the Core Requirements and may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this manual and the Core Requirements differ, the Core Requirements govern, and the difference is an error in this manual.
 
@@ -86,7 +86,7 @@ For each requirement below, fill in two columns: what you **observed** (value wi
 | Ending plan (3.A.9, 3.C.8, 3.D.1, 3.D.2, 3.E.6) | Is there a documented way to end it safely? Can its effects be traced and undone? Does it create effects that cannot be reversed? |
 | Remedy (3.A.10) | Is there an independent way to get harm corrected and compensated? |
 | Data limits (2.D.12–2.D.14, 3.C.2, 7.6) | Are retention periods stated, and no longer than the power's term? Are deletions recorded? Are accountability records kept outside the institution's control? Are people told when their data is exposed? |
-| Visibility (1.7, 3.B.9, 5.3, 7.4, 7.5) | Can an ordinary person, without a specialist, learn what it may do, when it expires, what stops it, who renews it, and whether it has grown? Are decision inputs declared, and are thresholds and stop signals on a public record? |
+| Visibility (1.7, 3.B.9, 5.3, 7.4, 7.5) | Can an ordinary person, without a specialist, learn what it may do, when it expires, what stops it, who renews it, and whether it has grown? Does each withheld detail state its reason and an expiry no later than the power's term, open to independent review? Are decision inputs declared, and are thresholds and stop signals on a public record? |
 | Floors (Part II) | See the Floor checklist in Step 0.3a |
 | Evasion (Part IV, 3.B.1, 5.4) | Is the power split across entities, run through vendors or affiliates, fed by data bought from others, or using proxies for prohibited characteristics (4.1–4.8)? Has it grown in practice beyond what was granted? |
 
@@ -103,7 +103,7 @@ For each question, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable, and 
 - **Human Rights (2.D.1–2.D.16):**
   - bodily integrity, for every power: no torture, cruelty, execution, or irreversible bodily harm; and where force is used, it is separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented and reviewed (2.D.1);
   - emergency medical care without consent (2.D.2);
-  - confinement only on the four permitted grounds, never on a prediction or risk score, never for speech or belief, never for conduct that risks only the person or for failing to pay a fine imposed for it, and never used to extract money, force labor or humiliate (2.D.3);
+  - confinement only on the four permitted grounds, each within its limits; never on a prediction or risk score, for speech or belief, for conduct that risks only the person, or for failure or inability to pay any amount; for harm only to property, funds or a proceeding, restitution, supervision and removal of access, with at most home confinement with monitoring unless a judicial officer finds nothing less would stop the harm; and conditions that take liberty and nothing else (2.D.3);
   - cognitive integrity (2.D.4);
   - due process, including published rules, a lawyer, silence, and a prompt public hearing when liberty is at stake (2.D.5);
   - structural entrapment (2.D.6), future generations (2.D.7), and communicative integrity (2.D.8);
@@ -324,7 +324,9 @@ Growth happens through small steps. Watch for:
 - other agencies referring cases outside your scope;
 - your public statements describing a bigger role than your authorization does;
 - dependence on one vendor, funder, or data source;
-- advantages you are building (exclusive data, contracts, skills) that would make you harder to replace (3.B.7).
+- advantages you are building (exclusive data, contracts, skills) that would make you harder to replace (3.B.7);
+- a financial interest held by anyone who exercises the power or decides on its authorization, renewal, or review, which must be disclosed and then divested or stepped aside from (3.B.6);
+- proceeds of fines, fees, forfeitures, or other penalties your own powers impose, which must go to a body with no control over the power (3.B.6).
 
 Record what you find and disclose it (3.B.6, 3.B.8).
 

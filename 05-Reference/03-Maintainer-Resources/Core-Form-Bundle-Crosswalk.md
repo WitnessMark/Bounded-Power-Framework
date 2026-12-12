@@ -221,7 +221,7 @@ Neither needs a change if both are intended. They are listed so the choice is vi
 
 ## Core changes to consider (6.6)
 
-These are proposals only. None is made here. Each would go through 6.6 as a deliberate change, stated separately with its reasons and independently reviewed. Each is written to work in both uses: a public finding about an authority today, and a binding rule for an authority that adopts the framework later.
+**Decided 2026-12-12.** All four were adopted by the author and are written into [Core Requirements v1.1](../../01-Framework/SCBP-04-Core-Requirements.md), published for its 6.6 check. The [change statement](Core-v1.1-Change-Statement.md) gives the final wording, the reasons, and where every v1 protection now sits. The text below is the proposal as it stood before the decision; the final wording in v1.1 governs. Each is written to work in both uses: a public finding about an authority today, and a binding rule for an authority that adopts the framework later.
 
 ### C1. Inability to pay is never a ground for confinement (2.D.3)
 

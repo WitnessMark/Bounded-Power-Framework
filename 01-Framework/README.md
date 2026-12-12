@@ -1,6 +1,6 @@
 # Framework README
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.1 · 2026-12-12 · Published for independent review · Not adopted by anyone*
 
 This folder holds the core documents of the Bounded Power Framework (BPF), numbered SCBP-01 to SCBP-09: the **Structural Constitution of Bounded Power**.
 
@@ -32,7 +32,8 @@ Only one document here is binding: the **[Core Requirements (SCBP-04)](SCBP-04-C
 | 01 | [SCBP-01 — Orientation](SCBP-01-Orientation.md) | Plain-language entry point: keeping power small enough to stop. |
 | 02 | [SCBP-02 — Foundational Theory](SCBP-02-Foundational-Theory.md) | The mechanics under the Orientation. Explanatory, not binding. |
 | 03 | [SCBP-03 — Operations Manual](SCBP-03-Operations-Manual.md) | Step-by-step guidance for recording an existing authority from the outside, and for authorizing, running, monitoring, stopping, renewing, and ending a power. Guidance only; it may never weaken the Core Requirements (6.1). |
-| 04 | [SCBP-04 — Core Requirements](SCBP-04-Core-Requirements.md) | **The binding rules.** 101 rules in seven parts: Foundations, the Four Floors, Core Constraints, Anti-evasion, Verification, Governance, and Binding Operational Requirements. |
+| 04 | [SCBP-04 — Core Requirements](SCBP-04-Core-Requirements.md) | **The binding rules.** 101 rules in seven parts: Foundations, the Four Floors, Core Constraints, Anti-evasion, Verification, Governance, and Binding Operational Requirements. v1.1 is published for its independent check under rule 6.6; the [change statement](../05-Reference/03-Maintainer-Resources/Core-v1.1-Change-Statement.md) lists every change and its reason. |
+| 04 | [SCBP-04 — Core Requirements v1](previous/SCBP-04-Core-Requirements-v1.md) | The first edition (2026-11-05), kept unchanged so that it stays publicly archived (6.5). |
 | 04 | [SCBP-04 — Anti-Evasion Map](SCBP-04-Anti-Evasion-Map.md) | One-page reading aid for Part IV: one principle, seven ways of evading a limit, and the rules that close each. Not a rule. |
 | 05 | [SCBP-05 — Testing Protocol](SCBP-05-Testing-Protocol.md) | How an authority is tested against the Core Requirements. |
 | 06 | [SCBP-06 — Expressing Findings](SCBP-06-Expressing-Findings.md) | How findings are expressed and communicated. |
