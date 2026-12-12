@@ -22,11 +22,11 @@ These are not exclusive. A written record costs little, and it tends to strength
 **How it starts:** A written request, often a short email, sent through the agency's "public records" or "FOIA" page, describing the records sought.
 **What follows:** A response within a period set by law, which varies. Some records may be withheld, with a stated reason that can be challenged. Usually free or low-cost.
 
-### 2. Witness report (this framework)
-**What it is:** A structured, dated account of what an institution did, failed to do or threatened to do. See the [Witness Report Guide](Witness-Report-Guide.md), or the [AI Witness Interview](AI-Witness-Interview-Bundle.md).
+### 2. Witness statement (this framework)
+**What it is:** A dated, one-page account, in the author's own words, of what an institution did, failed to do or threatened to do, what it did to them, and what they want to happen. See the [Witness Statement Guide](Witness-Report-Guide.md), the [web form](https://witnessmark.org/witness-report/), or the [AI Witness Interview](AI-Witness-Interview-Bundle.md).
 **When it fits:** A clear, dated record is wanted, especially where the institution's own complaint channel leads nowhere. It also prepares the ground for a complaint, a records request or a lawyer.
-**How it starts:** The guide or the AI interview. Public sources and first-hand observation only; people by role, not by name, in any copy that is shared (the author's own private copy can keep names); UNKNOWN for what is not known.
-**What follows:** *The report belongs to its author.* This framework has no place to file it, and writing it starts no official process. Keeping it, sharing it or attaching it to a complaint is the author's decision, as is publishing it, which is also the author's responsibility. See [TERMS](../../TERMS.md).
+**How it starts:** The web form, the guide or the AI interview. What was seen or heard, and how it is known; people by role, not by name, in any copy that is shared (the author's own private copy can keep names); UNKNOWN for what is not known.
+**What follows:** *The statement belongs to its author.* It is not filed anywhere yet, and writing it starts no official process. Keeping it, sharing it or attaching it to a complaint is the author's decision, as is publishing it, which is also the author's responsibility. See [TERMS](../../TERMS.md).
 
 ### 3. Complaint to an oversight body
 **What it is:** An internal watchdog (an inspector general) or an independent ombudsman, whose task is to investigate misconduct, waste or unfair treatment.

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-BPF record checker, version v1.2 (2026-12-12).
+BPF record checker, version v1.3 (2026-12-12).
 
-Checks registration records, witness reports, and authority responses
-(forms v1). Reads VOCAB.yml from its own folder.
+Checks registration records, witness statements, witness reports made with
+the earlier Witness Report form v1, and authority responses. Reads VOCAB.yml from its own folder.
 
 Usage (from the repository root):
     python3 02-Forms/validate_record.py FILE [FILE ...]
@@ -21,7 +21,11 @@ What it checks:
     version just before, and the change-history heading names that version
   - authority responses: response_to names a registration record_id and a
     version; the response_id carries that record's suffix
-  - witness reports: report type, dates, location, stop-signal basis, and
+  - witness statements (Witness Statement form v1): dates, location,
+    identity choice and status; a statement carries no report type or
+    stop-signal basis (a warning if it does), and its numbers are the
+    witness's own, so none is flagged as unsourced
+  - witness reports (Witness Report form v1): report type, dates, location, stop-signal basis, and
     identity choice; verification_hash is NONE or a 64-character SHA-256 code
     (never the secret phrase); record_id is NONE or shaped like a
     registration ID, and power_id is UNKNOWN or P1, P2... (UNKNOWN when
@@ -76,7 +80,7 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1.2"
+CHECKER_VERSION = "v1.3"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SPECIAL = {"UNKNOWN", "NONE EXISTS", "NONE"}
@@ -144,8 +148,9 @@ class Report:
 
 def check_versions(fm, r, form_name):
     form = fm.get("form")
-    if not isinstance(form, dict) or form.get("name") != form_name or not form.get("version") or not form.get("date"):
-        r.err(f"'form' must be {{name: {form_name}, version, date}}")
+    names = form_name if isinstance(form_name, tuple) else (form_name,)
+    if not isinstance(form, dict) or form.get("name") not in names or not form.get("version") or not form.get("date"):
+        r.err(f"'form' must be {{name: {' or '.join(names)}, version, date}}")
     cr = fm.get("core_requirements")
     if not isinstance(cr, dict) or not cr.get("version") or not cr.get("date"):
         r.err("'core_requirements' must state {version, date}")
@@ -212,8 +217,8 @@ ISO_DATE = re.compile(r"\b\d{4}-\d{2}-\d{2}\b")
 FIRST_HAND_ROW = re.compile(r"my own observation|my_observation", re.I)
 # witness-report sections written from the witness's own experience
 # Witness report sections that hold the witness's own account and answers. Matched by
-# name, so both layouts work: the older one ("2. What happened", "7. About you") and the
-# current one (single numbers, the witness's account first).
+# name, so both report layouts work: the older one ("2. What happened", "7. About you") and
+# form v1 (single numbers, the witness's account first). A witness statement is first-hand throughout.
 WITNESS_FIRST_HAND = re.compile(
     r"What happened(?! next)|About you|own words|Effect on people|People affected|Earlier warnings|"
     r"What seems wrong|Protective duty|What this shows|Potential harm|Timeline|^#{1,3}\s*\d+\.\s*The witness\s*$|"
@@ -221,7 +226,9 @@ WITNESS_FIRST_HAND = re.compile(
     re.I)
 
 
-def unsourced_numbers(body, r, as_error=True, offset=0, witness=False):
+def unsourced_numbers(body, r, as_error=True, offset=0, witness=False, statement=False):
+    if statement:
+        return      # a witness statement is the witness's own account throughout
     in_code = False
     skip_section = False
     first_hand = False
@@ -242,7 +249,7 @@ def unsourced_numbers(body, r, as_error=True, offset=0, witness=False):
             continue
         if re.match(r"^#{1,3} ", s):
             # don't scan the sources section or honesty section
-            skip_section = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|Resolution", s, re.I))
+            skip_section = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|Resolution|What happened next", s, re.I))
             first_hand = witness and bool(WITNESS_FIRST_HAND.search(s))
             in_inventory = False
             continue
@@ -301,7 +308,7 @@ def unsourced_cases(body, r, as_error=True, offset=0):
             in_code = not in_code
             continue
         if re.match(r"^#{1,3} ", s):
-            skip = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|Resolution", s, re.I))
+            skip = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|Resolution|What happened next", s, re.I))
             continue
         if in_code or skip or re.match(r"^\|\s*S\d+\s*\|", s):
             continue
@@ -411,7 +418,7 @@ def title_names(body, r, offset=0, witness=False):
             continue
         if skip or in_code or re.match(r"^\|\s*S\d+\s*\|", s):
             continue
-        if witness and re.match(r"^[-*]?\s*(Name or stable handle|\*\*Name or handle:\*\*)", s):
+        if witness and re.match(r"^[-*]?\s*(Name or stable handle|\*\*Name or handle:\*\*|\*\*Name:\*\*)", s):
             continue        # an identified witness gives their own name here
         for m in TITLE_NAME.finditer(line):
             word = m.group(1)
@@ -638,13 +645,30 @@ def check_response(fm, body, vocab, r):
         r.warn("a change or adoption notice should describe the changes, with dates and sources (section 3)")
 
 
+def is_statement(fm):
+    """A witness statement (Witness Statement form): the witness's own account, with no report type."""
+    form = fm.get("form")
+    return isinstance(form, dict) and form.get("name") == "witness-statement"
+
+
 def check_witness(fm, body, vocab, r):
-    check_versions(fm, r, "witness-report")
-    for k in ("report_id", "report_type", "record_id", "power_id", "institution_name",
-              "incident_date", "filed_date", "location", "identity_disclosure", "status"):
+    statement = is_statement(fm)
+    check_versions(fm, r, ("witness-report", "witness-statement"))
+    needed = ("report_id", "institution_name", "incident_date", "filed_date", "location",
+              "identity_disclosure", "status")
+    if not statement:
+        needed += ("report_type", "record_id", "power_id")
+    for k in needed:
         if k not in fm:
             r.err(f"missing field '{k}'")
-    in_vocab(fm.get("report_type"), "report_type", vocab, r)
+    if statement:
+        # how a statement is read (incident, stop signal, challenge...) belongs to whoever receives or assesses it
+        if fm.get("report_type") not in (None, "NONE"):
+            r.warn("a witness statement carries no report_type: how it is read belongs to whoever receives or assesses it")
+        if fm.get("stop_signal_basis") not in (None, "NONE"):
+            r.warn("a witness statement carries no stop_signal_basis: a receiver decides whether it is a stop signal")
+    else:
+        in_vocab(fm.get("report_type"), "report_type", vocab, r)
     in_vocab(fm.get("identity_disclosure"), "identity_disclosure", vocab, r)
     rec = str(fm.get("record_id", "NONE"))
     pw = str(fm.get("power_id", "UNKNOWN"))
@@ -696,10 +720,11 @@ def check_witness(fm, body, vocab, r):
     for sec in re.finditer(r"^#{1,3}\s*(\d+\.[^\n]*\(optional\)[^\n]*)\n+\s*not applicable\.?\s*(?=\n#|\n*\Z)", body, re.M | re.I):
         r.warn(f"'{sec.group(1).strip()}' says 'Not applicable': if the witness skipped it or was not asked, write UNKNOWN")
     sb = fm.get("stop_signal_basis", "NONE")
-    in_vocab(sb, "stop_signal_basis", vocab, r)
-    if fm.get("report_type") == "stop_signal" and sb == "NONE":
+    if not statement:
+        in_vocab(sb, "stop_signal_basis", vocab, r)
+    if not statement and fm.get("report_type") == "stop_signal" and sb == "NONE":
         r.err("a stop_signal report must state stop_signal_basis")
-    if fm.get("report_type") != "stop_signal" and sb != "NONE":
+    if not statement and fm.get("report_type") != "stop_signal" and sb != "NONE":
         r.warn("stop_signal_basis is set but report_type is not stop_signal")
     # optional; a hash shows only that a later phrase matches, so the phrase itself must never appear here
     vh = fm.get("verification_hash", "NONE")
@@ -838,7 +863,8 @@ def main(argv):
         # often first-hand, so there it is only a warning.
         check_links(fm, body, r, index)
         is_witness = "report_id" in fm
-        unsourced_numbers(body, r, as_error=not is_witness, offset=offset, witness=is_witness)
+        unsourced_numbers(body, r, as_error=not is_witness, offset=offset, witness=is_witness,
+                          statement=is_witness and is_statement(fm))
         unsourced_cases(body, r, as_error=not is_witness, offset=offset)
         # names are expected in a witness's private full copy; the full-copy warning covers them
         if not (is_witness and bool(FULL_COPY_RE.search(body))):

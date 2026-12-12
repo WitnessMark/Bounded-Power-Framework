@@ -19,24 +19,37 @@ The Core Requirements already say what must happen. This document puts those rul
 - the public stop-signal record (7.5);
 - warning signs at renewal (7.7).
 
-The tool for all of it is the **Witness Report form (v1)**: one front door for every kind of report.
+The witness's tool for all of it is the **[Witness Statement](../02-Forms/02-Witness-Statement.md)**: one page, in the witness's own words, about what happened, what it did, and what they want to happen.
+
+### Four jobs around a report
+
+A report passes through up to four hands. Only the first belongs to the witness.
+
+| Job | Who does it | What it means |
+|---|---|---|
+| **Tell** | The witness | Writes the statement. Nothing more is asked of them |
+| **Receive** | The stop route, or the checking body (3.C.3) | Sorts the statement into one of the five kinds below, writes down the facts of a stop signal, and starts what follows |
+| **Assess** | A lawyer, an assessor, or anyone the witness asks | Reads the statement against the institution's limits and records. Only when the witness asks |
+| **Count** | A future public record (7.5) | Counts statements about the same power or place, without naming anyone |
+
+In v1 no one does the second and fourth jobs: no institution has adopted the Core Requirements, and statements are not filed anywhere yet. The statement is written so that they can be done later, without going back to the witness.
 
 This document grants no power to anyone. It does not make the framework, or anyone who uses it, a judge of any institution.
 
 ### What applies to whom
 
 - **An adopting authority** (one that has formally accepted the Core Requirements, 7.1) is bound by everything below. A stop signal really pauses its operation.
-- **A non-adopting authority** is not bound. A report about it is a dated record that its author keeps, and may choose to share or publish; once published, anyone can read and count it. v1 has no place to file reports, and nothing records a report for you (Section III). The framework cannot pause it, protect a reporter from it, or make it answer.
+- **A non-adopting authority** is not bound. A report about it is a dated record that its author keeps, and may choose to share or publish; once published, anyone can read and count it. Reports are not filed anywhere yet, and nothing records a report for you (Section III). The framework cannot pause it, protect a reporter from it, or make it answer.
 
 Be honest with yourself about that second point. Against an institution that has not adopted the Core Requirements, the protection a report offers is **visibility, not shelter**. Choose your identity level with that in mind (Section III).
 
 ---
 
-## Section I — The five report types
+## Section I — Five kinds of report
 
-Every report uses the same form. The report type says what you want to happen.
+The witness writes one statement and says, in their own words, what they want to happen. Whoever receives it sorts it into one of five kinds. The witness never has to choose, and the statement has no place for it.
 
-| Report type | Use it when… | What it can lead to (with an adopting authority) | Core rule |
+| Kind | When the statement says… | What it can lead to (with an adopting authority) | Core rule |
 |---|---|---|---|
 | `incident` | Something happened that you want on the record | A dated record. Counted with other reports about the same power or place | 2.C.2 |
 | `stop_signal` | A defined limit was crossed, or there is a credible pathway to serious harm, and you want the operation to pause | Pause, then an independent check | 3.C.3 |
@@ -44,7 +57,7 @@ Every report uses the same form. The report type says what you want to happen.
 | `change_request` | You want a limit, safeguard, or procedure changed, even before anyone is harmed | A recorded request the institution and its authorizing body must be able to see | 2.C.2 |
 | `review_petition` | You are starting or joining a request by affected people to review, narrow, or end a power early | Early review before a different independent body, once the published threshold is met | 3.E.5 |
 
-You do not have to pick the "right" type. If you are unsure, file an `incident`. A report is never rejected for being the wrong type.
+A statement is never rejected for being the wrong kind. When the receiver is unsure, it is recorded as an `incident`. A statement can be more than one kind: one that describes a crossed limit is a stop signal as well as an incident.
 
 ---
 
@@ -62,7 +75,7 @@ Repeated reports of the same condition are **confirmation, not noise**. Their nu
 
 Anyone positioned to observe a stop condition may give a stop signal. You need no prescribed form, no proof, and no permission.
 
-There are two kinds of stop signal. The form asks which one (`stop_signal_basis`).
+There are two kinds of stop signal. The checking body records which one (`stop_signal_basis`). The person signalling does not need to know the difference.
 
 | The signal reports… | What happens |
 |---|---|
@@ -119,7 +132,7 @@ People subject to a power can require that it be brought for **early review, nar
 - **Outcome:** early review may narrow, shorten, or end a power. It may never lengthen its term.
 - **No pause by itself.** A petition does not pause the power. Stop signals do that.
 
-To join an existing petition, give its ID in the form (section 13).
+To join an existing petition, say so under "What I want to happen" in the statement, with the petition's ID if you know it.
 
 A successful review petition also takes away a power's minor status (3.A.4).
 
@@ -129,24 +142,22 @@ A successful review petition also takes away a power's minor status (3.A.4).
 
 ### The form
 
-Use the **Witness Report form, v1**. Most people should start with the plain [Witness Report Guide](../00-Reading/1-Something-Happened/Witness-Report-Guide.md) or the [AI witness interview](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md). It explains each field in plain words. What matters most:
+Use the **[Witness Statement](../02-Forms/02-Witness-Statement.md)**. Most people should start with the [web form](https://witnessmark.org/witness-report/), the plain [Witness Statement Guide](../00-Reading/1-Something-Happened/Witness-Report-Guide.md), or the [AI witness interview](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md). What matters most:
 
 - **Write what you know. Leave the rest as UNKNOWN.** You do not need to be a lawyer, an expert, or a formal party (2.C.2).
-- **Public sources and your own observation only.** Nothing private, leaked, or speculative.
+- **Say how you know.** What you saw yourself, and what someone told you, are both welcome. Say which is which.
 - **Roles, not names, in any copy you share.** "The caseworker", not a person's name. Your own private copy can keep names and places, so nothing is forgotten; the guide explains the two copies.
-- **Keep facts and allegations apart.** The evidence table asks you to mark each claim as an adjudicated or admitted fact, something settled without admission, your own observation, or an allegation or estimate.
-- **A registration is not required.** If no registration record exists, use `record_id: NONE`. That no record exists is itself worth knowing.
-- **Location** helps reports about the same place be grouped. Give it only as precisely as is safe for you, or choose `withheld`.
+- **List what you have, don't attach it.** Letters, photos, receipts: say they exist. They stay with you.
+- **No registration is needed.** The statement does not ask for one (`record_id: NONE`).
+- **Location** helps statements about the same place be read together. Give it only as precisely as is safe for you, or choose `withheld`.
 
-### Connecting a report to the power (optional)
+### Connecting a report to the power (later, and not the witness's job)
 
-A registration record shows how a power is built: its limits, its protections, and what can stop it. A witness report shows what the power did to a person. Each makes the other easier to read.
+A registration record shows how a power is built: its limits, its protections, and what can stop it. A statement shows what the power did to a person. Each makes the other easier to read.
 
-The form's optional section 10, "Does this happen to others?", asks what the incident shows about the power in general: a protection or exemption that did not work, a way to challenge it that was not there, a limit that was crossed, or something the institution does that is not written down. If the reporter knows of a registration record, they can name it, the power, and the part the report bears on: a stop path (B5), a requirement row (B4), or a Floor.
+Making that connection is the **assess** job, not the witness's. The statement does not ask which protection failed, which record applies, or which part of it the incident bears on. A lawyer, an oversight body, or anyone the witness asks can do that from the statement, if the witness wants it. If a place to send reports exists in future, the receiver would make the same connection so that statements about one power can be read together (7.5, 7.7).
 
-In v1 nothing is collected, so the connection lives in the report itself. It lets anyone the reporter chooses to share it with, such as a lawyer, an oversight body, or a journalist, see what the incident says about how the power works, not only what happened once. If a place to send reports exists in future, the same answers would let reports about one power be read together (7.5, 7.7).
-
-No one needs a record, or needs to answer section 10, to make a report.
+Witness reports made with the earlier form ([v1, replaced](../02-Forms/previous/02-Witness-Report-v1.md)) may already name a record and a power. They stay valid.
 
 ### Choosing how identified you are
 
@@ -156,14 +167,23 @@ No one needs a record, or needs to answer section 10, to make a report.
 | Pseudonymous | A stable handle | Recommended for most people. You can be followed up, and your reports linked over time |
 | Anonymous | Nothing | Most protection. Less weight, and no follow-up |
 
-An optional **verification phrase** (stored as `verification_hash`) can help link you to a report later without exposing yourself now. It does not independently prove who wrote the report. The form explains how, including how to choose a phrase that can't be guessed.
+To link your statements over time without your real name, use the same made-up name every time. (The earlier form also offered a verification phrase, `verification_hash`. The statement leaves it out.)
 
 ### Where a report goes
 
 - **To an adopting authority:** to its stop-signal channels and its independent checking body, which the authority must keep open and accessible (2.C.2, 2.D.8). A report must never be routed through performance goals, leadership approval, or reputational review (2.D.8).
-- **About any institution:** you keep your own report. You may send it to the institution, its authorizing body, an oversight body, a court, a journalist, or anyone else you choose.
+- **About any institution:** you keep your own statement. Both copies, the private one and the one to share, stay on your own device. Nothing is stored for you. You may send it to the institution, its authorizing body, an oversight body, a court, a journalist, or anyone else you choose.
 
 **Version 1 of the framework provides the form and the checker, but no public intake service.** A private way to send reports, and a public site to read them, are being considered. No host has been chosen and nothing is live. Until one exists, do not rely on any service to receive, store, or publish your report. Reports are **not** filed as GitHub issues or pull requests.
+
+### Ready to be hosted, not hosted yet
+
+The aim is a public place where a registration record and the statements about it sit side by side, so that statements about the same power or place can be read and counted together (7.5, 7.7). Until that place can be run safely, nothing is hosted. The statement is built so that the place can be added later without changing it:
+
+- **A fixed shape.** The copy to share ends with its technical details in the same fields every time, which a computer can read and count.
+- **A stable ID.** Each statement has a `report_id` that does not change, so it can be linked and counted without duplicates.
+- **A link to the record, when known.** `record_id` and `power_id` name the registration record and power the statement concerns. They are optional: the witness can give a record ID if they have one, and whoever receives or links the statement can fill them in later. The registration record lists the statements about each power in B11, so the link runs both ways.
+- **The copy to share is the one that would be held.** The private copy never leaves the witness's device.
 
 You can check a report before sending it with the record checker, `validate_record.py`. It checks the form's fields and values. It does not judge whether a report is true.
 
@@ -245,7 +265,7 @@ Reports can be misused. A coordinated campaign could try to bury a checking body
 
 - **Core Requirements v1:** the binding rules. If this document conflicts with them, the Core Requirements govern.
 - **SCBP-03 — Operations Manual:** Stage 4 (pausing and stopping) and Stage 5 (renewal, including warning signs).
-- **Witness Report form v1:** the form for all five report types.
+- **Witness Statement form v1:** what the witness writes, for every kind of report. It replaced the Witness Report form v1, which stays in `02-Forms/previous/`.
 - **Authority Response form v1:** how an institution answers a registration record.
 - **SCBP-09 — Record Quality Standards:** what makes a record, a new version, or a response acceptable.
 - **Record checker (`validate_record.py`):** checks reports and records for form errors.

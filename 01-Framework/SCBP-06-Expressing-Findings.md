@@ -78,9 +78,9 @@ An institution described in a record may file an **authority response** beside i
 
 ### B.4 Witness reports and stop signals
 
-Anyone may file a witness report, including a stop signal (Witness Report form). For a non-adopting institution, the report is a record its author keeps and may publish; it pauses nothing. For an adopting institution, a stop signal starts pause-then-check (3.C.3; Operations Manual, Stage 4). SCBP-08 (Witness Reports and Stop Signals) explains how reports, stop signals, and the people's path (3.E.5) work together.
+Anyone may write a witness statement (Witness Statement form). Whoever receives it decides whether it is a stop signal. For a non-adopting institution, the report is a record its author keeps and may publish; it pauses nothing. For an adopting institution, a stop signal starts pause-then-check (3.C.3; Operations Manual, Stage 4). SCBP-08 (Witness Reports and Stop Signals) explains how reports, stop signals, and the people's path (3.E.5) work together.
 
-v1 has no place to file reports. How reports would be received and counted is part of the [planned public register](../04-Registry/README.md#the-public-register-planned). No host has been chosen and nothing is live.
+Reports are not filed anywhere yet. How reports would be received and counted is part of the [planned public register](../04-Registry/README.md#the-public-register-planned). No host has been chosen and nothing is live.
 
 ---
 

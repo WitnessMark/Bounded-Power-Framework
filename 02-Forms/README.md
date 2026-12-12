@@ -2,7 +2,7 @@
 
 *v1 · 2026-11-05 · Published for independent review · Not adopted · For use with the Core Requirements ([SCBP-04](../01-Framework/SCBP-04-Core-Requirements.md))*
 
-**Something happened to you?** Start with the plain [Witness Report Guide](../00-Reading/1-Something-Happened/Witness-Report-Guide.md) or the [AI Witness Interview Bundle](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md). **Recording an institution?** Start with the [Citizen Inquiry Guide](../00-Reading/2-Examine-an-Institution/Inquiry-Guide.md). You don't need anything else on this page.
+**Something happened to you?** Start with the [web form](https://witnessmark.org/witness-report/), the plain [Witness Statement Guide](../00-Reading/1-Something-Happened/Witness-Report-Guide.md) or the [AI Witness Interview Bundle](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md). **Recording an institution?** Start with the [Citizen Inquiry Guide](../00-Reading/2-Examine-an-Institution/Inquiry-Guide.md). You don't need anything else on this page.
 
 These are the tools for describing an institution and its powers, and comparing each power with the Core Requirements.
 
@@ -11,12 +11,12 @@ These are the tools for describing an institution and its powers, and comparing 
 | File | What it is | Version |
 |---|---|---|
 | [`01-Registration.md`](01-Registration.md) | Registration form. Records the institution, then each of its powers, and compares each power with the Core Requirements | v1.3 |
-| [`02-Witness-Report.md`](02-Witness-Report.md) | Witness report form: incidents, stop signals, challenges, change requests, review petitions | v1 |
+| [`02-Witness-Statement.md`](02-Witness-Statement.md) | Witness statement: one page, in the witness's own words. Covers every kind of report; the receiver sorts it | v1 |
 | [`03-Authority-Response.md`](03-Authority-Response.md) | Authority response form. An institution's answer, filed beside a record, never replacing it | v1 |
 | [`VOCAB.yml`](VOCAB.yml) | Shared word lists used by the forms, the bundle, and the checker | v1 |
-| [`validate_record.py`](validate_record.py) | Checker for records, reports, and responses | v1.2 |
+| [`validate_record.py`](validate_record.py) | Checker for records, statements, reports, and responses | v1.3 |
 | [`AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md) (in `00-Reading/`) | AI registration bundle: one file to give an AI assistant. Built from `bundle-core.md`, the registration form, the vocabulary, and the Core Requirements | v1.3 |
-| [`AI-Witness-Interview-Bundle.md`](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md) (in `00-Reading/`) | AI witness interview bundle: one file that turns an AI chat into an interviewer and produces a witness report | v1 |
+| [`AI-Witness-Interview-Bundle.md`](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md) (in `00-Reading/`) | AI witness interview bundle: one file that turns an AI chat into a short interviewer and produces a witness statement | v2 |
 | [`bundle-core.md`](bundle-core.md), [`build_bundle.py`](build_bundle.py) | The bundle's own text, and the script that assembles the bundle | — |
 | [`tests/`](tests/) | Fictional test files for the checker, and `run_tests.py`, which confirms that each `TEST-GOOD-` file passes and each `TEST-BAD-` file fails | — |
 | [`Validator-Coverage-Matrix.md`](Validator-Coverage-Matrix.md) | Which checks the checker makes, and which only a person can make | — |

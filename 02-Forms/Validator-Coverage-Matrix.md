@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker `02-Forms/validate_record.py` v1.2 · Registration form v1.3 · Witness Report form v1 · Authority Response form v1 · Vocabulary v1 · 2026-12-12 · Draft*
+*For checker `02-Forms/validate_record.py` v1.3 · Registration form v1.3 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1 · 2026-12-12 · Draft*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -63,6 +63,10 @@ The checker prints three kinds of line:
 | Responsibility | Checker | Person |
 |---|---|---|
 | Required fields, ID format, versions, vocabulary values, dates | ERROR | |
+| Witness statement (`form: witness-statement`): the fields a statement carries (report ID, institution, dates, location, how it is signed, status); `record_id` and `power_id` optional | ERROR | |
+| Witness statement: a `report_type` or `stop_signal_basis` other than NONE | WARN | The receiver sorts statements; the witness does not choose |
+| Witness statement: numbers without a source tag | | ✓ (the whole statement is the witness's own account) |
+| Witness report (v1): `report_type`, `record_id` and `power_id` present | ERROR | |
 | Witness report: coordinates in range; withheld location has no coordinates; a stop signal states its basis | ERROR | |
 | Witness report: `verification_hash` is NONE or a 64-character SHA-256 code, never the phrase itself | ERROR | |
 | Witness report: `record_id` is NONE or shaped like a registration ID; `power_id` is UNKNOWN or P1, P2…; a power is not named without a record | ERROR | |

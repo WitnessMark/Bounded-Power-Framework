@@ -318,7 +318,7 @@ These standards change only by a new published version, with a version number, a
 - **Core Requirements v1:** the binding rules. If this document conflicts with them, the Core Requirements govern.
 - **SCBP-03 — Operations Manual:** Stage 0 (observed records) and Stage 1 (authorization records).
 - **SCBP-08 — Witness Reports and Stop Signals:** witness reports, stop signals, challenges, and review petitions.
-- **Forms:** Registration form v1, Witness Report form v1, Authority Response form v1, vocabulary v1.
+- **Forms:** Registration form v1, Witness Statement form v1 (Witness Report form v1 still read), Authority Response form v1, vocabulary v1.
 - **Record checker:** `validate_record.py`.
 - **Worked examples** and their guide, `Contributor-Guide.md`.
 
