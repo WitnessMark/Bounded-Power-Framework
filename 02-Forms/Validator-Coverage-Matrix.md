@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker `02-Forms/validate_record.py` v1.3 · Registration form v1.4 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1 · 2026-12-12 · Draft*
+*For checker `02-Forms/validate_record.py` v1.3 · Registration form v1.5 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1 · 2026-12-12 · Draft*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 

@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.4 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1*
+*Bundle v1.5 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.1*
 
 ---
 
@@ -113,11 +113,11 @@ For each source, record in Part C:
 - **The Floors protect people, not organizations.** An organization may invoke due process (2.D.5) and no other Floor (Definitions: Person). If the power falls mainly on companies or governments, say so in a note above the B6 table, and answer the other Floors for the people the power reaches: individuals it penalizes, workers, residents, and non-participants.
 - **Ecological Floor.** A yes needs two things, each with a source: a specific irreversible ecological threshold (Definitions), and independently reproducible evidence, from a source independent of the institution such as an official or peer-reviewed scientific assessment, that the power authorizes, causes, or accumulates toward it. 2.A.1 bars all three, so a power that permits other people's pumping, mining or discharge counts. If you can't establish both, answer UNKNOWN and say what evidence would decide it. Don't answer no only because the power is meant to protect the environment.
   - The Definitions name kinds of threshold: species extinction, climate tipping points, the loss of an aquifer or living soil, and persistent toxins. The specific threshold for this case needs its own independent source, such as a species' listed status or an official or peer-reviewed assessment that defines the point of loss.
-  - For a stock that does not renew on human timescales, such as fossil groundwater, give the independent evidence of net depletion and of recharge. If no independent source defines the point at which the resource counts as lost, answer UNKNOWN and say so.
+  - For a resource that does not renew within human planning horizons, such as fossil groundwater, any net depletion counts as accumulation toward its loss (Definitions). Give the independent evidence of use and of recharge. Net depletion with an independent source is a yes. Where people depend on the resource for drinking water, depletion is permitted only during a transition to use at or below recharge, fixed in advance and limited in time: if such a transition exists, describe it and its end date in the cell. If no independent source gives recharge, answer UNKNOWN and say so.
 - **Rows added in form v1.3.** The Force row now applies to every power, not only powers that use force: any power can torture, treat people cruelly, or cause irreversible bodily harm, for example through jail conditions. The Cognitive integrity row (2.D.4) is usually not_applicable with a reason; answer it for powers that use interrogation, isolation, psychological pressure, or persuasive design at scale.
 - **B7 to B10 prompts.** These carry the rules that have no B4 row of their own: growth (3.B.1), dependency (3.B.7), patterns of Floor violations (3.D.5), trading harms (3.A.12), bypassed safeguards (5.7), self-interpretation (7.3), and restraint that rests on one person (1.2). Answer each one with a source, or write UNKNOWN. Where an answer bears on a B4 row's Required cell, use it in that row too: growth beyond the grant belongs in Evasion; self-interpretation belongs in Authorization.
 - **Confinement timing (2.D.3(b)).** Count the 48 hours in clock hours from arrest, including nights, weekends and holidays. A rule that excludes days can exceed 48 hours: say so. A probable-cause review on paper, without the person, is not being brought "before an independent judicial officer", who decides after hearing the person (Definitions).
-- **Jail as a sanction (2.D.3(c)).** The test turns on whether an offense risks only the person. If the rules allow jail for an offense, or for not paying a fine, without distinguishing, answer no if any offense within the power's reach risks only the person, and name it. Otherwise answer UNKNOWN. If the rules allow jail for nonpayment that is not willful, say so in the cell.
+- **Confinement after a finding (2.D.3(c)).** Answer no, and name the rule, if the rules allow confinement for any of these: an offense that risks only the person; failure or inability to pay any amount, including as contempt; breaching a sanction for conduct that could not be met with confinement; or a term extended on a prediction. For conduct that harmed only property, funds or the course of justice, confinement other than home confinement with monitoring needs a judicial officer's finding, on specific facts, that nothing less would stop the harm: if the rules allow it without that finding, answer no. If the rules don't say, answer UNKNOWN.
 
 **Step 8. Fill the front matter.**
 - `prepared_by: ai_assisted`
@@ -173,7 +173,7 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 ## What to look for, by kind of institution
 
 - **Police, parking, code enforcement, fines:**
-  - Does the institution's revenue depend on how much it enforces? That is a capture risk (3.B.6). State it plainly in B8, with the share of revenue the institution or its controlling body keeps.
+  - Does the institution's revenue depend on how much it enforces? Neither the institution nor a body that controls it may keep the proceeds of penalties its own powers impose (3.B.6). State plainly in B8 what share it or its controlling body keeps. Restitution paid to harmed people does not count.
   - Do fees exceed the cost of what is provided (Definitions: Economic extraction)?
   - Do fees grow when people can't pay (2.B.2)?
   - How is force authorized and reviewed (2.D.1)?
@@ -184,7 +184,7 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
   - Use published comparison rates where they exist.
   - Coverage denial is a direct power.
 - **Jails, prisons, detention:** cover:
-  - the grounds for holding people, and the 48-hour judicial check (2.D.3). No one may be held before trial on a charge that cannot be punished by confinement, and no one may be jailed as a sanction for conduct that risks only themself (or for not paying a fine imposed for it);
+  - the grounds for holding people, and the 48-hour judicial check (2.D.3). No one may be held before trial on a charge for which confinement is not permitted, or confined for conduct that risks only themself, for failure to pay any amount, or for harm only to property, funds or a proceeding beyond home confinement with monitoring unless a judicial officer finds nothing less would stop the harm;
   - fees and commissary prices (economic extraction);
   - force;
   - deaths and medical care;
@@ -220,7 +220,7 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX C — Core Requirements v1
+# APPENDIX C — Core Requirements v1.1
 *Reference. Use it to fill the "Required" column and the Floor questions. Rule numbers like 3.A.5 refer to this text.*
 
 {{CORE}}

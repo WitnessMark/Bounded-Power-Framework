@@ -29,6 +29,7 @@ Examinations of the framework, made at a particular time. They are evaluations, 
 - **[Canonical Text Standard](03-Maintainer-Resources/Canonical-Text-Standard.md).** The file format rules that keep fingerprints stable.
 - **[Findability](03-Maintainer-Resources/Findability.md).** How the project stays discoverable and checkable without constant promotion or the maintainer's presence.
 - **[Core, Form and Bundle Crosswalk](03-Maintainer-Resources/Core-Form-Bundle-Crosswalk.md).** Where each Core Requirement is captured in the registration form and the AI Registration Bundle, and what was missing before form and bundle v1.3.
+- **[Core Requirements v1.1: Change Statement](03-Maintainer-Resources/Core-v1.1-Change-Statement.md).** Each change from v1 to v1.1, its reason, and where every v1 protection now sits, for the independent check under rule 6.6.
 - **[Writing Style](03-Maintainer-Resources/Writing-Style.md).** The voice of the reading material, drawn from BPF Reasoning, and how to use it with an AI assistant.
 
 ## Supporting data — [`04-Supporting-Data/`](04-Supporting-Data/)
