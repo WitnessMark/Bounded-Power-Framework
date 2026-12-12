@@ -24,6 +24,23 @@ The gaps file's `Coverage` column says how the Core Requirements treat the mecha
 
 `BPF_Rules` lists the rule numbers that apply, separated by "; ".
 
+### Companion lists: when checks worked
+
+Two companion files use the same columns as the harms lists above, but record the opposite: cases where a check on power (a court, legislature, election, the press, a whistleblower, an official who refused an order, civil society, or a regulator) stopped or prevented harm. They are a counterweight to the harms lists, not a claim that these checks work reliably.
+
+- `Major-US-Authority-Checks-1933-2020.csv`: 31 US cases. `Authority` is the authority whose action was checked; `Structural_Note` says which check worked and how. One category, `Governance`, is added for checks between branches of government.
+- `Major-World-Structural-Safeguards-1962-2024.csv`: 18 cases from around the world. The columns keep their names but are read this way:
+  - `authority`: the authority whose action was checked or averted.
+  - `decision_type`: the kind of check that worked.
+  - `harm_category`: the harm averted, stopped or reversed.
+  - `affected_population` and `estimated_people_affected`: the people protected.
+  - `duration_years`: how long the harm ran before it was stopped (0 if averted outright).
+  - `reversibility`: whether the check's outcome held.
+  - `repair_attempted` and `repair_status`: whether the check was written into lasting rules, and which.
+  - `mechanism_of_harm`: how the check worked.
+
+Many of these checks were partial or came late, and harm had often already been done; descriptions say so where it matters.
+
 ## Limits
 
 - **Mostly US, and selective.** The cases were chosen as widely reported examples, not as a complete or balanced sample.
@@ -34,6 +51,7 @@ The gaps file's `Coverage` column says how the Core Requirements treat the mecha
 ## Sources
 
 - `Major-World-Structural-Harms-1883-2021.csv` has a `sources` column.
+- The two companion lists cite one or two public sources per row in the same "Title (Publisher) <URL>" form. They were assembled with AI assistance and have not yet been checked row by row against their sources.
 - `Major-US-Authority-Harms-1900-2026.csv` and `Present-Day-Structural-Gaps-2026.csv` each have a `Sources` column. Every row cites one or two public sources (mostly government or court documents, official archives, Britannica, or major news organizations), in the form "Title (Publisher) <URL>", with two sources separated by " ; ". Descriptions were checked against those sources and compressed; before quoting a figure, read the cited original. Recent cases are described in neutral terms, and some may still be in litigation.
 
 To report an error, see [TERMS](../../TERMS.md).
