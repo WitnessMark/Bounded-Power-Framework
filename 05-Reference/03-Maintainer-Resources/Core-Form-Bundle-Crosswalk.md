@@ -208,7 +208,7 @@ In form and bundle v1.3, every rule that a record can capture has a place.
 
 - Every rule number cited in the form, the bundle text, the vocabulary and the checker exists in Core Requirements v1. None is misnumbered.
 - BPF Reasoning says the Core has 101 numbered rules. It does.
-- **Not fixed here:** the Operations Manual's Stage 0 (SCBP-03, Steps 0.3 and 0.3a), which the form was built from, still asks whether a power "causes or accumulates toward" an ecological threshold (the Core and the form say "authorize, cause, or accumulate"), and its Floor list lacks 2.D.2, 2.D.4 and 2.D.6 to 2.D.8. It needs the same update as the form.
+- **Fixed alongside:** the Operations Manual (SCBP-03, now v1.1). Its Stage 0, which the form was built from, now matches form v1.3: the ecological wording ("authorize, cause, or accumulate"), the Floor list (adding 2.D.2, 2.D.4 and 2.D.6 to 2.D.8), and the rules each row covers. Stage 1 gains 3.A.12 (no trading of harms) and 3.A.3 (oversight bodies and their substitutes).
 - **Not fixed here:** comments in `VOCAB.yml` give the Data limits row as 2.D.12 to 2.D.14 and the Visibility row as 3.B.9. The form now also cites 7.6, 5.3, 7.4 and 7.5. The comments are not read by any tool; they can be updated with the next vocabulary version.
 
 ## Core against BPF Reasoning
