@@ -186,6 +186,7 @@ Each "Observed" cell holds a `value [S#]`, **UNKNOWN**, or **NONE EXISTS**. "Req
 How findings work:
 - **NONE EXISTS** for a required item means **not conforming**.
 - **UNKNOWN** means **compliance not demonstrated**, which is not proof of a violation.
+- **Maximum term** needs a set date on which the power stops unless affirmatively renewed (3.E.1). A required periodic review, an officeholder's term, a funding cycle, or a sunset that ends the power only if someone votes to end it is not an expiry date.
 - **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
 - **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1`.
 - **Causation Ladder:** a finding needs tier 5 or stronger, meaning tiers 1 to 5. Tier 1 is the strongest.
