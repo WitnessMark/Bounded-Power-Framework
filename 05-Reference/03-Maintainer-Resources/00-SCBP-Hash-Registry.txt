@@ -9,7 +9,7 @@ f9c338a6cf763e44e2e28e89ae38e1f8c07377eb61414dafdbec05d541e6aff1  00-Reading/1-S
 3c00582a2489fe60b7312121ef39bb28ecb983b1e2af1f1688caf395acd1127a  00-Reading/1-Something-Happened/Bill-of-Rights-Crosswalk.md
 1e56c00412aa5770b63212be25bf17754a8659d314b66c7dc9c42317910c3255  00-Reading/1-Something-Happened/What-You-Can-Do.md
 047ba45f9382f998d4fc25c78bba8e66deb1b639fae08dbc9fa4a66238655046  00-Reading/1-Something-Happened/Witness-Report-Guide.md
-a7edda15bf18e0d7f31c07ffceba7ae7b2ddcf1139e3c63dd6a34daab3015b64  00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md
+bab1043829c78a5ab72ac018dff04ecd9492b95c2f3b11f53b9db4df2ebc89d7  00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md
 4780e769b76a22e81b32c4719d0d8f9d31f41070ee787776f69d7d3afdaf4293  00-Reading/2-Examine-an-Institution/Inquiry-Guide.md
 c1ea0ec4586f03a007741bb5f3eb0476c300377094c3744f0c892a04f3a13df4  00-Reading/3-Understand-the-Framework/BPF-Reasoning.md
 451bbe4aaa8a47f270340f9dc0a291f48905068ccd86ffa22d4cedf14b0af3d5  00-Reading/3-Understand-the-Framework/FAQ.md
@@ -26,14 +26,14 @@ c4b6a884d02e0592fef0c990551cb1861e5e5c0342718229ca3ec07c216eb178  01-Framework/S
 701b3936b7838914da9a3b33fa00a400145d1762f691ad32df66a46b9980d017  01-Framework/SCBP-07-Integration-and-Adversarial-Testing.md
 3b1661b26f0062d47d57d089b2e51f7d0b9d61f6049d5235fa2e3c331b431ad8  01-Framework/SCBP-08-Witness-Reports-and-Stop-Signals.md
 0e78c7990b2fbdc31dbb93ca525da202a15ddc402c81e3b7b8185398247e899a  01-Framework/SCBP-09-Record-Quality-Standards.md
-9ffeda019e04244385f8098ae43796fce46365cf0e976ecd85b8a8681bdcec87  02-Forms/01-Registration.md
+c5356e87edb09b27cfd8800f88d7324eb8be77846640623b7e8012217b666054  02-Forms/01-Registration.md
 928b15c043704fb5fb8464c8f94f16ec46116fb7368731e1d2ba1f3e89060b9a  02-Forms/02-Witness-Statement.md
 d307504f6c37caf32724854569cb875c724bdf48620e594bea66e7105aa10758  02-Forms/03-Authority-Response.md
-49572119af2b529da33a7347e0c2569d9d9a4df6e24f704c4752e8b11b1a848a  02-Forms/README.md
+302794f5cd381fcb89438ab9a26b922fbdc0b3edbb03ae1b6ce1a0b8f401b19c  02-Forms/README.md
 ea678a28b8d72859cf2fe28a813e31909e10fb14b29de3b654697a102bdac7b1  02-Forms/VOCAB.yml
-7cb23571b2f678abb3d1b40cc997a54dc0a62a2ec0f49ff4a95c70c2e5d978c4  02-Forms/Validator-Coverage-Matrix.md
+cd10f27074ffa0206bfaff16efd12119769f60a79167f93980cce6962ae62fac  02-Forms/Validator-Coverage-Matrix.md
 f2186067752d1e1ed76d12e91b80e9c5b7b910b3b6e9141d3a79044799408786  02-Forms/build_bundle.py
-0e7143024ef1718208856b0a93f4bae4cb3c2633bb32e75da38359e048a18930  02-Forms/bundle-core.md
+9215aa2d6c5736e8acb5efabbc70a59987f0dff55ed691e980e4437e33d40e59  02-Forms/bundle-core.md
 156e05d2d769e161d508e095ace125740598c2280a6d43757deac313997b5bd4  02-Forms/previous/02-Witness-Report-v1.md
 d00e8d157d51ce6678cb9b1b3d6622250a8b889eb19a391da3d16857326168a4  02-Forms/tests/SCBP-WR-EXLIB-XX-2026-10-01.md
 ebd97eb1ea415d8d620f0dbcf998174f4bc3684be38aba97481574e0046ec4f4  02-Forms/tests/TEST-BAD-CASE-UNSOURCED.md
