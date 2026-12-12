@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.3 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1*
+*Bundle v1.4 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1*
 
 ---
 
@@ -11,7 +11,7 @@ This file is for an AI assistant. Only this section is meant for people.
 1. **Attach this file** to a new conversation in an AI assistant (Claude, ChatGPT or Gemini).
 2. **Name the institution and where it is**, for example "the county jail in [county], [state]" or "the credit bureau that holds my file", and send.
 3. **Choose the powers.** The AI lists what the institution can do to people, such as arresting, fining, collecting data or deciding benefits, and asks which to record: one, a few, or all.
-4. **Read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts.
+4. **Read the short summary first.** Before handing over the record, the AI describes the power in a few plain sentences. The record itself opens with *At a glance*; the block of settings at the very top is for the checker and can be skipped. Then **read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts.
 5. **Work through the checking list** at the end: each source the AI could not read in full, with its link and what to look for. A record with unchecked sources is a draft.
 6. *The record belongs to its author,* who decides whether and where to publish it and answers for what is published.
 
@@ -125,11 +125,13 @@ For each source, record in Part C:
 - `bundle: {version: {{BUNDLE_VERSION}}, date: {{BUNDLE_DATE}}}`
 - `prepared_date` and `sources_checked_date`: today
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
+- Leave out the template's `#` comment lines. The finished front matter holds only the fields and their values.
 - `record_id: SCBP-REG-NNNN-{SUFFIX}`. Leave NNNN as written. SUFFIX is a short uppercase tag for the institution plus an optional place tag the person chooses, such as `CITYPD-XX`. Use a short generic tag; don't add a real place code unless the person asks for one.
 
 **Step 9. Self-check before you hand it over.**
 - [ ] Search your draft for every digit. Each number either has an `[S#]` tag or is a rule reference (like 3.A.5), a power ID, or list numbering.
 - [ ] Every `[S#]` appears in Part C, and every Part C source is cited.
+- [ ] *At a glance* is filled in, in words, with no numbers and no rule numbers, and it agrees with the findings below it.
 - [ ] No Part E. No commitment boxes ticked.
 - [ ] Every listed power has its own "## Power P# — …" section with B1–B10. Use the template's headings exactly: `## PART A`, `## Power P1 — …`, `## PART C`, `## PART D`.
 - [ ] Every finding value matches the vocabulary.
@@ -138,9 +140,12 @@ For each source, record in Part C:
 - [ ] Tone: no loaded words, and no bold text used for emphasis.
 - [ ] If you can run Python, run `validate_record.py` on the file and fix every ERROR.
 
-**Step 10. Hand it over.** Give the person the file, or the full text with the file name to save it under if you can't make files. Leave the Part D boxes **unticked**: they are the person's own statements. Ask the person to read each one and tick it only if it is true. Then give a short plain summary:
+**Step 10. Hand it over.**
+
+First, before the file, give the person a short spoken summary of the power: three to five plain sentences, the kind that could be said aloud in under a minute. Say what the power is and what it can do to people, the finding that matters most, and the main thing that is still unknown. Use no rule numbers, no field names and no finding codes. Write "nothing outside the institution can stop this power", not "stop_paths: not_conforming". Describe structure, not motives (see Tone).
+
+Then give the person the file, or the full text with the file name to save it under if you can't make files. Tell them that the record opens with *At a glance*, and that the block of settings above it is for the checker. Leave the Part D boxes **unticked**: they are the person's own statements. Ask the person to read each one and tick it only if it is true. Then list:
 - which powers you recorded;
-- the three most important findings;
 - what is UNKNOWN and why;
 - which sources you could not verify.
 
