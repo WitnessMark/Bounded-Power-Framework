@@ -1,4 +1,6 @@
-# Witness Report Form
+# Witness Report Form (v1, replaced)
+
+> **Replaced on 2026-12-12 by the [Witness Statement form](../02-Witness-Statement.md).** Kept so that witness reports made with this form can still be read. New statements use the Witness Statement form.
 
 *Form v1 · 2026-11-05 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
 
@@ -8,7 +10,7 @@ If an institution did something, failed to do something, or threatened to do som
 
 A witness report is a dated, written record of what an institution did, failed to do, or threatened to do. Use it for any of these:
 
-> **v1 has no place to file this.** Saving the form creates a dated file on your device, nothing more. Nobody receives it, publishes it, or answers it unless you choose to send it to someone. Most people should start with the plain [Witness Report Guide](../00-Reading/1-Something-Happened/Witness-Report-Guide.md) or the [AI witness interview](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md); this page is the technical form.
+> **v1 has no place to file this.** Saving the form creates a dated file on your device, nothing more. Nobody receives it, publishes it, or answers it unless you choose to send it to someone. Most people should start with the plain [Witness Report Guide](../../00-Reading/1-Something-Happened/Witness-Report-Guide.md) or the [AI witness interview](../../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md); this page is the technical form.
 
 | Report type | Use it when… | Core rule |
 |---|---|---|

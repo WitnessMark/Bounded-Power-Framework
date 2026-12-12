@@ -28,11 +28,11 @@ The first step is a **witness report**: a dated account, in the person's own wor
 
 There are three ways to make one:
 
-- **[Witness report web form](https://witnessmark.org/witness-report/).** A page that asks the questions one step at a time and assembles the report inside the browser. Nothing on it is sent anywhere.
-- **[AI Witness Interview](1-Something-Happened/AI-Witness-Interview-Bundle.md).** An AI assistant listens to what happened, asks only about what is missing, and assembles the report. It takes about twenty minutes.
-- **[Witness Report Guide](1-Something-Happened/Witness-Report-Guide.md).** The same report, written by hand, with each part explained.
+- **[Witness report web form](https://witnessmark.org/witness-report/).** A page that asks a few plain questions one step at a time and writes a one-page witness statement inside the browser. Nothing on it is sent anywhere.
+- **[AI Witness Interview](1-Something-Happened/AI-Witness-Interview-Bundle.md).** An AI assistant listens to what happened, asks only about what is missing, and writes the statement. It takes about ten minutes.
+- **[Witness Statement Guide](1-Something-Happened/Witness-Report-Guide.md).** The same statement, written by hand, with each part explained.
 
-*The report belongs to the person who makes it.* Nothing is sent to this project or anywhere else. Whether to share it, and with whom, is that person's decision.
+*The statement belongs to the person who makes it, and stays on their own device.* Nothing is sent to this project or anywhere else. Whether to share it, and with whom, is that person's decision.
 
 [What You Can Do](1-Something-Happened/What-You-Can-Do.md) sets out the usual next steps in the United States: complaints, public-records requests, oversight bodies, courts, and their deadlines. [Your Rights and the Core Requirements](1-Something-Happened/Bill-of-Rights-Crosswalk.md) compares the framework with the Bill of Rights.
 

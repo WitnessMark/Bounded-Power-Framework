@@ -16,7 +16,7 @@ The Core Requirements apply to an existing institution without replacing it. The
 | An institution adopts the Core Requirements | Every existing power is authorized within 12 months, or on an approved schedule of up to 3 years | Core 7.1; Operations Manual, Step 1.11 |
 | A new power is created by an adopting institution | Authorized separately, by an independent body, before it operates | Core 3.A.1, 3.A.2; Operations Manual, Stage 1 |
 | An authorized power operates | Monitoring, stop signals, pauses and stops | Operations Manual, Stages 2–4 |
-| People report harm, signal a stop, or petition for review | Witness Report form; pause-then-check for adopting institutions | Core 3.C.3, 3.E.5; SCBP-08 |
+| People report harm, signal a stop, or petition for review | Witness Statement form; pause-then-check for adopting institutions | Core 3.C.3, 3.E.5; SCBP-08 |
 | Its term ends | Renewal as a new decision, or expiry | Operations Manual, Stages 5–6 |
 | Findings are expressed and published | Fixed vocabulary; no silent replacement | SCBP-05; SCBP-06 |
 

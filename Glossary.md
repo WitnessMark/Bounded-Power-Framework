@@ -179,7 +179,10 @@ A structured record of one institution and its powers, made with the registratio
 A record of a **fictional** institution, showing how the framework applies to a kind of institution. Names, places, and figures are illustrative. v1 publishes worked examples, not records of real institutions. See `03-Examples/`.
 
 ### Witness report
-A structured report of something an institution did, failed to do, or threatened to do. One form covers incidents, stop signals, challenges, change requests, and review petitions. A registration record shows how a power is built; a witness report shows what it did to someone. A report can optionally say what the incident shows about the power, and name the part of a registration record it bears on.
+Any report of something an institution did, failed to do, or threatened to do. Whoever receives it sorts it into one of five kinds: an incident, a stop signal, a challenge, a change request, or a review petition (SCBP-08). The witness does not choose. A registration record shows how a power is built; a witness report shows what it did to someone. Reports made with the earlier Witness Report form v1 stay valid.
+
+### Witness statement
+What the witness writes: one page, in their own words, about what happened, what it did to them, and what they want to happen. It is the witness's part of a report, and nothing more is asked of them. It is kept in two copies, a private one and one to share, both on the witness's own device. See `02-Forms/02-Witness-Statement.md`.
 
 ### Authority response
 An institution's answer to a record about it: a correction, added information, a disagreement, a notice of change (`change_notice`), or a notice of formal adoption (`adoption_notice`). It is filed beside the record and **never replaces it**. Readers see both.
