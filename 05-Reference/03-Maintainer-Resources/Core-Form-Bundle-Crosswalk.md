@@ -221,6 +221,40 @@ Neither needs a change if both are intended. They are listed so the choice is vi
 
 ## Core changes to consider (6.6)
 
-These are not made here. Each would go through 6.6 as a deliberate change.
-1. **Confinement as a sanction (2.D.3(c)).** The Core permits confinement "as a sanction for past conduct". The author's stance is that confinement exists to stop harm to others, not to punish. Two related questions from the stress tests (jail for inability to pay; fossil groundwater) are set out in the stress-test feedback.
-2. **Conflicts of interest, secrecy limits, and self-funding.** The Present-Day Structural Gaps dataset found these not fully covered by the Core.
+These are proposals only. None is made here. Each would go through 6.6 as a deliberate change, stated separately with its reasons and independently reviewed. Each is written to work in both uses: a public finding about an authority today, and a binding rule for an authority that adopts the framework later.
+
+### C1. Inability to pay is never a ground for confinement (2.D.3)
+
+**Gap.** 2.D.3(c) bars jail for failing to pay a fine only where the underlying conduct risked the person alone. A person fined for conduct that risked others can still be jailed for being unable to pay. A Missouri court rule allows this (stress-test run on a municipal court).
+
+**Proposed sentence, added to the closing paragraph of 2.D.3:** "Failure or inability to pay a fine, fee or cost is never a ground for confinement."
+
+**Why it fits.** Jailing someone because they cannot pay stops no harm to anyone. It also closes a path around 2.B.2 (no escalating obligations). **Effect:** an assessor can mark such a rule not_conforming today; an adopting authority is bound by it.
+
+### C2. Net depletion of a non-renewing resource counts toward its loss (Definitions)
+
+**Gap.** "Irreversible ecological threshold" names "the loss of an aquifer", but not when a resource that does not recharge counts as heading toward loss. In the High Plains Water District run, the Ecological Floor stayed UNKNOWN despite strong independent evidence of planned drawdown.
+
+**Proposed sentence, added to the definition:** "For a resource that does not renew within human planning horizons, such as fossil groundwater, any net depletion accumulates toward its loss."
+
+**Companion rule.** Where people depend on such a resource for drinking water, a defined, time-limited transition to use at or below recharge, so that no one is pushed beneath the Economic Floor. The transition's design belongs with the economic branch (ECON-05); the Core sentence only needs to say that the transition is time-limited and confined to essential drinking water.
+
+**Effect:** an assessor can measure depletion against independent recharge data now; an adopting authority must keep use at or below recharge after the transition.
+
+### C3. Confinement stops harm; it does not punish (2.D.3(c) and related wording)
+
+**The tension.** The author's stance is that confinement exists to stop a person who hurt others from hurting others, not to punish. 2.D.3(c) permits confinement "as a sanction for past conduct", and the Core uses "punish", "punishment" or "sanction" in 2.C.3, 2.D.1, 2.D.3, 2.D.5, 2.D.9, 2.D.12, 2.D.14 and 2.D.16, and in the Accountability record definition.
+
+**The trap in a simple reframe.** If (c) were rewritten as "to stop future harm", its justification would become a prediction about the person. The Core forbids that elsewhere in 2.D.3: "a prediction about future conduct is not a justification at all", and a risk score never alone justifies confinement. A purely forward-looking ground would also have no natural end, which invites indefinite detention. The past-conduct trigger and a fixed, proportionate term are what keep (c) small and stoppable.
+
+**Recommended reframe.** Keep the trigger and the limits. Change the stated purpose, and add one line on conditions:
+- (c) "to stop further harm by a person found, with due process (2.D.5), to have committed conduct that rules published in advance defined as an offense, where the conduct harmed, or created a direct risk of harm to, [the existing list]; for a term fixed when it is imposed and proportionate to the conduct, never extended by a prediction of future conduct."
+- "Confinement under (c) is not punishment. It restricts liberty and nothing more: its conditions may not add pain, humiliation, isolation, or loss of contact beyond what confinement itself requires (2.D.1)."
+
+**Knock-on wording.** 2.D.1 ("execute any person as punishment", "pain as punishment") and 2.D.9 ("punish ... expression") already prohibit punishment and should stay as they are. 2.D.5's guarantees against retroactive and double punishment should keep their force; "punished" there could read "confined or sanctioned". The other uses of "sanction" (2.C.3, 2.D.14, 2.D.16, the Accountability record definition) cover fines and listings as well as confinement, and can stay.
+
+**A question only the author can answer.** The list in (c) includes harm to property, to funds (including public funds), and to the course of justice in a proceeding, not only harm to people. Under "we lock people up who hurt others to stop them hurting others", should conduct that harmed only property or funds still be able to lead to confinement, or only to other sanctions?
+
+### C4. Gaps from the Present-Day Structural Gaps dataset
+
+Conflicts of interest of the people who exercise a power, time limits and independent review for secrecy, and an authority keeping the penalties it collects were found not fully covered by the Core. Suggested rule wording is in that dataset's thread. They belong in the same 6.6 change if adopted.
