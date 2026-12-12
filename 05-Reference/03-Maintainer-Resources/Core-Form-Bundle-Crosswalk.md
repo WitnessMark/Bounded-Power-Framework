@@ -253,7 +253,10 @@ These are proposals only. None is made here. Each would go through 6.6 as a deli
 
 **Knock-on wording.** 2.D.1 ("execute any person as punishment", "pain as punishment") and 2.D.9 ("punish ... expression") already prohibit punishment and should stay as they are. 2.D.5's guarantees against retroactive and double punishment should keep their force; "punished" there could read "confined or sanctioned". The other uses of "sanction" (2.C.3, 2.D.14, 2.D.16, the Accountability record definition) cover fines and listings as well as confinement, and can stay.
 
-**A question only the author can answer.** The list in (c) includes harm to property, to funds (including public funds), and to the course of justice in a proceeding, not only harm to people. Under "we lock people up who hurt others to stop them hurting others", should conduct that harmed only property or funds still be able to lead to confinement, or only to other sanctions?
+**Harm to property, funds or a proceeding (author's answer).** The list in (c) includes harm to property, to funds (including public funds), and to the course of justice in a proceeding, not only harm to people. The author's position: such conduct is answered by restitution, supervision, and removal of the access used to cause the harm. Where confinement is needed, it is home confinement with monitoring. Incarceration is permitted only where nothing short of it would stop the harm from continuing. Proposed wording, added after (c):
+- "Where the conduct harmed or risked only property, funds, or the course of justice, the response is restitution, supervision, and removal of the access used to cause the harm. Confinement for such conduct is limited to home confinement with monitoring, and incarceration is permitted only on an individualized finding, by an independent judicial officer, that no measure short of it would stop the harm from continuing."
+
+The finding rests on specific facts that the harm is continuing, not on a prediction, so it stays consistent with the rest of 2.D.3. For a person who cannot pay restitution, C1 and 2.B.2 still apply.
 
 ### C4. Gaps from the Present-Day Structural Gaps dataset
 
