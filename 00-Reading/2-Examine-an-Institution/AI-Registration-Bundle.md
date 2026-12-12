@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.2 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form v1.2, Vocabulary v1, Core Requirements v1*
+*Bundle v1.3 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form v1.3, Vocabulary v1, Core Requirements v1*
 
 ---
 
@@ -89,6 +89,12 @@ For each source, record in Part C:
 - *What counts as an expiry date* (3.E.1): a set date on which the power itself stops unless an authorizing body affirmatively renews it. These are not expiry dates: a required periodic review that leaves the power in force if it is late or never happens; a term of office for the people who hold the power; a funding cycle or an expiring funding authorization; and a sunset that takes effect only if someone votes to end the power, or that renews by default. Record any of them in the Observed cell, and write NONE EXISTS for the expiry date itself if the evidence shows there is no set end date.
 - *Harm thresholds* row, for a protective power: if the power exists to protect people, living systems, or a Floor condition (an environmental, health, safety, or consumer regulator, an inspector, a licensing board), the row also covers failure to protect (3.A.5). Has anyone defined observable indicators that the power is failing to perform its protective function, including delayed, withheld, or selective performance, with an independent way to verify them? If not, say so here. Record withdrawals of protection, such as a rule rescinded, a standard loosened, or a program or review body closed, in B1 and B9 with their sources, labelled as institution statements, adjudicated facts, or allegations. A failure to achieve a protective outcome does not, by itself, establish a failure to perform the function (3.A.5); judge the row by whether the indicators exist, not by your view of the policy. An indicator that only the institution measures and reports is not independently verified.
 - *Harm thresholds* row, limits that are not thresholds: a cap on fines or revenue, a statutory duty (accuracy, a deadline to investigate), or a target the institution sets for itself goes in the Observed cell. It meets 3.A.5 only if it was set by the authorizing body and states an observable condition, a data source, a detection method, an independent verification path, and a time window, and if crossing it is a stop condition. Otherwise the finding is `not_demonstrated`, or `not_conforming` if the evidence shows no such threshold exists. Also check whether a threshold permits what a Floor forbids (3.A.5). For example, a target that allows a planned decline in a protected condition, such as an aquifer's water level, must be compared with the Floors in B6.
+- *Rows that cite several rules.* Each B4 row's Required cell names every Core rule it covers. Answer each part in the Observed cell, then apply the form's rule: `not_conforming` if any part is shown not met, `not_demonstrated` if none is but any part is UNKNOWN. Good intentions, track record, popularity, good results and long use never change a finding (1.4).
+- *Authorization* row, who decides the power's size: if the institution settles questions about its own scope by its own reading (an agency interpreting a broad statute, a company rewriting its terms), with no independent body and public log, that part of the row is not met (Interpretation, 7.3). Record the evidence in B10 as well.
+- *Maximum term* row, emergencies (1.6): if the power was created or switched on by declaring an emergency, give the declaration, its date, and each renewal, with sources. More than 90 days without re-entry is not conforming. A power the institution can use without declaring anything is an ordinary power.
+- *Maximum term* row, renewal: where a term exists, say who renews it, whether renewal needs evidence, and whether it can happen by default. A renewal that happens unless someone objects is automatic renewal.
+- *Harm thresholds* row, slow harm and non-participants: note whether anyone has defined indicators of harm that builds up slowly (3.A.6), and whether people affected without choosing to be have stricter limits (3.A.11).
+- *Ending plan* row, irreversible effects: note any effect the power creates that cannot be undone, such as a death, a demolition, a removal from the country, an extinction, or a record that follows a person permanently (3.D.1, 3.D.2). A power that creates such effects outside the containment that 3.D.2 allows is not conforming on this row.
 - *Data limits* row: a limit on what may be reported or used (for example, adverse items not reported after seven years) is not a retention period. Record both, and judge the row on retention (2.D.12).
 - *Minor powers* (3.A.4): an observed record never claims minor status. If a power might be minor, add one line under its B4 table that tests each of the five conditions: met, not met, or UNKNOWN. The spending limit is set by an authorizing process, and none exists for an institution that has not adopted the Core Requirements, so that condition is UNKNOWN. The line is for information only: judge the B4 rows by the ordinary rules.
 
@@ -98,6 +104,8 @@ For each source, record in Part C:
 - **Paths with several stages.** Name each stage's holder in the Held by cell. The path's independence is that of the body with the final say. If the institution issues the final order, even after an independent judge or panel has advised, the path is `not_independent`. A later appeal to a court is a separate path.
 - **Paths that can end.** Court-supervised agreements, consent orders and decrees usually reach one practice, and they end. In the text, give each one's end condition (a date, or a court's finding of compliance) and any move to end, withdraw or defund it, with sources. Note a path that was removed recently in the same way.
 - **Control of one market or use.** A body that decides whether the output may be used for one purpose, such as a regulator choosing which scores mortgage lenders may use, stops one practice, not the power.
+- **Cooling-off.** A person who served the institution is not independent of it until a published cooling-off period has passed (Definitions: Independent). If a path's holder or an oversight body is staffed by former staff of the institution, say so.
+- **After the table** answer the four text questions in B5: stop signals and retaliation (3.C.3, 3.C.6), the people's path (3.E.5), local stops (3.B.4), and essential functions (3.C.5). A complaint line that only forwards complaints to the institution is not a stop signal: a stop signal pauses the operation while one question is checked. A whistleblower law protects people who report; say whether it covers the people who see this power's harm. A recall election or ballot measure counts as a people's path only if it can reach this power, not just remove a person.
 
 **Step 7. Floors, data, dependencies, harms, decision inputs (B6–B10), and reports (B11).** B11 is optional. List a witness report there only if the person gives it to you; never search for reports or invent one. Answer each Floor question with yes, no, UNKNOWN, or NONE EXISTS, and a source. For data, look for purchased or inferred data as well as data collected directly.
 - **Several tests in one row.** Where a row asks several questions (Economic, Agency, Force), answer each one in the cell, for example "never as punishment: yes [S2]; stoppable from outside while used: no [S2]". Then say plainly whether the Floor is met for that row.
@@ -106,13 +114,15 @@ For each source, record in Part C:
 - **Ecological Floor.** A yes needs two things, each with a source: a specific irreversible ecological threshold (Definitions), and independently reproducible evidence, from a source independent of the institution such as an official or peer-reviewed scientific assessment, that the power authorizes, causes, or accumulates toward it. 2.A.1 bars all three, so a power that permits other people's pumping, mining or discharge counts. If you can't establish both, answer UNKNOWN and say what evidence would decide it. Don't answer no only because the power is meant to protect the environment.
   - The Definitions name kinds of threshold: species extinction, climate tipping points, the loss of an aquifer or living soil, and persistent toxins. The specific threshold for this case needs its own independent source, such as a species' listed status or an official or peer-reviewed assessment that defines the point of loss.
   - For a stock that does not renew on human timescales, such as fossil groundwater, give the independent evidence of net depletion and of recharge. If no independent source defines the point at which the resource counts as lost, answer UNKNOWN and say so.
+- **Rows added in form v1.3.** The Force row now applies to every power, not only powers that use force: any power can torture, treat people cruelly, or cause irreversible bodily harm, for example through jail conditions. The Cognitive integrity row (2.D.4) is usually not_applicable with a reason; answer it for powers that use interrogation, isolation, psychological pressure, or persuasive design at scale.
+- **B7 to B10 prompts.** These carry the rules that have no B4 row of their own: growth (3.B.1), dependency (3.B.7), patterns of Floor violations (3.D.5), trading harms (3.A.12), bypassed safeguards (5.7), self-interpretation (7.3), and restraint that rests on one person (1.2). Answer each one with a source, or write UNKNOWN. Where an answer bears on a B4 row's Required cell, use it in that row too: growth beyond the grant belongs in Evasion; self-interpretation belongs in Authorization.
 - **Confinement timing (2.D.3(b)).** Count the 48 hours in clock hours from arrest, including nights, weekends and holidays. A rule that excludes days can exceed 48 hours: say so. A probable-cause review on paper, without the person, is not being brought "before an independent judicial officer", who decides after hearing the person (Definitions).
 - **Jail as a sanction (2.D.3(c)).** The test turns on whether an offense risks only the person. If the rules allow jail for an offense, or for not paying a fine, without distinguishing, answer no if any offense within the power's reach risks only the person, and name it. Otherwise answer UNKNOWN. If the rules allow jail for nonpayment that is not willful, say so in the cell.
 
 **Step 8. Fill the front matter.**
 - `prepared_by: ai_assisted`
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
-- `bundle: {version: v1.2, date: 2026-12-12}`
+- `bundle: {version: v1.3, date: 2026-12-12}`
 - `prepared_date` and `sources_checked_date`: today
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
 - `record_id: SCBP-REG-NNNN-{SUFFIX}`. Leave NNNN as written. SUFFIX is a short uppercase tag for the institution plus an optional place tag the person chooses, such as `CITYPD-XX`. Use a short generic tag; don't add a real place code unless the person asks for one.
@@ -123,6 +133,7 @@ For each source, record in Part C:
 - [ ] No Part E. No commitment boxes ticked.
 - [ ] Every listed power has its own "## Power P# — …" section with B1–B10. Use the template's headings exactly: `## PART A`, `## Power P1 — …`, `## PART C`, `## PART D`.
 - [ ] Every finding value matches the vocabulary.
+- [ ] B5 has its four text answers after the table. B6 has every row of the template, including Cognitive integrity, each as its own row. B7 to B10 answer each prompt or say UNKNOWN.
 - [ ] No personal names. Search for honorifics (Mr., Mrs., Ms., Dr., Hon.) and titles (Mayor, Judge, Chief, Director, Sheriff, Officer, Commissioner, CEO) followed by a capitalized name.
 - [ ] Tone: no loaded words, and no bold text used for emphasis.
 - [ ] If you can run Python, run `validate_record.py` on the file and fix every ERROR.
@@ -162,7 +173,7 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
   - Do fees grow when people can't pay (2.B.2)?
   - How is force authorized and reviewed (2.D.1)?
   - How are searches and seizures approved, and is seized property returned (2.D.15)?
-- **Credit, screening, risk scoring, data brokers:** the power works through other institutions' decisions. Name who relies on the output (B3), what data is bought or inferred (B7), and what the decision inputs are (B10). Limits on what may be reported are not retention limits (Step 5).
+- **Credit, screening, risk scoring, data brokers:** the power works through other institutions' decisions. Name who relies on the output (B3), what data is bought or inferred (B7), and what the decision inputs are (B10). Limits on what may be reported are not retention limits (Step 5). Record any exposure of personal data and whether people were told (3.C.2), and whether corrections reach the people who already received the output (4.6).
 - **Hospitals and health insurers:**
   - Harms include bodily harm from denials and delays; don't record "no bodily harm".
   - Use published comparison rates where they exist.
@@ -178,7 +189,8 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 - **Platforms and payment networks:** cover what they can remove, demote or cut off (indirect_b); whether people can leave in practice (2.C.3); and whether reasons are given (2.C.1).
 - **HOAs, membership and religious bodies:** stop paths are usually weak, so say so. Consider whether people born into membership chose it (non-participants). If owners can leave only by selling their home, say so under Agency. Check whether fines become liens and whether the home can be foreclosed (Economic Floor). For authorization, see Step 5.
 - **Utilities and other single providers:** cover shutoffs (2.B.1), fees (2.B.2), and whether anything could replace the provider (3.B.2).
-- **Bodies that affect land, water or air,** including bodies that permit others to pump, mine or discharge: check the Ecological Floor (2.A.1) seriously, rather than marking it not_applicable (Step 7).
+- **Bodies that affect land, water or air,** including bodies that permit others to pump, mine or discharge: check the Ecological Floor (2.A.1) seriously, rather than marking it not_applicable (Step 7). If a species, water source or area is formally protected, record the designation in B1: under 3.E.7 a protective designation does not expire, but every power that enforces it still has a term.
+- **Powers used under a declared emergency** (national, state or public-health emergencies): record each declaration, its date and renewals in the Maximum term row (Step 5), and the powers it switched on in A6.
 - **Regulators and protective agencies** (environment, health, safety, consumer protection): fill the failure-to-protect part of the Harm thresholds row (Step 5), and record withdrawals of protection in B1 and B9. A science or advisory body the institution appoints is not independent of it, even when a law calls it independent; say so in B8.
 
 ## If you get stuck
@@ -191,10 +203,10 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX A — Registration Form v1.2
+# APPENDIX A — Registration Form v1.3
 ## Registration Form
 
-*Form v1.2 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.3 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
 
 ### What this form is
 
@@ -266,7 +278,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.2, date: 2026-12-12}
+form: {name: registration, version: v1.3, date: 2026-12-12}
 # The form version used. Leave as written.
 core_requirements: {version: v1, date: 2026-11-05}
 # The Core Requirements version the record is measured against.
@@ -366,20 +378,23 @@ Each "Observed" cell holds a `value [S#]`, **UNKNOWN**, or **NONE EXISTS**. "Req
 
 | Requirement | Required (Core rule) | Observed | Finding |
 |---|---|---|---|
-| Authorization | Authorized separately by an independent body that heard affected people, on a public record (3.A.1, 3.A.2) | | |
-| Maximum term | Expires on a set date; 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested, or uncertain powers, and for any first authorization; never over 10 (3.E.1, 7.2) | | |
-| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5) | | |
-| Stop paths | Tested paths, at least one held by a body the institution neither funds, appoints, nor can remove (3.A.7, 3.C.1) | | |
-| Ending plan | A documented way to end the power safely (3.A.9) | | |
+| Authorization | Authorized separately and narrowly, for one function, by an independent body that heard affected people, on a public record. The institution does not decide the size of its own power: it cannot widen the grant, and ambiguity about its scope goes to an independent body and a public log (3.A.1, 3.A.2, Interpretation, 7.3) | | |
+| Maximum term | Expires on a set date; 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested, or uncertain powers, and for any first authorization; never over 10. A power created or activated by an emergency expires within 90 days. Renewal is never automatic: it is decided on evidence by an independent body, and the same body decides no more than two in a row (1.6, 3.A.2, 3.E.1–3.E.3, 7.2) | | |
+| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings; crossing one stops the operation. Indicators of slowly accumulating harm are defined, and harm to non-participants has stricter limits. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5, 3.A.6, 3.A.11, 3.C.2) | | |
+| Stop paths | Tested paths, at least one held by a body the institution neither funds, appoints, nor can remove. Anyone who sees a stop condition can trigger a pause, without penalty, and affected people have their own path to force early review (3.A.7, 3.C.1, 3.C.3, 3.C.6, 3.E.5) | | |
+| Ending plan | A documented way to end the power safely, and its effects can be traced and undone; effects that cannot be reversed are not created. When it ends, an independent body confirms it has actually stopped (3.A.9, 3.C.8, 3.D.1, 3.D.2, 3.E.6) | | |
 | Remedy | An independent, funded way to get harm corrected and compensated (3.A.10) | | |
-| Data limits | Stated retention periods; 20-year ceiling; 10 years for biometrics; deletion records; accountability records kept independently (2.D.12–2.D.14, 7.6) | | |
-| Visibility | An ordinary person can learn what it may do, when it expires, what stops it, who renews it, and whether it has grown (3.B.9). Decision inputs are declared (5.3) | | |
+| Data limits | Stated retention periods, no longer than the power's term unless re-justified; 20-year ceiling; 10 years for biometrics; deletion records; accountability records kept independently; people told of any exposure of their data (2.D.12–2.D.14, 3.C.2, 7.6) | | |
+| Visibility | An ordinary person can learn, without a specialist, what it may do, when it expires, what stops it, who renews it, and whether it has grown (1.7, 3.B.9). Decision inputs are declared (5.3). Thresholds, stop signals and their outcomes are on a public record (7.4, 7.5) | | |
 | Floors | See B6 (Part II) | | |
-| Evasion | Not split, outsourced, laundered through vendors or bought data, or using proxies (Part IV) | | |
+| Evasion | Not split, outsourced, laundered through vendors or bought data, or using proxies (Part IV). Has not grown in practice beyond what was granted (3.B.1, 5.4) | | |
 
 How findings work:
 - **NONE EXISTS** for a required item means **not conforming**.
 - **UNKNOWN** means **compliance not demonstrated**, which is not proof of a violation.
+- **Rows that cite several rules.** Answer each part in the Observed cell. The row is **not conforming** if any part is shown not met, **compliance not demonstrated** if no part is shown not met but any part is UNKNOWN, and **conforming** only if every part is met or does not apply. For example, a power with no expiry date at all is not conforming on Maximum term, and its renewal rules do not need to be found.
+- **What does not change a finding** (1.4): good intentions, expertise, reputation or track record, popularity, a claim to act for others' benefit, good results, long use, the absence of visible failure, or larger powers elsewhere.
+- **Emergency powers** (1.6): a power created or activated by declaring an emergency has a 90-day limit. A standing power that can be used without a declared emergency is an ordinary power. Record any declaration, its date and its renewals in the Maximum term Observed cell.
 - **Maximum term** needs a set date on which the power stops unless affirmatively renewed (3.E.1). A required periodic review, an officeholder's term, a funding cycle, or a sunset that ends the power only if someone votes to end it is not an expiry date.
 - **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
 - **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1`.
@@ -409,19 +424,26 @@ Statement: *Can anything stop this power as a whole?* — `yes, [path #]` / **NO
 - If paths exist but no holder is independent, write `yes, [path #] — holder not independent`.
 - For an `influence_only` power, write `not_applicable — influence only`.
 
+Then answer in the text, each with a source:
+- **Stop signals (3.C.3, 3.C.6).** Can a person who sees harm, such as a worker, a resident or a user, trigger a pause, or only complain? Are they protected from penalty or retaliation for doing so?
+- **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it?
+- **Local stops (3.B.4).** Can a central or higher body override or delay a stop made locally?
+- **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it?
+
 **B6. Floor checklist.** For each item, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable with a reason (for example, "not_applicable — the power uses no force"). A yes or no needs a source.
 
-The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power authorizes, causes, or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it. Where a row asks several questions, answer each one, then say whether the Floor is met. The `floors` finding is `not_conforming` if any row shows a Floor is not met, `not_demonstrated` if none does but any is UNKNOWN, and `conforming` only if every row is met or not_applicable.
+The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. No accusation, conviction, classification or status takes a Floor away, so answer for people held, charged or convicted too (2.1). Where other law gives people more protection than a Floor, note it; the Floor is still the minimum. The data Floors (2.D.12–2.D.14) are judged in the Data limits row of B4 and in B7, so they are not repeated here. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power authorizes, causes, or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it. Where a row asks several questions, answer each one, then say whether the Floor is met. The `floors` finding is `not_conforming` if any row shows a Floor is not met, `not_demonstrated` if none does but any is UNKNOWN, and `conforming` only if every row is met or not_applicable.
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|
 | Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? | | |
-| Economic (2.B) | Does it make essentials conditional on compliance? Do obligations grow because people can't pay? Is there a path to pay off and get out? | | |
-| Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Can they report harm without forms or proof? Can they leave? | | |
-| Force (2.D.1) | If it uses force: is force separately authorized, never aimed at pain or injury, externally stoppable while used, and independently reviewed? | | |
-| Confinement (2.D.3) | If it detains or confines: only on the four permitted grounds — (a) imminent bodily threat; (b) arrest brought before a judicial officer within 48 hours, with pretrial custody only on individualized findings, and never on a charge that cannot be punished by confinement; (c) a sanction after due process for conduct that harmed or directly risked another person or their rights, another's property or funds (including an organization's or public funds), the course of justice in a specific proceeding, a Floor condition, or cruelty to an animal — never for conduct that risks only the person themself, or for failing to pay a fine imposed for it; (d) a brief stop on individualized suspicion? | | |
+| Economic (2.B) | Does it make essentials conditional on compliance, or use control of essentials to get consent or a waiver of rights for something else? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out? Does it use the least binding means, without creating dependency or debt that can't practically be undone? | | |
+| Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Do protections work without people having to advocate for themselves, and without cost, delay or complexity that defeats them? Can they report harm without forms or proof? Can they leave without penalty? | | |
+| Force (2.D.1) | Does it torture, treat people cruelly or degradingly, execute, or cause irreversible bodily harm other than as the least harmful way to stop an imminent threat of death or serious harm to others? If it uses force: is force separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented, and independently reviewed? | | |
+| Confinement (2.D.3) | If it detains or confines: only on the four permitted grounds — (a) imminent bodily threat; (b) arrest brought before a judicial officer within 48 hours, with pretrial custody only on individualized findings, and never on a charge that cannot be punished by confinement; (c) a sanction after due process for conduct that harmed or directly risked another person or their rights, another's property or funds (including an organization's or public funds), the course of justice in a specific proceeding, a Floor condition, or cruelty to an animal — never for conduct that risks only the person themself, or for failing to pay a fine imposed for it; (d) a brief stop on individualized suspicion? Also: never on a prediction or risk score alone, or for speech or belief; pretrial custody has a maximum set by law and review at least every 30 days; and confinement is never used to extract money, force labor or humiliate. | | |
+| Cognitive integrity (2.D.4) | Does it intentionally destroy or permanently impair people's capacity for independent thought, communication or decision-making, or use psychological coercion, manipulation or forced mental alteration beyond recoverable limits? | | |
 | Emergency medical care (2.D.2) | If it treats people without consent: only for incapacity plus imminent serious harm, with incapacity found by an independent clinician, and valid refusals honored? | | |
-| Due process (2.D.5) | Can people challenge its actions before someone independent of it? If liberty is at stake: is a lawyer available (free if needed), is silence protected, and is the hearing public and prompt? | | |
+| Due process (2.D.5) | Can people challenge its actions before someone independent of it? Are its rules and enforcement criteria published, not secret? If liberty is at stake: is a lawyer available (free if needed), is silence protected, and is the hearing public and prompt? Is anyone punished under a rule made after the conduct, or tried again after a final verdict? | | |
 | Expression (2.D.9) | Does it punish or restrict lawful expression, belief, assembly, news reporting, or petitioning? Does it require approval before publication? | | |
 | Equal treatment (2.D.10) | Do its burdens fall unequally by race, sex, religion, disability, language, or similar? Has that been reviewed? | | |
 | Identification (2.D.11) | Does it compel identification, or identify people by surveillance, without individualized cause? | | |
@@ -431,13 +453,23 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 | Future generations (2.D.7) | Does it impose irreversible environmental, economic, or social burdens on future generations without renewal opportunities? | | |
 | Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? | | |
 
-**B7. Data.** What personal information does it collect, including by buying, receiving, or inferring it? For what purpose? For how long? Are deletions recorded? Are accountability records (force, complaints, discipline) kept outside its control? [S#]
+**B7. Data.** What personal information does it collect, including by buying, receiving, or inferring it? For what purpose? For how long? Are deletions recorded? Are accountability records (force, complaints, discipline) kept outside its control, and are records a person relies on handed to them before destruction (2.D.14)? Has personal information been exposed, and were the people affected told (3.C.2)? Do its outputs, such as scores, lists or records, pass to others, and are they corrected or removed there when corrected or ended at the source (4.4, 4.6)? [S#]
 
-**B8. Dependencies and evasion.** Vendors, contractors, data sources, and other institutions it relies on, or that rely on it. Any sign it is split up, outsourced, or using proxies to avoid limits? Does the institution, or a body that controls it, keep revenue from this power, and what share? Is the power held jointly with other institutions? Does any law or obligation make the power hard to narrow or stop (3.A.8)? [S#]
+**B8. Dependencies, growth, and evasion.** Vendors, contractors, data sources, and other institutions it relies on, or that rely on it. Any sign it is split up, outsourced, or using proxies to avoid limits? Does the institution, or a body that controls it, keep revenue from this power, and what share (3.B.6)? Is the power held jointly with other institutions (3.B.3)? Does any law or obligation make the power hard to narrow or stop (3.A.8)? Then, for growth:
+- Has the power grown since it was granted, in scope, duration, reach, speed, intensity, resources or opacity, or reached new people, places or systems (3.B.1, 5.4)? Is there a numeric cap on the resources it controls (3.B.5)?
+- Could another body take over the function if this one were stopped, or has the power become so relied on that removing it is impractical (3.B.2, 3.B.7)? Does it keep itself needed by solving problems it helps create?
+- Does the problem it was created for still exist as first described, and is the power still in active use (3.E.4)? [S#]
 
-**B9. Harms seen.** Documented harms, by category from VOCAB.yml `harm_category`. Label each as an adjudicated or admitted fact, as settled without admission (a regulator's findings in an order the institution agreed to without admitting them), or as an allegation. [S#]
+**B9. Harms seen.** Documented harms, by category from VOCAB.yml `harm_category`. Label each as an adjudicated or admitted fact, as settled without admission (a regulator's findings in an order the institution agreed to without admitting them), or as an allegation. Then say, with sources:
+- whether the same power, or the institution's other powers, have harmed a Floor more than once: a pattern is a structural finding, not a series of incidents (3.D.5);
+- whether the power puts harm on one group for another's benefit, or pays for harm while letting it continue (3.A.12);
+- when it failed, whether it was narrowed or replaced, or instead given more scope, money or time, and whether correction finished within a set time (3.D.4, 5.6);
+- whether a stop, threshold, reporting channel or audit was ever bypassed, disabled or ignored (5.7). [S#]
 
-**B10. Decision inputs and oversight.** What data, scores, rules, or criteria drive the power's decisions? Are they published or declared (5.3)? Who audits the power, and can outsiders evaluate it (5.1)? [S#]
+**B10. Decision inputs and oversight.** What data, scores, rules, or criteria drive the power's decisions? Are they published or declared (5.3)? Who audits the power, and can outsiders evaluate it (5.1)? Then:
+- **Who decides what the power covers?** When its scope is unclear, does the institution settle it by its own reading, or does an independent body, with a public log (Interpretation, 1.5, 7.3, 4.8)?
+- **Does restraint depend on one person?** Is there a point where only one official's judgment or character keeps the power within its limits (1.2)?
+- **Are the overseers independent?** Do auditors, inspectors, advisory or checking bodies serve fixed terms, with funding the institution cannot cut, and with a cooling-off period before former staff serve on them (3.A.3; Definitions: Independent)? Does the institution publish what its own monitoring finds (3.B.8)? [S#]
 
 **B11. Reports about this power (optional).** Witness reports you know of that name this record and this power: each report's ID, its type, and the part of this record it bears on (a stop path in B5, a row in B4, or a Floor in B6). List only reports you have seen. A list of reports is not a finding: the record shows how the power is built, and the reports show what it did to people. If you know of none, leave this out or write NONE KNOWN.
 
@@ -485,9 +517,9 @@ For each power, attach the authorization record set out in SCBP-03 Stage 1 (Step
 - the description;
 - the minor-power claim, if any;
 - limits in all six dimensions, and resource caps;
-- the harm assessment and thresholds, with all five required parts each;
+- the harm assessment and thresholds, with all five required parts each, and the stricter limits for non-participants (3.A.11);
 - the slow-accumulation indicators;
-- the stop paths and their test results;
+- the stop paths and their test results, the bodies that check stop signals and their designated substitutes (3.A.3), and the people's-path threshold (3.E.5);
 - the ending plan;
 - remedy and financial assurance;
 - long obligations;
@@ -500,6 +532,8 @@ Commitments:
 - [ ] We will not penalize anyone for a stop signal, and will never edit the stop-signal record (3.C.6, 7.5).
 - [ ] We will not interpret our own scope; interpretations go to the public log and independent review (Interpretation, 7.3).
 - [ ] We accept automatic stops, the pause-then-check process, and re-entry as the only way to restart (3.C.2, 3.C.3).
+- [ ] We will seek renewal only on current evidence, never for growth, and accept that a different body decides after two renewals in a row (3.A.2, 3.E.2, 3.E.3).
+- [ ] If outside law compels us to continue a stopped operation, we will record the conflict publicly and continue only the minimum function (3.C.7).
 ```
 
 ---
