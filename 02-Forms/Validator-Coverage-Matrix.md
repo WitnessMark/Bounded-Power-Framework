@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker `02-Forms/validate_record.py` v1 · Registration form v1 · Witness Report form v1 · Authority Response form v1 · Vocabulary v1 · 2026-11-05 · Draft*
+*For checker `02-Forms/validate_record.py` v1.1 · Registration form v1.1 · Witness Report form v1 · Authority Response form v1 · Vocabulary v1 · 2026-12-12 · Draft*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -31,7 +31,7 @@ The checker prints three kinds of line:
 | Part C (Sources) present | ERROR | |
 | Every `[S#]` tag has a row in the Sources table | ERROR | |
 | Every source row has a valid kind, a link (or `first_hand`, or `BPF: <document>`), and a quote where the kind is quote | ERROR | |
-| **Every number has a source tag** in the same sentence or table row | ERROR | |
+| **Every number has a source tag** in the same sentence or table row (abbreviations such as "D.C." or "U.S." do not end a sentence) | ERROR | |
 | `[EX]` illustrative tags used only in worked examples | ERROR | |
 | B1–B10 present in each power section; B5 stop-path statement present | WARN | |
 | Empty Observed cells or empty findings in B4 | WARN | |
