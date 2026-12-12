@@ -1,6 +1,6 @@
 # Registration Form
 
-*Form v1.1 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.2 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1 · Vocabulary: VOCAB.yml v1*
 
 ## What this form is
 
@@ -72,7 +72,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.1, date: 2026-12-12}
+form: {name: registration, version: v1.2, date: 2026-12-12}
 # The form version used. Leave as written.
 core_requirements: {version: v1, date: 2026-11-05}
 # The Core Requirements version the record is measured against.
@@ -190,8 +190,12 @@ How findings work:
 - **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
 - **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1`.
 - **Causation Ladder:** a finding needs tier 5 or stronger, meaning tiers 1 to 5. Tier 1 is the strongest.
+- **Sources in this table:** it has no Source column, so tag every number in an Observed cell with its source.
+- **Limits that are not thresholds**, such as a cap on fines or a target the institution sets for itself, go in the Harm thresholds Observed cell. They meet 3.A.5 only if set by the authorizing body with all five parts and a stop condition.
 
 **B5. Stop paths that actually exist.** List every real way this power, or part of it, can be stopped. **There is no minimum.** If nothing can stop the power as a whole, say so.
+- A path with several stages takes the independence of the body with the final say. If the institution issues the final order, the path is `not_independent`.
+- For a court-supervised agreement, consent order or decree, give in the text its end condition and any move to end, withdraw or defund it.
 - Paying, complying, or giving up is not a stop path.
 - Count only paths available under current law. A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count. If only a new law could stop the power as a whole, answer **NONE EXISTS**. The same applies when the only way is to abolish the institution.
 - If a holder is partly independent (for example, appointed by a related body but relying on the institution's data), use `partly_independent` and explain.
@@ -213,11 +217,11 @@ Statement: *Can anything stop this power as a whole?* — `yes, [path #]` / **NO
 
 **B6. Floor checklist.** For each item, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable with a reason (for example, "not_applicable — the power uses no force"). A yes or no needs a source.
 
-The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power causes or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it.
+The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power authorizes, causes, or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it. Where a row asks several questions, answer each one, then say whether the Floor is met. The `floors` finding is `not_conforming` if any row shows a Floor is not met, `not_demonstrated` if none does but any is UNKNOWN, and `conforming` only if every row is met or not_applicable.
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|
-| Ecological (2.A.1) | Does it cause or accumulate toward an irreversible ecological threshold? | | |
+| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? | | |
 | Economic (2.B) | Does it make essentials conditional on compliance? Do obligations grow because people can't pay? Is there a path to pay off and get out? | | |
 | Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Can they report harm without forms or proof? Can they leave? | | |
 | Force (2.D.1) | If it uses force: is force separately authorized, never aimed at pain or injury, externally stoppable while used, and independently reviewed? | | |
@@ -229,10 +233,13 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 | Identification (2.D.11) | Does it compel identification, or identify people by surveillance, without individualized cause? | | |
 | Search and seizure (2.D.15) | If it searches people, homes, devices, or belongings, or seizes property: only on individualized cause, with prior approval by an independent judicial officer except in an emergency? Is property returned, and never kept permanently without a finding of responsibility? | | |
 | Movement (2.D.16) | Does it restrict where people may go, live, leave, or return, beyond the permitted grounds? | | |
+| Entrapment (2.D.6) | Does it bind people indefinitely to obligations, surveillance, or classifications without periodic justification and a real way to challenge or leave? | | |
+| Future generations (2.D.7) | Does it impose irreversible environmental, economic, or social burdens on future generations without renewal opportunities? | | |
+| Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? | | |
 
 **B7. Data.** What personal information does it collect, including by buying, receiving, or inferring it? For what purpose? For how long? Are deletions recorded? Are accountability records (force, complaints, discipline) kept outside its control? [S#]
 
-**B8. Dependencies and evasion.** Vendors, contractors, data sources, and other institutions it relies on, or that rely on it. Any sign it is split up, outsourced, or using proxies to avoid limits? [S#]
+**B8. Dependencies and evasion.** Vendors, contractors, data sources, and other institutions it relies on, or that rely on it. Any sign it is split up, outsourced, or using proxies to avoid limits? Does the institution, or a body that controls it, keep revenue from this power, and what share? Is the power held jointly with other institutions? Does any law or obligation make the power hard to narrow or stop (3.A.8)? [S#]
 
 **B9. Harms seen.** Documented harms, by category from VOCAB.yml `harm_category`. Label each as an adjudicated or admitted fact, as settled without admission (a regulator's findings in an order the institution agreed to without admitting them), or as an allegation. [S#]
 

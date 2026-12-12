@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker `02-Forms/validate_record.py` v1.1 · Registration form v1.1 · Witness Report form v1 · Authority Response form v1 · Vocabulary v1 · 2026-12-12 · Draft*
+*For checker `02-Forms/validate_record.py` v1.2 · Registration form v1.2 · Witness Report form v1 · Authority Response form v1 · Vocabulary v1 · 2026-12-12 · Draft*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -22,6 +22,8 @@ The checker prints three kinds of line:
 | Institution name, legal entity, type, country, and website filled in (a value, UNKNOWN, or NONE EXISTS) | ERROR | |
 | Each listed power has its own section, and all ten finding rows | ERROR | |
 | Front-matter findings match the finding column of the B4 table | ERROR | |
+| B6 has its own row for each of the twelve Floors of form v1 (the three rows added in form v1.2 are not required, so older records pass) | WARN | |
+| Whether each Floor answer is right, and whether the `floors` finding follows from the B6 rows | | ✓ |
 | A minor power is claimed only in an authorization record, and never for force or confinement (3.A.4) | ERROR | |
 | A version above 1 states what it supersedes and has a "What changed" section | ERROR | |
 | A version above 1: `supersedes` names the same record ID and the version just before, and the heading reads "What changed from version N" for that version | ERROR | |
