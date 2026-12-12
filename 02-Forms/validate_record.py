@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BPF record checker, version v1.1 (2026-12-12).
+BPF record checker, version v1.2 (2026-12-12).
 
 Checks registration records, witness reports, and authority responses
 (forms v1). Reads VOCAB.yml from its own folder.
@@ -50,6 +50,8 @@ What it checks:
     near words such as accused or misconduct is flagged for human review:
     such an office identifies its holder
   - placeholder text left unfilled
+  - B6 Floor checklist: each of the twelve Floor rows of form v1 is present
+    as its own table row (a WARN, so older records still pass)
 
 What it cannot check:
   - whether a source actually says what the record claims (a person must)
@@ -74,7 +76,7 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1.1"
+CHECKER_VERSION = "v1.2"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SPECIAL = {"UNKNOWN", "NONE EXISTS", "NONE"}
@@ -475,6 +477,29 @@ def check_b4_consistency(pid, sec, fd, r):
             r.warn(f"{pid} B4 '{cells[0]}': Observed is empty (use value [S#], UNKNOWN, or NONE EXISTS)")
 
 
+# Floor rows every B6 table must have, each starting its own row (form v1 onward).
+# Form v1.2 adds Entrapment, Future generations and Communicative integrity;
+# they are not required here, so records made with earlier forms still pass.
+B6_ROWS = ("Ecological", "Economic", "Agency", "Force", "Confinement",
+           "Emergency medical care", "Due process", "Expression",
+           "Equal treatment", "Identification", "Search and seizure", "Movement")
+
+
+def check_b6_rows(pid, sec, r):
+    """WARN when a B6 Floor row is missing or merged into another row."""
+    m = re.search(r"\*\*B6\.(.*?)(?=\*\*B7\.|\Z)", sec, re.S)
+    if not m:
+        return
+    rows = [ln for ln in m.group(1).split("\n") if ln.lstrip().startswith("|")]
+    if not rows:
+        return
+    firsts = [ln.strip().lstrip("|").split("|")[0].strip().lower() for ln in rows]
+    missing = [lab for lab in B6_ROWS if not any(f.startswith(lab.lower()) for f in firsts)]
+    if missing:
+        r.warn(f"{pid}: B6 Floor rows missing or merged: {', '.join(missing)} "
+               "(give each Floor its own row, even if the answer is not_applicable)")
+
+
 def check_registration(fm, body, vocab, r):
     check_versions(fm, r, "registration")
     for k in ("record_type", "record_id", "record_version", "supersedes", "prepared_by",
@@ -546,6 +571,7 @@ def check_registration(fm, body, vocab, r):
             if not re.search(r"Can anything stop this power as a whole\?", sec):
                 r.warn(f"{pid}: B5 statement 'Can anything stop this power as a whole?' missing")
             check_b4_consistency(pid, sec, fd, r)
+            check_b6_rows(pid, sec, r)
     if len(ids) != len(set(ids)):
         r.err("duplicate power_id")
     try:
