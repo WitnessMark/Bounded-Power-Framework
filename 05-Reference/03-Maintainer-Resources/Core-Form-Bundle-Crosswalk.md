@@ -62,7 +62,7 @@ Both uses are served in the same place. In an **observed** record, each row give
 | 2.C.3 Right of Exit | B6 Agency | What to look for: HOAs, platforms | covered | |
 | 2.D.1 Bodily Integrity | B6 Force (now asked of every power: torture, cruelty, execution, irreversible harm; minimum force, ended, documented) | Step 7 Rows added in v1.3 | partial | The row only applied "if it uses force" |
 | 2.D.2 Emergency Medical Care | B6 Emergency medical care | | covered | |
-| 2.D.3 Limits on Confinement | B6 Confinement (now adds risk scores, speech, pretrial maximum and 30-day review, extraction and labor) | Step 7; What to look for: jails | partial | Grounds (a) to (d) were covered in v1.2. See Core flag 1 |
+| 2.D.3 Limits on Confinement | B6 Confinement (now adds risk scores, speech, pretrial maximum and 30-day review, extraction and labor) | Step 7; What to look for: jails | partial | Grounds (a) to (d) were covered in v1.2. See C1 and C3 below |
 | 2.D.4 Agency and Cognitive Integrity | B6 Cognitive integrity (new row) | Step 7 Rows added in v1.3 | missing | The only Human Rights Floor with no row |
 | 2.D.5 Due Process | B6 Due process (now adds secret law, retroactivity, double jeopardy) | What to look for: courts | partial | |
 | 2.D.6 Structural Entrapment | B6 Entrapment | | covered | Added in v1.2 |
@@ -225,11 +225,11 @@ These are proposals only. None is made here. Each would go through 6.6 as a deli
 
 ### C1. Inability to pay is never a ground for confinement (2.D.3)
 
-**Gap.** 2.D.3(c) bars jail for failing to pay a fine only where the underlying conduct risked the person alone. A person fined for conduct that risked others can still be jailed for being unable to pay. A Missouri court rule allows this (stress-test run on a municipal court).
+**Gap.** 2.D.3(c) bars confinement for failing to pay a fine only where the underlying conduct risked the person alone. A person fined for conduct that risked others can still be confined for being unable to pay. A Missouri court rule allows this (stress-test run on a municipal court).
 
 **Proposed sentence, added to the closing paragraph of 2.D.3:** "Failure or inability to pay a fine, fee or cost is never a ground for confinement."
 
-**Why it fits.** Jailing someone because they cannot pay stops no harm to anyone. It also closes a path around 2.B.2 (no escalating obligations). **Effect:** an assessor can mark such a rule not_conforming today; an adopting authority is bound by it.
+**Why it fits.** Confining a person because they cannot pay stops no harm to anyone. It also closes a path around 2.B.2 (no escalating obligations). **Effect:** an assessor can mark such a rule not_conforming today; an adopting authority is bound by it.
 
 ### C2. Net depletion of a non-renewing resource counts toward its loss (Definitions)
 
@@ -245,7 +245,7 @@ These are proposals only. None is made here. Each would go through 6.6 as a deli
 
 **The tension.** The author's stance is that confinement exists to stop a person who hurt others from hurting others, not to punish. 2.D.3(c) permits confinement "as a sanction for past conduct", and the Core uses "punish", "punishment" or "sanction" in 2.C.3, 2.D.1, 2.D.3, 2.D.5, 2.D.9, 2.D.12, 2.D.14 and 2.D.16, and in the Accountability record definition.
 
-**The trap in a simple reframe.** If (c) were rewritten as "to stop future harm", its justification would become a prediction about the person. The Core forbids that elsewhere in 2.D.3: "a prediction about future conduct is not a justification at all", and a risk score never alone justifies confinement. A purely forward-looking ground would also have no natural end, which invites indefinite detention. The past-conduct trigger and a fixed, proportionate term are what keep (c) small and stoppable.
+**The difficulty with a simple reframe.** If (c) were rewritten as "to stop future harm", its justification would become a prediction about the person. The Core forbids that elsewhere in 2.D.3: "a prediction about future conduct is not a justification at all", and a risk score never alone justifies confinement. A purely forward-looking ground would also have no natural end, which invites indefinite detention. The past-conduct trigger and a fixed, proportionate term are what keep (c) small and stoppable.
 
 **Recommended reframe.** Keep the trigger and the limits. Change the stated purpose, and add one line on conditions:
 - (c) "to stop further harm by a person found, with due process (2.D.5), to have committed conduct that rules published in advance defined as an offense, where the conduct harmed, or created a direct risk of harm to, [the existing list]; for a term fixed when it is imposed and proportionate to the conduct, never extended by a prediction of future conduct."
@@ -253,8 +253,8 @@ These are proposals only. None is made here. Each would go through 6.6 as a deli
 
 **Knock-on wording.** 2.D.1 ("execute any person as punishment", "pain as punishment") and 2.D.9 ("punish ... expression") already prohibit punishment and should stay as they are. 2.D.5's guarantees against retroactive and double punishment should keep their force; "punished" there could read "confined or sanctioned". The other uses of "sanction" (2.C.3, 2.D.14, 2.D.16, the Accountability record definition) cover fines and listings as well as confinement, and can stay.
 
-**Harm to property, funds or a proceeding (author's answer).** The list in (c) includes harm to property, to funds (including public funds), and to the course of justice in a proceeding, not only harm to people. The author's position: such conduct is answered by restitution, supervision, and removal of the access used to cause the harm. Where confinement is needed, it is home confinement with monitoring. Incarceration is permitted only where nothing short of it would stop the harm from continuing. Proposed wording, added after (c):
-- "Where the conduct harmed or risked only property, funds, or the course of justice, the response is restitution, supervision, and removal of the access used to cause the harm. Confinement for such conduct is limited to home confinement with monitoring, and incarceration is permitted only on an individualized finding, by an independent judicial officer, that no measure short of it would stop the harm from continuing."
+**Harm to property, funds or a proceeding (author's answer).** The list in (c) includes harm to property, to funds (including public funds), and to the course of justice in a proceeding, not only harm to people. The author's position: such conduct is answered by restitution, supervision, and removal of the access used to cause the harm. Where confinement is needed, it is home confinement with monitoring. Confinement elsewhere is permitted only where nothing short of it would stop the harm from continuing. Proposed wording, added after (c):
+- "Where the conduct harmed or risked only property, funds, or the course of justice, the response is restitution, supervision, and removal of the access used to cause the harm. Confinement for such conduct is home confinement with monitoring. Any other confinement requires an individualized finding by an independent judicial officer, on specific facts, that nothing short of it would stop the harm from continuing."
 
 The finding rests on specific facts that the harm is continuing, not on a prediction, so it stays consistent with the rest of 2.D.3. For a person who cannot pay restitution, C1 and 2.B.2 still apply.
 
