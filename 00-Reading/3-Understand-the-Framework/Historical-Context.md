@@ -67,6 +67,7 @@ This is the gap the framework is built around. It relies on structural limits se
 
 - [`Major-US-Authority-Harms-1900-2026.csv`](../../05-Reference/04-Supporting-Data/Major-US-Authority-Harms-1900-2026.csv) — 48 widely reported instances of an authority imposing a cost on people who had not consented, each with a structural note.
 - [`Major-World-Structural-Harms-1883-2021.csv`](../../05-Reference/04-Supporting-Data/Major-World-Structural-Harms-1883-2021.csv) — a world-scope companion set of 12 well-documented cases, each an authority decision that caused lasting harm.
+- [`Present-Day-Structural-Gaps-2026.csv`](../../05-Reference/04-Supporting-Data/Present-Day-Structural-Gaps-2026.csv) — 11 present-day US mechanisms, as of December 2026, by which power lasts too long, reaches too far, or cannot be stopped, each matched to the rules it falls short of. The harms files record what happened; this one records where limits are missing now.
 
 The datasets are mostly US-focused, drawn from widely reported public events, and assembled with AI assistance. Specific dates appear only where reasonably confident. Each row of the US list cites one or two public sources; check the cited original before relying on any figure (see the [data README](../../05-Reference/04-Supporting-Data/README.md)).
 
