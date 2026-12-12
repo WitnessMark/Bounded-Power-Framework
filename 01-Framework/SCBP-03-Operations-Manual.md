@@ -1,6 +1,6 @@
 # SCBP-03 — Operations Manual
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.1 · 2026-12-12 · Published for independent review · Not adopted by anyone*
 
 **Status:** Guidance. It explains how to meet the Core Requirements and may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this manual and the Core Requirements differ, the Core Requirements govern, and the difference is an error in this manual.
 
@@ -79,32 +79,38 @@ For each requirement below, fill in two columns: what you **observed** (value wi
 
 | Requirement (Core rule) | What to look for |
 |---|---|
-| Authorization (3.A.1, 3.A.2) | Was this power authorized by an independent body? When? By what decision? |
-| Maximum term (3.E.1, 7.2) | Does the power expire? When? |
-| Harm thresholds (3.A.5) | Are measurable thresholds published? Who set them? |
-| Stop paths (3.A.7, 3.C.1) | What can actually stop this power, or part of it? Who holds each path? |
-| Ending plan (3.A.9) | Is there a documented way to end it safely? |
+| Authorization (3.A.1, 3.A.2, Interpretation, 7.3) | Was this power granted separately and narrowly, by an independent body that heard the people affected, on a public record? Does the institution decide the reach of its own power by its own reading? |
+| Maximum term (1.6, 3.A.2, 3.E.1–3.E.3, 7.2) | Does the power expire on a set date unless renewed? A power created or activated by an emergency has 90 days. Is renewal decided on evidence by an independent body, never by default? |
+| Harm thresholds (3.A.5, 3.A.6, 3.A.11, 3.C.2) | Are measurable thresholds published, set by the authorizing body, and independent of the institution's own findings? Does crossing one stop the operation? Are there indicators of slowly accumulating harm, and stricter limits for non-participants? For a protective power, are there indicators of failure to protect? |
+| Stop paths (3.A.7, 3.C.1, 3.C.3, 3.C.6, 3.E.5) | What can actually stop this power, or part of it, and who holds each path? Can anyone who sees harm trigger a pause, without penalty? Can the people affected force an early review? |
+| Ending plan (3.A.9, 3.C.8, 3.D.1, 3.D.2, 3.E.6) | Is there a documented way to end it safely? Can its effects be traced and undone? Does it create effects that cannot be reversed? |
 | Remedy (3.A.10) | Is there an independent way to get harm corrected and compensated? |
-| Data limits (2.D.12–2.D.14) | Are retention periods stated? Are deletions recorded? |
-| Visibility (3.B.9) | Can an ordinary person learn what it may do, when it expires, what stops it, who renews it, and whether it has grown? |
+| Data limits (2.D.12–2.D.14, 3.C.2, 7.6) | Are retention periods stated, and no longer than the power's term? Are deletions recorded? Are accountability records kept outside the institution's control? Are people told when their data is exposed? |
+| Visibility (1.7, 3.B.9, 5.3, 7.4, 7.5) | Can an ordinary person, without a specialist, learn what it may do, when it expires, what stops it, who renews it, and whether it has grown? Are decision inputs declared, and are thresholds and stop signals on a public record? |
 | Floors (Part II) | See the Floor checklist in Step 0.3a |
-| Evasion (Part IV) | Is the power split across entities, run through vendors or affiliates, fed by data bought from others, or using proxies for prohibited characteristics? (4.1–4.8) |
+| Evasion (Part IV, 3.B.1, 5.4) | Is the power split across entities, run through vendors or affiliates, fed by data bought from others, or using proxies for prohibited characteristics (4.1–4.8)? Has it grown in practice beyond what was granted? |
+
+A row that cites several rules is judged on all of them. It is not conforming if any part is shown not met, and compliance is not demonstrated if no part is shown not met but any part is UNKNOWN. Good intentions, reputation, popularity, good results and long use never change a finding (1.4).
+
+Rules with no row of their own are recorded in the text of the record: growth and entrenchment (3.B.1, 3.B.7), who decides the power's reach (7.3), restraint that rests on one person (1.2), the independence of overseers (3.A.3), patterns of Floor violations (3.D.5), trading of harms (3.A.12), and bypassed safeguards (5.7). The [registration form](../02-Forms/01-Registration.md) gives a prompt for each.
 
 ### Step 0.3a — Floor checklist
 
-For each question, answer yes, no, UNKNOWN or NONE EXISTS, and give your source.
-- **Ecological (2.A.1):** does the power cause or accumulate toward an irreversible ecological threshold?
-- **Economic (2.B.1–2.B.4):** does it make essentials conditional on compliance? Do obligations grow because people can't pay? Is there a path to pay off and get out?
-- **Agency (2.C.1–2.C.3):** are people told plainly, without asking, what is being done to them and how to challenge it? Can ordinary people use the protections? Can they report harm without forms or proof? Can they leave?
+For each question, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable, and give the source. No accusation, conviction, classification or status takes a Floor away (2.1). The registration form sets out the full question for each row.
+- **Ecological (2.A.1):** does the power authorize, cause, or accumulate toward an irreversible ecological threshold?
+- **Economic (2.B.1–2.B.4):** does it make essentials conditional on compliance, or use them as leverage? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out?
+- **Agency (2.C.1–2.C.3):** are people told plainly, without asking, what is being done to them and how to challenge it? Do protections work without people having to advocate for themselves? Can they report harm without forms or proof? Can they leave without penalty?
 - **Human Rights (2.D.1–2.D.16):**
-  - force (must be separately authorized, never aimed at pain or injury, externally stoppable while used, reviewed);
-  - confinement (only the four permitted grounds: imminent threat; arrest before a judicial officer within 48 hours, with no pretrial custody on a charge that cannot be punished by confinement; a sanction after due process for conduct that harmed or directly risked another person or their rights, another's property or funds (including an organization's or public funds), the course of justice in a specific proceeding, or a Floor condition, and never for conduct that risks only the person themself; a brief stop on individualized suspicion);
-  - due process (including a lawyer, silence, and a prompt public hearing when liberty is at stake);
-  - expression, assembly, press, and petition;
-  - equal treatment;
-  - compelled identification;
-  - data retention and deletion;
-  - accountability records;
+  - bodily integrity, for every power: no torture, cruelty, execution, or irreversible bodily harm; and where force is used, it is separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented and reviewed (2.D.1);
+  - emergency medical care without consent (2.D.2);
+  - confinement only on the four permitted grounds, never on a prediction or risk score, never for speech or belief, never for conduct that risks only the person or for failing to pay a fine imposed for it, and never used to extract money, force labor or humiliate (2.D.3);
+  - cognitive integrity (2.D.4);
+  - due process, including published rules, a lawyer, silence, and a prompt public hearing when liberty is at stake (2.D.5);
+  - structural entrapment (2.D.6), future generations (2.D.7), and communicative integrity (2.D.8);
+  - expression, assembly, press, and petition (2.D.9);
+  - equal treatment (2.D.10);
+  - compelled identification (2.D.11);
+  - data retention, deletion and accountability records (2.D.12–2.D.14), judged in the Data limits row;
   - searches and seizures (2.D.15);
   - freedom of movement (2.D.16).
 
@@ -122,6 +128,8 @@ List every stop path that **actually exists**. For each, record:
 - what it can stop: the whole power, one practice, or one person's case;
 - who holds it, and whether that holder is independent of the authority;
 - your source.
+
+Then record whether a person who sees harm can trigger a pause, or only complain, and whether they are protected from retaliation (3.C.3, 3.C.6); whether the people affected can force an early review (3.E.5); whether a central body can override a local stop (3.B.4); and what would keep an essential function running if the power were stopped (3.C.5).
 
 A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count.
 
@@ -212,6 +220,7 @@ Rules for thresholds:
 - **Include a data-exposure size**: how large an unauthorized exposure of personal information must be to stop the operation. If you set none, every exposure is a stop condition (3.C.2).
 - **Define indicators of slow accumulation** (3.A.6): signs that harm, or your advantage over those who could stop, challenge, renew, replace, or exit the power, is building up even when no single event crosses a line.
 - **Non-participants** (3.A.11): set stricter limits for people who never chose to deal with the power. Crossing them is a stop condition.
+- **No trading of harms** (3.A.12): no threshold may let one person or group absorb harm for another's benefit. Paying for harm while it continues is not a substitute for stopping it.
 - Thresholds are published in a threshold registry with a record of every change (7.4). They can be **tightened** at any time, with a recorded reason and impact analysis. They can be **loosened** only through re-entry.
 
 ### Step 1.5 — Design and test the stop paths (3.A.7, 3.C.1)
@@ -223,6 +232,8 @@ Rules for thresholds:
 - **Test every path before the power starts**, and rehearse halting, replacing, and dismantling the power with procedures simple enough for ordinary staff.
 
 Write down that **no penalty** of any kind attaches to giving a stop signal (3.C.6).
+
+The bodies that check stop signals and hold stop paths are set up by a process you do not control. Each has a designated substitute that acts at once if it misses its time limit, and its funding cannot be cut by the powers it oversees (3.A.3).
 
 ### Step 1.6 — Plan the ending, the remedy, and the long obligations
 
