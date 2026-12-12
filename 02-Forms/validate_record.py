@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-BPF record checker, version v1.2 (2026-12-12).
+BPF record checker, version v1.3 (2026-12-12).
 
 Checks registration records, witness reports, and authority responses
-(forms v1). Reads VOCAB.yml from its own folder.
+(registration form v1.3, witness report forms v1 and v2, response form v1). Reads VOCAB.yml from its own folder.
 
 Usage (from the repository root):
     python3 02-Forms/validate_record.py FILE [FILE ...]
@@ -76,7 +76,7 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1.2"
+CHECKER_VERSION = "v1.3"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SPECIAL = {"UNKNOWN", "NONE EXISTS", "NONE"}
@@ -212,10 +212,12 @@ ISO_DATE = re.compile(r"\b\d{4}-\d{2}-\d{2}\b")
 FIRST_HAND_ROW = re.compile(r"my own observation|my_observation", re.I)
 # witness-report sections written from the witness's own experience
 # Witness report sections that hold the witness's own account and answers. Matched by
-# name, so both layouts work: the older one ("2. What happened", "7. About you") and the
-# current one (single numbers, the witness's account first).
+# name, so every layout works: the oldest ("2. What happened", "7. About you"), form v1
+# (single numbers, the witness's account first), and form v2 ("My account", unnumbered).
 WITNESS_FIRST_HAND = re.compile(
     r"What happened(?! next)|About you|own words|Effect on people|People affected|Earlier warnings|"
+    r"^#{1,3}\s*(When and where|Who did it|What it did|Who else saw or heard it|What I have|Did I raise it before|"
+    r"What I want to happen|Anything else.*|About me|Possible wider or lasting harm.*)\s*$|"
     r"What seems wrong|Protective duty|What this shows|Potential harm|Timeline|^#{1,3}\s*\d+\.\s*The witness\s*$|"
     r"How it affected|Who was affected|reported before|What feels wrong|should have done|happen to others|get worse",
     re.I)
@@ -242,7 +244,7 @@ def unsourced_numbers(body, r, as_error=True, offset=0, witness=False):
             continue
         if re.match(r"^#{1,3} ", s):
             # don't scan the sources section or honesty section
-            skip_section = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|Resolution", s, re.I))
+            skip_section = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|Resolution|What happened next|Later review|How this report was made", s, re.I))
             first_hand = witness and bool(WITNESS_FIRST_HAND.search(s))
             in_inventory = False
             continue
@@ -301,7 +303,7 @@ def unsourced_cases(body, r, as_error=True, offset=0):
             in_code = not in_code
             continue
         if re.match(r"^#{1,3} ", s):
-            skip = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|Resolution", s, re.I))
+            skip = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|Resolution|What happened next|Later review|How this report was made", s, re.I))
             continue
         if in_code or skip or re.match(r"^\|\s*S\d+\s*\|", s):
             continue
@@ -411,7 +413,7 @@ def title_names(body, r, offset=0, witness=False):
             continue
         if skip or in_code or re.match(r"^\|\s*S\d+\s*\|", s):
             continue
-        if witness and re.match(r"^[-*]?\s*(Name or stable handle|\*\*Name or handle:\*\*)", s):
+        if witness and re.match(r"^[-*]?\s*(Name or stable handle|\*\*Name or handle:\*\*|\*\*Name or made-up name:\*\*)", s):
             continue        # an identified witness gives their own name here
         for m in TITLE_NAME.finditer(line):
             word = m.group(1)
