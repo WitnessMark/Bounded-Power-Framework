@@ -57,3 +57,20 @@ python3 02-Forms/build_bundle.py
 ```
 
 This writes [`00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md). To confirm the bundle is up to date without writing anything, add `--check`.
+
+## Planned: automatic cross-company review
+
+*Not built yet. Recorded here so the design is not lost.*
+
+Today the two independent reviews are run by hand: the person opens a new conversation in two other assistants, attaches the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and the record, and brings the reports back. A later version could do this automatically, for people willing to supply API keys:
+
+- **A script,** for example `02-Forms/review_record.py RECORD.md`, would send the review bundle and the record to two AI services from different companies, with web search turned on so each can open the cited sources. It would save each report beside the record (`RECORD-review-1.md`, `RECORD-review-2.md`). It would also add an `ai_reviews` line for each review (`kind: separate`, the service and model name, the date, the number of findings, and `open` equal to the number of findings until they are resolved).
+- **Keys** would come from environment variables (one per service). They would never be written into a file, a record or a report.
+- **A GitHub Action** could run the same script on a pull request that adds or changes a record, using the keys stored as repository secrets, and post both reports to the pull request. It would only report. It would never change the record's status.
+- **What stays the same:** the reports still have to be resolved finding by finding (bundle Step 11), and a person still checks the sources before the status can say `source_checked`. Automation replaces the copying between chats, not the judgment.
+
+Open questions before building it:
+- which services offer reliable web access through their API;
+- the cost per record (long records and many sources make long reviews);
+- how to keep each review independent, with no shared context and a fresh request per review;
+- whether a review run by the script should be marked differently from one a person ran by hand.
