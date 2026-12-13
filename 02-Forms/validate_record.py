@@ -19,7 +19,9 @@ What it checks:
     web address
   - registration checks (form v1.6, "Checks before publishing"): the
     'checks' field says only what was done. ai_reviewed needs two or more
-    AI reviews by different tools, with no finding left open;
+    separate AI reviews (kind: separate, the default) by different tools
+    other than the drafting tool, with no finding left open in any review;
+    self and agent reviews are recorded but never count;
     source_checked needs a person_check date and no source still marked
     unverified. The Status line in At a glance must be the wording for that
     status, and any date in it must be one of the checks' dates. An
@@ -665,18 +667,24 @@ def check_checks(fm, body, vocab, r):
     elif not isinstance(reviews, list):
         r.err("checks.ai_reviews must be NONE or a list of {tool, date, findings, open}")
         reviews = []
-    tools, open_total = set(), 0
+    tools, open_total, separate = set(), 0, 0
+    drafter = str(fm.get("ai_tool") or "").strip().casefold()
     for n, rv in enumerate(reviews, 1):
         if not isinstance(rv, dict):
-            r.err(f"checks.ai_reviews entry {n} must be {{tool, date, findings, open}}")
+            r.err(f"checks.ai_reviews entry {n} must be {{kind, tool, date, findings, open}}")
             continue
+        kind = rv.get("kind", "separate")
+        if kind not in ("self", "agent", "separate"):
+            r.err(f"checks.ai_reviews entry {n}: kind must be self | agent | separate (got {kind!r})")
         tool = str(rv.get("tool") or "").strip()
         if not tool or tool.upper() in ("NONE", "UNKNOWN"):
             r.err(f"checks.ai_reviews entry {n}: name the reviewing assistant in 'tool'")
-        else:
-            tools.add(tool.casefold())
-            if str(fm.get("ai_tool") or "").strip().casefold() == tool.casefold():
-                r.warn(f"checks.ai_reviews entry {n}: reviewed by the same assistant that drafted the record ({tool}); use a different one")
+        elif kind == "separate":
+            if drafter and drafter == tool.casefold():
+                r.warn(f"checks.ai_reviews entry {n}: a separate review by the same assistant that drafted the record ({tool}) does not count; use a different one")
+            else:
+                tools.add(tool.casefold())
+                separate += 1
         d = _as_date(rv.get("date"))
         if not d:
             r.err(f"checks.ai_reviews entry {n}: date must be YYYY-MM-DD")
@@ -698,8 +706,9 @@ def check_checks(fm, body, vocab, r):
         else:
             dates.add(pc_date)
     if st == "ai_reviewed":
-        if len(reviews) < 2 or len(tools) < 2:
-            r.err("checks.status ai_reviewed needs at least two AI reviews by two different assistants")
+        if separate < 2 or len(tools) < 2:
+            r.err("checks.status ai_reviewed needs at least two separate AI reviews by two different assistants, "
+                  "other than the drafting assistant (self and agent reviews do not count)")
         if open_total:
             r.err(f"checks.status ai_reviewed needs every review finding resolved ({open_total} still open)")
     if st == "source_checked":

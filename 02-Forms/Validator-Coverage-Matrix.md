@@ -45,7 +45,7 @@ The checker prints three kinds of line:
 | Conduct words beside an office that one person holds (the Sheriff, the Mayor) | REVIEW | Attribute it to the office or the institution |
 | A court case named ("A v. B") with no source tag | ERROR | |
 | A title or rank followed by a capitalized word that is not a role word ("Officer D…", "Dr. …") | WARN | Replace names with roles |
-| `checks.status` says no more than was done: `ai_reviewed` needs two or more AI reviews by different assistants with no finding open; `source_checked` needs a `person_check` date and no source still `unverified` | ERROR | |
+| `checks.status` says no more than was done: `ai_reviewed` needs two or more separate AI reviews (not `self` or `agent`) by different assistants, other than the drafting one, with no finding open in any review; `source_checked` needs a `person_check` date and no source still `unverified` | ERROR | |
 | The At a glance Status line uses the wording for `checks.status` | ERROR | |
 | A date in the Status line is not one of the checks' dates; a review by the assistant that drafted the record; an AI-assisted record with no `checks` field; a banner saying the record may contain fabricated facts | WARN | |
 | Whether the AI reviews really happened, were independent, and had their findings resolved honestly | | ✓ |

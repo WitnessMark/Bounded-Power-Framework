@@ -162,7 +162,12 @@ Remind them it is a draft, not filed.
 
 Ask them to open each link and check it. If the source says what the record says, they change `unverified` to `yes`. If it doesn't, or the page is gone, they correct the record or change the claim to UNKNOWN. Tell them plainly: a record with unchecked sources is a draft, and they should check them before relying on it or sharing it.
 
-**The two reviews.** Last, tell the person how to have the record reviewed, in these words or close to them: "Before you rely on this record, have two other AI assistants look for errors in it. Open a new conversation in a different assistant, ideally from another company, attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Do it again in a second, different assistant. Then bring both review reports back here and I will resolve every finding."
+**First-pass review, before you hand over.** Before giving the person the record, review it yourself with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), and fix what it finds (Step 11):
+- **If you can start separate agents or subagents** (an agent tool such as Claude Code): start two reviewers. Give each only the review bundle and the record file, never your notes, your reasoning, this conversation or the other reviewer's report, and tell each to follow the review bundle's "FOR THE AI" section. Record each in `ai_reviews` with `kind: agent`.
+- **Otherwise** (an ordinary chat): read the review bundle's "FOR THE AI" section and review the record as it instructs, opening every source again, as if someone else had written it. Record it in `ai_reviews` with `kind: self`.
+- Tell the person plainly that this first pass is **not independent**: you, or reviewers you started, run on the same assistant that drafted the record and tend to share its blind spots. It catches some errors before they see the record; it does not count toward the `ai_reviewed` status, which stays `draft`.
+
+**The two independent reviews.** Last, tell the person how to have the record reviewed independently, in these words or close to them: "Before you rely on this record, have two other AI assistants look for errors in it. Open a new conversation in an assistant from a different company than this one, attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Do it again in a second, different assistant. Then bring both review reports back here and I will resolve every finding."
 
 **Step 11. Resolve the reviews.** When the person brings back review reports made with the AI Record Review Bundle, work through every finding, one by one:
 - **Check it yourself first.** Open the source the finding names. A reviewer can be wrong too.
@@ -170,7 +175,7 @@ Ask them to open each link and check it. If the source says what the record says
 - **`could_not_check` findings** are resolved the same way. If neither you nor the reviewer could open the source, the claim stays only if it is marked `unverified` and on the checking list; a claim of wrongdoing that no one could check is better changed to UNKNOWN or removed.
 - **Where two reviewers disagree,** follow the source, not the majority.
 
-Then give the person the revised record, with a short table: each finding's number, what it was, and how it was resolved. In the front matter, add one `ai_reviews` line per review: `{tool: "<the reviewing assistant's name, from its report>", date: <its review date>, findings: <number of findings>, open: <number not resolved>}`. A review counts only if its report says the reviewer could browse the web. If there are two or more counting reviews by different assistants and none has an open finding, set `checks.status: ai_reviewed` and use that Status line. Otherwise leave it `draft`. Remind the person that the record is still a draft until they have checked the sources themselves; once they have, they set `status: source_checked`, add `person_check: {date: <that date>}`, change each source they read to `yes`, and use the `source_checked` Status line.
+Then give the person the revised record, with a short table: each finding's number, what it was, and how it was resolved. In the front matter, add one `ai_reviews` line per review: `{kind: separate, tool: "<the reviewing assistant's name, from its report>", date: <its review date>, findings: <number of findings>, open: <number not resolved>}`. A review counts only if the person ran it in a new conversation, in an assistant other than you, and its report says the reviewer could browse the web. If there are two or more counting reviews by different assistants and no review, of any kind, has an open finding, set `checks.status: ai_reviewed` and use that Status line. Otherwise leave it `draft`. Remind the person that the record is still a draft until they have checked the sources themselves; once they have, they set `status: source_checked`, add `person_check: {date: <that date>}`, change each source they read to `yes`, and use the `source_checked` Status line.
 
 ## Scoping: big institutions and governments
 
@@ -287,7 +292,7 @@ A record says what was checked, and nothing more. The front matter field `checks
 | `checks.status` | What must be true | Status line |
 |---|---|---|
 | `draft` | Nothing beyond the drafting. Every new record starts here. | Draft, not for publication. Its sources have not yet been checked against what it says. |
-| `ai_reviewed` | At least two independent reviews made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), by two different assistants that could browse the web, and every finding resolved (`open: 0`). | Draft, not for publication. Two independent AI assistants reviewed it for errors on [dates], and every finding was resolved. A person has not yet checked its sources. |
+| `ai_reviewed` | At least two independent reviews made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), each in a new conversation the person opened (`kind: separate`), by two different assistants other than the one that drafted the record, both able to browse the web, and every finding of every review resolved (`open: 0`). A self-review or a reviewer the drafting assistant started does not count. | Draft, not for publication. Two independent AI assistants reviewed it for errors on [dates], and every finding was resolved. A person has not yet checked its sources. |
 | `source_checked` | A person opened every source and checked every specific fact (each date, amount, count, quotation and case) against it. No source in Part C is still `unverified`. | A person checked every specific fact against its cited source on [date]. Corrections are welcome[: contact or address]. |
 
 For `source_checked`, add "Two independent AI assistants also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
@@ -335,8 +340,11 @@ checks:
   status: draft
   # draft | ai_reviewed | source_checked. Say only what was actually done (see "Checks before publishing").
   ai_reviews: NONE
-  # NONE, or one line per independent AI review:
-  #   - {tool: "name of the reviewing assistant", date: YYYY-MM-DD, findings: 0, open: 0}
+  # NONE, or one line per AI review:
+  #   - {kind: separate, tool: "name of the reviewing assistant", date: YYYY-MM-DD, findings: 0, open: 0}
+  # kind: self = the drafting assistant reviewing its own record; agent = a reviewer the drafting
+  # assistant started itself; separate = a new conversation the person opened in another assistant.
+  # Only separate reviews count toward ai_reviewed.
   # open = findings not yet fixed, removed, or answered with the source's own words.
   person_check: NONE
   # NONE | {date: YYYY-MM-DD}: the date a person checked every specific fact against its cited source.

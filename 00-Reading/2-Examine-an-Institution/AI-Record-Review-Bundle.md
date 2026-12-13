@@ -8,7 +8,7 @@
 
 This file turns an AI assistant into a reviewer whose only job is to **find what is wrong** with a registration record. It does not rewrite the record. It produces a list of problems for the record's author to resolve.
 
-A record needs **two** reviews before its status can say it was reviewed, and each review must come from a **different** assistant.
+A record needs **two** reviews before its status can say it was reviewed, and each review must come from a **different** assistant, not the one that drafted it. The drafting assistant may already have reviewed its own record, or had reviewers it started do so. That first pass is useful, but it is not independent and does not count as one of the two.
 
 1. **Open a new conversation** in an AI assistant that can browse the web. Use a different assistant from the one that drafted the record, and if you can, one from a different company (for example, if Claude drafted it, review with ChatGPT and Gemini). A new conversation matters: an assistant that drafted the record tends to defend it.
 2. **Attach this file and the record,** and send. You don't need to write anything else.

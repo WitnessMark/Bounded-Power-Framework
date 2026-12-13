@@ -1,6 +1,6 @@
 > **FICTIONAL TEST FIXTURE** for the checker. Not a real institution.
 > Tests: ai_reviewed claimed with only one AI review.
-> Expected error: needs at least two AI reviews
+> Expected error: needs at least two separate AI reviews
 
 ---
 record_type: observed

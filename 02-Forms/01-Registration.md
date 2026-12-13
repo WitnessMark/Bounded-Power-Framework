@@ -62,7 +62,7 @@ A record says what was checked, and nothing more. The front matter field `checks
 | `checks.status` | What must be true | Status line |
 |---|---|---|
 | `draft` | Nothing beyond the drafting. Every new record starts here. | Draft, not for publication. Its sources have not yet been checked against what it says. |
-| `ai_reviewed` | At least two independent reviews made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), by two different assistants that could browse the web, and every finding resolved (`open: 0`). | Draft, not for publication. Two independent AI assistants reviewed it for errors on [dates], and every finding was resolved. A person has not yet checked its sources. |
+| `ai_reviewed` | At least two independent reviews made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), each in a new conversation the person opened (`kind: separate`), by two different assistants other than the one that drafted the record, both able to browse the web, and every finding of every review resolved (`open: 0`). A self-review or a reviewer the drafting assistant started does not count. | Draft, not for publication. Two independent AI assistants reviewed it for errors on [dates], and every finding was resolved. A person has not yet checked its sources. |
 | `source_checked` | A person opened every source and checked every specific fact (each date, amount, count, quotation and case) against it. No source in Part C is still `unverified`. | A person checked every specific fact against its cited source on [date]. Corrections are welcome[: contact or address]. |
 
 For `source_checked`, add "Two independent AI assistants also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
@@ -110,8 +110,11 @@ checks:
   status: draft
   # draft | ai_reviewed | source_checked. Say only what was actually done (see "Checks before publishing").
   ai_reviews: NONE
-  # NONE, or one line per independent AI review:
-  #   - {tool: "name of the reviewing assistant", date: YYYY-MM-DD, findings: 0, open: 0}
+  # NONE, or one line per AI review:
+  #   - {kind: separate, tool: "name of the reviewing assistant", date: YYYY-MM-DD, findings: 0, open: 0}
+  # kind: self = the drafting assistant reviewing its own record; agent = a reviewer the drafting
+  # assistant started itself; separate = a new conversation the person opened in another assistant.
+  # Only separate reviews count toward ai_reviewed.
   # open = findings not yet fixed, removed, or answered with the source's own words.
   person_check: NONE
   # NONE | {date: YYYY-MM-DD}: the date a person checked every specific fact against its cited source.
