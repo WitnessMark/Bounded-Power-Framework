@@ -5,6 +5,8 @@
 A framework for describing authority by what it does, and for checking each of its powers against a short set of structural limits: power stays small enough to stop, harm stays interruptible, and mistakes stay correctable.
 <br clear="all">
 
+The BPF gathers public information about who holds a power over people, what rule grants it, when it ends, and who can review it, and puts it in one sourced record. Readers can then judge for themselves whether the arrangement is fair.
+
 > **v1, published for independent review.** No institution or government has adopted it. The rules are a proposal, published so that others can test and criticize them.
 
 Power tends to grow when it is left unattended: it widens, outlasts its purpose, and becomes difficult to question or reverse. The framework answers with one inversion: *authority does not continue by default.* Each power must justify its continuation at set intervals. A power that still meets the requirements is renewed and continues; one that cannot be justified ends, and the institution carries on without it.
