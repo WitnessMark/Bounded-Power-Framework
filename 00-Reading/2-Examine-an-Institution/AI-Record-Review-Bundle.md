@@ -68,7 +68,7 @@ Check the details that AI assistants most often get wrong: the exact amount and 
 
 **I. Loaded or verdict wording.** The record describes structure; it does not judge. Flag words that accuse or characterize rather than describe, for example: concealment, cover-up, corrupt, compromised, captured, shielding, notorious, egregious, abusive, predatory, scandal, "least transparent", "is itself a finding". A word is acceptable only when it is a direct quotation from a source, marked as such. → `loaded_wording`.
 
-**J. Text not meant for publication.** Internal notes such as "legal review advised", "strongest defamation standing", or a banner saying the record "may contain fabricated facts" or was "not checked by any human". → `internal_note`. Also flag personal contact details, such as an email address or phone number, and any wording that suggests BPF registered, reviewed or endorsed the record ("Registered under the Bounded Power Framework"): no one files or approves records.
+**J. Text not meant for publication.** Internal notes such as "legal review advised", "strongest defamation standing", or a banner saying the record "may contain fabricated facts" or was "not checked by any human".. Also personal contact details, such as an email address or phone number, and any wording that suggests BPF registered, reviewed or endorsed the record ("Registered under the Bounded Power Framework"): no one files or approves records. → `internal_note`.
 
 **K. Framework errors (lowest priority).** A finding value that does not follow from its Observed cell (for example NONE EXISTS marked `not_demonstrated`), or NONE EXISTS used where the record only failed to find something. → `framework_error`. Report these only after A to J.
 
