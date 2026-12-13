@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker `02-Forms/validate_record.py` v1.4 · Registration form v1.6 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1.1 · 2026-12-13 · Draft*
+*For checker `02-Forms/validate_record.py` v1.5 · Registration form v1.7 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1.1 · 2026-12-13 · Draft*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -47,6 +47,9 @@ The checker prints three kinds of line:
 | A title or rank followed by a capitalized word that is not a role word ("Officer D…", "Dr. …") | WARN | Replace names with roles |
 | `checks.status` says no more than was done: `ai_reviewed` needs two or more separate AI reviews (not `self` or `agent`) by different assistants, other than the drafting one, with no finding open in any review; `source_checked` needs a `person_check` date and no source still `unverified` | ERROR | |
 | The At a glance Status line uses the wording for `checks.status` | ERROR | |
+| A sentence or table row about money, a court case, a settlement, a penalty, a conviction or an allegation cites at least one `quote` source (form v1.7 and later; a warning for older records) | ERROR | Check that the quoted words say what the record says |
+| "Documented", "established" or "adjudicated" used as a claim with no source tag in the same sentence | WARN | Cite what documents it, or reword |
+| Loaded or verdict words (concealment, cover-up, corrupt, compromised, captured, shielding, notorious, predatory, scandal…) outside a quotation | WARN | Describe what the source says instead |
 | A date in the Status line is not one of the checks' dates; a review by the assistant that drafted the record; an AI-assisted record with no `checks` field; a banner saying the record may contain fabricated facts | WARN | |
 | Whether the AI reviews really happened, were independent, and had their findings resolved honestly | | ✓ |
 | **Whether each source actually says what the record claims** (two AI reviews with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) help find errors, but a person still checks) | | ✓ |

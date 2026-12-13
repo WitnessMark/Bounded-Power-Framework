@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.6 · 2026-12-13 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.1*
+*Bundle v1.7 · 2026-12-13 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.1*
 
 ---
 
@@ -59,7 +59,7 @@ You are helping a person record an institution's powers using the Bounded Power 
 For each source, record in Part C:
 - its **kind**:
   - `quote` for a statement, with the words copied exactly;
-  - `data_point` for a number or table cell, with where it appears;
+  - `data_point` for a number or table cell, with where it appears. But a claim about money, a court case, or wrongdoing (anything settled, penalized, fined, alleged, charged or decided by a court) must cite a `quote` source with the exact words: the amount as the source states it ("up to $425 million", not "$425M"), and the outcome in the source's terms ("neither admits nor denies", "alleges"). This is where records most often go wrong;
   - `first_hand` for something the person saw or experienced themselves. No link is needed; describe it in the Title cell (for example "the person's own experience, 2026-09"). Use it only for structural facts about the power (what a notice said, what fee was charged). A personal incident belongs in a separate **witness report** (made with the AI Witness Interview Bundle), which the record can mention;
 - a link (not needed for `first_hand`);
 - where in the source the information is;
@@ -142,6 +142,8 @@ For each source, record in Part C:
 - [ ] Tone: no loaded words, and no bold text used for emphasis. Words such as concealment, cover-up, corrupt, compromised, captured or shielding judge rather than describe; use them only inside a quotation from a source.
 - [ ] Each allegation is attributed to whoever makes it ("a lawsuit alleges", "the newspaper reported"), with a link, not stated in the record's own voice. A pattern found across a sector or a country is not stated as this institution's conduct unless a source ties it to this institution.
 - [ ] No internal notes left in the record, such as "legal review advised".
+- [ ] Every claim about money, a court case or wrongdoing cites a `quote` source whose quoted words say exactly what the record says, including qualifiers such as "up to", "alleges" and "without admitting". A settlement is not an adjudication.
+- [ ] "Documented", "established" and "adjudicated" are used only with a source tag in the same sentence that shows it.
 - [ ] If you can run Python, run `validate_record.py` on the file and fix every ERROR.
 
 **Step 10. Hand it over.**

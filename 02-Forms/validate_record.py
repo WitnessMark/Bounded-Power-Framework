@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BPF record checker, version v1.4 (2026-12-13).
+BPF record checker, version v1.5 (2026-12-13).
 
 Checks registration records, witness statements, witness reports made with
 the earlier Witness Report form v1, and authority responses. Reads VOCAB.yml from its own folder.
@@ -27,6 +27,15 @@ What it checks:
     status, and any date in it must be one of the checks' dates. An
     ai_assisted record with no 'checks' field, or a banner saying the record
     may contain fabricated facts, gets a warning
+  - registration wording (form v1.7): a sentence or table row about
+    money, a court case, a settlement, a penalty, a conviction or an
+    allegation must cite at least one source of kind quote with the
+    source's exact words; "documented", "established" or "adjudicated"
+    used as a claim needs a source tag in the same sentence; and loaded or
+    verdict words (concealment, cover-up, corrupt, shielding...) outside a
+    quotation are flagged. A risky claim with no quote is an error for form
+    v1.7 and later and a warning for older records; the other two are
+    always warnings, for a person to read
   - revised registrations: supersedes names the same record_id and the
     version just before, and the change-history heading names that version
   - authority responses: response_to names a registration record_id and a
@@ -90,7 +99,7 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1.4"
+CHECKER_VERSION = "v1.5"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SPECIAL = {"UNKNOWN", "NONE EXISTS", "NONE"}
@@ -625,6 +634,81 @@ def check_registration(fm, body, vocab, r):
     check_checks(fm, body, vocab, r)
 
 
+def form_at_least(fm, want):
+    """True if the record's form version is at least `want`, e.g. (1, 7)."""
+    f = fm.get("form")
+    v = str(f.get("version", "")) if isinstance(f, dict) else ""
+    try:
+        parts = tuple(int(x) for x in v.lstrip("v").split("."))
+    except ValueError:
+        return False
+    return parts + (0,) * (len(want) - len(parts)) >= want
+
+
+QUOTED_RE = re.compile(r"\"[^\"]*\"|“[^”]*”")
+RISKY_CLAIM_RE = re.compile(
+    r"\$\s?\d|\b\d[\d,.]*\s?(million|billion)\b|\b(settle(d|ment|ments)?|penalt(y|ies)|convict(ed|ion|ions)?|"
+    r"indict(ed|ment)?|fined|court judgments?|judgments? (against|for|entered)|consent (order|decree)|lawsuits?|sued|alleg(ed|es|ation|ations)|"
+    r"guilty|plea|misconduct|fraud)\b", re.I)
+LOADED_RE = re.compile(
+    r"\b(conceal(ed|ment|ing)?|cover-?ups?|corrupt(ion|ed)?|compromised|captured|shield(ing|ed)|notorious|"
+    r"egregious|predatory|scandal(ous)?|cronyism|rigged|least transparent|is itself a finding)\b", re.I)
+STATUS_WORD_RE = re.compile(r"\b(documented|established|adjudicated)\b", re.I)
+NEGATION_RE = re.compile(r"\b(not|no|none|nothing|never|without|neither|nor)\b[^.;:]{0,40}$", re.I)
+
+
+def _claim_segments(body, offset):
+    """Yield (line number, segment) for the record's own claims: no Sources or
+    Honesty sections, no code, no quoted banner lines, no Required/Question columns."""
+    in_code, skip, skip_cols = False, False, set()
+    for i, line in enumerate(body.splitlines(), 1 + offset):
+        s = line.strip()
+        if s.startswith("```"):
+            in_code = not in_code
+            continue
+        if re.match(r"^#{1,3} ", s):
+            skip = bool(re.search(r"PART C|Sources|PART D|Honesty|PART E|What changed", s, re.I))
+            continue
+        if in_code or skip or not s or s.startswith(">"):
+            continue
+        if s.startswith("|") and (("Required" in s and "Observed" in s) or ("Question" in s and "Answer" in s)):
+            skip_cols = {k for k, c in enumerate(s.strip("|").split("|"))
+                         if c.strip().startswith(("Required", "Question", "Floor", "Requirement"))}
+            continue
+        if not s.startswith("|"):
+            skip_cols = set()
+        if re.match(r"^\|[\s|:-]+\|$", s):
+            continue
+        if s.startswith("|"):
+            cells = [c for k, c in enumerate(s.strip("|").split("|")) if k not in skip_cols]
+            yield i, " | ".join(cells)
+        else:
+            for seg in sentences(s.replace(" v. ", " v.@@")):
+                yield i, seg.replace(" v.@@", " v. ")
+
+
+def check_claim_wording(body, r, strict, offset=0):
+    """Quotes behind risky claims; status words with no source; loaded words."""
+    rows = sources_table(body)
+    say = r.err if strict else r.warn
+    for i, seg in _claim_segments(body, offset):
+        own = QUOTED_RE.sub(" ", seg)           # the record's own words, quotations removed
+        tags = S_ONLY.findall(seg)
+        m = RISKY_CLAIM_RE.search(own) or CASE_RE.search(own)
+        if m and tags:
+            quoted = [t for t in tags if t in rows and rows[t][0] == "quote"
+                      and len(rows[t]) > 4 and len(rows[t][4].split()) >= 3]
+            if not quoted:
+                say(f"line {i}: a claim about money, a court case or wrongdoing (\"{m.group(0)}\") cites "
+                    f"{', '.join('S' + t for t in tags)}, none of which is a quote: add the source's exact words in Part C")
+        m = next((x for x in STATUS_WORD_RE.finditer(own) if not NEGATION_RE.search(own[:x.start()])), None)
+        if m and not SRC_TAG.search(seg):
+            r.warn(f"line {i}: \"{m.group(0)}\" with no source tag in the same sentence: cite what documents it, or reword")
+        m = LOADED_RE.search(own)
+        if m:
+            r.warn(f"line {i}: loaded word \"{m.group(0)}\" outside a quotation: describe what the source says instead")
+
+
 # The Status line in At a glance, for each checks.status (form v1.6).
 STATUS_WORDING = {
     "draft": "Draft, not for publication. Its sources have not yet been checked",
@@ -989,6 +1073,8 @@ def main(argv):
         unsourced_numbers(body, r, as_error=not is_witness, offset=offset, witness=is_witness,
                           statement=is_witness and is_statement(fm))
         unsourced_cases(body, r, as_error=not is_witness, offset=offset)
+        if not is_witness and "response_id" not in fm:
+            check_claim_wording(body, r, form_at_least(fm, (1, 7)), offset=offset)
         # names are expected in a witness's private full copy; the full-copy warning covers them
         if not (is_witness and bool(FULL_COPY_RE.search(body))):
             office_conduct(body, r, offset=offset)
