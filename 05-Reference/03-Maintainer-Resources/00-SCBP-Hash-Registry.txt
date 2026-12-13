@@ -4,7 +4,7 @@ SHA-256 of each published file. Check any file with: sha256sum FILE
 A fingerprint shows whether a file's contents match the recorded version. It does not show whether that version was authorized or is in effect (rule 6.6).
 This file is regenerated automatically; its commit history dates each entry.
 
-f6398c5aebcc27253c110b6bec34574669bb8302f3837182ac69d7f181fa06a3  00-Reading/00-Start-Here.md
+a0b289b6c4efb2bef686e1875b5d288c310fe5c2fcb3eafe7335ab2dac58cdde  00-Reading/00-Start-Here.md
 f9c338a6cf763e44e2e28e89ae38e1f8c07377eb61414dafdbec05d541e6aff1  00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md
 3c00582a2489fe60b7312121ef39bb28ecb983b1e2af1f1688caf395acd1127a  00-Reading/1-Something-Happened/Bill-of-Rights-Crosswalk.md
 1e56c00412aa5770b63212be25bf17754a8659d314b66c7dc9c42317910c3255  00-Reading/1-Something-Happened/What-You-Can-Do.md
@@ -122,9 +122,9 @@ dc6c7b78bca3e34806d702c7eb6e1b1efbd6ebb5648f8e2353df1b78207d7872  04-Registry/RE
 c09262d1e4b8e50154c197ab7addf549fabb93d02c52a8ff3f74dba876208b47  LICENSE
 713c4756b01e0a3fe2db155a44ceb85df22d78ea4f23ea613b194340c14b4819  LICENSE-CC-BY-4.0.md
 f4219c3550062c309530c45f796161d6367c157ab13a7dee0bda504df20ab92a  LICENSE-MIT
-980c60263fce5c4e9c09c173fde169957ed8221ecb71a20611b4d0ef68e87fb4  README.md
+036b9889976962c67776ca4f344746f849b88666b0e61c188027cfd0d2acc706  README.md
 5ebd88658a5f49f3c0dd17edf56f3507c713bde5865564d6e06f8186952e199c  TERMS.md
 c05047c28d5f0d07901d9d1b83a651ec4615d282f4812e168b430e3254a3ac6c  docs/CNAME
 fecf9213696438c525c171d50b2550bcc855293d238c706327225fec8667cf29  docs/README.md
-53b4cd08ab032fb4e2812129865056c2fd2a792cf2f84b94353a340a508be3b8  docs/index.html
+c4c83b171e9611a7c78c169ece6fcd7c78e33d78a74a34604d81cf1c3e1fe7c3  docs/index.html
 05af27768fd920ccd9db372d38faaffc057be138f82fd235f5d9e685dc6efc27  docs/witness-report/index.html
