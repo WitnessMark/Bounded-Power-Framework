@@ -36,6 +36,9 @@ What it checks:
     quotation are flagged. A risky claim with no quote is an error for form
     v1.7 and later and a warning for older records; the other two are
     always warnings, for a person to read
+  - right of reply (recommended, form v1.7): checks.right_of_reply has the
+    right shape; a source_checked record about an organization that is not
+    a government, with none recorded, is warned
   - revised registrations: supersedes names the same record_id and the
     version just before, and the change-history heading names that version
   - authority responses: response_to names a registration record_id and a
@@ -806,6 +809,16 @@ def check_checks(fm, body, vocab, r):
             r.err(f"checks.status source_checked, but {open_total} AI review finding(s) are still open")
     elif pc_date:
         r.warn(f"checks.person_check is given but checks.status is {st}; use source_checked")
+    ror = ch.get("right_of_reply", "NONE")
+    if ror not in ("NONE", None):
+        if not (isinstance(ror, dict) and _as_date(ror.get("sent"))
+                and _as_date(ror.get("deadline")) and ror.get("response") in ("none", "received")):
+            r.err("checks.right_of_reply must be NONE or {sent: YYYY-MM-DD, deadline: YYYY-MM-DD, response: none | received}")
+        elif (datetime.date.fromisoformat(_as_date(ror["deadline"])) - datetime.date.fromisoformat(_as_date(ror["sent"]))).days > 30:
+            r.warn("checks.right_of_reply: the reply window is longer than the recommended 30 days")
+    elif st == "source_checked" and (fm.get("institution") or {}).get("type") in ("private_company", "nonprofit", "other"):
+        r.warn("recommended: send this organization the record and the Authority Response Form before publishing, "
+               "and record it in checks.right_of_reply (Right of Reply Guide)")
     m = STATUS_LINE_RE.search(body)
     if not m:
         r.warn("At a glance has no '**Status:**' line saying what was checked")

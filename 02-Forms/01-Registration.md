@@ -67,6 +67,8 @@ A record says what was checked, and nothing more. The front matter field `checks
 
 For `source_checked`, add "Two independent AI assistants also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
 
+**Right of reply (recommended).** For a record about a private company, nonprofit or other organization that is not a government, send the organization the finished record and the Authority Response Form before you publish, and give it at most 30 days to reply. Record it in `checks.right_of_reply`. If no reply came, add a line under the Status line: "Sent to the institution for reply on [date]; no response was received by [date]." The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains who sends it, where, and what to keep. This step is recommended, not required; whether it should be required is being put to legal counsel.
+
 Don't publish a record that is still a draft. A banner that warns readers the record may contain invented facts does not make it safe to publish; checking the facts does.
 
 ---
@@ -118,6 +120,9 @@ checks:
   # open = findings not yet fixed, removed, or answered with the source's own words.
   person_check: NONE
   # NONE | {date: YYYY-MM-DD}: the date a person checked every specific fact against its cited source.
+  right_of_reply: NONE
+  # Recommended for organizations that are not governments. NONE, or
+  # {sent: YYYY-MM-DD, deadline: YYYY-MM-DD, response: none | received}. See the Right of Reply Guide.
 institution:
   name: ""
   # The name people know it by.
