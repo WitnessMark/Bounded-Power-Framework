@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BPF record checker, version v1.3 (2026-12-12).
+BPF record checker, version v1.4 (2026-12-13).
 
 Checks registration records, witness statements, witness reports made with
 the earlier Witness Report form v1, and authority responses. Reads VOCAB.yml from its own folder.
@@ -17,6 +17,14 @@ What it checks:
   - registration: every listed power has a body section; finding values valid;
     observed records contain no Part E commitments; record_url is NONE or a
     web address
+  - registration checks (form v1.6, "Checks before publishing"): the
+    'checks' field says only what was done. ai_reviewed needs two or more
+    AI reviews by different tools, with no finding left open;
+    source_checked needs a person_check date and no source still marked
+    unverified. The Status line in At a glance must be the wording for that
+    status, and any date in it must be one of the checks' dates. An
+    ai_assisted record with no 'checks' field, or a banner saying the record
+    may contain fabricated facts, gets a warning
   - revised registrations: supersedes names the same record_id and the
     version just before, and the change-history heading names that version
   - authority responses: response_to names a registration record_id and a
@@ -80,7 +88,7 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1.3"
+CHECKER_VERSION = "v1.4"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SPECIAL = {"UNKNOWN", "NONE EXISTS", "NONE"}
@@ -270,6 +278,8 @@ def unsourced_numbers(body, r, as_error=True, offset=0, witness=False, statement
             if re.match(r"^[-*]\s*(Which institution, and where:|\*\*Institution:\*\*|\*\*Who:\*\*)", s):
                 continue    # a place (a street number, a unit) is not a quantity
             s = ISO_DATE.sub(" ", s)
+        elif STATUS_LINE_RE.match(s):
+            s = ISO_DATE.sub(" ", s)    # the Status line's dates are the checks' dates, compared in check_checks
         for seg in segments(s, skip_cols):
             if SRC_TAG.search(seg) or not seg.strip():
                 continue
@@ -610,6 +620,110 @@ def check_registration(fm, body, vocab, r):
         r.err("authorization record requires PART E")
     if not re.search(r"^## PART C\b", body, re.M):
         r.err("PART C — Sources is missing")
+    check_checks(fm, body, vocab, r)
+
+
+# The Status line in At a glance, for each checks.status (form v1.6).
+STATUS_WORDING = {
+    "draft": "Draft, not for publication. Its sources have not yet been checked",
+    "ai_reviewed": "Draft, not for publication. Two independent AI assistants reviewed it",
+    "source_checked": "A person checked every specific fact against its cited source",
+}
+STATUS_LINE_RE = re.compile(r"^\s*[-*]\s*\*\*Status:\*\*\s*(.*)$", re.M)
+RISKY_BANNER_RE = re.compile(r"fabricated facts|not been checked by any human|not checked by any human", re.I)
+
+
+def _as_date(val):
+    if isinstance(val, (datetime.date, datetime.datetime)):
+        return val.isoformat()[:10]
+    return str(val) if isinstance(val, str) and DATE_RE.match(val) else None
+
+
+def _count(val):
+    return val if isinstance(val, int) and not isinstance(val, bool) and val >= 0 else None
+
+
+def check_checks(fm, body, vocab, r):
+    """What was checked before publishing: the 'checks' field and the Status line."""
+    if RISKY_BANNER_RE.search(body):
+        r.warn("a banner says the record may contain fabricated facts or was not checked: "
+               "check the facts and use a Status line that says what was checked (form v1.6, Checks before publishing)")
+    ch = fm.get("checks")
+    if ch is None:
+        if fm.get("prepared_by") == "ai_assisted":
+            r.warn("no 'checks' field: an AI-assisted record is a draft until it is checked (form v1.6, Checks before publishing)")
+        return
+    if not isinstance(ch, dict):
+        r.err("'checks' must be {status, ai_reviews, person_check}")
+        return
+    st = ch.get("status")
+    in_vocab(st, "check_status", vocab, r, "checks.status")
+    dates = set()
+    reviews = ch.get("ai_reviews", "NONE")
+    if reviews in ("NONE", None):
+        reviews = []
+    elif not isinstance(reviews, list):
+        r.err("checks.ai_reviews must be NONE or a list of {tool, date, findings, open}")
+        reviews = []
+    tools, open_total = set(), 0
+    for n, rv in enumerate(reviews, 1):
+        if not isinstance(rv, dict):
+            r.err(f"checks.ai_reviews entry {n} must be {{tool, date, findings, open}}")
+            continue
+        tool = str(rv.get("tool") or "").strip()
+        if not tool or tool.upper() in ("NONE", "UNKNOWN"):
+            r.err(f"checks.ai_reviews entry {n}: name the reviewing assistant in 'tool'")
+        else:
+            tools.add(tool.casefold())
+            if str(fm.get("ai_tool") or "").strip().casefold() == tool.casefold():
+                r.warn(f"checks.ai_reviews entry {n}: reviewed by the same assistant that drafted the record ({tool}); use a different one")
+        d = _as_date(rv.get("date"))
+        if not d:
+            r.err(f"checks.ai_reviews entry {n}: date must be YYYY-MM-DD")
+        else:
+            dates.add(d)
+        found, still_open = _count(rv.get("findings")), _count(rv.get("open"))
+        if found is None or still_open is None:
+            r.err(f"checks.ai_reviews entry {n}: findings and open must be whole numbers (0 or more)")
+            continue
+        if still_open > found:
+            r.err(f"checks.ai_reviews entry {n}: open ({still_open}) cannot be more than findings ({found})")
+        open_total += still_open
+    pc = ch.get("person_check", "NONE")
+    pc_date = None
+    if pc not in ("NONE", None):
+        pc_date = _as_date(pc.get("date")) if isinstance(pc, dict) else None
+        if not pc_date:
+            r.err("checks.person_check must be NONE or {date: YYYY-MM-DD}")
+        else:
+            dates.add(pc_date)
+    if st == "ai_reviewed":
+        if len(reviews) < 2 or len(tools) < 2:
+            r.err("checks.status ai_reviewed needs at least two AI reviews by two different assistants")
+        if open_total:
+            r.err(f"checks.status ai_reviewed needs every review finding resolved ({open_total} still open)")
+    if st == "source_checked":
+        if not pc_date:
+            r.err("checks.status source_checked needs person_check: {date: YYYY-MM-DD}")
+        unver = [f"S{sid}" for sid, cells in sources_table(body).items()
+                 if len(cells) > 5 and cells[5] == "unverified"]
+        if unver:
+            r.err(f"checks.status source_checked, but sources are still unverified: {', '.join(sorted(unver, key=lambda x: int(x[1:])))}")
+        if open_total:
+            r.err(f"checks.status source_checked, but {open_total} AI review finding(s) are still open")
+    elif pc_date:
+        r.warn(f"checks.person_check is given but checks.status is {st}; use source_checked")
+    m = STATUS_LINE_RE.search(body)
+    if not m:
+        r.warn("At a glance has no '**Status:**' line saying what was checked")
+        return
+    line = m.group(1).strip()
+    want = STATUS_WORDING.get(st)
+    if want and not line.startswith(want):
+        r.err(f"the Status line does not match checks.status {st}: it must begin \"{want}\"")
+    for d in ISO_DATE.findall(line):
+        if d not in dates:
+            r.warn(f"the Status line gives the date {d}, which is not a date in 'checks'")
 
 
 def check_response(fm, body, vocab, r):

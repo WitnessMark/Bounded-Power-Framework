@@ -10,12 +10,13 @@ These are the tools for describing an institution and its powers, and comparing 
 
 | File | What it is | Version |
 |---|---|---|
-| [`01-Registration.md`](01-Registration.md) | Registration form. Records the institution, then each of its powers, and compares each power with the Core Requirements | v1.5 |
+| [`01-Registration.md`](01-Registration.md) | Registration form. Records the institution, then each of its powers, and compares each power with the Core Requirements, and says what was checked before publishing | v1.6 |
 | [`02-Witness-Statement.md`](02-Witness-Statement.md) | Witness statement: one page, in the witness's own words. Covers every kind of report; the receiver sorts it | v1 |
 | [`03-Authority-Response.md`](03-Authority-Response.md) | Authority response form. An institution's answer, filed beside a record, never replacing it | v1 |
-| [`VOCAB.yml`](VOCAB.yml) | Shared word lists used by the forms, the bundle, and the checker | v1 |
-| [`validate_record.py`](validate_record.py) | Checker for records, statements, reports, and responses | v1.3 |
-| [`AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md) (in `00-Reading/`) | AI registration bundle: one file to give an AI assistant. Built from `bundle-core.md`, the registration form, the vocabulary, and the Core Requirements | v1.5 |
+| [`VOCAB.yml`](VOCAB.yml) | Shared word lists used by the forms, the bundle, and the checker | v1.1 |
+| [`validate_record.py`](validate_record.py) | Checker for records, statements, reports, and responses | v1.4 |
+| [`AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md) (in `00-Reading/`) | AI registration bundle: one file to give an AI assistant. Built from `bundle-core.md`, the registration form, the vocabulary, and the Core Requirements | v1.6 |
+| [`AI-Record-Review-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) (in `00-Reading/`) | AI record review bundle: one file that turns a second AI assistant into a reviewer whose only job is to find what is wrong with a record. Run it in two different assistants | v1 |
 | [`AI-Witness-Interview-Bundle.md`](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md) (in `00-Reading/`) | AI witness interview bundle: one file that turns an AI chat into a short interviewer and produces a witness statement | v2 |
 | [`bundle-core.md`](bundle-core.md), [`build_bundle.py`](build_bundle.py) | The bundle's own text, and the script that assembles the bundle | — |
 | [`tests/`](tests/) | Fictional test files for the checker, and `run_tests.py`, which confirms that each `TEST-GOOD-` file passes and each `TEST-BAD-` file fails | — |
@@ -47,7 +48,7 @@ To test the checker itself:
 python3 02-Forms/tests/run_tests.py
 ```
 
-The checker confirms that each number has a source tag. It cannot confirm that the source says what the record claims. A person must check the sources.
+The checker confirms that each number has a source tag. It cannot confirm that the source says what the record claims. Two reviews with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), in two different assistants, catch many errors; a person must still check the sources. The record's `checks` field and Status line say which of these was done, and the checker makes sure they claim no more than that.
 
 To rebuild the AI bundle after changing the form, the vocabulary, the bundle text, or the Core Requirements:
 
