@@ -1,6 +1,6 @@
 # Registration Form
 
-*Form v1.6 · 2026-12-13 · Published for independent review · Not adopted · For use with Core Requirements v1.1 · Vocabulary: VOCAB.yml v1.1*
+*Form v1.7 · 2026-12-13 · Published for independent review · Not adopted · For use with Core Requirements v1.1 · Vocabulary: VOCAB.yml v1.1*
 
 ## What this form is
 
@@ -90,7 +90,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.6, date: 2026-12-13}
+form: {name: registration, version: v1.7, date: 2026-12-13}
 # The form version used. Leave as written.
 core_requirements: {version: v1.1, date: 2026-12-12}
 # The Core Requirements version the record is measured against.
@@ -320,7 +320,8 @@ Number every source; tag claims in the text with these numbers.
 | S1 | | | | | | |
 
 - A **quote** proves a statement. Copy the passage word for word.
-- A **data_point** supports a number or table cell. Give the location; no quote is needed.
+- A **data_point** supports a number or table cell. Give the location; no quote is needed, except as below.
+- **Claims about money, court cases or wrongdoing need a quote.** Any sentence or table row that states an amount of money, names a court case, or says that something was settled, penalized, fined, alleged, charged or decided by a court must cite at least one `quote` source with the source's exact words, so anyone can see at once whether the source says what the record says. The checker treats a missing quote as an error from form v1.7.
 - **Verified:**
   - `yes`: you read the original;
   - `tool_text`: a tool returned the exact page text;

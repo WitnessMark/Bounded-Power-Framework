@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.6 · 2026-12-13 · Published for independent review · Not adopted · Contains: Registration Form v1.6, Vocabulary v1.1, Core Requirements v1.1*
+*Bundle v1.7 · 2026-12-13 · Published for independent review · Not adopted · Contains: Registration Form v1.7, Vocabulary v1.1, Core Requirements v1.1*
 
 ---
 
@@ -59,7 +59,7 @@ You are helping a person record an institution's powers using the Bounded Power 
 For each source, record in Part C:
 - its **kind**:
   - `quote` for a statement, with the words copied exactly;
-  - `data_point` for a number or table cell, with where it appears;
+  - `data_point` for a number or table cell, with where it appears. But a claim about money, a court case, or wrongdoing (anything settled, penalized, fined, alleged, charged or decided by a court) must cite a `quote` source with the exact words: the amount as the source states it ("up to $425 million", not "$425M"), and the outcome in the source's terms ("neither admits nor denies", "alleges"). This is where records most often go wrong;
   - `first_hand` for something the person saw or experienced themselves. No link is needed; describe it in the Title cell (for example "the person's own experience, 2026-09"). Use it only for structural facts about the power (what a notice said, what fee was charged). A personal incident belongs in a separate **witness report** (made with the AI Witness Interview Bundle), which the record can mention;
 - a link (not needed for `first_hand`);
 - where in the source the information is;
@@ -123,7 +123,7 @@ For each source, record in Part C:
 **Step 8. Fill the front matter.**
 - `prepared_by: ai_assisted`
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
-- `bundle: {version: v1.6, date: 2026-12-13}`
+- `bundle: {version: v1.7, date: 2026-12-13}`
 - `prepared_date` and `sources_checked_date`: today
 - `checks: {status: draft, ai_reviews: NONE, person_check: NONE}`, and the draft Status line in *At a glance*, word for word from the form's "Checks before publishing". Never set a later status yourself, and never fill in `person_check`: only the person can say they checked the sources. Don't add any other banner or warning about the record's reliability; the Status line says what was checked.
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
@@ -142,6 +142,8 @@ For each source, record in Part C:
 - [ ] Tone: no loaded words, and no bold text used for emphasis. Words such as concealment, cover-up, corrupt, compromised, captured or shielding judge rather than describe; use them only inside a quotation from a source.
 - [ ] Each allegation is attributed to whoever makes it ("a lawsuit alleges", "the newspaper reported"), with a link, not stated in the record's own voice. A pattern found across a sector or a country is not stated as this institution's conduct unless a source ties it to this institution.
 - [ ] No internal notes left in the record, such as "legal review advised".
+- [ ] Every claim about money, a court case or wrongdoing cites a `quote` source whose quoted words say exactly what the record says, including qualifiers such as "up to", "alleges" and "without admitting". A settlement is not an adjudication.
+- [ ] "Documented", "established" and "adjudicated" are used only with a source tag in the same sentence that shows it.
 - [ ] If you can run Python, run `validate_record.py` on the file and fix every ERROR.
 
 **Step 10. Hand it over.**
@@ -227,10 +229,10 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX A — Registration Form v1.6
+# APPENDIX A — Registration Form v1.7
 ## Registration Form
 
-*Form v1.6 · 2026-12-13 · Published for independent review · Not adopted · For use with Core Requirements v1.1 · Vocabulary: VOCAB.yml v1.1*
+*Form v1.7 · 2026-12-13 · Published for independent review · Not adopted · For use with Core Requirements v1.1 · Vocabulary: VOCAB.yml v1.1*
 
 ### What this form is
 
@@ -320,7 +322,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.6, date: 2026-12-13}
+form: {name: registration, version: v1.7, date: 2026-12-13}
 # The form version used. Leave as written.
 core_requirements: {version: v1.1, date: 2026-12-12}
 # The Core Requirements version the record is measured against.
@@ -550,7 +552,8 @@ Number every source; tag claims in the text with these numbers.
 | S1 | | | | | | |
 
 - A **quote** proves a statement. Copy the passage word for word.
-- A **data_point** supports a number or table cell. Give the location; no quote is needed.
+- A **data_point** supports a number or table cell. Give the location; no quote is needed, except as below.
+- **Claims about money, court cases or wrongdoing need a quote.** Any sentence or table row that states an amount of money, names a court case, or says that something was settled, penalized, fined, alleged, charged or decided by a court must cite at least one `quote` source with the source's exact words, so anyone can see at once whether the source says what the record says. The checker treats a missing quote as an error from form v1.7.
 - **Verified:**
   - `yes`: you read the original;
   - `tool_text`: a tool returned the exact page text;

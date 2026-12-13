@@ -229,7 +229,7 @@ You are responsible for what you publish, including under ordinary law.
 
 ## Section VIII — What the checker checks
 
-The record checker is `validate_record.py` (v1.4, vocabulary v1.1). Run it on any draft:
+The record checker is `validate_record.py` (v1.5, vocabulary v1.1). Run it on any draft:
 
 ```
 python3 validate_record.py FILE [FILE ...]
@@ -261,6 +261,7 @@ It reports three levels:
 - **Version 2 and later** state `supersedes` and include `## What changed from version N`.
 - An observed record contains no Part E. An authorization record must have one.
 - The `checks` field and the Status line in *At a glance* claim no more than was done. `ai_reviewed` needs two or more separate AI reviews by different assistants, other than the drafting one, with every finding resolved. A self-review, or a review by reviewers the drafting assistant started, never counts. `source_checked` needs the date of a person's check and no source still `unverified`. An AI-assisted record with no `checks` field, or one with a "may contain fabricated facts" banner, is warned.
+- From form v1.7, a sentence or table row about money, a court case or wrongdoing must cite a `quote` source with the source's exact words. "Documented", "established" or "adjudicated" with no source tag in the same sentence, and loaded or verdict words outside a quotation, are warned.
 - The Sources section is present.
 
 ### Sources (records and responses)
