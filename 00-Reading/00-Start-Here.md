@@ -50,6 +50,8 @@ A record is made in three steps:
 2. The [AI Registration Bundle](2-Examine-an-Institution/AI-Registration-Bundle.md) lets an AI assistant draft a record from public sources, and the [AI Record Review Bundle](2-Examine-an-Institution/AI-Record-Review-Bundle.md) lets two other assistants look for errors in it. The [registration form](../02-Forms/01-Registration.md) can also be completed by hand.
 3. The person who will rely on the record checks its sources.
 
+For a record about a private organization, the [Right of Reply Guide](2-Examine-an-Institution/Right-of-Reply-Guide.md) recommends one more step before publishing: sending the organization the record and a chance to answer.
+
 Every answer in a record is one of three kinds: a value with its source; **UNKNOWN**, where the evidence does not establish the answer; or **NONE EXISTS**, where evidence shows the thing is absent. A missing stop path or expiry date is recorded as missing, never supplied. That absence is often the most important finding.
 
 A record made from outside describes what can be established. It creates no safeguard and imposes no obligation. It belongs to its author, who decides whether to publish it and answers for what is published ([Terms](../TERMS.md)).
