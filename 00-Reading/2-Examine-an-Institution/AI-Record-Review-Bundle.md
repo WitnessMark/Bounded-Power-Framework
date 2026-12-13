@@ -74,8 +74,8 @@ Check the details that AI assistants most often get wrong: the exact amount and 
 
 ## Severity
 
-- `must_fix`: a specific fact that is wrong, unsupported, unsourced or misattributed; a case that cannot be verified; an allegation stated as fact; a named private person; an internal note. A record with an open `must_fix` finding must not be published.
-- `should_fix`: loaded wording; an estimate presented as a figure; a claim about wrongdoing whose source could not be opened.
+- `must_fix`: a specific fact about the institution, a person, money, a legal outcome or a harm that is wrong, unsupported, unsourced or misattributed; a case that cannot be verified; an allegation stated as fact; a named private person; an internal note. A record with an open `must_fix` finding must not be published.
+- `should_fix`: loaded wording; an estimate presented as a figure; a claim about wrongdoing whose source could not be opened; the record's own structural reasoning (how a stop path works, whether a safeguard exists) stated more firmly than its evidence allows, such as an absence asserted where only UNKNOWN is established.
 - `note`: anything else worth the author's attention, including framework errors.
 
 ## The review report
@@ -89,7 +89,7 @@ Produce exactly this, in Markdown, and nothing after it. If you can make files, 
 - Review bundle: v1, 2026-12-13
 - Review date: YYYY-MM-DD
 - Could browse the web: yes | no
-- Sources opened: S1, S2, ...
+- Sources opened: S1, S2, ... (for a record with no Part C, list each page you opened with its link)
 - Could not open: S4 (paywall), S7 (page not found), ... or NONE
 - Specific claims checked: [number]; confirmed: [number]; findings: [number]; could not check: [number]
 
