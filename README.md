@@ -2,10 +2,14 @@
 
 # Bounded Power Framework
 
-A framework for describing authority by what it does, and for checking each of its powers against a short set of structural limits: power stays small enough to stop, harm stays interruptible, and mistakes stay correctable.
+A framework for describing authority by what it does.
 <br clear="all">
 
-> **v1, published for independent review.** No institution or government has adopted it. The rules are a proposal, published so that others can test and criticize them.
+The Core Requirements are a proposed set of 101 rules describing how a power can be built so that it stays small enough to stop, its harms can be interrupted, and its mistakes can be corrected. They are offered as guidance for designing and reviewing authority in the future, not as verdicts on any institution today.
+
+One aspect of the BPF gathers public information about who holds a power over people, what rule grants it, when it ends, and who can review it, and puts it in one sourced record. Readers can then judge for themselves whether the arrangement is fair.
+
+> **v1, published for independent review.** No institution or government has adopted it. It is published so that others can test and criticize it.
 
 Power tends to grow when it is left unattended: it widens, outlasts its purpose, and becomes difficult to question or reverse. The framework answers with one inversion: *authority does not continue by default.* Each power must justify its continuation at set intervals. A power that still meets the requirements is renewed and continues; one that cannot be justified ends, and the institution carries on without it.
 
@@ -19,7 +23,7 @@ Power tends to grow when it is left unattended: it widens, outlasts its purpose,
 
 ## What is in v1
 
-- **The Core Requirements:** 101 numbered rules in seven parts, including four **Floors**, minimum protections beneath which no authority may push a person. They are the framework's only binding text: [SCBP-04](01-Framework/SCBP-04-Core-Requirements.md). The framework documents, SCBP-01 to SCBP-09, form the *Structural Constitution of Bounded Power*.
+- **The Core Requirements:** seven parts, including four **Floors**, minimum protections beneath which no authority may push a person. They are the framework's only binding text: [SCBP-04](01-Framework/SCBP-04-Core-Requirements.md). The framework documents, SCBP-01 to SCBP-09, form the *Structural Constitution of Bounded Power*.
 - **Forms and tools:** a registration form that records an institution one power at a time, a witness report form, and an authority response form, with a shared vocabulary, a checker, and two AI bundles that help people complete them: [02-Forms](02-Forms/).
 - **Worked examples:** 32 fictional institutions recorded with the forms, from police departments and water utilities to data brokers and libraries, with witness reports and institutions' responses: [03-Examples](03-Examples/).
 - **BPF's own record:** the project recorded against its own rules: [04-Registry](04-Registry/).

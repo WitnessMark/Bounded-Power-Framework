@@ -14,7 +14,7 @@ There are three ways in. None requires reading the whole framework first.
 
 The framework rests on one inversion: *authority does not continue by default.* It must justify its continuation, and what cannot be justified ends. The inversion applies to each power separately, not to institutions. A power that still meets the requirements is renewed and continues without interruption. Only a power that cannot be justified ends, and the institution itself carries on.
 
-BPF has two parts. The **Core Requirements** state, in 101 numbered rules, what bounded, stoppable and correctable authority looks like. The forms and guides apply those rules in two ways: a **registration record** shows how an institution's powers are built, and a **witness report** puts on record what one of those powers did.
+BPF has two parts. The **Core Requirements** are a proposed set of 101 rules describing how a power can be built so that it stays small enough to stop, its harms can be interrupted, and its mistakes can be corrected. They are offered as guidance for designing and reviewing authority in the future, not as verdicts on any institution today. The forms and guides apply those rules in two ways: a **registration record** shows how an institution's powers are built, and a **witness report** puts on record what one of those powers did.
 
 BPF v1 is published for independent review. No institution or government has adopted it. The repository holds fictional worked examples and BPF's own record. It holds no records of real institutions.
 
