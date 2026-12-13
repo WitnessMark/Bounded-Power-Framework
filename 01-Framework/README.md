@@ -43,7 +43,7 @@ Only one document here is binding: the **[Core Requirements (SCBP-04)](SCBP-04-C
 
 ## Forms and examples
 
-The forms live in [02-Forms](../02-Forms/): the registration form, the witness report form, the authority response form, the shared vocabulary, the record checker, and the AI registration bundle.
+The forms live in [02-Forms](../02-Forms/): the registration form, the witness report form, the authority response form, the shared vocabulary, the record checker, the AI registration bundle, and the AI record review bundle, which has other assistants look for errors in a finished record.
 
 Worked examples are in [03-Examples](../03-Examples/). They are all fictional. v1 contains no records of real institutions; the only real record is BPF's own.
 

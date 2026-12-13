@@ -7,7 +7,7 @@ This folder shows the framework at work on **kinds** of institutions. Every exam
 - National laws are named only in general terms ("the federal fair credit reporting law").
 - Every file carries the banner **WORKED EXAMPLE — not a record of any real institution.**
 
-v1 of the framework publishes worked examples, not records of real institutions. If you make a record of a real institution with the [AI Registration Bundle](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md), that record is yours. Publishing it is your choice and your responsibility.
+v1 of the framework publishes worked examples, not records of real institutions. If you make a record of a real institution with the [AI Registration Bundle](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md), that record is yours. Before relying on it, have it reviewed with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and check its sources. Publishing it is your choice and your responsibility.
 
 All examples use the v1 forms and **Core Requirements v1**. Each record's front matter states the form and vocabulary version it follows. Every record and report here passes the checker (`../02-Forms/validate_record.py`); the classification test case and the README files are not records. Rule numbers like 2.D.3 or 3.C.5 refer to the [Core Requirements](../01-Framework/SCBP-04-Core-Requirements.md).
 

@@ -221,6 +221,7 @@ The framework does not publish these in v1. If you choose to publish your own, t
 3. **Uncertainty is marked,** never filled in by assumption.
 4. **No natural person is named.**
 5. **Correction is easy.** You tell the institution how to respond, and you keep its responses beside your record, under the no-silent-replacement rule.
+6. **Checked before publishing.** Every specific fact (each date, amount, count, quotation and court case) has been checked against its cited source by a person. Two independent reviews with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), each in an assistant from a different company, help find errors first. The record's Status line says which of these was done, and never more (registration form, "Checks before publishing"). A warning that the record may contain invented facts is not a substitute for checking them.
 
 You are responsible for what you publish, including under ordinary law.
 
@@ -228,7 +229,7 @@ You are responsible for what you publish, including under ordinary law.
 
 ## Section VIII — What the checker checks
 
-The record checker is `validate_record.py` (v1, vocabulary v1). Run it on any draft:
+The record checker is `validate_record.py` (v1.4, vocabulary v1.1). Run it on any draft:
 
 ```
 python3 validate_record.py FILE [FILE ...]
@@ -259,6 +260,7 @@ It reports three levels:
 - Each listed power has its own body section, with sections B1 to B10 and the statement "Can anything stop this power as a whole?"
 - **Version 2 and later** state `supersedes` and include `## What changed from version N`.
 - An observed record contains no Part E. An authorization record must have one.
+- The `checks` field and the Status line in *At a glance* claim no more than was done. `ai_reviewed` needs two or more separate AI reviews by different assistants, other than the drafting one, with every finding resolved. A self-review, or a review by reviewers the drafting assistant started, never counts. `source_checked` needs the date of a person's check and no source still `unverified`. An AI-assisted record with no `checks` field, or one with a "may contain fabricated facts" banner, is warned.
 - The Sources section is present.
 
 ### Sources (records and responses)
@@ -290,7 +292,7 @@ The checker confirms form, not truth. A record that passes with no errors can st
 
 **Before anyone relies on a record, a person should check:**
 
-1. **Does each source say what the record claims?** Read the location against the claim. Spot-check at least the sources behind every not-conforming finding and every number that matters.
+1. **Does each source say what the record claims?** Read the location against the claim. Spot-check at least the sources behind every not-conforming finding and every number that matters. Before publishing, check every specific fact. Two AI reviews make this faster, but they don't replace it.
 2. **Could an UNKNOWN have been found?** Is a NONE EXISTS based on looking where the thing would be?
 3. **Is the authority basis right?** For example, whether a power is really `influence_only`. That needs evidence of how others actually use its outputs, and the right tier on the Causation Ladder.
 4. **Is each "independent" holder really independent?** Who appoints, funds, and can remove it? (Definitions: Independent.)

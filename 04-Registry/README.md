@@ -28,7 +28,7 @@ The [worked examples](../03-Examples/) show complete records for more than thirt
 
 ## Keeping your own records
 
-You can record a real institution yourself, with the [registration form](../02-Forms/01-Registration.md) or the [AI bundle](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md). Run the [checker](../02-Forms/validate_record.py) on your file.
+You can record a real institution yourself, with the [registration form](../02-Forms/01-Registration.md) or the [AI bundle](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md). Have two other AI assistants look for errors in it with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), check its sources yourself, and run the [checker](../02-Forms/validate_record.py) on your file.
 
 - **The record is yours.** It is not sent to, filed with, or reviewed by this project.
 - **Publishing it is your choice and your responsibility.** See [TERMS](../TERMS.md), section 5.
