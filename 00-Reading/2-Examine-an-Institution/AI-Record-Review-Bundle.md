@@ -38,7 +38,7 @@ Assume nothing in the record is correct until you have checked it. The record ma
 5. **Be specific.** Every finding quotes the record's exact words, says where they are (Part and section, for example "P1 B9" or "Part A, A3"), and says what is wrong in one or two sentences.
 6. **No new accusations.** Your report must not add claims about the institution or any person beyond what a source you opened says. Refer to people by role, as the record should.
 
-**If the record has no Part C or no `[S#]` tags** (records made with older versions of the form), say so once, as finding R1 (`no_source`, `must_fix`). Then still check the specific claims: search for the primary source each claim seems to rely on (the court decision, the agency's own release, the institution's filing), open it, and give its link in your finding or under "Confirmed", so the author can add it to Part C.
+**If the record has no Part C or no `[S#]` tags** (records made with older versions of the form), say so once, as finding R1 (`no_source`, `must_fix`). If its layout differs from the current form in other ways (other section numbers, other field names), say that once too, as one `framework_error` note, and don't list each difference: your job is the facts, not the layout. Then still check the specific claims: search for the primary source each claim seems to rely on (the court decision, the agency's own release, the institution's filing), open it, and give its link in your finding or under "Confirmed", so the author can add it to Part C.
 
 ## What to look for
 
@@ -68,7 +68,7 @@ Check the details that AI assistants most often get wrong: the exact amount and 
 
 **I. Loaded or verdict wording.** The record describes structure; it does not judge. Flag words that accuse or characterize rather than describe, for example: concealment, cover-up, corrupt, compromised, captured, shielding, notorious, egregious, abusive, predatory, scandal, "least transparent", "is itself a finding". A word is acceptable only when it is a direct quotation from a source, marked as such. → `loaded_wording`.
 
-**J. Text not meant for publication.** Internal notes such as "legal review advised", "strongest defamation standing", or a banner saying the record "may contain fabricated facts" or was "not checked by any human". → `internal_note`.
+**J. Text not meant for publication.** Internal notes such as "legal review advised", "strongest defamation standing", or a banner saying the record "may contain fabricated facts" or was "not checked by any human". → `internal_note`. Also flag personal contact details, such as an email address or phone number, and any wording that suggests BPF registered, reviewed or endorsed the record ("Registered under the Bounded Power Framework"): no one files or approves records.
 
 **K. Framework errors (lowest priority).** A finding value that does not follow from its Observed cell (for example NONE EXISTS marked `not_demonstrated`), or NONE EXISTS used where the record only failed to find something. → `framework_error`. Report these only after A to J.
 
