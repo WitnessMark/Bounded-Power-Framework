@@ -16,6 +16,7 @@ These are the tools for describing an institution and its powers, and comparing 
 | [`VOCAB.yml`](VOCAB.yml) | Shared word lists used by the forms, the bundle, and the checker | v1.1 |
 | [`validate_record.py`](validate_record.py) | Checker for records, statements, reports, and responses | v1.5 |
 | [`AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md) (in `00-Reading/`) | AI registration bundle: one file to give an AI assistant. Built from `bundle-core.md`, the registration form, the vocabulary, and the Core Requirements | v1.7 |
+| [`Right-of-Reply-Guide.md`](../00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) (in `00-Reading/`) | Recommended step before publishing a record about a private organization: send it the record and the Authority Response Form, and wait up to 30 days | v1 |
 | [`AI-Record-Review-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) (in `00-Reading/`) | AI record review bundle: one file that turns a second AI assistant into a reviewer whose only job is to find what is wrong with a record. Run it in two different assistants | v1 |
 | [`AI-Witness-Interview-Bundle.md`](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md) (in `00-Reading/`) | AI witness interview bundle: one file that turns an AI chat into a short interviewer and produces a witness statement | v2 |
 | [`bundle-core.md`](bundle-core.md), [`build_bundle.py`](build_bundle.py) | The bundle's own text, and the script that assembles the bundle | — |

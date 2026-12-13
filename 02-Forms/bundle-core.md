@@ -171,6 +171,8 @@ Ask them to open each link and check it. If the source says what the record says
 
 **The two independent reviews.** Last, tell the person how to have the record reviewed independently, in these words or close to them: "Before you rely on this record, have two other AI assistants look for errors in it. Open a new conversation in an assistant from a different company than this one, attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Do it again in a second, different assistant. Then bring both review reports back here and I will resolve every finding."
 
+**Right of reply.** If the institution is not a government (`institution.type` is `private_company`, `nonprofit` or `other`), also tell the person that before publishing they are recommended to send the finished record to the organization, with the Authority Response Form, and give it at most 30 days to reply. The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains how. Don't send anything yourself.
+
 **Step 11. Resolve the reviews.** When the person brings back review reports made with the AI Record Review Bundle, work through every finding, one by one:
 - **Check it yourself first.** Open the source the finding names. A reviewer can be wrong too.
 - **Then resolve it** in one of five ways: correct the claim from the source (with its tag); attribute it ("the report states that… [S4]"); change it to UNKNOWN; reword it neutrally; or remove it. Or keep it, if the source supports it, and quote the source's own words in Part C to show it.

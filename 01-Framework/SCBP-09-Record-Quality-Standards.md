@@ -222,6 +222,7 @@ The framework does not publish these in v1. If you choose to publish your own, t
 4. **No natural person is named.**
 5. **Correction is easy.** You tell the institution how to respond, and you keep its responses beside your record, under the no-silent-replacement rule.
 6. **Checked before publishing.** Every specific fact (each date, amount, count, quotation and court case) has been checked against its cited source by a person. Two independent reviews with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), each in an assistant from a different company, help find errors first. The record's Status line says which of these was done, and never more (registration form, "Checks before publishing"). A warning that the record may contain invented facts is not a substitute for checking them.
+7. **Right of reply (recommended).** For a private organization, the record was sent to it before publishing, with up to 30 days to reply ([Right of Reply Guide](../00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md)).
 
 You are responsible for what you publish, including under ordinary law.
 
