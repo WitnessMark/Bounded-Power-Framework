@@ -1,7 +1,7 @@
 # Shared vocabulary for BPF forms, bundle, and validator.
 # One list per field. Forms, bundle, and validator must all use these exact values.
-vocab_version: v1
-vocab_date: 2026-11-05
+vocab_version: v1.1
+vocab_date: 2026-12-13
 
 record_type: [observed, authorization, example]   # example = generic worked example; figures tagged [EX] are illustrative
 prepared_by: [person, ai_assisted, authority]
@@ -75,3 +75,9 @@ response_type: [correction, added_information, disagreement, adoption_notice, ch
 # institution_statement = the institution's own published rule, policy, notice, or announcement: what it says it does, not proof it did it
 claim_type: [adjudicated_or_admitted_fact, settled_without_admission, institution_statement, my_observation, allegation_or_estimate]
 floor_answer: [yes, no, UNKNOWN, NONE EXISTS, not_applicable]
+
+# What was checked before publishing (registration form v1.6, Checks before publishing). Added in v1.1.
+check_status: [draft, ai_reviewed, source_checked]
+# Problem types in a review made with the AI Record Review Bundle. Added in v1.1.
+review_problem: [source_mismatch, not_in_source, no_source, misattribution, case_unverified, allegation_as_fact, inferred_as_fact, estimate_as_fact, named_person, loaded_wording, internal_note, could_not_check, framework_error]
+review_severity: [must_fix, should_fix, note]

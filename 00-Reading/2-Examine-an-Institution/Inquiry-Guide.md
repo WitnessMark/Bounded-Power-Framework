@@ -38,7 +38,8 @@ For each power, the record establishes:
 2. **Open a new conversation** in an AI assistant (Claude, ChatGPT or Gemini) and **attach the file**.
 3. **Name the institution and where it is**, for example "the county jail in [county], [state]", and send.
 4. **Choose the powers** from the list the AI returns.
-5. **Read the draft and work through its checking list** (step 4).
+5. **Have two other assistants find what is wrong with it.** Download the [AI Record Review Bundle](AI-Record-Review-Bundle.md). Open a new conversation in a different assistant, ideally from another company, attach the review bundle and the record, and send. Do it again in a second, different assistant. Take both review reports back to the first conversation, which resolves every finding.
+6. **Read the draft and work through its checking list** (step 4).
 
 ### By hand
 
@@ -59,6 +60,10 @@ Every answer in a record is one of three kinds. No other kind is allowed.
 NONE EXISTS is often the most important finding, but only when evidence supports it. Failing to find something is UNKNOWN, not NONE EXISTS.
 
 The AI ends with a **checking list**: each source it could not read in full, with its link, what to look for, and which parts of the record depend on it. Each source is opened and read. Where it says what the record says, `unverified` becomes `yes`. Where it does not, the record is corrected or the claim becomes UNKNOWN. A record with unchecked sources is a draft.
+
+The two AI reviews look for the errors that matter most: a date, amount, quotation or court case that its source does not support; a claim with no source; something true of a parent company, another agency or another place, attributed to this institution; an allegation written as fact; a named person; and wording that judges rather than describes. They make errors less likely, but they are not a person reading the sources.
+
+The record's **Status** line, in *At a glance*, says what was actually checked: a draft, reviewed by two AI assistants, or checked against its sources by a person on a given date. It never claims more than was done.
 
 Then:
 

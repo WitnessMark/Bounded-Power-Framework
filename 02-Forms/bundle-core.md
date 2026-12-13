@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.5 · 2026-12-12 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.1*
+*Bundle v1.6 · 2026-12-13 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.1*
 
 ---
 
@@ -12,8 +12,9 @@ This file is for an AI assistant. Only this section is meant for people.
 2. **Name the institution and where it is**, for example "the county jail in [county], [state]" or "the credit bureau that holds my file", and send.
 3. **Choose the powers.** The AI lists what the institution can do to people, such as arresting, fining, collecting data or deciding benefits, and asks which to record: one, a few, or all.
 4. **Read the short summary first.** Before handing over the record, the AI describes the power in a few plain sentences. The record itself opens with *At a glance*; the block of settings at the very top is for the checker and can be skipped. Then **read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts.
-5. **Work through the checking list** at the end: each source the AI could not read in full, with its link and what to look for. A record with unchecked sources is a draft.
-6. *The record belongs to its author,* who decides whether and where to publish it and answers for what is published.
+5. **Have two other assistants find what is wrong with it.** Open a new conversation in a different AI assistant, ideally from a different company, attach the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and the record, and send. Do the same in a second, different assistant. Bring both review reports back to this conversation, and the AI here resolves every finding.
+6. **Work through the checking list** at the end: each source, with its link and what to look for. A person checking the specific facts against the sources is what makes a record ready to publish. Until then it is a draft, and its Status line says so.
+7. *The record belongs to its author,* who decides whether and where to publish it and answers for what is published.
 
 The [Inquiry Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Inquiry-Guide.md) explains each step and what to do when something goes wrong.
 
@@ -124,6 +125,7 @@ For each source, record in Part C:
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
 - `bundle: {version: {{BUNDLE_VERSION}}, date: {{BUNDLE_DATE}}}`
 - `prepared_date` and `sources_checked_date`: today
+- `checks: {status: draft, ai_reviews: NONE, person_check: NONE}`, and the draft Status line in *At a glance*, word for word from the form's "Checks before publishing". Never set a later status yourself, and never fill in `person_check`: only the person can say they checked the sources. Don't add any other banner or warning about the record's reliability; the Status line says what was checked.
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
 - Leave out the template's `#` comment lines. The finished front matter holds only the fields and their values.
 - `record_id: SCBP-REG-NNNN-{SUFFIX}`. Leave NNNN as written. SUFFIX is a short uppercase tag for the institution plus an optional place tag the person chooses, such as `CITYPD-XX`. Use a short generic tag; don't add a real place code unless the person asks for one.
@@ -137,7 +139,9 @@ For each source, record in Part C:
 - [ ] Every finding value matches the vocabulary.
 - [ ] B5 has its four text answers after the table. B6 has every row of the template, including Cognitive integrity, each as its own row. B7 to B10 answer each prompt or say UNKNOWN.
 - [ ] No personal names. Search for honorifics (Mr., Mrs., Ms., Dr., Hon.) and titles (Mayor, Judge, Chief, Director, Sheriff, Officer, Commissioner, CEO) followed by a capitalized name.
-- [ ] Tone: no loaded words, and no bold text used for emphasis.
+- [ ] Tone: no loaded words, and no bold text used for emphasis. Words such as concealment, cover-up, corrupt, compromised, captured or shielding judge rather than describe; use them only inside a quotation from a source.
+- [ ] Each allegation is attributed to whoever makes it ("a lawsuit alleges", "the newspaper reported"), with a link, not stated in the record's own voice. A pattern found across a sector or a country is not stated as this institution's conduct unless a source ties it to this institution.
+- [ ] No internal notes left in the record, such as "legal review advised".
 - [ ] If you can run Python, run `validate_record.py` on the file and fix every ERROR.
 
 **Step 10. Hand it over.**
@@ -157,6 +161,21 @@ Remind them it is a draft, not filed.
 - which parts of the record depend on it (for example "B1, B4 Harm thresholds").
 
 Ask them to open each link and check it. If the source says what the record says, they change `unverified` to `yes`. If it doesn't, or the page is gone, they correct the record or change the claim to UNKNOWN. Tell them plainly: a record with unchecked sources is a draft, and they should check them before relying on it or sharing it.
+
+**First-pass review, before you hand over.** Before giving the person the record, review it yourself with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), and fix what it finds (Step 11):
+- **If you can start separate agents or subagents** (an agent tool such as Claude Code): start two reviewers. Give each only the review bundle and the record file, never your notes, your reasoning, this conversation or the other reviewer's report, and tell each to follow the review bundle's "FOR THE AI" section. Record each in `ai_reviews` with `kind: agent`.
+- **Otherwise** (an ordinary chat): read the review bundle's "FOR THE AI" section and review the record as it instructs, opening every source again, as if someone else had written it. Record it in `ai_reviews` with `kind: self`.
+- Tell the person plainly that this first pass is **not independent**: you, or reviewers you started, run on the same assistant that drafted the record and tend to share its blind spots. It catches some errors before they see the record; it does not count toward the `ai_reviewed` status, which stays `draft`.
+
+**The two independent reviews.** Last, tell the person how to have the record reviewed independently, in these words or close to them: "Before you rely on this record, have two other AI assistants look for errors in it. Open a new conversation in an assistant from a different company than this one, attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Do it again in a second, different assistant. Then bring both review reports back here and I will resolve every finding."
+
+**Step 11. Resolve the reviews.** When the person brings back review reports made with the AI Record Review Bundle, work through every finding, one by one:
+- **Check it yourself first.** Open the source the finding names. A reviewer can be wrong too.
+- **Then resolve it** in one of five ways: correct the claim from the source (with its tag); attribute it ("the report states that… [S4]"); change it to UNKNOWN; reword it neutrally; or remove it. Or keep it, if the source supports it, and quote the source's own words in Part C to show it.
+- **`could_not_check` findings** are resolved the same way. If neither you nor the reviewer could open the source, the claim stays only if it is marked `unverified` and on the checking list; a claim of wrongdoing that no one could check is better changed to UNKNOWN or removed.
+- **Where two reviewers disagree,** follow the source, not the majority.
+
+Then give the person the revised record, with a short table: each finding's number, what it was, and how it was resolved. In the front matter, add one `ai_reviews` line per review: `{kind: separate, tool: "<the reviewing assistant's name, from its report>", date: <its review date>, findings: <number of findings>, open: <number not resolved>}`. A review counts only if the person ran it in a new conversation, in an assistant other than you, and its report says the reviewer could browse the web. If there are two or more counting reviews by different assistants and no review, of any kind, has an open finding, set `checks.status: ai_reviewed` and use that Status line. Otherwise leave it `draft`. Remind the person that the record is still a draft until they have checked the sources themselves; once they have, they set `status: source_checked`, add `person_check: {date: <that date>}`, change each source they read to `yes`, and use the `source_checked` Status line.
 
 ## Scoping: big institutions and governments
 

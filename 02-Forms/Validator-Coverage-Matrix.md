@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker `02-Forms/validate_record.py` v1.3 · Registration form v1.5 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1 · 2026-12-12 · Draft*
+*For checker `02-Forms/validate_record.py` v1.4 · Registration form v1.6 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1.1 · 2026-12-13 · Draft*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -45,7 +45,11 @@ The checker prints three kinds of line:
 | Conduct words beside an office that one person holds (the Sheriff, the Mayor) | REVIEW | Attribute it to the office or the institution |
 | A court case named ("A v. B") with no source tag | ERROR | |
 | A title or rank followed by a capitalized word that is not a role word ("Officer D…", "Dr. …") | WARN | Replace names with roles |
-| **Whether each source actually says what the record claims** | | ✓ |
+| `checks.status` says no more than was done: `ai_reviewed` needs two or more separate AI reviews (not `self` or `agent`) by different assistants, other than the drafting one, with no finding open in any review; `source_checked` needs a `person_check` date and no source still `unverified` | ERROR | |
+| The At a glance Status line uses the wording for `checks.status` | ERROR | |
+| A date in the Status line is not one of the checks' dates; a review by the assistant that drafted the record; an AI-assisted record with no `checks` field; a banner saying the record may contain fabricated facts | WARN | |
+| Whether the AI reviews really happened, were independent, and had their findings resolved honestly | | ✓ |
+| **Whether each source actually says what the record claims** (two AI reviews with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) help find errors, but a person still checks) | | ✓ |
 | Whether an UNKNOWN could have been found | | ✓ |
 | Whether the evidence establishes absence for each NONE EXISTS | | ✓ |
 | Whether each Observed answer leads to the right finding (for example NONE EXISTS → not conforming) | | ✓ |

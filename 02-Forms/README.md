@@ -10,12 +10,13 @@ These are the tools for describing an institution and its powers, and comparing 
 
 | File | What it is | Version |
 |---|---|---|
-| [`01-Registration.md`](01-Registration.md) | Registration form. Records the institution, then each of its powers, and compares each power with the Core Requirements | v1.5 |
+| [`01-Registration.md`](01-Registration.md) | Registration form. Records the institution, then each of its powers, and compares each power with the Core Requirements, and says what was checked before publishing | v1.6 |
 | [`02-Witness-Statement.md`](02-Witness-Statement.md) | Witness statement: one page, in the witness's own words. Covers every kind of report; the receiver sorts it | v1 |
 | [`03-Authority-Response.md`](03-Authority-Response.md) | Authority response form. An institution's answer, filed beside a record, never replacing it | v1 |
-| [`VOCAB.yml`](VOCAB.yml) | Shared word lists used by the forms, the bundle, and the checker | v1 |
-| [`validate_record.py`](validate_record.py) | Checker for records, statements, reports, and responses | v1.3 |
-| [`AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md) (in `00-Reading/`) | AI registration bundle: one file to give an AI assistant. Built from `bundle-core.md`, the registration form, the vocabulary, and the Core Requirements | v1.5 |
+| [`VOCAB.yml`](VOCAB.yml) | Shared word lists used by the forms, the bundle, and the checker | v1.1 |
+| [`validate_record.py`](validate_record.py) | Checker for records, statements, reports, and responses | v1.4 |
+| [`AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md) (in `00-Reading/`) | AI registration bundle: one file to give an AI assistant. Built from `bundle-core.md`, the registration form, the vocabulary, and the Core Requirements | v1.6 |
+| [`AI-Record-Review-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) (in `00-Reading/`) | AI record review bundle: one file that turns a second AI assistant into a reviewer whose only job is to find what is wrong with a record. Run it in two different assistants | v1 |
 | [`AI-Witness-Interview-Bundle.md`](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md) (in `00-Reading/`) | AI witness interview bundle: one file that turns an AI chat into a short interviewer and produces a witness statement | v2 |
 | [`bundle-core.md`](bundle-core.md), [`build_bundle.py`](build_bundle.py) | The bundle's own text, and the script that assembles the bundle | — |
 | [`tests/`](tests/) | Fictional test files for the checker, and `run_tests.py`, which confirms that each `TEST-GOOD-` file passes and each `TEST-BAD-` file fails | — |
@@ -47,7 +48,7 @@ To test the checker itself:
 python3 02-Forms/tests/run_tests.py
 ```
 
-The checker confirms that each number has a source tag. It cannot confirm that the source says what the record claims. A person must check the sources.
+The checker confirms that each number has a source tag. It cannot confirm that the source says what the record claims. Two reviews with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), in two different assistants, catch many errors; a person must still check the sources. The record's `checks` field and Status line say which of these was done, and the checker makes sure they claim no more than that.
 
 To rebuild the AI bundle after changing the form, the vocabulary, the bundle text, or the Core Requirements:
 
@@ -56,3 +57,20 @@ python3 02-Forms/build_bundle.py
 ```
 
 This writes [`00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md). To confirm the bundle is up to date without writing anything, add `--check`.
+
+## Planned: automatic cross-company review
+
+*Not built yet. Recorded here so the design is not lost.*
+
+Today the two independent reviews are run by hand: the person opens a new conversation in two other assistants, attaches the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and the record, and brings the reports back. A later version could do this automatically, for people willing to supply API keys:
+
+- **A script,** for example `02-Forms/review_record.py RECORD.md`, would send the review bundle and the record to two AI services from different companies, with web search turned on so each can open the cited sources. It would save each report beside the record (`RECORD-review-1.md`, `RECORD-review-2.md`). It would also add an `ai_reviews` line for each review (`kind: separate`, the service and model name, the date, the number of findings, and `open` equal to the number of findings until they are resolved).
+- **Keys** would come from environment variables (one per service). They would never be written into a file, a record or a report.
+- **A GitHub Action** could run the same script on a pull request that adds or changes a record, using the keys stored as repository secrets, and post both reports to the pull request. It would only report. It would never change the record's status.
+- **What stays the same:** the reports still have to be resolved finding by finding (bundle Step 11), and a person still checks the sources before the status can say `source_checked`. Automation replaces the copying between chats, not the judgment.
+
+Open questions before building it:
+- which services offer reliable web access through their API;
+- the cost per record (long records and many sources make long reviews);
+- how to keep each review independent, with no shared context and a fresh request per review;
+- whether a review run by the script should be marked differently from one a person ran by hand.

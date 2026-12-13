@@ -1,6 +1,6 @@
 # Registration Form
 
-*Form v1.5 · 2026-12-12 · Published for independent review · Not adopted · For use with Core Requirements v1.1 · Vocabulary: VOCAB.yml v1*
+*Form v1.6 · 2026-12-13 · Published for independent review · Not adopted · For use with Core Requirements v1.1 · Vocabulary: VOCAB.yml v1.1*
 
 ## What this form is
 
@@ -55,6 +55,22 @@ Save the record as `SCBP-REG-NNNN-{SUFFIX}.md`. Leave `NNNN` exactly as written;
 
 ---
 
+## Checks before publishing
+
+A record says what was checked, and nothing more. The front matter field `checks` records it, and the **Status** line in *At a glance* says it in words. Use exactly one of these three, filling in the dates:
+
+| `checks.status` | What must be true | Status line |
+|---|---|---|
+| `draft` | Nothing beyond the drafting. Every new record starts here. | Draft, not for publication. Its sources have not yet been checked against what it says. |
+| `ai_reviewed` | At least two independent reviews made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), each in a new conversation the person opened (`kind: separate`), by two different assistants other than the one that drafted the record, both able to browse the web, and every finding of every review resolved (`open: 0`). A self-review or a reviewer the drafting assistant started does not count. | Draft, not for publication. Two independent AI assistants reviewed it for errors on [dates], and every finding was resolved. A person has not yet checked its sources. |
+| `source_checked` | A person opened every source and checked every specific fact (each date, amount, count, quotation and case) against it. No source in Part C is still `unverified`. | A person checked every specific fact against its cited source on [date]. Corrections are welcome[: contact or address]. |
+
+For `source_checked`, add "Two independent AI assistants also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
+
+Don't publish a record that is still a draft. A banner that warns readers the record may contain invented facts does not make it safe to publish; checking the facts does.
+
+---
+
 ## Record template
 
 Copy everything inside the grey box (the code block below, from the first `---` to the end of Part E) into a new text file.
@@ -74,13 +90,13 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.5, date: 2026-12-12}
+form: {name: registration, version: v1.6, date: 2026-12-13}
 # The form version used. Leave as written.
 core_requirements: {version: v1.1, date: 2026-12-12}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
-vocab_version: v1
+vocab_version: v1.1
 # The VOCAB.yml version whose values this record uses.
 prepared_by: person
 # person | ai_assisted | authority
@@ -90,6 +106,18 @@ prepared_date: YYYY-MM-DD
 # The date the record was made.
 sources_checked_date: YYYY-MM-DD
 # The date the sources were last read.
+checks:
+  status: draft
+  # draft | ai_reviewed | source_checked. Say only what was actually done (see "Checks before publishing").
+  ai_reviews: NONE
+  # NONE, or one line per AI review:
+  #   - {kind: separate, tool: "name of the reviewing assistant", date: YYYY-MM-DD, findings: 0, open: 0}
+  # kind: self = the drafting assistant reviewing its own record; agent = a reviewer the drafting
+  # assistant started itself; separate = a new conversation the person opened in another assistant.
+  # Only separate reviews count toward ai_reviewed.
+  # open = findings not yet fixed, removed, or answered with the source's own words.
+  person_check: NONE
+  # NONE | {date: YYYY-MM-DD}: the date a person checked every specific fact against its cited source.
 institution:
   name: ""
   # The name people know it by.
@@ -149,7 +177,7 @@ powers:
 - **Powers recorded:** one line for each power: its short name, what it can do to people, and its main finding in words.
 - **What stands out:** the one or two findings that matter most, such as a power that nothing independent can stop, or a power with no end date.
 - **Not yet known:** what the record could not establish, and why.
-- **Status:** a draft until every source in Part C is checked.
+- **Status:** one of the three status lines in "Checks before publishing", matching `checks.status`.
 
 Numbers belong in the parts below, with their sources. This summary uses words.
 
