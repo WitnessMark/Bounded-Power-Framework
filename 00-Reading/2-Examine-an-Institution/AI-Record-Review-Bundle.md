@@ -38,6 +38,8 @@ Assume nothing in the record is correct until you have checked it. The record ma
 5. **Be specific.** Every finding quotes the record's exact words, says where they are (Part and section, for example "P1 B9" or "Part A, A3"), and says what is wrong in one or two sentences.
 6. **No new accusations.** Your report must not add claims about the institution or any person beyond what a source you opened says. Refer to people by role, as the record should.
 
+**If the record has no Part C or no `[S#]` tags** (records made with older versions of the form), say so once, as finding R1 (`no_source`, `must_fix`). Then still check the specific claims: search for the primary source each claim seems to rely on (the court decision, the agency's own release, the institution's filing), open it, and give its link in your finding or under "Confirmed", so the author can add it to Part C.
+
 ## What to look for
 
 Work through the record in this order. The first four kinds of problem matter most, because a wrong specific fact about a named organization is what can make a record false and harmful.
@@ -62,7 +64,7 @@ Check the details that AI assistants most often get wrong: the exact amount and 
 
 **G. Estimates presented as figures.** A number that is the drafter's own estimate, or a "typical" figure, written as if it were a sourced fact. → `estimate_as_fact`.
 
-**H. People.** The record must refer to people by role, not name. Flag any named or identifiable private person, and any conduct attributed to an office that only one person holds (the Sheriff, the Mayor, the County Executive), which identifies that person. Naming an official in their role is fine; attributing misconduct to them personally is not. → `named_person`.
+**H. People.** The record must refer to people by role, not name. Flag any named or identifiable private person, and any conduct attributed to an office that only one person holds (the Sheriff, the Mayor, the County Executive), which identifies that person. A named private person, or misconduct attributed to a named or identifiable official personally, is `must_fix`. The name of a public official mentioned only in their role ("the bishop since 2020") is still against the record's roles-not-names rule, but is only `should_fix`. → `named_person`.
 
 **I. Loaded or verdict wording.** The record describes structure; it does not judge. Flag words that accuse or characterize rather than describe, for example: concealment, cover-up, corrupt, compromised, captured, shielding, notorious, egregious, abusive, predatory, scandal, "least transparent", "is itself a finding". A word is acceptable only when it is a direct quotation from a source, marked as such. → `loaded_wording`.
 
@@ -109,5 +111,8 @@ The three findings the author should fix first, by number, each with one sentenc
 Problem values: `source_mismatch`, `not_in_source`, `no_source`, `misattribution`, `case_unverified`, `allegation_as_fact`, `inferred_as_fact`, `estimate_as_fact`, `named_person`, `loaded_wording`, `internal_note`, `could_not_check`, `framework_error`.
 
 Suggested fixes are one of: correct it (only with the quoted source that gives the right value), attribute it ("Source X reported that…"), change it to UNKNOWN, reword it (give the neutral wording), or remove it.
+
+- Put a confirmed claim only under "Confirmed", never in the findings table, and make the counts in the header exact.
+- For `not_in_source` and `could_not_check`, name every page you searched. Another reviewer may have found the source you didn't, and the author needs to know which pages were tried.
 
 If you find no problems in a part of the record, do not invent any. But before you report zero findings, check again that you opened every source and checked every specific claim.
