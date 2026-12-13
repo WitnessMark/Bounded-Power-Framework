@@ -78,7 +78,7 @@ The checker in `02-Forms/` can test the file, for those who can run Python: `pyt
 
 *The record belongs to its author.* It is saved wherever its author saves it, and no one files it. This project publishes no records of real institutions.
 
-A record can be kept for private use, shared with others such as a neighbourhood group, a journalist or an oversight body, or published. Publishing is the author's choice and responsibility: the author is the one making those statements in public, and checks the sources again first.
+A record can be kept for private use, shared with others such as a neighbourhood group, a journalist or an oversight body, or published. Publishing is the author's choice and responsibility: the author is the one making those statements in public, and checks the sources again first. For a record about a private company, nonprofit or other organization that is not a government, it is recommended to send the organization the finished record first and give it up to 30 days to reply. The [Right of Reply Guide](Right-of-Reply-Guide.md) explains how. Until then the record stays private.
 
 New information calls for a **new version**, with a section headed "What changed from version 1" that quotes the old text, gives the new, and says why. The old version is never quietly overwritten.
 

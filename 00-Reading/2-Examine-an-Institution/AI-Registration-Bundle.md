@@ -171,6 +171,8 @@ Ask them to open each link and check it. If the source says what the record says
 
 **The two independent reviews.** Last, tell the person how to have the record reviewed independently, in these words or close to them: "Before you rely on this record, have two other AI assistants look for errors in it. Open a new conversation in an assistant from a different company than this one, attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Do it again in a second, different assistant. Then bring both review reports back here and I will resolve every finding."
 
+**Right of reply.** If the institution is not a government (`institution.type` is `private_company`, `nonprofit` or `other`), also tell the person that before publishing they are recommended to send the finished record to the organization, with the Authority Response Form, and give it at most 30 days to reply. The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains how. Don't send anything yourself.
+
 **Step 11. Resolve the reviews.** When the person brings back review reports made with the AI Record Review Bundle, work through every finding, one by one:
 - **Check it yourself first.** Open the source the finding names. A reviewer can be wrong too.
 - **Then resolve it** in one of five ways: correct the claim from the source (with its tag); attribute it ("the report states that… [S4]"); change it to UNKNOWN; reword it neutrally; or remove it. Or keep it, if the source supports it, and quote the source's own words in Part C to show it.
@@ -299,6 +301,8 @@ A record says what was checked, and nothing more. The front matter field `checks
 
 For `source_checked`, add "Two independent AI assistants also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
 
+**Right of reply (recommended).** For a record about a private company, nonprofit or other organization that is not a government, send the organization the finished record and the Authority Response Form before you publish, and give it at most 30 days to reply. Record it in `checks.right_of_reply`. If no reply came, add a line under the Status line: "Sent to the institution for reply on [date]; no response was received by [date]." The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains who sends it, where, and what to keep. This step is recommended, not required; whether it should be required is being put to legal counsel.
+
 Don't publish a record that is still a draft. A banner that warns readers the record may contain invented facts does not make it safe to publish; checking the facts does.
 
 ---
@@ -350,6 +354,9 @@ checks:
   # open = findings not yet fixed, removed, or answered with the source's own words.
   person_check: NONE
   # NONE | {date: YYYY-MM-DD}: the date a person checked every specific fact against its cited source.
+  right_of_reply: NONE
+  # Recommended for organizations that are not governments. NONE, or
+  # {sent: YYYY-MM-DD, deadline: YYYY-MM-DD, response: none | received}. See the Right of Reply Guide.
 institution:
   name: ""
   # The name people know it by.
