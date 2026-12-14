@@ -39,7 +39,6 @@ The history informs the rules but does not prove each one. The reasoning explain
 - **Not a political platform.** It takes no side on who should hold power or which policies are right. It asks only how any authority must behave to remain stoppable and correctable. At the Floors it is not neutral, and says so; see [Standing Positions](../../05-Reference/02-Assessments/Standing-Positions.md).
 - **Not a government, a regulator or a court.** It grants no authority and removes none, and it creates no legal obligation.
 - **Not a registry of real institutions.** v1 holds the worked examples and BPF's own record only.
-- **Not a replacement system of government.**
 
 ## How to read a record
 
