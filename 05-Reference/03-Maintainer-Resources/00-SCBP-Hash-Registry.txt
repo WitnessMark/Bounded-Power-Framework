@@ -16,7 +16,7 @@ f9c338a6cf763e44e2e28e89ae38e1f8c07377eb61414dafdbec05d541e6aff1  00-Reading/1-S
 c1ea0ec4586f03a007741bb5f3eb0476c300377094c3744f0c892a04f3a13df4  00-Reading/3-Understand-the-Framework/BPF-Reasoning.md
 3963d83e5225b73aea522d8a4c5cd473dbe833506a0e60d0f20b7a37d5d93f6b  00-Reading/3-Understand-the-Framework/FAQ.md
 52f6d7e4a0fbb3e2f452f626202ddc2b4795ecbe7b2cb796c13abf900af20bfa  00-Reading/3-Understand-the-Framework/Historical-Context.md
-912011cc2b5b4c2f0ed5f21ec84ed92fcfcc53e5ca80fb3059fba593a4b866d0  00-Reading/3-Understand-the-Framework/What-This-Is-and-Is-Not.md
+f14a53d22e1cc5cb7bf371797fd3a4bc6d1c54057c93f82a3f350e0f5a5cfd73  00-Reading/3-Understand-the-Framework/What-This-Is-and-Is-Not.md
 6fc428de798e804436108812cf1662166d376ef1bea178dc9733b2b24bd0a116  01-Framework/README.md
 33f0e6034d22ccd480bfe4714e8b337a1c1cf3e7937872ad9c5df2895427194b  01-Framework/SCBP-01-Orientation.md
 6e36edb5bb64b94c11f0d4b837d532df0f256a32f071f281e0cdef2a6acc8b5f  01-Framework/SCBP-02-Foundational-Theory.md
