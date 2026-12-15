@@ -42,4 +42,5 @@
 
 - [Registration form](../../02-Forms/01-Registration.md) v1.8: the Expression and Communicative integrity rows of B6 ask the new questions. New records state `core_requirements: {version: v1.2, date: 2026-12-15}`.
 - [AI Registration Bundle](../../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md) v1.8: rebuilt with v1.2 in Appendix C.
-- Not yet updated: the Operations Manual (SCBP-03) Floor checklist and the [Crosswalk](Core-Form-Bundle-Crosswalk.md).
+- [Operations Manual](../../01-Framework/SCBP-03-Operations-Manual.md) v1.3: the Floor checklist in Step 0.3a.
+- [Crosswalk](Core-Form-Bundle-Crosswalk.md): the 2.D.8 and 2.D.9 rows, and a note on v1.2.

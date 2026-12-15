@@ -67,8 +67,8 @@ Both uses are served in the same place. In an **observed** record, each row give
 | 2.D.5 Due Process | B6 Due process (now adds secret law, retroactivity, double jeopardy) | What to look for: courts | partial | |
 | 2.D.6 Structural Entrapment | B6 Entrapment | | covered | Added in v1.2 |
 | 2.D.7 Future Generations | B6 Future generations | | covered | Added in v1.2 |
-| 2.D.8 Communicative Integrity | B6 Communicative integrity | | covered | Added in v1.2 |
-| 2.D.9 Expression, Conscience, Assembly | B6 Expression | | covered | |
+| 2.D.8 Communicative Integrity | B6 Communicative integrity | | covered | Added in v1.2. Shutdowns and monitoring of speakers asked from form v1.8 (Core v1.2, C7) |
+| 2.D.9 Expression, Conscience, Assembly | B6 Expression | | covered | Meaning of "lawful" and censorship by proxy asked from form v1.8 (Core v1.2, C5, C8) |
 | 2.D.10 Equal Treatment | B6 Equal treatment | | covered | |
 | 2.D.11 Compelled Identification | B6 Identification | | covered | |
 | 2.D.12 Informational Sovereignty | B4 Data limits (now: retention no longer than the power's term); B7 | Step 5 Data limits | partial | B6 intro now says the data Floors are judged here |
@@ -261,3 +261,7 @@ The finding rests on specific facts about the person and the continuing harm, no
 ### C4. Gaps from the Present-Day Structural Gaps dataset
 
 Conflicts of interest of the people who exercise a power, time limits and independent review for secrecy, and an authority keeping the penalties it collects were found not fully covered by the Core. Suggested rule wording is in that dataset's thread. They belong in the same 6.6 change if adopted.
+
+## Core v1.2 (2026-12-15)
+
+Four censorship protections were added to 2.D.8 and 2.D.9: C5 (what "lawful" means), C6 (when a platform is a principal means of reaching the public), C7 (no shutdowns, no monitoring or lists of speakers) and C8 (censorship by proxy). Registration form v1.8 asks about C5, C7 and C8 in the B6 Expression and Communicative integrity rows. C6 needs no question of its own: it decides whether the Expression row's platform test applies. The [change statement](Core-v1.2-Change-Statement.md) gives the reasons.

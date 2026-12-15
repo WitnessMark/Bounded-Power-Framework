@@ -1,6 +1,6 @@
 # SCBP-03 — Operations Manual
 
-*v1.2 · 2026-12-12 · Published for independent review · Not adopted by anyone · For use with Core Requirements v1.1*
+*v1.3 · 2026-12-15 · Published for independent review · Not adopted by anyone · For use with Core Requirements v1.2*
 
 **Status:** Guidance. It explains how to meet the Core Requirements and may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this manual and the Core Requirements differ, the Core Requirements govern, and the difference is an error in this manual.
 
@@ -106,8 +106,9 @@ For each question, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable, and 
   - confinement only on the four permitted grounds, each within its limits; never on a prediction or risk score, for speech or belief, for conduct that risks only the person, or for failure or inability to pay any amount; for harm only to property, funds or a proceeding, restitution, supervision and removal of access, with at most home confinement with monitoring unless a judicial officer finds nothing less would stop the harm; and conditions that take liberty and nothing else (2.D.3);
   - cognitive integrity (2.D.4);
   - due process, including published rules, a lawyer, silence, and a prompt public hearing when liberty is at stake (2.D.5);
-  - structural entrapment (2.D.6), future generations (2.D.7), and communicative integrity (2.D.8);
-  - expression, assembly, press, and petition (2.D.9);
+  - structural entrapment (2.D.6) and future generations (2.D.7);
+  - communicative integrity, including no shutdowns of communication and no monitoring or lists of people because of their lawful expression (2.D.8);
+  - expression, assembly, press, and petition; expression treated as unlawful only within the narrow list in 2.D.9, and pressure on another party to remove or restrict expression counted as the authority's own act (2.D.9);
   - equal treatment (2.D.10);
   - compelled identification (2.D.11);
   - data retention, deletion and accountability records (2.D.12–2.D.14), judged in the Data limits row;
