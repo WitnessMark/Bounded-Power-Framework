@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.7 · 2026-12-13 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.1*
+*Bundle v1.8 · 2026-12-15 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.2*
 
 ---
 
@@ -243,7 +243,7 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX C — Core Requirements v1.1
+# APPENDIX C — Core Requirements v1.2
 *Reference. Use it to fill the "Required" column and the Floor questions. Rule numbers like 3.A.5 refer to this text.*
 
 {{CORE}}

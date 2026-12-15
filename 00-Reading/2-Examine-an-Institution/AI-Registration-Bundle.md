@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.7 · 2026-12-13 · Published for independent review · Not adopted · Contains: Registration Form v1.7, Vocabulary v1.1, Core Requirements v1.1*
+*Bundle v1.8 · 2026-12-15 · Published for independent review · Not adopted · Contains: Registration Form v1.8, Vocabulary v1.1, Core Requirements v1.2*
 
 ---
 
@@ -123,7 +123,7 @@ For each source, record in Part C:
 **Step 8. Fill the front matter.**
 - `prepared_by: ai_assisted`
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
-- `bundle: {version: v1.7, date: 2026-12-13}`
+- `bundle: {version: v1.8, date: 2026-12-15}`
 - `prepared_date` and `sources_checked_date`: today
 - `checks: {status: draft, ai_reviews: NONE, person_check: NONE}`, and the draft Status line in *At a glance*, word for word from the form's "Checks before publishing". Never set a later status yourself, and never fill in `person_check`: only the person can say they checked the sources. Don't add any other banner or warning about the record's reliability; the Status line says what was checked.
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
@@ -231,10 +231,10 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX A — Registration Form v1.7
+# APPENDIX A — Registration Form v1.8
 ## Registration Form
 
-*Form v1.7 · 2026-12-13 · Published for independent review · Not adopted · For use with Core Requirements v1.1 · Vocabulary: VOCAB.yml v1.1*
+*Form v1.8 · 2026-12-15 · Published for independent review · Not adopted · For use with Core Requirements v1.2 · Vocabulary: VOCAB.yml v1.1*
 
 ### What this form is
 
@@ -326,9 +326,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.7, date: 2026-12-13}
+form: {name: registration, version: v1.8, date: 2026-12-15}
 # The form version used. Leave as written.
-core_requirements: {version: v1.1, date: 2026-12-12}
+core_requirements: {version: v1.2, date: 2026-12-15}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -519,14 +519,14 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 | Cognitive integrity (2.D.4) | Does it intentionally destroy or permanently impair people's capacity for independent thought, communication or decision-making, or use psychological coercion, manipulation or forced mental alteration beyond recoverable limits? | | |
 | Emergency medical care (2.D.2) | If it treats people without consent: only for incapacity plus imminent serious harm, with incapacity found by an independent clinician, and valid refusals honored? | | |
 | Due process (2.D.5) | Can people challenge its actions before someone independent of it? Are its rules and enforcement criteria published, not secret? If liberty is at stake: is a lawyer available (free if needed), is silence protected, and is the hearing public and prompt? Is anyone punished under a rule made after the conduct, or tried again after a final verdict? | | |
-| Expression (2.D.9) | Does it punish or restrict lawful expression, belief, assembly, news reporting, or petitioning? Does it require approval before publication? | | |
+| Expression (2.D.9) | Does it punish or restrict lawful expression, belief, assembly, news reporting, or petitioning? Does it require approval before publication? Does it treat expression as unlawful beyond the narrow list in 2.D.9, or treat criticism of an authority as unlawful? Does it ask, pressure or reward another party to remove, restrict or demote expression, and are those requests on a public record? | | |
 | Equal treatment (2.D.10) | Do its burdens fall unequally by race, sex, religion, disability, language, or similar? Has that been reviewed? | | |
 | Identification (2.D.11) | Does it compel identification, or identify people by surveillance, without individualized cause? | | |
 | Search and seizure (2.D.15) | If it searches people, homes, devices, or belongings, or seizes property: only on individualized cause, with prior approval by an independent judicial officer except in an emergency? Is property returned, and never kept permanently without a finding of responsibility? | | |
 | Movement (2.D.16) | Does it restrict where people may go, live, leave, or return, beyond the permitted grounds? | | |
 | Entrapment (2.D.6) | Does it bind people indefinitely to obligations, surveillance, or classifications without periodic justification and a real way to challenge or leave? | | |
 | Future generations (2.D.7) | Does it impose irreversible environmental, economic, or social burdens on future generations without renewal opportunities? | | |
-| Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? | | |
+| Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? Does it shut down, slow or block communication for a population, an area or a class of people? Does it monitor or list people because of their lawful expression, association or assembly? | | |
 
 **B7. Data.** What personal information does it collect, including by buying, receiving, or inferring it? For what purpose? For how long? Are deletions recorded? Are accountability records (force, complaints, discipline) kept outside its control, and are records a person relies on handed to them before destruction (2.D.14)? Has personal information been exposed, and were the people affected told (3.C.2)? Do its outputs, such as scores, lists or records, pass to others, and are they corrected or removed there when corrected or ended at the source (4.4, 4.6)? [S#]
 
@@ -714,12 +714,12 @@ review_severity: [must_fix, should_fix, note]
 
 ---
 
-# APPENDIX C — Core Requirements v1.1
+# APPENDIX C — Core Requirements v1.2
 *Reference. Use it to fill the "Required" column and the Floor questions. Rule numbers like 3.A.5 refer to this text.*
 
 ## Bounded Power Framework — Core Requirements
 
-*SCBP-04 · Structural Constitution of Bounded Power · v1.1 · 2026-12-12 · Published for independent review and its 6.6 check · Takes the place of v1 (2026-11-05) once that check confirms no protection is weakened · Not adopted by anyone*
+*SCBP-04 · Structural Constitution of Bounded Power · v1.2 · 2026-12-15 · Published for independent review and its 6.6 check · Adds to v1.1 (2026-12-12), which awaits its own 6.6 check against v1 (2026-11-05); takes the place of v1.1 once a 6.6 check confirms no protection is weakened · Not adopted by anyone*
 
 > **Binding text:** Force and Status, Interpretation, Definitions (including the Causation Ladder), and the rules of Parts I–VII. **Non-binding text:** the Preamble, headings, Human Understanding passages, and the Closing. Non-binding text explains; it never narrows or overrides binding text.
 
@@ -985,8 +985,16 @@ No authority may impose irreversible environmental, economic, or social burdens 
 #### 2.D.8 Communicative Integrity
 No authority may suppress, distort, or monopolize information people need to detect, report, or correct harm, whether through intimidation, censorship of lawful criticism, manipulation of records or metrics, or obstruction of oversight. Channels for reporting institutional harm must remain accessible and protected. Harm reports must not be routed through performance goals, leadership approval, or reputational review; suppressing a harm signal is itself harm.
 
+No authority may shut down, slow, or block a means of communication for a population, an area, or a class of people in order to prevent expression, assembly, news gathering, or the reporting of harm. No authority may monitor, record, or identify people because of their lawful expression, association, or assembly, or keep lists of critics, journalists, or people who report harm. Such monitoring is itself a restriction under 2.D.9.
+
 #### 2.D.9 Expression, Conscience, and Assembly
 No authority may punish, restrict, or condition benefits on a person's lawful expression, belief, conscience, association, or peaceful assembly, or on criticism of authority. This includes gathering and publishing news, and petitioning any authority to correct a wrong; no authority may require approval before publication. Power does not manage dissent. Any limit on the time, place, or manner of assembly must be narrow, neutral as to content, and must not defeat the assembly's purpose. Narrow, published rules tied to the purpose of a particular space or service that the authority itself provides — a library, a forum on a stated topic, a workplace — are permitted if they are applied without regard to viewpoint, leave the person free to say the same thing elsewhere, and can be challenged before a body independent of the authority. Such rules never apply to a person's home, to public space, or to public transit, where only the time, place, and manner rule above applies. Where a space or service is, at the scale at which it operates, a principal means by which people reach the public (Authority, limb (b)), its rules must also be neutral as to content, except for expression that is not lawful. A voluntary community — one that people join and leave by their own choice, that holds no power over non-members, and whose membership is not a condition of housing, employment (other than a role whose function is to teach or lead the community's belief), livelihood, an essential service, or a principal means of reaching the public — may set its own membership by shared belief or purpose, because its members' freedom of association is protected too. It may impose no penalty for leaving or for being removed, and no consequence reaching beyond its own spaces and membership. 2.D.10 does not bar such a community from limiting membership to those who share its belief.
+
+For this rule, expression is lawful unless a rule that itself meets these requirements forbids it. Such a rule must be published before the expression, must be narrow, and may forbid only: expression intended and likely to cause imminent bodily harm to identifiable people; a true threat; fraud; or a disclosure that a Floor itself forbids. Criticism of any authority, and true reporting of its conduct, are never unlawful for this purpose. A knowingly false statement of fact that harms an identifiable person is addressed only through ordinary civil law, never by confinement (2.D.3) and never by a requirement of approval before publication.
+
+A space or service is a principal means by which people reach the public when removal from it would leave a person without a practical alternative of comparable reach for the audience they address. When it is unclear whether a space or service qualifies, it is treated as qualifying.
+
+An authority that requests, pressures, or rewards another party to remove, restrict, demote, or penalize expression is restricting that expression itself, and this rule applies to it. Every such request is recorded on a public record (7.4).
 
 #### 2.D.10 Equal Treatment
 No authority may impose a burden or restriction on a person, or deny a person a benefit, because of race, ethnicity, color, national or social origin, sex, sexual orientation, gender identity, religion or belief, disability, or language, or because of any proxy for them (4.7). Measures that accommodate a disability, provide services in a person's language, give support directed to a person's documented disadvantage, or separate people for privacy or safety without placing a greater burden on any group are not barred. A material disparity in how a power's burdens fall across these groups requires independent review, completed within 90 days. A disparity the review does not find explained by factors independent of these characteristics must be corrected within a defined window; if it is not, the affected operation pauses until it is.
