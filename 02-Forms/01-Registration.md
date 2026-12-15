@@ -1,6 +1,6 @@
 # Registration Form
 
-*Form v1.7 · 2026-12-13 · Published for independent review · Not adopted · For use with Core Requirements v1.1 · Vocabulary: VOCAB.yml v1.1*
+*Form v1.8 · 2026-12-15 · Published for independent review · Not adopted · For use with Core Requirements v1.2 · Vocabulary: VOCAB.yml v1.1*
 
 ## What this form is
 
@@ -92,9 +92,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.7, date: 2026-12-13}
+form: {name: registration, version: v1.8, date: 2026-12-15}
 # The form version used. Leave as written.
-core_requirements: {version: v1.1, date: 2026-12-12}
+core_requirements: {version: v1.2, date: 2026-12-15}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -285,14 +285,14 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 | Cognitive integrity (2.D.4) | Does it intentionally destroy or permanently impair people's capacity for independent thought, communication or decision-making, or use psychological coercion, manipulation or forced mental alteration beyond recoverable limits? | | |
 | Emergency medical care (2.D.2) | If it treats people without consent: only for incapacity plus imminent serious harm, with incapacity found by an independent clinician, and valid refusals honored? | | |
 | Due process (2.D.5) | Can people challenge its actions before someone independent of it? Are its rules and enforcement criteria published, not secret? If liberty is at stake: is a lawyer available (free if needed), is silence protected, and is the hearing public and prompt? Is anyone punished under a rule made after the conduct, or tried again after a final verdict? | | |
-| Expression (2.D.9) | Does it punish or restrict lawful expression, belief, assembly, news reporting, or petitioning? Does it require approval before publication? | | |
+| Expression (2.D.9) | Does it punish or restrict lawful expression, belief, assembly, news reporting, or petitioning? Does it require approval before publication? Does it treat expression as unlawful beyond the narrow list in 2.D.9, or treat criticism of an authority as unlawful? Does it ask, pressure or reward another party to remove, restrict or demote expression, and are those requests on a public record? | | |
 | Equal treatment (2.D.10) | Do its burdens fall unequally by race, sex, religion, disability, language, or similar? Has that been reviewed? | | |
 | Identification (2.D.11) | Does it compel identification, or identify people by surveillance, without individualized cause? | | |
 | Search and seizure (2.D.15) | If it searches people, homes, devices, or belongings, or seizes property: only on individualized cause, with prior approval by an independent judicial officer except in an emergency? Is property returned, and never kept permanently without a finding of responsibility? | | |
 | Movement (2.D.16) | Does it restrict where people may go, live, leave, or return, beyond the permitted grounds? | | |
 | Entrapment (2.D.6) | Does it bind people indefinitely to obligations, surveillance, or classifications without periodic justification and a real way to challenge or leave? | | |
 | Future generations (2.D.7) | Does it impose irreversible environmental, economic, or social burdens on future generations without renewal opportunities? | | |
-| Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? | | |
+| Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? Does it shut down, slow or block communication for a population, an area or a class of people? Does it monitor or list people because of their lawful expression, association or assembly? | | |
 
 **B7. Data.** What personal information does it collect, including by buying, receiving, or inferring it? For what purpose? For how long? Are deletions recorded? Are accountability records (force, complaints, discipline) kept outside its control, and are records a person relies on handed to them before destruction (2.D.14)? Has personal information been exposed, and were the people affected told (3.C.2)? Do its outputs, such as scores, lists or records, pass to others, and are they corrected or removed there when corrected or ended at the source (4.4, 4.6)? [S#]
 
