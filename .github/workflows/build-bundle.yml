@@ -1,13 +1,15 @@
-# GitHub Action: rebuild the AI Registration Bundle automatically.
+# GitHub Action: rebuild the AI Registration Bundle and the AI Record Review Bundle automatically.
 #
 # WHAT IT DOES, IN PLAIN TERMS:
 #   Whenever one of the bundle's source files changes, this runs
 #   02-Forms/build_bundle.py, which joins:
-#     02-Forms/bundle-core.md        (the bundle's own text)
+#     02-Forms/bundle-core.md        (the registration bundle's own text)
+#     02-Forms/review-core.md        (the review bundle's own text)
 #     02-Forms/01-Registration.md    (the registration form)
 #     02-Forms/VOCAB.yml                (the vocabulary)
 #     01-Framework/SCBP-04-Core-Requirements.md
-#   into 00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md, the self-contained file people download.
+#   into the two self-contained files people download, in 00-Reading/2-Examine-an-Institution/:
+#   AI-Registration-Bundle.md and AI-Record-Review-Bundle.md.
 #   On a push to main it commits the rebuilt bundle if it changed. On a pull request
 #   it fails if the committed bundle differs from a fresh build (build_bundle.py
 #   --check), so a stale bundle cannot be merged; nothing is committed.
@@ -23,6 +25,7 @@ on:
   push:
     paths:
       - '02-Forms/bundle-core.md'
+      - '02-Forms/review-core.md'
       - '02-Forms/01-Registration.md'
       - '02-Forms/VOCAB.yml'
       - '02-Forms/build_bundle.py'
@@ -31,11 +34,13 @@ on:
   pull_request:
     paths:
       - '02-Forms/bundle-core.md'
+      - '02-Forms/review-core.md'
       - '02-Forms/01-Registration.md'
       - '02-Forms/VOCAB.yml'
       - '02-Forms/build_bundle.py'
       - '01-Framework/SCBP-04-Core-Requirements.md'
       - '00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md'
+      - '00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md'
       - '.github/workflows/build-bundle.yml'
   workflow_dispatch: {}
 
@@ -69,13 +74,14 @@ jobs:
       - name: Commit the rebuilt bundle if it changed
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
-          if [ -z "$(git status --porcelain -- 00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md)" ]; then
+          BUNDLES="00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md 00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md"
+          if [ -z "$(git status --porcelain -- $BUNDLES)" ]; then
             echo "Bundle already up to date - nothing to commit."
           else
             git config user.name  "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add 00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md
-            git commit -m "Auto: rebuild AI bundle from its sources"
+            git add $BUNDLES
+            git commit -m "Auto: rebuild AI bundles from their sources"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi
