@@ -4,17 +4,17 @@ SHA-256 of each published file. Check any file with: sha256sum FILE
 A fingerprint shows whether a file's contents match the recorded version. It does not show whether that version was authorized or is in effect (rule 6.6).
 This file is regenerated automatically; its commit history dates each entry.
 
-eefe0b09beab96c3c7c0f751cf68695103207d5d7ed20b88fb2eca9ddb46a8d5  00-Reading/00-Start-Here.md
+1d1e4796ad86bbfdd1007d3023d32e4fb34c89625b1ae5dfa76fb56bd5ae757d  00-Reading/00-Start-Here.md
 f9c338a6cf763e44e2e28e89ae38e1f8c07377eb61414dafdbec05d541e6aff1  00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md
 3c00582a2489fe60b7312121ef39bb28ecb983b1e2af1f1688caf395acd1127a  00-Reading/1-Something-Happened/Bill-of-Rights-Crosswalk.md
 1e56c00412aa5770b63212be25bf17754a8659d314b66c7dc9c42317910c3255  00-Reading/1-Something-Happened/What-You-Can-Do.md
-fdc6c691b8bccada79cd262f88eda0345cfd9568aca2f88d3ba43920624ca4f8  00-Reading/1-Something-Happened/Witness-Report-Guide.md
-8dd169ed498b14f92d36db9bce73098ccda0fbae0293c68f41e5a78273126683  00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md
-f279bd3a5aeeb6752d14b1c288ccfc8aad86ba48ffdb60fbfede64a501fa0ce3  00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md
-28f839933afb7bda23c443004226f9aaa9d37db03e99c884f9c23c97e21c7041  00-Reading/2-Examine-an-Institution/Inquiry-Guide.md
+891487e381faa27d22c5a98e6fe485f953f52a170ea8a954967b41bda1066596  00-Reading/1-Something-Happened/Witness-Report-Guide.md
+a44e20f75994ebb41007130c2d7fd0ded6c6ed4d978fc866eff39067d5d56527  00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md
+3581d6cbd300cc7c075493eee0c42e5ff487d32ed185fecec757c4dac55f0965  00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md
+e74433eb765e4ea52be978f607047e84baf878a2d2344d912c2ec2ccd64a8cb5  00-Reading/2-Examine-an-Institution/Inquiry-Guide.md
 c696b4f389c519f671b424ec8fa2599e18f126b3504198bb770f8c73ca015cde  00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md
 c1ea0ec4586f03a007741bb5f3eb0476c300377094c3744f0c892a04f3a13df4  00-Reading/3-Understand-the-Framework/BPF-Reasoning.md
-10f53b23bcdc8cae848c30ed237f3df3e0f37d5b8942abdfb2f8a41accfde711  00-Reading/3-Understand-the-Framework/FAQ.md
+d19651fb2ac7826785a4f68a5a0e20d9c41dfe4a96138cf1d6e6c52a6c8c5200  00-Reading/3-Understand-the-Framework/FAQ.md
 52f6d7e4a0fbb3e2f452f626202ddc2b4795ecbe7b2cb796c13abf900af20bfa  00-Reading/3-Understand-the-Framework/Historical-Context.md
 f14a53d22e1cc5cb7bf371797fd3a4bc6d1c54057c93f82a3f350e0f5a5cfd73  00-Reading/3-Understand-the-Framework/What-This-Is-and-Is-Not.md
 6fc428de798e804436108812cf1662166d376ef1bea178dc9733b2b24bd0a116  01-Framework/README.md
@@ -38,9 +38,9 @@ d307504f6c37caf32724854569cb875c724bdf48620e594bea66e7105aa10758  02-Forms/03-Au
 137465690653a33afe0e0f7086d8ef96c848e0f729eb8b6e9ae30f750010cb15  02-Forms/VOCAB.yml
 311ec4e0316b2768b2daaea20687950fbc604417b9a9b4f6e49a7c2f86a2ced7  02-Forms/Validator-Coverage-Matrix.md
 20c7be41f0374b0501aa0b1fe9cb024c716067bef42635d3ce5c0e085adeb5b3  02-Forms/build_bundle.py
-c48099e6cce56e1c7170664806a24b3f3fec18993df0c5fb35b6313e30d37ca1  02-Forms/bundle-core.md
+e6b75499aede197ff525a206bb4548dafa5b28812ddf0271beca0e704f8ad4d9  02-Forms/bundle-core.md
 156e05d2d769e161d508e095ace125740598c2280a6d43757deac313997b5bd4  02-Forms/previous/02-Witness-Report-v1.md
-2c98916156b7451afe750cd195182b0d575ebf6b025e0222fd30a5e2b14dd893  02-Forms/review-core.md
+05e2e780a02befc5bf5c7af4069baeab00a824acd72b11603893efbaad108bba  02-Forms/review-core.md
 d00e8d157d51ce6678cb9b1b3d6622250a8b889eb19a391da3d16857326168a4  02-Forms/tests/SCBP-WR-EXLIB-XX-2026-10-01.md
 ebd97eb1ea415d8d620f0dbcf998174f4bc3684be38aba97481574e0046ec4f4  02-Forms/tests/TEST-BAD-CASE-UNSOURCED.md
 50e0b02302a1cbfeee29833e0a362c950ad112ee32430e2e3750be628462591a  02-Forms/tests/TEST-BAD-CHECKS-NO-PERSON-DATE.md
@@ -137,7 +137,7 @@ e219ac5030fd95828605516ac3150ddd9d6f56e73e6cefac25eaee0302cb7fc0  03-Examples/Wi
 85548daac90f824d3d1f6f473e3fcb9fc4e6be41e5ab2ebc8114fa051d6c6a08  03-Examples/Witness-Reports/SCBP-WR-EXAMPLE-LANDFILL-LEACHATE-2026-09-29.md
 6483693328901e99f61df3d3f0a0daacc0193de206aaff217fc989a2d5b5aa91  03-Examples/Witness-Reports/SCBP-WR-EXAMPLE-SCHOOL-FLAGS-2026-09-02.md
 3b358f791fbc17adde94412dc7fe31378729afb39406b58746182d8901799b83  03-Examples/Witness-Reports/SCBP-WR-EXAMPLE-WATER-SHUTOFF-2026-08-12.md
-34d09ba9d9c11bfd39af6936f6efe8f4472b26ee28d8f7a14ffe4f4ba20eec5f  04-Registry/README.md
+3385a3b7cb286280c1bd3f9cf3141aa260b432893b44d97a1496a6dc81acb57b  04-Registry/README.md
 4e68fad4a7d6486e3b94f5c9db5c567455ac2e38fcad2a3ed1e8cb4e317fb4ea  04-Registry/SCBP-REG-0001-BPF.md
 6e0c5daf020159f86d38725ed5b297a47bf59c4701e0aba66d5e7a7d1ce9dc72  Glossary.md
 c09262d1e4b8e50154c197ab7addf549fabb93d02c52a8ff3f74dba876208b47  LICENSE
