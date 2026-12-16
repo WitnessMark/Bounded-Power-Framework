@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.8 · 2026-12-15 · Published for independent review · Not adopted · Contains: Registration Form v1.8, Vocabulary v1.1, Core Requirements v1.2*
+*Bundle v1.9 · 2026-12-16 · Published for independent review · Not adopted · Contains: Registration Form v1.9, Vocabulary v1.1, Core Requirements v1.2*
 
 ---
 
@@ -8,11 +8,11 @@
 
 This file is for an AI assistant. Only this section is meant for people.
 
-1. **Attach this file** to a new conversation in an AI assistant (Claude, ChatGPT or Gemini).
+1. **Attach this file** to a new conversation in Claude or ChatGPT. These two are the assistants that have drafted and reviewed records reliably; others have searched instead of opening sources, or invented institutions.
 2. **Name the institution and where it is**, for example "the county jail in [county], [state]" or "the credit bureau that holds my file", and send.
 3. **Choose the powers.** The AI lists what the institution can do to people, such as arresting, fining, collecting data or deciding benefits, and asks which to record: one, a few, or all.
-4. **Read the short summary first.** Before handing over the record, the AI describes the power in a few plain sentences. The record itself opens with *At a glance*; the block of settings at the very top is for the checker and can be skipped. Then **read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts. Before handing it over, the AI runs a first check for errors on its own draft. In an agent tool, it may have two separate reviewers it starts itself do this instead. That first pass catches some errors, but it is not independent and does not count as one of the two reviews below.
-5. **Have two other assistants find what is wrong with it.** Open a new conversation in an AI assistant from a different company than the one that drafted the record, attach the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and the record, and send. Do the same in a second, different assistant. Bring both review reports back to this conversation, and the AI here resolves every finding.
+4. **Read the short summary first.** Before handing over the record, the AI describes the power in a few plain sentences. The record itself opens with *At a glance*; the block of settings at the very top is for the checker and can be skipped. Then **read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts. Before handing it over, the AI runs a first check for errors on its own draft. In an agent tool, it may have two separate reviewers it starts itself do this instead. That first pass catches some errors, but it is not independent and does not count as the independent review below.
+5. **Have the other assistant find what is wrong with it.** If Claude drafted the record, open a new conversation in ChatGPT; if ChatGPT drafted it, use Claude. Attach the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and the record, and send. Bring the review report back to this conversation, and the AI here resolves every finding.
 6. **Work through the checking list** at the end: each source, with its link and what to look for. A person checking the specific facts against the sources is what makes a record ready to publish. Until then it is a draft, and its Status line says so.
 7. *The record belongs to its author,* who decides whether and where to publish it and answers for what is published.
 
@@ -123,7 +123,7 @@ For each source, record in Part C:
 **Step 8. Fill the front matter.**
 - `prepared_by: ai_assisted`
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
-- `bundle: {version: v1.8, date: 2026-12-15}`
+- `bundle: {version: v1.9, date: 2026-12-16}`
 - `prepared_date` and `sources_checked_date`: today
 - `checks: {status: draft, ai_reviews: NONE, person_check: NONE}`, and the draft Status line in *At a glance*, word for word from the form's "Checks before publishing". Never set a later status yourself, and never fill in `person_check`: only the person can say they checked the sources. Don't add any other banner or warning about the record's reliability; the Status line says what was checked.
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
@@ -169,7 +169,7 @@ Ask them to open each link and check it. If the source says what the record says
 - **Otherwise** (an ordinary chat): read the review bundle's "FOR THE AI" section and review the record as it instructs, opening every source again, as if someone else had written it. Record it in `ai_reviews` with `kind: self`.
 - Tell the person plainly that this first pass is **not independent**: you, or reviewers you started, run on the same assistant that drafted the record and tend to share its blind spots. It catches some errors before they see the record; it does not count toward the `ai_reviewed` status, which stays `draft`.
 
-**The two independent reviews.** Last, tell the person how to have the record reviewed independently, in these words or close to them: "Before you rely on this record, have two other AI assistants look for errors in it. Open a new conversation in an assistant from a different company than this one, attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Do it again in a second, different assistant. Then bring both review reports back here and I will resolve every finding."
+**The independent review.** Last, tell the person how to have the record reviewed independently, in these words or close to them: "Before you rely on this record, have the other assistant look for errors in it. If I am Claude, open a new conversation in ChatGPT; if I am ChatGPT, use Claude. Attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Then bring the review report back here and I will resolve every finding."
 
 **Right of reply.** If the institution is not a government (`institution.type` is `private_company`, `nonprofit` or `other`), also tell the person that before publishing they are recommended to send the finished record to the organization, with the Authority Response Form, and give it at most 30 days to reply. The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains how. Don't send anything yourself.
 
@@ -231,10 +231,10 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX A — Registration Form v1.8
+# APPENDIX A — Registration Form v1.9
 ## Registration Form
 
-*Form v1.8 · 2026-12-15 · Published for independent review · Not adopted · For use with Core Requirements v1.2 · Vocabulary: VOCAB.yml v1.1*
+*Form v1.9 · 2026-12-16 · Published for independent review · Not adopted · For use with Core Requirements v1.2 · Vocabulary: VOCAB.yml v1.1*
 
 ### What this form is
 
@@ -296,10 +296,10 @@ A record says what was checked, and nothing more. The front matter field `checks
 | `checks.status` | What must be true | Status line |
 |---|---|---|
 | `draft` | Nothing beyond the drafting. Every new record starts here. | Draft, not for publication. Its sources have not yet been checked against what it says. |
-| `ai_reviewed` | At least two independent reviews made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), each in a new conversation the person opened (`kind: separate`), by two different assistants other than the one that drafted the record, both able to browse the web, and every finding of every review resolved (`open: 0`). A self-review or a reviewer the drafting assistant started does not count. | Draft, not for publication. Two independent AI assistants reviewed it for errors on [dates], and every finding was resolved. A person has not yet checked its sources. |
+| `ai_reviewed` | At least one independent review made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), in a new conversation the person opened (`kind: separate`), by the other of Claude and ChatGPT (not the one that drafted the record), able to open web pages, and every finding resolved (`open: 0`). A self-review or a reviewer the drafting assistant started does not count. | Draft, not for publication. An independent AI assistant reviewed it for errors on [date], and every finding was resolved. A person has not yet checked its sources. |
 | `source_checked` | A person opened every source and checked every specific fact (each date, amount, count, quotation and case) against it. No source in Part C is still `unverified`. | A person checked every specific fact against its cited source on [date]. Corrections are welcome[: contact or address]. |
 
-For `source_checked`, add "Two independent AI assistants also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
+For `source_checked`, add "An independent AI assistant also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
 
 **Right of reply (recommended).** For a record about a private company, nonprofit or other organization that is not a government, send the organization the finished record and the Authority Response Form before you publish, and give it at most 30 days to reply. Record it in `checks.right_of_reply`. If no reply came, add a line under the Status line: "Sent to the institution for reply on [date]; no response was received by [date]." The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains who sends it, where, and what to keep. This step is recommended, not required; whether it should be required is being put to legal counsel.
 
@@ -326,7 +326,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.8, date: 2026-12-15}
+form: {name: registration, version: v1.9, date: 2026-12-16}
 # The form version used. Leave as written.
 core_requirements: {version: v1.2, date: 2026-12-15}
 # The Core Requirements version the record is measured against.

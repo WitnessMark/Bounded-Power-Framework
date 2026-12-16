@@ -1,5 +1,5 @@
 > **FICTIONAL TEST FIXTURE** for the checker. Not a real institution.
-> Tests: two AI reviews by different assistants, every finding resolved, so the status may be ai_reviewed.
+> Tests: two AI reviews by different assistants, every finding resolved, with the Status line wording of forms before v1.9, so the status may be ai_reviewed.
 
 ---
 record_type: observed

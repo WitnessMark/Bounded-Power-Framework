@@ -1,6 +1,6 @@
 # Registration Form
 
-*Form v1.8 · 2026-12-15 · Published for independent review · Not adopted · For use with Core Requirements v1.2 · Vocabulary: VOCAB.yml v1.1*
+*Form v1.9 · 2026-12-16 · Published for independent review · Not adopted · For use with Core Requirements v1.2 · Vocabulary: VOCAB.yml v1.1*
 
 ## What this form is
 
@@ -62,10 +62,10 @@ A record says what was checked, and nothing more. The front matter field `checks
 | `checks.status` | What must be true | Status line |
 |---|---|---|
 | `draft` | Nothing beyond the drafting. Every new record starts here. | Draft, not for publication. Its sources have not yet been checked against what it says. |
-| `ai_reviewed` | At least two independent reviews made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), each in a new conversation the person opened (`kind: separate`), by two different assistants other than the one that drafted the record, both able to browse the web, and every finding of every review resolved (`open: 0`). A self-review or a reviewer the drafting assistant started does not count. | Draft, not for publication. Two independent AI assistants reviewed it for errors on [dates], and every finding was resolved. A person has not yet checked its sources. |
+| `ai_reviewed` | At least one independent review made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), in a new conversation the person opened (`kind: separate`), by the other of Claude and ChatGPT (not the one that drafted the record), able to open web pages, and every finding resolved (`open: 0`). A self-review or a reviewer the drafting assistant started does not count. | Draft, not for publication. An independent AI assistant reviewed it for errors on [date], and every finding was resolved. A person has not yet checked its sources. |
 | `source_checked` | A person opened every source and checked every specific fact (each date, amount, count, quotation and case) against it. No source in Part C is still `unverified`. | A person checked every specific fact against its cited source on [date]. Corrections are welcome[: contact or address]. |
 
-For `source_checked`, add "Two independent AI assistants also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
+For `source_checked`, add "An independent AI assistant also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
 
 **Right of reply (recommended).** For a record about a private company, nonprofit or other organization that is not a government, send the organization the finished record and the Authority Response Form before you publish, and give it at most 30 days to reply. Record it in `checks.right_of_reply`. If no reply came, add a line under the Status line: "Sent to the institution for reply on [date]; no response was received by [date]." The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains who sends it, where, and what to keep. This step is recommended, not required; whether it should be required is being put to legal counsel.
 
@@ -92,7 +92,7 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.8, date: 2026-12-15}
+form: {name: registration, version: v1.9, date: 2026-12-16}
 # The form version used. Leave as written.
 core_requirements: {version: v1.2, date: 2026-12-15}
 # The Core Requirements version the record is measured against.

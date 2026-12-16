@@ -1,5 +1,5 @@
 > **FICTIONAL TEST FIXTURE** for the checker. Not a real institution.
-> Tests: ai_reviewed claimed where one of the two separate reviews was made by the drafting assistant.
+> Tests: ai_reviewed claimed where the only separate review was made by the drafting assistant.
 > Expected error: other than the drafting assistant
 
 ---
@@ -20,7 +20,6 @@ checks:
   status: ai_reviewed
   ai_reviews:
     - {kind: separate, tool: "Assistant A", date: 2026-12-10, findings: 4, open: 0}
-    - {kind: separate, tool: "Assistant C", date: 2026-12-11, findings: 2, open: 0}
   person_check: NONE
 institution:
   name: "Example County Library (fictional)"

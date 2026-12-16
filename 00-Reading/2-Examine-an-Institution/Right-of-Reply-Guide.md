@@ -24,7 +24,7 @@ BPF does not send records, collect replies or hold records while they wait. Duri
 
 ## When
 
-After the record is ready to publish: the two independent AI reviews are resolved and you have checked every specific fact against its source (`checks.status: source_checked`). Send the version you intend to publish, not an earlier draft.
+After the record is ready to publish: the independent AI review is resolved and you have checked every specific fact against its source (`checks.status: source_checked`). Send the version you intend to publish, not an earlier draft.
 
 ## Where to send it
 

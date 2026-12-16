@@ -1,6 +1,6 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.8 · 2026-12-15 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.2*
+*Bundle v1.9 · 2026-12-16 · Published for independent review · Not adopted · Contains: Registration Form {{FORM_VERSION}}, Vocabulary {{VOCAB_VERSION}}, Core Requirements v1.2*
 
 ---
 
@@ -8,11 +8,11 @@
 
 This file is for an AI assistant. Only this section is meant for people.
 
-1. **Attach this file** to a new conversation in an AI assistant (Claude, ChatGPT or Gemini).
+1. **Attach this file** to a new conversation in Claude or ChatGPT. These two are the assistants that have drafted and reviewed records reliably; others have searched instead of opening sources, or invented institutions.
 2. **Name the institution and where it is**, for example "the county jail in [county], [state]" or "the credit bureau that holds my file", and send.
 3. **Choose the powers.** The AI lists what the institution can do to people, such as arresting, fining, collecting data or deciding benefits, and asks which to record: one, a few, or all.
-4. **Read the short summary first.** Before handing over the record, the AI describes the power in a few plain sentences. The record itself opens with *At a glance*; the block of settings at the very top is for the checker and can be skipped. Then **read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts. Before handing it over, the AI runs a first check for errors on its own draft. In an agent tool, it may have two separate reviewers it starts itself do this instead. That first pass catches some errors, but it is not independent and does not count as one of the two reviews below.
-5. **Have two other assistants find what is wrong with it.** Open a new conversation in an AI assistant from a different company than the one that drafted the record, attach the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and the record, and send. Do the same in a second, different assistant. Bring both review reports back to this conversation, and the AI here resolves every finding.
+4. **Read the short summary first.** Before handing over the record, the AI describes the power in a few plain sentences. The record itself opens with *At a glance*; the block of settings at the very top is for the checker and can be skipped. Then **read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts. Before handing it over, the AI runs a first check for errors on its own draft. In an agent tool, it may have two separate reviewers it starts itself do this instead. That first pass catches some errors, but it is not independent and does not count as the independent review below.
+5. **Have the other assistant find what is wrong with it.** If Claude drafted the record, open a new conversation in ChatGPT; if ChatGPT drafted it, use Claude. Attach the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and the record, and send. Bring the review report back to this conversation, and the AI here resolves every finding.
 6. **Work through the checking list** at the end: each source, with its link and what to look for. A person checking the specific facts against the sources is what makes a record ready to publish. Until then it is a draft, and its Status line says so.
 7. *The record belongs to its author,* who decides whether and where to publish it and answers for what is published.
 
@@ -169,7 +169,7 @@ Ask them to open each link and check it. If the source says what the record says
 - **Otherwise** (an ordinary chat): read the review bundle's "FOR THE AI" section and review the record as it instructs, opening every source again, as if someone else had written it. Record it in `ai_reviews` with `kind: self`.
 - Tell the person plainly that this first pass is **not independent**: you, or reviewers you started, run on the same assistant that drafted the record and tend to share its blind spots. It catches some errors before they see the record; it does not count toward the `ai_reviewed` status, which stays `draft`.
 
-**The two independent reviews.** Last, tell the person how to have the record reviewed independently, in these words or close to them: "Before you rely on this record, have two other AI assistants look for errors in it. Open a new conversation in an assistant from a different company than this one, attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Do it again in a second, different assistant. Then bring both review reports back here and I will resolve every finding."
+**The independent review.** Last, tell the person how to have the record reviewed independently, in these words or close to them: "Before you rely on this record, have the other assistant look for errors in it. If I am Claude, open a new conversation in ChatGPT; if I am ChatGPT, use Claude. Attach the AI Record Review Bundle (https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) and this record, and send. Then bring the review report back here and I will resolve every finding."
 
 **Right of reply.** If the institution is not a government (`institution.type` is `private_company`, `nonprofit` or `other`), also tell the person that before publishing they are recommended to send the finished record to the organization, with the Authority Response Form, and give it at most 30 days to reply. The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains how. Don't send anything yourself.
 

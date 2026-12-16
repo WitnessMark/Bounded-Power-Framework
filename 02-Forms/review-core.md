@@ -1,6 +1,6 @@
 # BPF AI Record Review Bundle
 
-*Review bundle v1.1 · 2026-12-16 · Published for independent review · Not adopted · For records made with any version of the Registration Form (current: {{FORM_VERSION}}) · Contains: Core Requirements {{CORE_VERSION}}*
+*Review bundle v1.2 · 2026-12-16 · Published for independent review · Not adopted · For records made with any version of the Registration Form (current: {{FORM_VERSION}}) · Contains: Core Requirements {{CORE_VERSION}}*
 
 ---
 
@@ -8,18 +8,17 @@
 
 This file turns an AI assistant into a reviewer whose only job is to **find what is wrong** with a registration record. It does not rewrite the record. It produces a list of problems for the record's author to resolve. The Core Requirements are included at the end, so the reviewer can check the record's findings against the rules they cite.
 
-A record needs **two** reviews before its status can say it was reviewed, and each review must come from a **different** assistant, not the one that drafted it. The drafting assistant may already have reviewed its own record, or had reviewers it started do so. That first pass is useful, but it is not independent and does not count as one of the two.
+A record needs **one** independent review before its status can say it was reviewed, and it must come from the **other** assistant, not the one that drafted it. Use Claude and ChatGPT: they are the assistants that have reviewed records reliably. Others have searched instead of opening sources, or invented institutions they could not find. The drafting assistant may already have reviewed its own record, or had reviewers it started do so. That first pass is useful, but it is not independent and does not count.
 
-1. **Open a new conversation** in an AI assistant that can browse the web. Use a different assistant from the one that drafted the record, and if you can, one from a different company (for example, if Claude drafted it, review with ChatGPT and Gemini). A new conversation matters: an assistant that drafted the record tends to defend it.
+1. **Open a new conversation in the other assistant.** If Claude drafted the record, use ChatGPT; if ChatGPT drafted it, use Claude. A new conversation matters: an assistant that drafted the record tends to defend it.
 2. **Attach this file and the record,** and send. You don't need to write anything else.
 3. **Save the review report** it produces, for example as `SCBP-REG-NNNN-XXX-review-1.md`.
-4. **Do it again** in a second, different assistant. Save that report too.
-5. **Take both reports back** to the conversation that drafted the record (or a new one with the AI Registration Bundle and the record attached) and ask it to resolve every finding. Each finding ends up fixed, removed, or answered with the exact source text that supports the claim.
-6. **Keep the reports** with your copy of the record. They are working papers; you don't need to publish them.
+4. **Take the report back** to the conversation that drafted the record (or a new one with the AI Registration Bundle and the record attached) and ask it to resolve every finding. Each finding ends up fixed, removed, or answered with the exact source text that supports the claim.
+5. **Keep the report** with your copy of the record. They are working papers; you don't need to publish them.
 
-A review only counts if the reviewer could open web pages. If it says it could not browse, its report is still useful for wording problems, but it does not count as one of the two reviews.
+A review only counts if the reviewer could open web pages. If it says it could not browse, its report is still useful for wording problems, but it does not count as the independent review. Look at the top of the report: it must say it could browse and list the sources it opened.
 
-Two AI reviews make errors less likely. They do not replace a person reading the sources. A record is ready to publish only when a person has checked every specific fact against its cited source (the record's checking list), and its status says so.
+An independent AI review makes errors less likely. They do not replace a person reading the sources. A record is ready to publish only when a person has checked every specific fact against its cited source (the record's checking list), and its status says so.
 
 ---
 

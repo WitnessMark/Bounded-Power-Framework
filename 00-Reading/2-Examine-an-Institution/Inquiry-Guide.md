@@ -35,10 +35,10 @@ For each power, the record establishes:
 ### With an AI assistant
 
 1. **Download the bundle:** [AI-Registration-Bundle.md](AI-Registration-Bundle.md). It holds the instructions for the AI, the registration form, the vocabulary and the full Core Requirements. Only the short part at the top, headed "FOR THE PERSON", is meant for people.
-2. **Open a new conversation** in an AI assistant (Claude, ChatGPT or Gemini) and **attach the file**.
+2. **Open a new conversation** in Claude or ChatGPT and **attach the file**. These two have drafted and reviewed records reliably; other assistants have searched instead of opening sources, or invented institutions.
 3. **Name the institution and where it is**, for example "the county jail in [county], [state]", and send.
 4. **Choose the powers** from the list the AI returns. Before it hands over the draft, the AI runs a first check for errors on its own work. That first pass helps, but it is not independent.
-5. **Have two other assistants find what is wrong with it.** Download the [AI Record Review Bundle](AI-Record-Review-Bundle.md). Open a new conversation in an assistant from a different company than the one that drafted the record, attach the review bundle and the record, and send. Do it again in a second, different assistant. Take both review reports back to the first conversation, which resolves every finding.
+5. **Have the other assistant find what is wrong with it.** Download the [AI Record Review Bundle](AI-Record-Review-Bundle.md). If Claude drafted the record, open a new conversation in ChatGPT; if ChatGPT drafted it, use Claude. Attach the review bundle and the record, and send. Take the review report back to the first conversation, which resolves every finding.
 6. **Read the draft and work through its checking list** (step 4).
 
 ### By hand
@@ -61,7 +61,7 @@ NONE EXISTS is often the most important finding, but only when evidence supports
 
 The AI ends with a **checking list**: each source it could not read in full, with its link, what to look for, and which parts of the record depend on it. Each source is opened and read. Where it says what the record says, `unverified` becomes `yes`. Where it does not, the record is corrected or the claim becomes UNKNOWN. A record with unchecked sources is a draft.
 
-The two AI reviews look for the errors that matter most: a date, amount, quotation or court case that its source does not support; a claim with no source; something true of a parent company, another agency or another place, attributed to this institution; an allegation written as fact; a named person; and wording that judges rather than describes. They make errors less likely, but they are not a person reading the sources.
+The independent AI review looks for the errors that matter most: a date, amount, quotation or court case that its source does not support; a claim with no source; something true of a parent company, another agency or another place, attributed to this institution; an allegation written as fact; a named person; and wording that judges rather than describes. It makes errors less likely, but it is not a person reading the sources.
 
 The record's **Status** line, in *At a glance*, says what was actually checked: a draft, reviewed by two AI assistants, or checked against its sources by a person on a given date. It never claims more than was done.
 

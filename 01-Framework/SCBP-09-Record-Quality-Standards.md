@@ -1,6 +1,6 @@
 # SCBP-09 — Record Quality Standards
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.1 · 2026-12-16 · Published for independent review · Not adopted by anyone · v1.1 changes only the AI review step in item 6 of Section VII and item 1 of Section IX: one independent review by the other of Claude and ChatGPT, instead of two. A person's check of every fact is unchanged. v1 is kept at [previous/SCBP-09-Record-Quality-Standards-v1.md](previous/SCBP-09-Record-Quality-Standards-v1.md).*
 
 *Guidance document. Subordinate to the Core Requirements v1. Guidance may explain how to meet the Core Requirements; it may never narrow, waive, or reinterpret them (6.1).*
 
@@ -221,7 +221,7 @@ The framework does not publish these in v1. If you choose to publish your own, t
 3. **Uncertainty is marked,** never filled in by assumption.
 4. **No natural person is named.**
 5. **Correction is easy.** You tell the institution how to respond, and you keep its responses beside your record, under the no-silent-replacement rule.
-6. **Checked before publishing.** Every specific fact (each date, amount, count, quotation and court case) has been checked against its cited source by a person. Two independent reviews with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), each in an assistant from a different company, help find errors first. The record's Status line says which of these was done, and never more (registration form, "Checks before publishing"). A warning that the record may contain invented facts is not a substitute for checking them.
+6. **Checked before publishing.** Every specific fact (each date, amount, count, quotation and court case) has been checked against its cited source by a person. An independent review with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), by the other of Claude and ChatGPT (not the one that drafted the record), helps find errors first. The record's Status line says which of these was done, and never more (registration form, "Checks before publishing"). A warning that the record may contain invented facts is not a substitute for checking them.
 7. **Right of reply (recommended).** For a private organization, the record was sent to it before publishing, with up to 30 days to reply ([Right of Reply Guide](../00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md)).
 
 You are responsible for what you publish, including under ordinary law.
@@ -294,7 +294,7 @@ The checker confirms form, not truth. A record that passes with no errors can st
 
 **Before anyone relies on a record, a person should check:**
 
-1. **Does each source say what the record claims?** Read the location against the claim. Spot-check at least the sources behind every not-conforming finding and every number that matters. Before publishing, check every specific fact. Two AI reviews make this faster, but they don't replace it.
+1. **Does each source say what the record claims?** Read the location against the claim. Spot-check at least the sources behind every not-conforming finding and every number that matters. Before publishing, check every specific fact. An independent AI review makes this faster, but it doesn't replace it.
 2. **Could an UNKNOWN have been found?** Is a NONE EXISTS based on looking where the thing would be?
 3. **Is the authority basis right?** For example, whether a power is really `influence_only`. That needs evidence of how others actually use its outputs, and the right tier on the Causation Ladder.
 4. **Is each "independent" holder really independent?** Who appoints, funds, and can remove it? (Definitions: Independent.)
