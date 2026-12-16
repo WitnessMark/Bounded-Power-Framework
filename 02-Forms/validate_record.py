@@ -18,9 +18,10 @@ What it checks:
     observed records contain no Part E commitments; record_url is NONE or a
     web address
   - registration checks (form v1.6, "Checks before publishing"): the
-    'checks' field says only what was done. ai_reviewed needs two or more
-    separate AI reviews (kind: separate, the default) by different tools
-    other than the drafting tool, with no finding left open in any review;
+    'checks' field says only what was done. ai_reviewed needs at least one
+    separate AI review (kind: separate, the default) by a tool other than
+    the drafting tool, with no finding left open in any review (form v1.9;
+    before it, two were asked for);
     self and agent reviews are recorded but never count;
     source_checked needs a person_check date and no source still marked
     unverified. The Status line in At a glance must be the wording for that
@@ -102,7 +103,7 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1.5"
+CHECKER_VERSION = "v1.6"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SPECIAL = {"UNKNOWN", "NONE EXISTS", "NONE"}
@@ -712,11 +713,14 @@ def check_claim_wording(body, r, strict, offset=0):
             r.warn(f"line {i}: loaded word \"{m.group(0)}\" outside a quotation: describe what the source says instead")
 
 
-# The Status line in At a glance, for each checks.status (form v1.6).
+# The Status line in At a glance, for each checks.status (form v1.6). The first wording is
+# current; later ones are accepted from records made with earlier forms (form v1.9 changed
+# ai_reviewed from two reviews to one).
 STATUS_WORDING = {
-    "draft": "Draft, not for publication. Its sources have not yet been checked",
-    "ai_reviewed": "Draft, not for publication. Two independent AI assistants reviewed it",
-    "source_checked": "A person checked every specific fact against its cited source",
+    "draft": ("Draft, not for publication. Its sources have not yet been checked",),
+    "ai_reviewed": ("Draft, not for publication. An independent AI assistant reviewed it",
+                    "Draft, not for publication. Two independent AI assistants reviewed it"),
+    "source_checked": ("A person checked every specific fact against its cited source",),
 }
 STATUS_LINE_RE = re.compile(r"^\s*[-*]\s*\*\*Status:\*\*\s*(.*)$", re.M)
 RISKY_BANNER_RE = re.compile(r"fabricated facts|not been checked by any human|not checked by any human", re.I)
@@ -793,8 +797,8 @@ def check_checks(fm, body, vocab, r):
         else:
             dates.add(pc_date)
     if st == "ai_reviewed":
-        if separate < 2 or len(tools) < 2:
-            r.err("checks.status ai_reviewed needs at least two separate AI reviews by two different assistants, "
+        if separate < 1:
+            r.err("checks.status ai_reviewed needs at least one separate AI review by an assistant "
                   "other than the drafting assistant (self and agent reviews do not count)")
         if open_total:
             r.err(f"checks.status ai_reviewed needs every review finding resolved ({open_total} still open)")
@@ -826,7 +830,7 @@ def check_checks(fm, body, vocab, r):
     line = m.group(1).strip()
     want = STATUS_WORDING.get(st)
     if want and not line.startswith(want):
-        r.err(f"the Status line does not match checks.status {st}: it must begin \"{want}\"")
+        r.err(f"the Status line does not match checks.status {st}: it must begin \"{want[0]}\"")
     for d in ISO_DATE.findall(line):
         if d not in dates:
             r.warn(f"the Status line gives the date {d}, which is not a date in 'checks'")

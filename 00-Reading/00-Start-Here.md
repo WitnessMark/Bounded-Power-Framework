@@ -47,7 +47,7 @@ The [worked examples](../03-Examples/) are finished records of 32 fictional inst
 A record is made in three steps:
 
 1. The [Inquiry Guide](2-Examine-an-Institution/Inquiry-Guide.md) explains what a record asks, where the answers are found, and how to check them.
-2. The [AI Registration Bundle](2-Examine-an-Institution/AI-Registration-Bundle.md) lets an AI assistant draft a record from public sources, and the [AI Record Review Bundle](2-Examine-an-Institution/AI-Record-Review-Bundle.md) lets two other assistants look for errors in it. The [registration form](../02-Forms/01-Registration.md) can also be completed by hand.
+2. The [AI Registration Bundle](2-Examine-an-Institution/AI-Registration-Bundle.md) lets an AI assistant draft a record from public sources, and the [AI Record Review Bundle](2-Examine-an-Institution/AI-Record-Review-Bundle.md) lets a second assistant look for errors in it. Use Claude and ChatGPT: one drafts, the other reviews. The [registration form](../02-Forms/01-Registration.md) can also be completed by hand.
 3. The person who will rely on the record checks its sources.
 
 Every answer in a record is one of three kinds: a value with its source; **UNKNOWN**, where the evidence does not establish the answer; or **NONE EXISTS**, where evidence shows the thing is absent. A missing stop path or expiry date is recorded as missing, never supplied. That absence is often the most important finding.

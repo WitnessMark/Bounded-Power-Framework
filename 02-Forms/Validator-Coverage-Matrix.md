@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker `02-Forms/validate_record.py` v1.5 · Registration form v1.8 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1.1 · 2026-12-13 · Draft*
+*For checker `02-Forms/validate_record.py` v1.6 · Registration form v1.9 · Witness Statement form v1 · Witness Report form v1 (replaced) · Authority Response form v1 · Vocabulary v1.1 · 2026-12-13 · Draft*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -53,7 +53,7 @@ The checker prints three kinds of line:
 | Loaded or verdict words (concealment, cover-up, corrupt, compromised, captured, shielding, notorious, predatory, scandal…) outside a quotation | WARN | Describe what the source says instead |
 | A date in the Status line is not one of the checks' dates; a review by the assistant that drafted the record; an AI-assisted record with no `checks` field; a banner saying the record may contain fabricated facts | WARN | |
 | Whether the AI reviews really happened, were independent, and had their findings resolved honestly | | ✓ |
-| **Whether each source actually says what the record claims** (two AI reviews with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) help find errors, but a person still checks) | | ✓ |
+| **Whether each source actually says what the record claims** (an independent AI review with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md) helps find errors, but a person still checks) | | ✓ |
 | Whether an UNKNOWN could have been found | | ✓ |
 | Whether the evidence establishes absence for each NONE EXISTS | | ✓ |
 | Whether each Observed answer leads to the right finding (for example NONE EXISTS → not conforming) | | ✓ |

@@ -24,7 +24,7 @@ The interview takes about ten minutes. The AI asks what happened and lets the wi
    - **iPhone or iPad:** press and hold the link, then tap **Download Linked File**. It is saved in the **Files** app, under **Downloads**.
    - **Android:** press and hold the link, then tap **Download link**.
    - **Computer:** right-click the link, then choose **Save link as**.
-2. **Open an AI app** (such as ChatGPT, Claude, or Gemini) and start a new chat.
+2. **Open an AI app** (Claude or ChatGPT) and start a new chat.
 3. **Attach the file** with the **+** or paperclip button.
 4. **Type "Interview me."** Any question can be skipped, and the interview can stop at any point.
    **To talk instead of type,** switch the chat to the app's voice mode after typing "Interview me." and tell the story out loud. Switch back to the written chat at the end; the statement is there. Some voice modes cannot read the attached file or make a new one, which is why the file is attached and the statement saved in the written chat.

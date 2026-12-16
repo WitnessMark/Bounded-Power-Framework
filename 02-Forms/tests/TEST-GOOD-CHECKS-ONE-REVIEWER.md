@@ -1,6 +1,5 @@
 > **FICTIONAL TEST FIXTURE** for the checker. Not a real institution.
-> Tests: ai_reviewed claimed with only one AI review.
-> Expected error: needs at least two separate AI reviews
+> Tests: one independent AI review, every finding resolved, is enough for ai_reviewed (form v1.9), with the current Status line wording.
 
 ---
 record_type: observed
@@ -56,7 +55,7 @@ powers:
 ## At a glance
 
 - **What it is:** a fictional public library.
-- **Status:** Draft, not for publication. Two independent AI assistants reviewed it for errors on 2026-12-10 and 2026-12-11, and every finding was resolved. A person has not yet checked its sources.
+- **Status:** Draft, not for publication. An independent AI assistant reviewed it for errors on 2026-12-10, and every finding was resolved. A person has not yet checked its sources.
 
 ## PART A — The institution
 A1. A fictional public library used to test the checker.
