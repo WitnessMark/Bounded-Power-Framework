@@ -8,7 +8,7 @@
 
 This file turns an AI assistant into a reviewer whose only job is to **find what is wrong** with a registration record. It does not rewrite the record. It produces a list of problems for the record's author to resolve. The Core Requirements are included at the end, so the reviewer can check the record's findings against the rules they cite.
 
-A record needs **one** independent review before its status can say it was reviewed, and it must come from the **other** assistant, not the one that drafted it. Use Claude and ChatGPT: they are the assistants that have reviewed records reliably. Others have searched instead of opening sources, or invented institutions they could not find. The drafting assistant may already have reviewed its own record, or had reviewers it started do so. That first pass is useful, but it is not independent and does not count.
+A record needs **one** independent review before its status can say it was reviewed, and it must come from the **other** assistant, not the one that drafted it. Use [Claude](https://claude.ai) and [ChatGPT](https://chatgpt.com): they are the assistants that have reviewed records reliably. Others have searched instead of opening sources, or invented institutions they could not find. The drafting assistant may already have reviewed its own record, or had reviewers it started do so. That first pass is useful, but it is not independent and does not count.
 
 1. **Open a new conversation in the other assistant.** If Claude drafted the record, use ChatGPT; if ChatGPT drafted it, use Claude. A new conversation matters: an assistant that drafted the record tends to defend it.
 2. **Attach this file and the record,** and send. You don't need to write anything else.

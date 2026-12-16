@@ -35,7 +35,7 @@ For each power, the record establishes:
 ### With an AI assistant
 
 1. **Download the bundle:** [AI-Registration-Bundle.md](AI-Registration-Bundle.md). It holds the instructions for the AI, the registration form, the vocabulary and the full Core Requirements. Only the short part at the top, headed "FOR THE PERSON", is meant for people.
-2. **Open a new conversation** in Claude or ChatGPT and **attach the file**. These two have drafted and reviewed records reliably; other assistants have searched instead of opening sources, or invented institutions.
+2. **Open a new conversation** in [Claude](https://claude.ai) or [ChatGPT](https://chatgpt.com) and **attach the file**. These two have drafted and reviewed records reliably; other assistants have searched instead of opening sources, or invented institutions.
 3. **Name the institution and where it is**, for example "the county jail in [county], [state]", and send.
 4. **Choose the powers** from the list the AI returns. Before it hands over the draft, the AI runs a first check for errors on its own work. That first pass helps, but it is not independent.
 5. **Have the other assistant find what is wrong with it.** Download the [AI Record Review Bundle](AI-Record-Review-Bundle.md). If Claude drafted the record, open a new conversation in ChatGPT; if ChatGPT drafted it, use Claude. Attach the review bundle and the record, and send. Take the review report back to the first conversation, which resolves every finding.

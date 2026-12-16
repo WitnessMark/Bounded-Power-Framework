@@ -8,7 +8,7 @@
 
 This file is for an AI assistant. Only this section is meant for people.
 
-1. **Attach this file** to a new conversation in Claude or ChatGPT. These two are the assistants that have drafted and reviewed records reliably; others have searched instead of opening sources, or invented institutions.
+1. **Attach this file** to a new conversation in [Claude](https://claude.ai) or [ChatGPT](https://chatgpt.com). These two are the assistants that have drafted and reviewed records reliably; others have searched instead of opening sources, or invented institutions.
 2. **Name the institution and where it is**, for example "the county jail in [county], [state]" or "the credit bureau that holds my file", and send.
 3. **Choose the powers.** The AI lists what the institution can do to people, such as arresting, fining, collecting data or deciding benefits, and asks which to record: one, a few, or all.
 4. **Read the short summary first.** Before handing over the record, the AI describes the power in a few plain sentences. The record itself opens with *At a glance*; the block of settings at the very top is for the checker and can be skipped. Then **read the draft record.** It is not filed anywhere. **UNKNOWN** means the available evidence does not establish the answer; **NONE EXISTS** means evidence shows a safeguard is absent. Those are often the most important parts. Before handing it over, the AI runs a first check for errors on its own draft. In an agent tool, it may have two separate reviewers it starts itself do this instead. That first pass catches some errors, but it is not independent and does not count as the independent review below.
