@@ -10,7 +10,7 @@ Plain-language meanings of the main terms used in the Bounded Power Framework. W
 A framework for examining authority. It records what an institution's powers can do, whom they affect, what harm they can cause, and what can stop them, and compares that with a fixed set of structural limits.
 
 ### Core Requirements
-The framework's rules: 101 numbered rules in seven parts (I Foundations; II The Four Floors; III Core Constraints; IV Anti-evasion; V Verification; VI Governance; VII Binding Operational). Rules are numbered Part.Section.Rule, such as 2.D.3 or 3.A.2. Published as `01-Framework/SCBP-04-Core-Requirements.md`. Only the binding text binds; the preamble, headings, "Human Understanding" passages, and closing explain but never narrow it.
+The framework's rules: 102 numbered rules in seven parts (I Foundations; II The Four Floors; III Core Constraints; IV Anti-evasion; V Verification; VI Governance; VII Binding Operational). Rules are numbered Part.Section.Rule, such as 2.D.3 or 3.A.2. Published as `01-Framework/SCBP-04-Core-Requirements.md`. Only the binding text binds; the preamble, headings, "Human Understanding" passages, and closing explain but never narrow it.
 
 ### SCBP
 Structural Constitution of Bounded Power: the name of the framework's core documents, numbered SCBP-01 to SCBP-09, and the prefix of record IDs (`SCBP-REG-…`, `SCBP-WR-…`, `SCBP-RSP-…`). SCBP-04 is the Core Requirements; SCBP-03 is the Operations Manual, which explains how to meet them.
@@ -104,6 +104,9 @@ A panel chosen by lot from the people affected, excluding operators and anyone t
 
 ### Harm threshold (3.A.5)
 A measurable limit, or an observable condition, that stops a power when crossed. Each threshold names its condition, data source, detection method, independent check, and time window. It may be tightened at any time and loosened only through re-entry.
+
+### Open numbers (7.8, added in Core v1.3)
+A time, window, limit or threshold that the rules require but do not fix themselves, such as how long a checking body has to decide a stop signal, or how many people a review petition needs. The authorizing body sets it before the power starts, after hearing the people affected; the authority may only propose it. It is published, can be tightened at any time, and can be loosened only through re-entry. 7.8 sets outer limits, such as 24 hours for a stop-signal decision. A power with a required number left unset is not validly authorized.
 
 ### Term and renewal (3.E.1, 3.E.2, 7.2)
 Every authorization has a maximum term (never more than 10 years; at most 2 years for high-risk or new powers). At the end of its term, a power expires unless renewed. Renewal is a new decision on current evidence; it is never automatic, and it cannot approve growth.

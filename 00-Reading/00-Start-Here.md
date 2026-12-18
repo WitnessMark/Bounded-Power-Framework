@@ -14,7 +14,7 @@ There are three ways in. None requires reading the whole framework first.
 
 The framework rests on one inversion: *authority does not continue by default.* It must justify its continuation, and what cannot be justified ends. The inversion applies to each power separately, not to institutions. A power that still meets the requirements is renewed and continues without interruption. Only a power that cannot be justified ends, and the institution itself carries on.
 
-BPF has two parts. The **Core Requirements** are a proposed set of 101 rules describing how a power can be built so that it stays small enough to stop, its harms can be interrupted, and its mistakes can be corrected. They are offered as guidance for designing and reviewing authority in the future, not as verdicts on any institution today. The forms and guides apply those rules in two ways: a **registration record** shows how an institution's powers are built, and a **witness report** puts on record what one of those powers did.
+BPF has two parts. The **Core Requirements** are a proposed set of 102 rules describing how a power can be built so that it stays small enough to stop, its harms can be interrupted, and its mistakes can be corrected. They are offered as guidance for designing and reviewing authority in the future, not as verdicts on any institution today. The forms and guides apply those rules in two ways: a **registration record** shows how an institution's powers are built, and a **witness report** puts on record what one of those powers did.
 
 BPF v1 is published for independent review. No institution or government has adopted it. The repository holds fictional worked examples and BPF's own record. It holds no records of real institutions.
 
@@ -60,7 +60,7 @@ The framework is published to be tested and criticized. A suggested order:
 
 1. [What This Is and Is Not](3-Understand-the-Framework/What-This-Is-and-Is-Not.md): purpose, uses and limits.
 2. [BPF Reasoning](3-Understand-the-Framework/BPF-Reasoning.md): the founding text, from which the rules were drawn.
-3. [Core Requirements](../01-Framework/SCBP-04-Core-Requirements.md): the 101 binding rules.
+3. [Core Requirements](../01-Framework/SCBP-04-Core-Requirements.md): the 102 binding rules.
 4. [Operations Manual](../01-Framework/SCBP-03-Operations-Manual.md): how the rules are applied.
 
 [Historical Context](3-Understand-the-Framework/Historical-Context.md) sets out the institutional failures the rules respond to. The [FAQ](3-Understand-the-Framework/FAQ.md) answers common questions, and the [Glossary](../Glossary.md) defines the framework's terms. The remaining framework documents are in [01-Framework](../01-Framework/).

@@ -10,7 +10,7 @@ The framework asks one question: **what structural conditions let authority caus
 
 **A fixed set of questions, asked power by power.** A record starts with an institution and lists each of its powers separately: fining, detaining, collecting data, scoring, deciding benefits. For each power it asks the same questions: who authorized it, when it expires, what can stop it, what harm it can cause, and whether it pushes anyone beneath a Floor. Because the questions do not change, one record can be compared with the next. If many institutions used the same requirements, people moving between them would not face a new system each time; that is an expected benefit of wide use, not a proven one.
 
-**A set of rules to compare against.** The [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md): 101 rules, including four **Floors** beneath which no authority may push a person.
+**A set of rules to compare against.** The [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md): 102 rules, including four **Floors** beneath which no authority may push a person.
 
 **Applicable to any body that holds power over others:** governments and agencies, companies, platforms, professional bodies, unions, schools, health systems, nonprofits, member associations. It is tied to no country, ideology or institution.
 

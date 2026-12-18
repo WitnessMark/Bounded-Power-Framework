@@ -5,7 +5,7 @@
 A framework for describing authority by what it does.
 <br clear="all">
 
-The Core Requirements are a proposed set of 101 rules describing how a power can be built so that it stays small enough to stop, its harms can be interrupted, and its mistakes can be corrected. They are offered as guidance for designing and reviewing authority in the future, not as verdicts on any institution today.
+The Core Requirements are a proposed set of 102 rules describing how a power can be built so that it stays small enough to stop, its harms can be interrupted, and its mistakes can be corrected. They are offered as guidance for designing and reviewing authority in the future, not as verdicts on any institution today.
 
 One aspect of the BPF gathers public information about who holds a power over people, what rule grants it, when it ends, and who can review it, and puts it in one sourced record. Readers can then judge for themselves whether the arrangement is fair.
 
