@@ -1,6 +1,6 @@
 # SCBP-07 — Integration and Adversarial Testing
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.1 · 2026-12-18 · Published for independent review · Not adopted by anyone · v1.1 adds only the pointer to SCBP-05 v1.1 in Section IV. v1 is kept at [previous/SCBP-07-Integration-and-Adversarial-Testing-v1.md](previous/SCBP-07-Integration-and-Adversarial-Testing-v1.md).*
 
 **Status:** Guidance. It may never narrow, waive, or reinterpret the Core Requirements (6.1). Where it and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow.
 
@@ -108,6 +108,8 @@ Each test produces:
 | Every year | Stop paths re-tested; holders still independent | Operations Manual, Stage 3 **(practice)** |
 | At each renewal | Independent drift review covering every drift mode above | 3.E.2 |
 | After a material change | The modes the change could affect | **(practice)** |
+
+How realistic a stop-path test must be (tabletop, war game, live drill on a small slice, real stops) is set out in SCBP-05, Check 7b. How to test a new edition of the framework itself is in SCBP-05, Part B.
 
 For an adopting authority, missing tests have consequences under the Core Requirements:
 - A power without tested stop paths has an invalid authorization (3.A.7).
