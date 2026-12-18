@@ -8,7 +8,7 @@
 
 ## Where this protocol comes from
 
-The framework is built the way nuclear reactors are kept safe: **defense in depth**. Each layer assumes the one before it can fail. When a reactor goes past a limit, operators, or the reactor's own sensors, trigger a **SCRAM**: the control rods drop and the reactor shuts down. Anyone on shift can trigger it. It trips automatically. It fails safe. It is tested on a schedule.
+The framework is built the way nuclear reactors are kept safe: **defense in depth**. Each layer assumes the one before it can fail. When a reactor goes past a limit, its own sensors, or the trained operators on shift, trigger a **SCRAM**: the control rods drop and the reactor shuts down. It trips automatically. It fails safe. It is tested on a schedule.
 
 | Reactor layer | In this framework |
 |---|---|
@@ -18,7 +18,11 @@ The framework is built the way nuclear reactors are kept safe: **defense in dept
 | Containment | Narrow stops and protected Floors (3.C.5); rollback and containment (3.D.1, 3.D.2) |
 | Independent regulators | Independent oversight with substitutes named in advance (3.A.3); independent evaluation (5.1) |
 
-The SCRAM test is the standard every check below aims at. A power is safe only if it can be stopped, and only if that has been **shown**, not described.
+The comparison has limits, and the framework deliberately goes further in one place and less far in another:
+- **Who can trigger it.** At a reactor, only the operators inside can trip the SCRAM. The public cannot walk in and stop it. In this framework, anyone who sees a stop condition can send a **signal** (3.C.3). A signal does not shut the power down. It pauses the operation concerned, and an independent body checks one fact: did the trigger occur? That check is what makes an open trigger safe to give to everyone.
+- **How it is tested.** A reactor's shutdown systems can be tested for real. Shutting down a large public power just to prove it can be done is rarely possible or wise. So stop paths are shown by **exercises** of increasing realism, from a tabletop walk-through to a live drill on a small, safe slice of the operation (Check 7b), and by the record of real stops.
+
+The SCRAM test is still the standard every check below aims at. A power is safe only if it can be stopped, and only if that has been **shown**, not described.
 
 ---
 
@@ -158,9 +162,21 @@ There is no minimum number of paths for an outside record. The standard compared
 
 This is the SCRAM test. A stop path that has never been tried is described, not shown (ground rule 7).
 
-Ask:
-- **Tested?** Was each stop path tested before the power began, and were halting, replacing, and dismantling rehearsed (3.A.7)? Ask for the test results. **(practice)** Was each path re-tested in the last year?
-- **How fast?** For each test, and for each real stop in the stop-signal record (7.5): how long from the signal, or the crossing, to the moment the operation actually halted? Is that time growing? **(practice)** Record the times. A rule that says "at once" is not shown by a halt that took weeks.
+Stopping a whole power just to test it is rarely possible or wise. A test does not need to. Ask which rung of this ladder each stop path has reached:
+
+| Rung | What it is | What it shows |
+|---|---|---|
+| 1. Paper | The path is written down | Nothing yet: described, not shown |
+| 2. Tabletop exercise | The people who hold and use the path walk through a realistic scenario, step by step, on paper | That the procedure makes sense and everyone knows their part |
+| 3. Simulation or war game | The scenario is played out against a copy or model of the operation, with a "red team" trying to block or delay the stop | That the path survives obstruction, delay, and someone gaming it |
+| 4. Live drill on a slice | A real test signal pauses a small, safe part of the operation: one office, one case type, one region, a quiet hour, or a test system that is a faithful copy. Then it resumes after the check | That a signal really travels, someone really acts, and the operation really halts, and how long that takes |
+| 5. Real stops | Stops that actually happened, from the stop-signal record (7.5) | The strongest evidence, if each one was confirmed to have ceased (3.C.8) |
+
+**(practice)** Every stop path should reach rung 4 at least once before the power begins, and again each term. Rungs 2 and 3 alone show the procedure, not the path. A drill is not a stop under 3.C.2 or 3.C.3. It is a test, planned in advance, kept narrow so that it harms no one, and recorded. If a live drill on any slice would itself push people below a Floor, use rung 3 and record why (3.C.5).
+
+Then ask:
+- **Tested?** Was each stop path tested before the power began, and were halting, replacing, and dismantling rehearsed (3.A.7)? Ask for the test results, and which rung each test reached. **(practice)** Was each path re-tested in the last year?
+- **How fast?** For each live drill, and for each real stop in the stop-signal record (7.5): how long from the signal, or the crossing, to the moment the operation actually halted? Is that time growing? **(practice)** Record the times. A rule that says "at once" is not shown by a halt that took weeks.
 - **Did it really stop?** After each confirmed stop, did an independent body review it, and, when a power was stopped or ended, confirm that it had actually ceased, including in systems, contractors, and derived outputs (3.C.8)? An operation that carried on under another name, or in a vendor's system, did not stop.
 - **Does it fail safe?** If the body that checks stop signals does not act within its time, does its substitute act at once (3.C.3, 3.A.3)? Has that ever been tested? A pause that quietly ends because nobody decided is not failing safe.
 - **Does the record match?** Do the stop events in the public stop-signal record (7.5) match what the authority reports elsewhere? Entries the authority can edit or delete do not meet 7.5.
@@ -346,6 +362,7 @@ Each change and its reason. Nothing in v1 was removed or weakened (Part B, check
 | Change | Why |
 |---|---|
 | Added "Where this protocol comes from" (defense in depth, SCRAM) | The protocol was first designed in March 2026 around reactor safety. That reason was lost in the rewrites, and it explains what the checks are for. |
+| Added the limits of the SCRAM comparison, and the test ladder in Check 7b (tabletop, war game, live drill on a slice, real stops) | At a reactor only operators can trip a SCRAM, and a real shutdown can be tested. Neither holds for a public power: anyone may signal, so an independent check is needed, and a full shutdown just to test is rarely possible. Exercises of increasing realism are the compromise. |
 | Added ground rule 7, "Shown, not described" | The SCRAM principle: a safety system counts only if it has been tested. v1 listed stop paths but never asked whether they work. |
 | Added a row-to-check table | Four rows (harm thresholds, remedy, data limits, floors) had no check in v1. |
 | Check 7: three kinds of path; paths merged into fewer hands | From the March Tripwire Protocol and Redundant Stop Activation (internal, external, affected-party paths; no single holder). |
