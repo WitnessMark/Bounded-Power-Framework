@@ -9,7 +9,7 @@
 - v1.3 is **published for its 6.6 check. It is not yet in effect.**
 - v1.2 is kept unchanged at [01-Framework/previous/SCBP-04-Core-Requirements-v1.2.md](../../01-Framework/previous/SCBP-04-Core-Requirements-v1.2.md). v1.2 and v1.1 still await their own 6.6 checks; see the [v1.2](Core-v1.2-Change-Statement.md) and [v1.1](Core-v1.1-Change-Statement.md) Change Statements.
 - The check must be made by someone independent of the author. The author cannot certify it.
-- No protection is removed or weakened. Three phrases are made more specific and one rule is added.
+- No protection is removed or weakened. Three phrases are made more specific, one rule is added, and five rules gain sentences that restore rules from the March 2026 drafts (C14 to C18).
 - One rule is added at the end of Part I (1.8), beside 1.5 (uncertainty contracts power) and 1.7 (simplicity), because it governs how every other rule is read. Adding it at the end of Part I means no existing rule is renumbered. The Core now has 102 numbered rules.
 
 ## The changes
@@ -21,6 +21,11 @@
 | C11 | 3.C.3 | "within a short defined time" becomes "within a short time set under 1.8". | Clarified |
 | C12 | 3.E.5 | The petition threshold is set in advance "by the authorizing body under 1.8". | Clarified |
 | C13 | 5.6 | "within defined, short time windows" becomes "within short time windows set under 1.8". | Clarified |
+| C14 | 6.6 | **The Freeze Gate.** The independent check is published before an edition takes effect and confirms at least: every relied-on document and cross-reference is present; no power, office or discretion is created or enlarged; every stop condition and stop path is covered at equal or greater strength; nothing makes renewal easier, stopping harder or review less independent; nothing is concentrated in fewer hands. Failing any part blocks the edition. | Added protection |
+| C15 | 3.E.2 | **Repeated breaches.** The same threshold crossed, or a stop confirmed for the same cause, more than once in a term bars renewal unless the authorizing body finds, from independent evidence, that the cause is removed. A stop path found not working at any time in the term bars renewal unless repaired and retested within its window. | Added protection |
+| C16 | 3.C.1 | **Stops during transition.** During any transfer, replacement, migration, narrowing or wind-down, every stop condition and stop path stays in force and working until the power has ended or its replacement has tested stop paths. | Added protection |
+| C17 | 3.A.9 | **Replacement timeline.** The ending plan states how long replacement or ending would take, with resources and how data moves. No stated time means not validly authorized. | Added protection |
+| C18 | 3.A.7 | **Exit rehearsal every term.** The rehearsal of halting, replacing or dismantling is repeated at least once each term, published, and used at renewal. | Added protection |
 
 ## Reasons
 
@@ -35,6 +40,8 @@
 - 1% or 5,000 for petitions, so ordinary people can reach it even for very large powers.
 
 Each is a ceiling or floor. An authorizing body may set something stricter.
+
+**C14 to C18. Five March rules restored.** These five were binding in the March 2026 Structural Constitution and its companion manuals (Test Execution Protocol, Post-Stop Review, Unplug-Ability Assessment Manual). They were lost when the rules were rewritten, and survived only as practice in SCBP-05. The March wording was: "Failure in any test blocks version increment"; "Repeat threshold breaches within defined intervals invalidate renewal absent extraordinary justification"; "Verify tripwire and independent stop pathways remain operational during transition"; "Undefined timelines default to non-authorization"; and "Document periodic rehearsal testing migration, timeline, communication, and monitoring integrity". The stop-path sentence in C15 also comes from the 2026 operations documents: a renewal should fail if a stop mechanism did not work during the term. A transition is when stop paths are most likely to break, and a stop that only works when nothing is changing is not an external stop.
 
 **C11 to C13.** These point the existing rules at 1.8 so the setter and the limits are found from the rule that uses them. Each one makes the text more specific and removes nothing.
 
@@ -53,7 +60,7 @@ Each is a ceiling or floor. An authorizing body may set something stricter.
 ## Still to do (follow-ups, not part of this edition)
 
 - SCBP-03: a Stage 1 step "Set the open numbers (1.8)".
-- SCBP-05: a check that every open number was set, by whom, and within the limits.
+- SCBP-05: a check that every open number was set, by whom, and within the limits; and remove the "(practice)" marks from Checks 7, 8 and 10 where C15 to C18 now make them binding.
 - SCBP-08: point its petition guidance (PR 22) at 1.8.
 - Registration form: a row showing the stop-signal check time and the petition number.
 - Crosswalk: a 1.8 row.
