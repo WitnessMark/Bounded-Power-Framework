@@ -105,8 +105,8 @@ A panel chosen by lot from the people affected, excluding operators and anyone t
 ### Harm threshold (3.A.5)
 A measurable limit, or an observable condition, that stops a power when crossed. Each threshold names its condition, data source, detection method, independent check, and time window. It may be tightened at any time and loosened only through re-entry.
 
-### Open numbers (7.8, added in Core v1.3)
-A time, window, limit or threshold that the rules require but do not fix themselves, such as how long a checking body has to decide a stop signal, or how many people a review petition needs. The authorizing body sets it before the power starts, after hearing the people affected; the authority may only propose it. It is published, can be tightened at any time, and can be loosened only through re-entry. 7.8 sets outer limits, such as 24 hours for a stop-signal decision. A power with a required number left unset is not validly authorized.
+### Open numbers (1.8, added in Core v1.3)
+A time, window, limit or threshold that the rules require but do not fix themselves, such as how long a checking body has to decide a stop signal, or how many people a review petition needs. The authorizing body sets it before the power starts, after hearing the people affected; the authority may only propose it. It is published, can be tightened at any time, and can be loosened only through re-entry. 1.8 sets outer limits, such as 24 hours for a stop-signal decision. A power with a required number left unset is not validly authorized.
 
 ### Term and renewal (3.E.1, 3.E.2, 7.2)
 Every authorization has a maximum term (never more than 10 years; at most 2 years for high-risk or new powers). At the end of its term, a power expires unless renewed. Renewal is a new decision on current evidence; it is never automatic, and it cannot approve growth.

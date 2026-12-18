@@ -292,6 +292,21 @@ An emergency, crisis, or claimed urgency does not enlarge any power's scope, dur
 #### 1.7 Simplicity Is a Limit
 Complexity in a power's rules, records, or procedures is a form of growth. No authority may make understanding of its scope, or use of any protection, depend on a class of specialists. Compliance mechanisms must be as simple as their purpose allows.
 
+#### 1.8 Open Numbers
+Where these requirements call for a time, window, period, limit, or threshold to be defined, set, short, prompt, periodic, or published, and do not fix it themselves:
+- it is set before the power operates by the authorizing body, or, for an oversight function, by the process that establishes it (3.A.3), after hearing the people affected; the authority may propose it but never sets it;
+- it is published with the power's authorization (7.4);
+- it may be shortened or tightened at any time, and lengthened or loosened only through re-entry;
+- it may not exceed the limits in this rule; and
+- a power for which a required number has not been set is not validly authorized.
+Limits:
+- a checking body decides a stop signal reporting a defined condition within 24 hours, and confirms a pathway signal within 12 hours (3.C.3);
+- notice of an unauthorized exposure of personal information is given within 72 hours of its discovery (3.C.2);
+- no correction window under 5.6, 2.D.10, or 3.B.7 exceeds 90 days;
+- the cooling-off period before a person who served an authority counts as independent of it is at least 2 years;
+- the number of people needed to require review under 3.E.5 is no more than 1% of the people subject to the power, and never more than 5,000 people; for a power that uses force or confinement, or whose harms cannot be undone, it is no more than half of that; and
+- anything to be done periodically is done at least once in each term, and at least once a year for a power with a term longer than 2 years.
+
 ---
 
 ## PART II — THE FOUR FLOORS
@@ -566,7 +581,7 @@ When a defined threshold is crossed or a defined stop condition occurs, the affe
 Anyone positioned to observe a stop condition may give a stop signal.
 - A signal reporting that a defined threshold or stop condition has occurred pauses the operation concerned immediately.
 - A signal reporting a credible pathway to serious harm that no defined condition covers takes effect once the checking body confirms, within hours, that its stated facts, if true, describe a pathway to serious harm within the categories of 3.A.5. A person affected need not state the facts in any prescribed form; the checking body records them.
-- An independent checking body then decides, within a short time set under 7.8, one question only: did the trigger fact occur? If not, the pause ends; a false alarm is not a breach and confers no authority. If so, the pause becomes a stop.
+- An independent checking body then decides, within a short time set under 1.8, one question only: did the trigger fact occur? If not, the pause ends; a false alarm is not a breach and confers no authority. If so, the pause becomes a stop.
 - If the checking body does not act within its time, the matter passes at once to its designated substitute (3.A.3), which must act within the same time. If neither acts, a pause becomes a stop, and a pathway signal takes effect as a pause. A checking body that misses its time limits is a failed oversight function.
 - A signal that repeats facts already checked and found unfounded does not pause again unless it adds new facts; it is still recorded and counts toward review under 3.E.5.
 - The check may not weigh the power's usefulness, cost, or popularity, and may not excuse a confirmed trigger.
@@ -630,7 +645,7 @@ Claims of continued necessity weaken over time unless supported by independently
 A power's definitions and problem description are fixed at authorization. When conditions change so that its founding assumptions no longer hold, or reality exceeds its problem description, the power ends rather than reinterprets its mandate. Authority that exists without active function is ended, not stored for future use.
 
 #### 3.E.5 The People's Path to Review or End a Power
-People subject to a power must have a defined, accessible way to require that it be brought for early review, narrowing, or ending before an independent authorizing body other than the one that last authorized it, without waiting for its term to expire. The threshold for requiring review must be set in advance, by the authorizing body under 7.8, published, and attainable by ordinary affected people; it may not depend on the authority's permission or cooperation. Only people subject to the power count toward the threshold; a party with a commercial interest in the outcome may give evidence but may not trigger review. A petition on substantially the same grounds within 12 months of a decision is declined unless it adds new facts. The authority bears the burden of showing, on the public record, that the power should continue. Early review may narrow, shorten, or end a power but never lengthen its term. Review does not itself pause the power; stop signals do that.
+People subject to a power must have a defined, accessible way to require that it be brought for early review, narrowing, or ending before an independent authorizing body other than the one that last authorized it, without waiting for its term to expire. The threshold for requiring review must be set in advance, by the authorizing body under 1.8, published, and attainable by ordinary affected people; it may not depend on the authority's permission or cooperation. Only people subject to the power count toward the threshold; a party with a commercial interest in the outcome may give evidence but may not trigger review. A petition on substantially the same grounds within 12 months of a decision is declined unless it adds new facts. The authority bears the burden of showing, on the public record, that the power should continue. Early review may narrow, shorten, or end a power but never lengthen its term. Review does not itself pause the power; stop signals do that.
 
 #### 3.E.6 Safe Ending and No Reinstatement
 Wind-down operates within the same limits as active operation and never extends the power. Where immediate ending would itself cross a Floor, the minimum function needed to complete transfer or ending continues under 3.C.5 and inherits no claim to continue the ended power. Outside that case, no transition period continues the power after it ends. Responsibility for consequences survives ending. Reinstatement is never presumed; an ended power's absence need not be filled.
@@ -690,7 +705,7 @@ Authority is evaluated by observable outcomes rather than declared structure. If
 Within an adopting authority, where violation conditions are met, enforcement must occur. Discretion, negotiation, political preference, convenience, administrative burden, or claimed usefulness may not override a trigger. A power operating without a valid, current authorization is stopped and resumes only through re-entry. For a non-adopting authority, a met violation condition is recorded as a failure under this framework; the framework does not itself execute enforcement.
 
 #### 5.6 Time-Bound Correction
-All required corrections, reviews, pauses, contractions, rollbacks, renewals, invalidations, propagation duties, and endings must occur within short time windows set under 7.8. Correction not completed within its window leads to ending of the power concerned, not to an extended window. Where ending would push people beneath a Floor, 3.C.5 governs the minimum essential function.
+All required corrections, reviews, pauses, contractions, rollbacks, renewals, invalidations, propagation duties, and endings must occur within short time windows set under 1.8. Correction not completed within its window leads to ending of the power concerned, not to an extended window. Where ending would push people beneath a Floor, 3.C.5 governs the minimum essential function.
 
 #### 5.7 Bypassed Safeguards
 Bypassing, disabling, or ignoring a stop, harm threshold, reporting channel, or audit mechanism is a critical violation. The response is ending of the power concerned and of any other power of the same authority used in the bypass, not repair of the mechanism.
@@ -751,21 +766,6 @@ When personal, biometric, or genetic information must be deleted or destroyed, t
 
 #### 7.7 Renewal Warning Signs
 Any of the following requires expanded independent review before a renewal is decided: stop signals falling while activity grows; approvals becoming faster without more evidence; reduced participation by external auditors; interpretation concentrated in fewer hands; or growing exposure of non-participants.
-
-#### 7.8 Open Numbers
-Where these requirements call for a time, window, period, limit, or threshold to be defined, set, short, prompt, periodic, or published, and do not fix it themselves:
-- it is set before the power operates by the authorizing body, or, for an oversight function, by the process that establishes it (3.A.3), after hearing the people affected; the authority may propose it but never sets it;
-- it is published with the power's authorization (7.4);
-- it may be shortened or tightened at any time, and lengthened or loosened only through re-entry;
-- it may not exceed the limits in this rule; and
-- a power for which a required number has not been set is not validly authorized.
-Limits:
-- a checking body decides a stop signal reporting a defined condition within 24 hours, and confirms a pathway signal within 12 hours (3.C.3);
-- notice of an unauthorized exposure of personal information is given within 72 hours of its discovery (3.C.2);
-- no correction window under 5.6, 2.D.10, or 3.B.7 exceeds 90 days;
-- the cooling-off period before a person who served an authority counts as independent of it is at least 2 years;
-- the number of people needed to require review under 3.E.5 is no more than 1% of the people subject to the power, and never more than 5,000 people; for a power that uses force or confinement, or whose harms cannot be undone, it is no more than half of that; and
-- anything to be done periodically is done at least once in each term, and at least once a year for a power with a term longer than 2 years.
 
 ---
 
