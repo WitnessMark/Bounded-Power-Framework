@@ -1,6 +1,6 @@
 # SCBP-06 — Expressing Findings
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.1 · 2026-12-18 · Published for independent review · Not adopted by anyone · v1.1 adds six missing rows to the table in C.2 and makes B.4 match SCBP-08 v1.1: sorting a report never decides whether it pauses. v1 is kept at [previous/SCBP-06-Expressing-Findings-v1.md](previous/SCBP-06-Expressing-Findings-v1.md).*
 
 **Status:** Guidance. It may never narrow, waive, or reinterpret the Core Requirements (6.1). Where it and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow.
 
@@ -78,7 +78,7 @@ An institution described in a record may file an **authority response** beside i
 
 ### B.4 Witness reports and stop signals
 
-Anyone may write a witness statement (Witness Statement form). Whoever receives it decides whether it is a stop signal. For a non-adopting institution, the report is a record its author keeps and may publish; it pauses nothing. For an adopting institution, a stop signal starts pause-then-check (3.C.3; Operations Manual, Stage 4). SCBP-08 (Witness Reports and Stop Signals) explains how reports, stop signals, and the people's path (3.E.5) work together.
+Anyone may write a witness statement (Witness Statement form). Whoever receives it sorts it, but sorting never decides whether it pauses anything: a statement that reports a stop condition is a stop signal, and if the receiver is unsure, it goes to the checking body, which decides (3.C.3; SCBP-08, Section I). For a non-adopting institution, the report is a record its author keeps and may publish; it pauses nothing. For an adopting institution, a stop signal starts pause-then-check (3.C.3; Operations Manual, Stage 4). SCBP-08 (Witness Reports and Stop Signals) explains how reports, stop signals, and the people's path (3.E.5) work together.
 
 Reports are not filed anywhere yet. How reports would be received and counted is part of the [planned public register](../04-Registry/README.md#the-public-register-planned). No host has been chosen and nothing is live.
 
@@ -111,6 +111,12 @@ There is no other consequence.
 | Operating without a valid, current authorization | **Stop**; restart only through re-entry | 5.5 |
 | No clear external stop path | Authorization invalid; **stop** | 3.A.7, 5.5 |
 | Term ends without completed renewal | Expiry; **stop**; restart only through re-entry | 3.E.1 |
+| A power created or activated by an emergency reaches 90 days | Expiry, unless continued through re-entry (no more than twice, each shorter) | 1.6 |
+| Founding assumptions no longer hold, or the power has no active function | **Ending** | 3.E.4 |
+| Undefined or unjustified thresholds, or a materially incomplete harm assessment | Authorization invalid; **stop** | 3.A.5, 5.5 |
+| An authorization or renewal decided by a body that does not meet 3.A.2, or without findings on each applicable requirement | Not valid; the power is treated as unauthorized and **stopped** | 3.A.2, 5.5 |
+| Early review reached through the people's path | **Narrowing**, shortening, or **ending**; never a longer term | 3.E.5 |
+| An unauthorized exposure of personal information that is not notified, repeats within 12 months, or exceeds the size set | **Stop** of the operation that exposed it | 3.C.2 |
 | Risk of an irreversible effect | Blocked before it happens | 3.D.2 |
 | Drift or harm | **Rollback** to the last conforming state; if impossible, isolate the effects | 3.D.1 |
 | Power reached a dependency that resists removal | **Narrowing**, division, or transfer within a defined window | 3.B.7 |

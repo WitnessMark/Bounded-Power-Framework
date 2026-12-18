@@ -1,6 +1,6 @@
 # SCBP-08 — Witness Reports and Stop Signals
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.1 · 2026-12-18 · Published for independent review · Not adopted by anyone · v1.1: an unsure receiver passes a statement to the checking body instead of filing it as an incident (Section I); guidance on setting the review-petition number (Section II.5) and on showing counts beside activity (Section IV), both practice. v1 is kept at [previous/SCBP-08-Witness-Reports-and-Stop-Signals-v1.md](previous/SCBP-08-Witness-Reports-and-Stop-Signals-v1.md).*
 
 *Guidance document. Subordinate to the Core Requirements v1. Guidance may explain how to meet the Core Requirements; it may never narrow, waive, or reinterpret them (6.1).*
 
@@ -57,7 +57,9 @@ The witness writes one statement and says, in their own words, what they want to
 | `change_request` | You want a limit, safeguard, or procedure changed, even before anyone is harmed | A recorded request the institution and its authorizing body must be able to see | 2.C.2 |
 | `review_petition` | You are starting or joining a request by affected people to review, narrow, or end a power early | Early review before a different independent body, once the published threshold is met | 3.E.5 |
 
-A statement is never rejected for being the wrong kind. When the receiver is unsure, it is recorded as an `incident`. A statement can be more than one kind: one that describes a crossed limit is a stop signal as well as an incident.
+A statement is never rejected for being the wrong kind. A statement can be more than one kind: one that describes a crossed limit is a stop signal as well as an incident.
+
+**Sorting never decides a pause.** A statement that reports a stop condition is a stop signal, however it was sorted (3.C.3). When the receiver is unsure whether a statement reports a stop condition, or a credible pathway to serious harm, it passes the statement to the checking body at once, and records it as an `incident` too. The checking body decides. A receiver that the authority controls may not hold a statement back from the checking body, delay it, or file it only as an incident (2.D.8, 3.C.6).
 
 ---
 
@@ -131,6 +133,14 @@ People subject to a power can require that it be brought for **early review, nar
 - **Burden:** the institution must show, on the public record, that the power should continue.
 - **Outcome:** early review may narrow, shorten, or end a power. It may never lengthen its term.
 - **No pause by itself.** A petition does not pause the power. Stop signals do that.
+- **No number, no path.** If no number has been set and published, the people's path does not exist for that power. Record it in the stop paths row as NONE EXISTS (3.E.5).
+
+**Setting the number (practice).** The Core Requirements do not say who sets the number, or how. Good practice:
+- **Who:** the authorizing body sets it when it authorizes the power, after hearing the people affected, the same way it sets thresholds (3.A.2, 3.A.5). The authority may propose a number. It never sets its own.
+- **Shape:** a share of the people subject to the power, with a fixed ceiling, so that a power over millions of people is still within reach. *Illustration only: the lower of 1% of the people subject to it, or 5,000 people.*
+- **Lower where harm is greater:** a lower number for a power that uses force or confinement, or whose harms cannot be undone.
+- **Only downward during a term:** the number may be lowered at any time and raised only through re-entry, as with thresholds (3.A.5).
+- **Easy to count:** say how a person shows they are subject to the power, without giving more personal information than that needs (2.D.12).
 
 To join an existing petition, say so under "What I want to happen" in the statement, with the petition's ID if you know it.
 
@@ -210,6 +220,10 @@ Records relevant to a filed report or stop signal are placed on hold by an indep
 - **Nothing is overwritten.** A correction to a report is added as a new version. The original stays.
 - **Linked, not merged.** Several reports about one incident are linked. Each account is kept as written.
 - **Counted.** Every report counts toward review under 3.E.5 and toward the renewal warning signs (7.7), including reports that do not pause anything.
+
+### Show counts beside activity (practice)
+
+A count on its own can't show the most important warning sign: signals falling while activity grows (3.B.8, 7.7). Show each category's count for each period next to a measure of how much the power did in that period: decisions made, cases opened, people affected. For example: "12 stop signals per 1,000 decisions this quarter, down from 30 last quarter, while decisions rose by half." The same applies wherever reports are listed beside a registration record (registration form, B11).
 
 ### Warning signs from the record itself
 
