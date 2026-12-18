@@ -2,7 +2,7 @@
 
 *BPF Reasoning — the founding text of the Bounded Power Framework. Non-binding.*
 
-> **How this text relates to the rules.** This is where the framework's ideas began. It is kept in the author's words. It does not bind anyone and has no rule numbers. The [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md) turn these principles into 101 numbered rules, and only they bind. Its last two sections say that this founding text is complete. They do not stop the framework itself from changing through new published versions.
+> **How this text relates to the rules.** This is where the framework's ideas began. It is kept in the author's words. It does not bind anyone and has no rule numbers. The [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md) turn these principles into 102 numbered rules, and only they bind. Its last two sections say that this founding text is complete. They do not stop the framework itself from changing through new published versions.
 
 > **In short.** The text has three parts. *Keeping power small:* power grows along scope, duration, reach, speed and opacity, so each must be limited by default, and nothing continues by momentum. *Stopping harm:* harm is ordinary, so systems must make it easier to stop than to justify, without waiting for certainty. *Fixing mistakes:* mistakes are expected, so their effects are reduced first, correction is short and distributed, and what cannot be corrected ends.
 
