@@ -1,6 +1,6 @@
 # SCBP-09 — Record Quality Standards
 
-*v1.1 · 2026-12-16 · Published for independent review · Not adopted by anyone · v1.1 changes only the AI review step in item 6 of Section VII and item 1 of Section IX: one independent review by the other of Claude and ChatGPT, instead of two. A person's check of every fact is unchanged. v1 is kept at [previous/SCBP-09-Record-Quality-Standards-v1.md](previous/SCBP-09-Record-Quality-Standards-v1.md).*
+*v1.2 · 2026-12-18 · Published for independent review · Not adopted by anyone · v1.2 corrects Section VIII, which still said `ai_reviewed` needs two AI reviews (the checker and the registration form need one since v1.1), and the form versions under "Relationship to other documents". v1.1 is kept at [previous/SCBP-09-Record-Quality-Standards-v1.1.md](previous/SCBP-09-Record-Quality-Standards-v1.1.md); v1 at [previous/SCBP-09-Record-Quality-Standards-v1.md](previous/SCBP-09-Record-Quality-Standards-v1.md).*
 
 *Guidance document. Subordinate to the Core Requirements v1. Guidance may explain how to meet the Core Requirements; it may never narrow, waive, or reinterpret them (6.1).*
 
@@ -261,7 +261,7 @@ It reports three levels:
 - Each listed power has its own body section, with sections B1 to B10 and the statement "Can anything stop this power as a whole?"
 - **Version 2 and later** state `supersedes` and include `## What changed from version N`.
 - An observed record contains no Part E. An authorization record must have one.
-- The `checks` field and the Status line in *At a glance* claim no more than was done. `ai_reviewed` needs two or more separate AI reviews by different assistants, other than the drafting one, with every finding resolved. A self-review, or a review by reviewers the drafting assistant started, never counts. `source_checked` needs the date of a person's check and no source still `unverified`. An AI-assisted record with no `checks` field, or one with a "may contain fabricated facts" banner, is warned.
+- The `checks` field and the Status line in *At a glance* claim no more than was done. `ai_reviewed` needs at least one separate AI review by an assistant other than the drafting one, with every finding resolved. A self-review, or a review by reviewers the drafting assistant started, never counts. `source_checked` needs the date of a person's check and no source still `unverified`. An AI-assisted record with no `checks` field, or one with a "may contain fabricated facts" banner, is warned.
 - From form v1.7, a sentence or table row about money, a court case or wrongdoing must cite a `quote` source with the source's exact words. "Documented", "established" or "adjudicated" with no source tag in the same sentence, and loaded or verdict words outside a quotation, are warned.
 - The Sources section is present.
 
@@ -322,7 +322,7 @@ These standards change only by a new published version, with a version number, a
 - **Core Requirements v1:** the binding rules. If this document conflicts with them, the Core Requirements govern.
 - **SCBP-03 — Operations Manual:** Stage 0 (observed records) and Stage 1 (authorization records).
 - **SCBP-08 — Witness Reports and Stop Signals:** witness reports, stop signals, challenges, and review petitions.
-- **Forms:** Registration form v1, Witness Statement form v1 (Witness Report form v1 still read), Authority Response form v1, vocabulary v1.
+- **Forms:** Registration form (v1.9), Witness Statement form v1 (Witness Report form v1 still read), Authority Response form v1, vocabulary v1.1. Each record names the versions it was made under.
 - **Record checker:** `validate_record.py`.
 - **Worked examples** and their guide, `Contributor-Guide.md`.
 
