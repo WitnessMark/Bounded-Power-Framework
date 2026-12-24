@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Witness Statement</title>
+<style>
+:root {
+  --paper: #F7F4EC;
+  --card: #FFFFFF;
+  --ink: #2B2926;
+  --quiet: #5F584F;
+  --line: #D3CBBE;
+  --soft: #EDE7DB;
+  --focus: #1F4E8C;
+  --warn: #8A4B0F;
+  --warn-bg: #FBF1E3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1D1B19;
+    --card: #262320;
+    --ink: #EDE6DA;
+    --quiet: #B9B0A3;
+    --line: #45403A;
+    --soft: #302C28;
+    --focus: #8AB4F8;
+    --warn: #E8B070;
+    --warn-bg: #3A2C1C;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+header { border-bottom: 1px solid var(--line); background: var(--card); }
+.bar { max-width: 760px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
+.bar svg { flex: none; }
+.bar .name { font-weight: 600; letter-spacing: 0.02em; }
+.bar .note { margin-left: auto; color: var(--quiet); font-size: 14px; text-align: right; }
+main { max-width: 760px; margin: 0 auto; padding: 16px 16px 120px; }
+.progress { color: var(--quiet); font-size: 15px; margin: 8px 0 4px; min-height: 1.5em; }
+.track { height: 6px; background: var(--soft); border-radius: 3px; overflow: hidden; margin-bottom: 20px; }
+.track span { display: block; height: 100%; background: var(--ink); width: 0; transition: width 0.2s; }
+h1 { font: 600 30px/1.2 Georgia, "Times New Roman", serif; margin: 8px 0 12px; }
+h2 { font: 600 26px/1.25 Georgia, "Times New Roman", serif; margin: 4px 0 12px; }
+h1:focus, h2:focus { outline: none; }
+h3 { font-size: 18px; margin: 24px 0 6px; }
+p { margin: 0 0 12px; }
+.lead { font-size: 18px; }
+.quiet { color: var(--quiet); }
+.small { font-size: 15px; }
+.safety { border-left: 4px solid var(--ink); background: var(--card); padding: 12px 16px; margin: 16px 0; }
+.field { margin: 18px 0; }
+label, legend { display: block; font-weight: 600; margin-bottom: 4px; }
+.hint { display: block; font-weight: 400; color: var(--quiet); font-size: 15px; margin-bottom: 6px; }
+input[type=text], input[type=date], input[type=time], input[type=password], textarea, select {
+  width: 100%; min-height: 44px; padding: 10px 12px; font: inherit; color: var(--ink);
+  background: var(--card); border: 1px solid var(--line); border-radius: 6px;
+}
+textarea { min-height: 120px; resize: vertical; }
+textarea.tall { min-height: 260px; }
+input:focus, textarea:focus, select:focus, button:focus, summary:focus { outline: 3px solid var(--focus); outline-offset: 1px; }
+fieldset { border: 0; padding: 0; margin: 18px 0; }
+.choice {
+  display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 6px; background: var(--card);
+  margin: 8px 0; font-weight: 400; cursor: pointer;
+}
+.choice input { margin: 4px 0 0; width: 20px; height: 20px; flex: none; }
+.choice b, .choice span { display: block; }
+.choice .hint { margin: 2px 0 0; }
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+.row > * { flex: 1 1 200px; }
+details { margin: 12px 0; border: 1px solid var(--line); border-radius: 6px; background: var(--card); padding: 0 12px; }
+details[open] { padding-bottom: 8px; }
+summary { cursor: pointer; font-weight: 600; padding: 12px 0; }
+.ev { border: 1px solid var(--line); border-radius: 6px; padding: 12px; margin: 12px 0; }
+.ev .field { margin: 10px 0; }
+button {
+  font: inherit; min-height: 44px; padding: 8px 18px; border-radius: 6px;
+  border: 1px solid var(--ink); background: var(--card); color: var(--ink); cursor: pointer;
+}
+button.primary { background: var(--ink); color: var(--paper); }
+button.link { border: 0; background: none; padding: 8px 0; text-decoration: underline; }
+.controls { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 1px solid var(--line); }
+.controls .inner { max-width: 760px; margin: 0 auto; padding: 12px 16px; display: flex; gap: 12px; justify-content: space-between; }
+.error, .notice { border-radius: 6px; padding: 10px 12px; margin: 12px 0; background: var(--warn-bg); }
+.error { color: var(--warn); }
+.code { font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; word-break: break-all; }
+pre#preview {
+  white-space: pre-wrap; word-wrap: break-word;
+  font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--card); border: 1px solid var(--line); border-radius: 6px;
+  padding: 16px; max-height: 50vh; overflow: auto;
+}
+.actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+.actions button { flex: 1 1 160px; }
+.step[hidden] { display: none; }
+ul.plain { padding-left: 20px; margin: 0 0 12px; }
+.sr { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+@media print {
+  header, .controls, .progress, .track, .step > *:not(.printable) { display: none !important; }
+  body { background: #fff; color: #000; }
+  main { padding: 0; max-width: none; }
+  pre#preview { border: 0; max-height: none; overflow: visible; font-size: 10.5pt; color: #000; background: #fff; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <svg width="30" height="30" viewBox="0 0 512 512" aria-hidden="true">
+      <circle cx="256" cy="256" r="122" fill="none" stroke="currentColor" stroke-width="16"/>
+      <circle cx="256" cy="256" r="94" fill="none" stroke="currentColor" stroke-width="5"/>
+      <polygon points="256,34 256,256 230,230" fill="currentColor" opacity="0.55"/>
+      <polygon points="256,34 256,256 282,230" fill="currentColor"/>
+      <polygon points="470,256 256,256 282,230" fill="currentColor" opacity="0.55"/>
+      <polygon points="470,256 256,256 282,282" fill="currentColor"/>
+      <polygon points="256,478 256,256 282,282" fill="currentColor" opacity="0.55"/>
+      <polygon points="256,478 256,256 230,282" fill="currentColor"/>
+      <polygon points="42,256 256,256 230,282" fill="currentColor" opacity="0.55"/>
+      <polygon points="42,256 256,256 230,230" fill="currentColor"/>
+    </svg>
+    <span class="name">Witness Statement</span>
+    <span class="note">Nothing on this page is sent anywhere.</span>
+  </div>
+</header>
+
+<main>
+<p class="progress" id="progress" aria-live="polite"></p>
+<div class="track" aria-hidden="true"><span id="trackfill"></span></div>
+<div id="error" class="error" role="alert" hidden></div>
+
+<!-- start -->
+<section class="step" data-name="start">
+  <h1 tabindex="-1">Write down what happened</h1>
+  <div class="notice" id="inapp" hidden><b>This page is open inside another app.</b> Reports often cannot be saved from inside apps. Open it in the phone's own browser first: tap the menu (often &#8943; or &#8942;) and choose <b>Open in browser</b>, <b>Open in Safari</b> or <b>Open in Chrome</b>.</div>
+  <p class="lead">A witness statement: a dated record, in your own words, of something an organization or an office did, failed to do, or threatened to do.</p>
+  <div class="safety"><b>If anyone is in immediate danger, emergency services come first.</b> A statement is a record, not a rescue.</div>
+  <ul class="plain">
+    <li><b>About ten minutes.</b> Anything not known can be left blank. Names are optional.</li>
+    <li><b>Nothing is sent or stored.</b> The page works only inside this browser. At the end, the statement is saved on this phone or computer, and nowhere else.</li>
+    <li><b>Two copies at the end:</b> a private one that keeps names and places as written, so nothing is forgotten, and one to share that uses roles: "the manager", "the officer", "the caseworker".</li>
+  </ul>
+</section>
+
+<!-- when and where -->
+<section class="step" data-name="when" hidden>
+  <h2 tabindex="-1">When and where</h2>
+  <div class="row">
+    <div class="field">
+      <label for="inc_date">Date</label>
+      <input type="date" id="inc_date">
+    </div>
+    <div class="field">
+      <label for="inc_time">Time, roughly (optional)</label>
+      <input type="time" id="inc_time">
+    </div>
+  </div>
+  <label class="choice"><input type="checkbox" id="inc_unknown"><span>The date is not known</span></label>
+  <div class="field">
+    <label for="loc_desc">Where did it happen?<span class="hint">For example "the leasing office, Maple Court Apartments, [city], [state]" or "outside the courthouse, [city]".</span></label>
+    <input type="text" id="loc_desc" autocomplete="off">
+  </div>
+  <fieldset>
+    <legend>In a copy to share, how much of the place should show?<span class="hint">The private copy keeps it as written.</span></legend>
+    <label class="choice"><input type="radio" name="prec" value="exact"><span>All of it, as written</span></label>
+    <label class="choice"><input type="radio" name="prec" value="approximate" checked><span>It is a general area, not an exact address</span></label>
+    <label class="choice"><input type="radio" name="prec" value="withheld"><span>Leave the place out<span class="hint">For a place that could identify the person reporting, such as a home or a small workplace.</span></span></label>
+  </fieldset>
+  <fieldset>
+    <legend>Is it still going on?</legend>
+    <label class="choice"><input type="radio" name="going" value="yes" checked><span>Yes</span></label>
+    <label class="choice"><input type="radio" name="going" value="no"><span>No, it has ended</span></label>
+    <label class="choice"><input type="radio" name="going" value="unsure"><span>Not sure</span></label>
+  </fieldset>
+  <div class="field" id="endwrap" hidden>
+    <label for="end_date">When did it end? (optional)</label>
+    <input type="date" id="end_date">
+  </div>
+</section>
+
+<!-- who -->
+<section class="step" data-name="who" hidden>
+  <h2 tabindex="-1">Who</h2>
+  <div class="field">
+    <label for="inst">Which organization or office was it?<span class="hint">The name people know it by: "Maple Court Apartments management", "[City] Water Department", "[County] Sheriff's Office". Organizations keep their names in both copies.</span></label>
+    <input type="text" id="inst" autocomplete="off">
+  </div>
+  <div class="field">
+    <label for="rec_id">Record ID (optional)<span class="hint">Only if someone gave you one, starting SCBP-REG-. It links this statement to that organization's public record. Most people leave this blank.</span></label>
+    <input type="text" id="rec_id" autocomplete="off" autocapitalize="characters" spellcheck="false">
+  </div>
+</section>
+
+<!-- account -->
+<section class="step" data-name="account" hidden>
+  <h2 tabindex="-1">What happened</h2>
+  <div class="field">
+    <label for="own">In your own words<span class="hint">The first line is started from the earlier answers; it can be changed. Names and places as remembered: the copy to share can replace them at the end. It goes into the statement exactly as written.</span></label>
+    <textarea id="own" class="tall"></textarea>
+  </div>
+</section>
+
+<!-- impact -->
+<section class="step" data-name="impact" hidden>
+  <h2 tabindex="-1">What it did</h2>
+  <div class="field">
+    <label for="impact">What has it done to you?<span class="hint">Money, health, home, work, safety, fear. Anyone else it happened to, if you know.</span></label>
+    <textarea id="impact"></textarea>
+  </div>
+</section>
+
+<!-- want -->
+<section class="step" data-name="want" hidden>
+  <h2 tabindex="-1">What you want</h2>
+  <div class="field">
+    <label for="want">What do you want to happen now?<span class="hint">In your own words. For example: the repair made, the charge taken off, the decision explained, nobody else treated this way.</span></label>
+    <textarea id="want"></textarea>
+  </div>
+  <div class="field">
+    <label for="deadline">Did a letter or notice give a date to answer or appeal by? (optional)<span class="hint">If so, that date comes before anything else.</span></label>
+    <input type="text" id="deadline" autocomplete="off">
+  </div>
+</section>
+
+<!-- what you have -->
+<section class="step" data-name="have" hidden>
+  <h2 tabindex="-1">What you have</h2>
+  <div class="field">
+    <label for="inventory">Do you have anything that shows what happened? (optional)<span class="hint">One per line, with where it is kept. For example "email to the office, March 3, in my inbox", "photos of the mold, on my phone", "rent receipts, at home". Only the list goes in the statement; the files stay where they are.</span></label>
+    <textarea id="inventory"></textarea>
+  </div>
+</section>
+<!-- anything else -->
+<section class="step" data-name="else" hidden>
+  <h2 tabindex="-1">Anything else</h2>
+  <div class="field">
+    <label for="else">Anything else you want on the record? (optional)<span class="hint">Who else saw or heard it. Whether you raised it before, and what came of it. What others told you. Whether it could spread or last.</span></label>
+    <textarea id="else"></textarea>
+  </div>
+</section>
+
+<!-- sign -->
+<section class="step" data-name="sign" hidden>
+  <h2 tabindex="-1">How to sign it</h2>
+  <p class="small">Your answers so far are not saved anywhere until the last step, and then only on this device.</p>
+  <fieldset>
+    <legend class="sr">How to sign it</legend>
+    <label class="choice"><input type="radio" name="ident" value="identified"><span><b>My name</b><span class="hint">Carries the most weight, and can expose the person to retaliation.</span></span></label>
+    <label class="choice"><input type="radio" name="ident" value="pseudonymous" checked><span><b>A made-up name, used every time</b><span class="hint">Allows follow-up, and statements can be linked over time. Suits most people.</span></span></label>
+    <label class="choice"><input type="radio" name="ident" value="anonymous"><span><b>No name</b><span class="hint">The most protection, less weight, and no follow-up.</span></span></label>
+  </fieldset>
+  <div class="field" id="whowrap">
+    <label for="who_name" id="who_label">Made-up name</label>
+    <input type="text" id="who_name" autocomplete="off">
+  </div>
+  <div class="field" id="contactwrap">
+    <label for="who_contact">Contact for follow-up (optional)<span class="hint">With a made-up name, a separate email address.</span></label>
+    <input type="text" id="who_contact" autocomplete="off">
+  </div>
+  <div class="field">
+    <label for="who_rel">How are you connected to them? (optional)<span class="hint">Tenant, customer, worker, neighbour, student's parent.</span></label>
+    <input type="text" id="who_rel" autocomplete="off">
+  </div>
+</section>
+
+
+<!-- review -->
+<section class="step" data-name="review" hidden>
+  <h2 tabindex="-1">Check and save</h2>
+  <div id="checks"></div>
+  <label class="choice"><input type="checkbox" id="confirm"><span>As far as I know, this statement is true.</span></label>
+  <fieldset>
+    <legend>Which copy?</legend>
+    <label class="choice"><input type="radio" name="copy" value="full" checked><span><b>Private copy</b><span class="hint">Everything as written, names and places included. For keeping, and for someone trusted with the details, such as a lawyer.</span></span></label>
+    <label class="choice"><input type="radio" name="copy" value="share"><span><b>Copy to share</b><span class="hint">The place only as precisely as chosen, and signed the way chosen on the How to sign it step. Names inside your own words are changed below.</span></span></label>
+  </fieldset>
+  <div id="sharewrap" hidden>
+    <div class="field">
+      <label for="own_share">Your words, in the copy to share<span class="hint">Change any name or detail that points to a private person into a role in square brackets, such as [the manager]. The private copy keeps the original.</span></label>
+      <textarea id="own_share" class="tall"></textarea>
+    </div>
+  </div>
+  <div class="actions">
+    <button type="button" class="primary" id="share">Save or send</button>
+    <button type="button" id="copy">Copy the text</button>
+    <button type="button" id="dl">Download</button>
+    <button type="button" id="print">Print</button>
+  </div>
+  <p class="small" id="action_out" aria-live="polite"></p>
+  <p class="small quiet"><b>Save or send</b> opens the phone's own menu: save to Files, email it to yourself, or send it. An email to yourself also shows when it was written.</p>
+  <pre id="preview" class="printable"></pre>
+  <h3>After saving</h3>
+  <p><i>The statement belongs to its author.</i> Nothing has been sent anywhere: it exists only where it was saved. It is not filed anywhere yet. If a letter or notice gave a date to answer or appeal by, that date comes first. Save the private copy first; its file name ends in PRIVATE. Whether to share a copy, and with whom, is the author's decision: a lawyer, a legal aid service or an oversight body can act on it. Read the copy to share once as a stranger would before sending it: this page cannot find every name. The <a href="https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/1-Something-Happened/What-You-Can-Do.md">usual next steps</a> and <a href="https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/1-Something-Happened/Witness-Report-Guide.md">sharing it safely</a> are set out in the guides.</p>
+  <p><button type="button" class="link" id="restart">Start a new statement</button></p>
+</section>
+</main>
+
+<nav class="controls" aria-label="Steps">
+  <div class="inner">
+    <button type="button" id="back">Back</button>
+    <button type="button" class="primary" id="next">Begin</button>
+  </div>
+</nav>
+
+<script>
+"use strict";
+/* Values the statement declares. Changed only when the Witness Statement form changes. */
+var FORM = { name: "witness-statement", version: "v1", date: "2026-12-23" };
+var CORE = { version: "v1", date: "2026-12-23" };
+var VOCAB = "v1";
+var REC_ID = /^SCBP-REG-(\d{4}|EXAMPLE)-[A-Z0-9-]+$/;
+function recId() { return val("rec_id").toUpperCase().replace(/\s+/g, ""); }
+
+var steps = Array.prototype.slice.call(document.querySelectorAll("section.step"));
+var cur = 0, dirty = false, saved = false, lastPrefill = "";
+var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+var STEP_NAMES = { when: "When and where", who: "Who", account: "What happened", impact: "What it did", want: "What you want", have: "What you have", "else": "Anything else (optional)", sign: "How to sign it", review: "Check and save" };
+
+function $(id) { return document.getElementById(id); }
+function val(id) { var e = $(id); return e ? e.value.trim() : ""; }
+function radio(name) { var e = document.querySelector("input[name='" + name + "']:checked"); return e ? e.value : ""; }
+function pad(n) { return (n < 10 ? "0" : "") + n; }
+function today() { var d = new Date(); return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+function isDate(s) { return /^\d{4}-\d{2}-\d{2}$/.test(s); }
+function humanDate(s) { return isDate(s) ? MONTHS[Number(s.slice(5, 7)) - 1] + " " + Number(s.slice(8)) + ", " + s.slice(0, 4) : ""; }
+function humanTime(s) {
+  if (!/^\d{2}:\d{2}/.test(s)) { return ""; }
+  var h = Number(s.slice(0, 2)), m = s.slice(3, 5);
+  return (h % 12 || 12) + ":" + m + (h < 12 ? " am" : " pm");
+}
+function inApp() { return /Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\/|TikTok|musical_ly|Snapchat|LinkedInApp|Twitter/i.test(navigator.userAgent || ""); }
+
+function show(i) {
+  steps.forEach(function (s, k) { s.hidden = k !== i; });
+  cur = i;
+  var name = steps[i].getAttribute("data-name");
+  $("progress").textContent = i === 0 ? "" : "Step " + i + " of " + (steps.length - 1) + ": " + STEP_NAMES[name];
+  $("trackfill").style.width = (i / (steps.length - 1) * 100) + "%";
+  $("back").style.visibility = i === 0 ? "hidden" : "visible";
+  $("next").textContent = i === 0 ? "Begin" : (name === "sign" ? "See the statement" : "Next");
+  $("next").hidden = name === "review";
+  hideError();
+  if (name === "account") { prefill(); }
+  if (name === "review") { render(); }
+  var h = steps[i].querySelector("h1, h2");
+  if (h) { h.focus(); }
+  window.scrollTo(0, 0);
+}
+function showError(msg) { var e = $("error"); e.textContent = msg; e.hidden = false; e.scrollIntoView({ block: "center" }); }
+function hideError() { $("error").hidden = true; }
+
+/* The account starts from the earlier answers. */
+function opening() {
+  var parts = [];
+  if (!$("inc_unknown").checked && isDate(val("inc_date"))) { parts.push("On " + humanDate(val("inc_date"))); }
+  if (humanTime(val("inc_time"))) { parts.push((parts.length ? "at about " : "At about ") + humanTime(val("inc_time"))); }
+  if (radio("prec") !== "withheld" && val("loc_desc")) { parts.push((parts.length ? "at " : "At ") + val("loc_desc")); }
+  return parts.length ? parts.join(", ") + ", " : "";
+}
+function prefill() {
+  var o = opening(), box = $("own");
+  if (!box.value.trim() || box.value === lastPrefill) { box.value = o; lastPrefill = o; }
+}
+
+var checks = {
+  when: function () {
+    if (!$("inc_unknown").checked) {
+      if (!isDate(val("inc_date"))) { return "A date is needed, or tick that the date is not known."; }
+      if (val("inc_date") > today()) { return "That date has not happened yet."; }
+    }
+    if (radio("going") === "no" && val("end_date")) {
+      if (!$("inc_unknown").checked && val("end_date") < val("inc_date")) { return "The end date is before the start."; }
+    }
+    if (radio("prec") !== "withheld" && !val("loc_desc")) { return "Where did it happen? Or choose to leave the place out."; }
+    return "";
+  },
+  who: function () {
+    if (!val("inst")) { return "The name of the organization or office is needed."; }
+    if (val("rec_id") && !REC_ID.test(recId())) { return "A record ID looks like SCBP-REG-0001-NAME. Check it, or leave it blank."; }
+    return "";
+  },
+  account: function () {
+    var t = val("own");
+    if (!t || t === lastPrefill.trim()) { return "Finish the sentence with what happened. This is the heart of the statement."; }
+    return "";
+  },
+  sign: function () { return radio("ident") === "identified" && !val("who_name") ? "A statement signed with a name gives the name." : ""; }
+};
+
+function sync() {
+  $("endwrap").hidden = radio("going") !== "no";
+  $("inc_date").disabled = $("inc_unknown").checked;
+  var id = radio("ident");
+  $("whowrap").hidden = id === "anonymous";
+  $("contactwrap").hidden = id === "anonymous";
+  $("who_label").textContent = id === "identified" ? "Name" : "Made-up name";
+}
+
+function autoTag() {
+  var skip = { the: 1, of: 1, and: 1, for: 1, in: 1, on: 1, at: 1, a: 1, an: 1, to: 1 };
+  var words = val("inst").replace(/[^A-Za-z0-9 ]+/g, " ").split(/\s+/).filter(function (w) { return w && !skip[w.toLowerCase()]; });
+  var tag = words.length > 1 ? words.map(function (w) { return w[0]; }).join("") : (words[0] || "STATEMENT").slice(0, 10);
+  return tag.toUpperCase().slice(0, 12) || "STATEMENT";
+}
+function reportDate() { return $("inc_unknown").checked || !isDate(val("inc_date")) ? today() : val("inc_date"); }
+function reportId() { return "SCBP-WR-" + autoTag() + "-" + reportDate(); }
+function fileName(ext) { return reportId() + (radio("copy") === "share" ? "" : "-PRIVATE") + (ext || ".md"); }
+
+/* building the statement */
+function q(s) { return "\"" + s.replace(/\\/g, "\\\\").replace(/"/g, "\\\"").replace(/\s*\n\s*/g, " ") + "\""; }
+function block(s) { return s.split(/\r?\n/).map(function (l) { return /^\s*(#|---|```)/.test(l) ? "\\" + l.replace(/^\s+/, "") : l; }).join("\n"); }
+function answer(id) { var s = val(id); return s ? block(s) : "UNKNOWN"; }
+function quote(s) { return block(s).split("\n").map(function (l) { return l ? "> " + l : ">"; }).join("\n"); }
+
+function build() {
+  var full = radio("copy") !== "share";
+  var prec = full ? (radio("prec") === "exact" ? "exact" : "approximate") : radio("prec"), withheld = prec === "withheld";
+  var desc = withheld ? "withheld" : (val("loc_desc") || "UNKNOWN");
+  var inc = $("inc_unknown").checked ? "UNKNOWN" : val("inc_date");
+  var going = radio("going");
+  var end = going === "yes" ? "ongoing" : (going === "no" && isDate(val("end_date")) ? val("end_date") : "NONE");
+  var status = going === "yes" ? "ongoing" : (going === "no" ? "resolved" : "unknown");
+  var ident = radio("ident"), inst = val("inst");
+
+  var fm = [
+    "report_id: " + reportId(),
+    "form: {name: " + FORM.name + ", version: " + FORM.version + ", date: " + FORM.date + "}",
+    "core_requirements: {version: " + CORE.version + ", date: " + CORE.date + "}",
+    "bundle: NONE",
+    "vocab_version: " + VOCAB,
+    "institution_name: " + q(inst),
+    "incident_date: " + inc,
+    "incident_end_date: " + end,
+    "filed_date: " + today(),
+    "location:",
+    "  description: " + q(desc),
+    "  latitude: " + (withheld ? "WITHHELD" : "UNKNOWN"),
+    "  longitude: " + (withheld ? "WITHHELD" : "UNKNOWN"),
+    "  precision: " + prec,
+    "identity_disclosure: " + ident,
+    "status: " + status,
+    "record_id: " + (REC_ID.test(recId()) ? recId() : "NONE"),
+    "power_id: UNKNOWN"
+  ].join("\n");
+
+  var when = [];
+  if (inc !== "UNKNOWN") { when.push(humanDate(inc) + (humanTime(val("inc_time")) ? ", at about " + humanTime(val("inc_time")) : "") + "."); }
+  else { when.push("The date: UNKNOWN."); }
+  if (!withheld && val("loc_desc")) { when.push("At " + val("loc_desc") + "."); }
+  if (withheld) { when.push("The place is left out of this copy."); }
+  when.push(going === "yes" ? "It is still going on." : (going === "no" ? "It has ended" + (isDate(val("end_date")) ? ", on " + humanDate(val("end_date")) : "") + "." : "Whether it is still going on: UNKNOWN."));
+
+  var b = [];
+  if (full) { b.push("> **Private copy.** Names, places and contact details are kept as I gave them. Don't share this copy. Share the copy made for sharing."); }
+  b.push("> **What I saw and heard.** Written in good faith. It is an account, not a verdict.");
+  b.push("# Witness Statement - " + inst + " - " + inc);
+
+  var own = full ? val("own") : (val("own_share") || val("own"));
+  var changed = !full && own !== val("own");
+  b.push("## What happened\n\n" + quote(own) + "\n\n" +
+    "*I wrote this statement with the web form." + (changed ? " In this copy, I replaced names and details that could identify people with roles in square brackets." : "") + "*");
+  b.push("## When and where\n\n" + when.join(" "));
+  b.push("## Who did it\n\n" + inst + ".");
+  b.push("## What it did to me\n\n" + answer("impact"));
+  b.push("## What I want to happen\n\n" + answer("want") + (val("deadline") ? "\n\nA letter or notice gave a date to answer or appeal by: " + block(val("deadline")) + "." : ""));
+  b.push("## What I have\n\n" + (val("inventory") ? val("inventory").split(/\r?\n/).filter(function (l) { return l.trim(); }).map(function (l) { return "- " + block(l.replace(/^\s*[-*]\s*/, "")); }).join("\n") : "NONE listed."));
+  if (val("else")) { b.push("## Anything else (optional)\n\n" + block(val("else"))); }
+  var shownName = ident === "anonymous" ? "no name" : (val("who_name") || "UNKNOWN");
+  var shownContact = ident === "anonymous" ? "NONE" : (val("who_contact") || "NONE");
+  if (!full && ident === "anonymous") { shownName = "no name"; }
+  b.push("## Signed\n\n" +
+    "- **Name:** " + shownName + "\n" +
+    "- **Contact:** " + shownContact + "\n" +
+    "- **How I am connected to them:** " + (val("who_rel") || "UNKNOWN") +
+    ($("confirm").checked ? "\n\nAs far as I know, this statement is true." : ""));
+  b.push("---\n\n## Technical details\n\n*For computers. Left as written.*\n\n```yaml\n" + fm + "\n```");
+  return b.join("\n\n") + "\n";
+}
+
+/* review */
+var TITLE_NAME = /\b(?:Officer|Sgt\.?|Sergeant|Lt\.?|Lieutenant|Det\.?|Detective|Deputy|Judge|Mayor|Dr\.|Mr\.?|Ms\.?|Mrs\.?|Commissioner|Chief|Sheriff|Captain|Capt\.)\s+([A-Z][a-zA-Z'-]+)/g;
+var ROLE_OK = /^(Office|Department|Division|Court|County|City|State|District|Executive|Officer|Deputy|Assistant|General|Justice|Judge|Public|Police|Fire|Medical|Clerk|Director|The|Of|And)$/;
+var lastOwn = "";
+function render() {
+  var share = radio("copy") === "share";
+  $("sharewrap").hidden = !share;
+  if (!val("own_share") || $("own_share").value === lastOwn) { $("own_share").value = $("own").value; }
+  lastOwn = $("own").value;
+  var text = build(), notes = [], names = [], m, body = text.replace(/## Signed[\s\S]*?(?=---)/, "");
+  $("preview").textContent = text;
+  TITLE_NAME.lastIndex = 0;
+  while ((m = TITLE_NAME.exec(body)) !== null) { if (!ROLE_OK.test(m[1])) { names.push(m[0]); } }
+  if (share) {
+    notes.push("Before sending this copy, read it as a stranger would. This page cannot find every name: check your own words above, and the other answers too. A name typed in another answer can be changed there with Back, and that changes both copies.");
+    if (names.length) { notes.push("Possible names in this copy: " + names.slice(0, 5).join(", ") + "."); }
+  } else {
+    notes.push("This is the private copy, with everything as written. Its file name ends in PRIVATE. Save it first; then choose Copy to share for a version to send.");
+  }
+  if (inApp()) { notes.push("This page is open inside another app, where saving often does not work. If Save or send does nothing, use Copy the text and paste it into an email or a note."); }
+  $("checks").innerHTML = "";
+  notes.forEach(function (n) { var p = document.createElement("p"); p.className = "notice"; p.textContent = n; $("checks").appendChild(p); });
+}
+function said(msg) { $("action_out").textContent = msg; }
+function share() {
+  var text = build(), name = fileName(".txt"), file = null;
+  try { file = new File([text], name, { type: "text/plain" }); } catch (e) { file = null; }
+  if (!navigator.share) { said("This browser has no share menu. Use Copy the text and paste it into an email or a note, or Download on a computer."); return; }
+  var data = file && navigator.canShare && navigator.canShare({ files: [file] }) ? { files: [file], title: name } : { title: name, text: text };
+  navigator.share(data).then(function () { saved = true; said("Done. The statement was saved or sent as " + name + "."); }, function (err) {
+    if (err && err.name === "AbortError") { said("Nothing was saved. Save or send can be tried again."); }
+    else { said("That did not work here. Use Copy the text and paste it into an email or a note."); }
+  });
+}
+function download() {
+  var blob = new Blob([build()], { type: "text/markdown;charset=utf-8" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = fileName(".md");
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  saved = true;
+  said("Downloaded as " + fileName(".md") + ". On a phone it is in the Files app, under Downloads.");
+}
+function copyText() {
+  var text = build();
+  function done() { saved = true; said("Copied. Paste it into an email to yourself or a note, and keep it there."); }
+  function fallback() {
+    var r = document.createRange(); r.selectNodeContents($("preview"));
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    try { document.execCommand("copy"); done(); } catch (e) { said("The text is selected; it can be copied from the phone's menu."); }
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+}
+
+/* wiring */
+$("next").addEventListener("click", function () {
+  var name = steps[cur].getAttribute("data-name");
+  var err = checks[name] ? checks[name]() : "";
+  if (err) { showError(err); return; }
+  if (cur < steps.length - 1) { show(cur + 1); }
+});
+$("back").addEventListener("click", function () { if (cur > 0) { show(cur - 1); } });
+$("share").addEventListener("click", share);
+Array.prototype.forEach.call(document.querySelectorAll("input[name='copy']"), function (r) { r.addEventListener("change", function () { render(); said(""); }); });
+$("own_share").addEventListener("input", function () { $("preview").textContent = build(); });
+$("dl").addEventListener("click", download);
+$("copy").addEventListener("click", copyText);
+$("print").addEventListener("click", function () { window.print(); });
+$("confirm").addEventListener("change", render);
+$("restart").addEventListener("click", function () {
+  if (!saved && !window.confirm("Start again? This statement has not been saved or sent.")) { return; }
+  dirty = false;
+  window.location.reload();
+});
+document.addEventListener("input", function () { dirty = true; saved = false; hideError(); sync(); });
+document.addEventListener("change", sync);
+window.addEventListener("beforeunload", function (e) { if (dirty && !saved) { e.preventDefault(); e.returnValue = ""; } });
+
+if (inApp()) { $("inapp").hidden = false; }
+sync();
+show(0);
+</script>
+</body>
+</html>

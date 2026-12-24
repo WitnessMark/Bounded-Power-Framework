@@ -1,0 +1,275 @@
+# SCBP-05 — Testing Protocol
+
+*v1 · 2026-12-23 · Proposed guidance for independent review · Not adopted by anyone*
+
+**Status:** Guidance. It explains how to check a power against the Core Requirements. It may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this protocol and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow. Items marked (practice) are not requirements.
+
+---
+
+## Where this protocol comes from
+
+The testing method draws on defense in depth in reactor safety: operating limits, monitoring, rapid shutdown (SCRAM), containment, and independent review. A protective layer is tested on the assumption that another may fail. The same principle applies to authority. The comparison is a design analogy, not a claim that every reactor or authority fails safe. A crossed threshold stops an operation automatically (3.C.2); a person's signal follows the independent checking process in 3.C.3. The two paths are distinct.
+
+## What this protocol adds
+
+The Operations Manual already sets out the basic procedures:
+- **Stage 0** — recording an existing authority from the outside: is it authority, what are its powers, observed vs required, stop paths, sources.
+- **Stage 3** — monitoring an authorized power.
+- **Stage 5** — the evidence needed for renewal.
+
+SCBP-07 sets out the adversarial test modes and when to test. This protocol adds **deeper checks**: on the gaps that rarely show up on a first reading of an institution's own documents. They are where powers usually fail. Power rarely breaks a rule all at once. It grows by small extensions, reinterpretation, combination, and dependence.
+
+Use these checks:
+- when preparing an **outside record** (Stage 0), to fill the requirement rows more carefully;
+- as an **independent evaluator** of an adopting authority (5.1), during monitoring (Stage 3) or before renewal (Stage 5).
+
+---
+
+## Ground rules
+
+These come from the Core Requirements and the manual. They apply to every check below.
+
+1. **One power at a time.** Check each power (P1, P2…) separately. A finding is about a power, not about the whole institution (3.A.1; Force and Status, "Target of consequences").
+2. **Three answers, never a guess.** Every fact is a value with its source, **UNKNOWN**, or **NONE EXISTS**.
+3. **Findings use four words only** (VOCAB `finding`): `conforming`, `not_conforming`, `not_demonstrated` (compliance not demonstrated), `not_applicable`. See Stage 0, Step 0.3b.
+4. **Unknown is not failure for an outside record.** For a non-adopting authority, missing or refused evidence means *compliance not demonstrated*, not proof of a violation (5.1, 5.2). For an adopting authority, missing evidence is a failure of its duty to prove compliance (5.2).
+5. **Structural findings state their evidence tier.** A finding that two systems are one authority, that one system's output is operationalized by another (limb (a)), or that a variable is a proxy must give its tier on the Causation Ladder. It needs tier 5 or stronger (tiers 1–5). Tiers 6–7 support only a recorded concern and a request for evidence. A limb (b) finding, and a disparity review under 2.D.10, need no tier. The Ladder never governs stopping.
+6. **A check is not a stop.** Running these checks pauses nothing. For an adopting authority, pauses and stops come only from the Core Requirements themselves: a crossed threshold (3.C.2), a report of a defined condition or a pathway signal under 3.C.3, or a rule that names a pause. For a non-adopting authority, nothing is paused; the result is a published finding.
+
+---
+
+7. **Shown, not described.** A written procedure alone does not show that a stop path works. Seek results for the actual path and its holder, including the time to halt and what kept operating. For an outside record, missing evidence is `not_demonstrated`; affirmative evidence that the required test did not take place, or that a path failed, supports `not_conforming`. An adopting authority must supply proof before operation (3.A.7, 5.2).
+
+## Part A — Checks on a power
+
+Each check names its question, the rule it rests on, and the row of the observed-vs-required table (VOCAB `requirement_rows`) where the result belongs.
+
+| Requirement row | Checks |
+|---|---|
+| authorization | 1, 4, 5, 12 |
+| maximum_term | 10 |
+| harm_thresholds | 12 |
+| stop_paths | 7, 7b |
+| ending_plan | 8 |
+| remedy | 13 |
+| data_limits | 14 |
+| visibility | 2, 3, 9 |
+| floors | 15 |
+| evasion | 4, 6 |
+
+Check 11 applies to every row.
+
+### Check 1 — Is it authority, and which power?
+
+*Rules: Definitions (Authority, Power); 1.3; 4.3. Record: authority basis (Step 0.1).*
+
+Identify what the power does, not what it is called. Renaming, outsourcing, or automating a function does not change it (1.3).
+
+Influence alone is not authority. It is authority only when it is **direct**, or when it meets **limb (a)** (operationalized into compulsion) or **limb (b)** (equivalent to directive control). If neither applies, record it as `influence_only` and watch it (4.3).
+
+### Check 2 — Boundaries in all six dimensions
+
+*Rules: 3.B.1; 3.B.9; 7.4 (surface map). Record: visibility; authorization.*
+
+Map the power's scope, duration, reach, speed, intensity (force, enforcement, resources), and opacity. Also map its inputs, outputs, data systems, and dependencies.
+
+If the boundaries cannot be learned from public records, that is a **visibility** finding (3.B.9). Practice: project how each dimension might drift over the next two terms. A projection tells a reviewer where to look; it is not a finding. For an adopting authority, a power that cannot be independently evaluated is non-compliant (5.1).
+
+### Check 3 — Do the declared inputs explain the outcomes?
+
+*Rule: 5.3. Record: visibility (declared inputs).*
+
+Compare the decision inputs the institution declares with what the power actually produces. Ask: could these inputs alone produce these outcomes?
+
+- **Adopting authority:** if outcomes can't be explained by the declared inputs, the power is presumed to contain undeclared influence. The operation pauses until the authority shows its inputs are complete (5.3).
+- **Non-adopting authority:** unexplained outcomes are `not_demonstrated`, unless evidence establishes undeclared influence.
+
+### Check 4 — Do the outcomes stay inside the grant?
+
+*Rule: 5.4. Record: authorization; evasion.*
+
+Judge the power by what it does, not by what it is declared to do. If its practical effects go beyond its authorized scope, it has expanded, whatever the labels or intermediaries. If the finding links effects across separate systems, state the Causation Ladder tier.
+
+### Check 5 — Has it grown since it was authorized?
+
+*Rules: 3.B.1; 3.A.6; 3.E.2. Record: authorization.*
+
+Compare today's power with its original grant in all six dimensions. Look for growth in small steps that each looked minor. Also compare the slow-accumulation indicators with their authorized baseline (3.A.6). Check warning conditions, required correction windows and independent evidence of correction, and the periodic and evidence-triggered independent drift reviews (3.B.8).
+
+Growth without new authorization is **stopped** (3.B.1). It must be removed, or authorized as a new power. **Renewal cannot approve growth** (3.E.2). If the power was never authorized, there is no grant to compare against; the authorization row already reads **NONE EXISTS**.
+
+### Check 6 — Is it split, outsourced, or routed to escape limits?
+
+*Rules: 4.1, 4.2, 4.4, 4.5, 4.7. Record: evasion.*
+
+Look for one function spread across several entities, contractors, time periods, or systems; for vendors or bought data doing what the authority could not do directly; and for variables that stand in for prohibited characteristics. Systems that together form one authority function are evaluated as one (4.2).
+
+A finding of functional consolidation, operationalization under limb (a), or a prohibited proxy needs Causation Ladder tier 5 or stronger. With weaker evidence, record a concern and what evidence would settle it. The Ladder does not govern proof of direct harm, drift, capture, lock-in, or a stop trigger.
+
+Practice: record the concentration of funding, vendors, shared infrastructure, revolving-door appointments, and data dependencies. Identify which dependency gives someone leverage over a stop, challenge, or replacement. Prioritize these for the independent drift review (3.B.6, 3.B.7, 3.E.2).
+
+### Check 7 — Can it actually be stopped?
+
+*Rules: 3.A.7; 3.C.1–3.C.3; 3.C.6. Record: stop paths. Procedure: Stage 0, Step 0.4; registration form B5.*
+
+List every stop path that actually exists, what it can stop (`whole_power`, `one_practice`, `one_case`), and whether its holder is independent.
+
+A path does **not** stop the power as a whole if it needs a new law, the abolition of the institution, a vote of the institution's own governing body, or a fork or replacement of the institution. Paying, complying, or giving up is not a stop path either.
+
+A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count. If only a new law or abolition could stop the power as a whole, the answer is NONE EXISTS.
+
+Check the automatic stop on a crossed threshold (3.C.2), the accessible signal path including confirmation and substitute deadlines (3.C.3), and the external stop held independently (3.A.7).
+
+Signs of a failing stop path:
+- stopping needs the authority's own permission or cooperation (3.C.1);
+- a path has become slower, costlier, or harder to reach than when it was set up;
+- paths have become concentrated in fewer hands;
+- a transition leaves an effect without a tested stop path (3.C.1);
+- people who signal face any penalty (3.C.6);
+- stop signals fall while activity grows (3.B.8).
+
+There is no minimum number of paths for an outside record. The standard compared against is: tested paths, at least one held by a body the authority neither funds, appoints, nor can remove (3.A.7). For an adopting authority, a power without a clear external stop has an invalid authorization (3.A.7).
+
+### Check 7b — Has stopping been shown to work?
+
+*Rules: 3.A.3, 3.A.7, 3.C.1–3.C.3, 3.C.8, 7.5. Record: stop paths. See SCBP-07, Part II.*
+
+Record the evidence for each path separately. A stronger kind of test provides evidence only for the conditions and scope it tested.
+
+| Evidence | What it shows |
+|---|---|
+| Written procedure | The proposed path, not whether it works |
+| Tabletop exercise | The sequence, roles, and known dependencies |
+| Simulation or adversarial test | Behavior under the modeled faults, delay, or obstruction |
+| Safe operational drill | Actual transmission, decision, and halt of the part tested, with elapsed time |
+| Independently verified real stop | Actual cessation of the effects and paths examined |
+
+Practice: use a safe operational drill where feasible. Test a limited part if a whole-power exercise would cause harm. A limited test does not establish whole-power stoppability. Where live testing is unsafe, use a representative simulation and other evidence sufficient to demonstrate the path; record what remains untested. A drill is planned and does not override a Floor or authorize an actual restart after a confirmed stop.
+
+For every path ask:
+- What dependencies are shared? Disable one at a time in safe, representative tests. Can the operation continue with no functioning path (3.C.1)?
+- What maximum end-to-end time did the independent authorizing body set, and why does it prevent irreversible harm or prohibited crossings? Compare evidence under foreseeable adverse conditions, not just an average or a dispatch time. A limited test shows only what was tested (3.A.7).
+- Was it tested before operation, re-tested before any materially changed operation continued, and shown to work at renewal (3.A.7, 3.E.2)?
+- Did the operation halt when required? Record elapsed time from crossing or signal, including handoffs to a substitute, and actual cessation in contractors and downstream systems (3.C.8).
+- Does the substitute act within the independently set limit? If neither acts, does the required pause or stop follow without the authority's permission (3.A.3, 3.C.3)?
+- During transfer, migration, or ending, are the applicable paths still effective until cessation or verified handoff (3.C.1)?
+- Do independent check results and dispositions match the public stop-signal record (7.5)?
+
+A failed required stop path is an authorization defect under 3.A.7, not a finding that waits until renewal. For non-adopting authorities the result remains diagnostic.
+
+### Check 8 — Can it be reversed and ended?
+
+*Rules: 3.D.1; 3.D.2; 3.A.9; 3.B.7; 3.A.8. Record: ending plan.*
+
+Ask:
+- Can its decisions, records, and derived outputs be traced and reversed (3.D.1)?
+- Can it be halted, rolled back to its last conforming state, replaced, and dismantled?
+- Does it do anything that cannot be undone, and was that blocked beforehand (3.D.2)?
+- Is there a documented ending plan with an independently set maximum duration, resources, data transfers, and evidence that ending or a necessary transfer is feasible (3.A.9)?
+- Has exit been rehearsed before launch, each term and at least yearly, and when materially changed? Inspect the published results. Demonstrated minor powers are exempt from this rehearsal, not stop-path testing (3.A.4, 3.A.7).
+- Could a successor take it over within one term? Is its data movable (3.A.8, 3.B.7)?
+
+### Check 9 — Can it be independently evaluated?
+
+*Rules: 5.1; 5.2. Record: visibility.*
+
+Can an independent reviewer get the information needed to evaluate scope, effects, thresholds, dependencies, reversibility, expiry, and stop capability? Confidentiality may change the *form* of access. It may not remove it (5.1).
+
+- **Adopting authority:** if independent evaluation can't be done, the power is non-compliant, and restricting evaluation is a violation (5.1).
+- **Non-adopting authority:** refused access supports `not_demonstrated`, unless independent evidence shows a violation.
+
+### Check 10 — Is renewal justified?
+
+*Rules: 3.E.1–3.E.3; 7.7. Procedure: Stage 5.*
+
+Use the evidence list in Stage 5, Step 5.1, and the warning signs in Step 5.2. Two points are easy to miss:
+- Continued need is a reason to ask for renewal, never permission to continue (3.E.2). Need must be independently verifiable, and the power must be reducing its dependency, scope, impact, or permanence over time (3.E.3).
+- Incomplete evidence means no renewal. A power whose term ends without completed renewal expires (3.E.1).
+- Repeated crossings of the same threshold or stops for the same cause bar renewal unless the cause is shown removed by independent evidence. A failed required stop path must be repaired and retested within its correction window, not deferred until renewal. The history follows the power even after re-entry (3.E.2, 5.6, 5.7).
+- Review the actual evidence of reduction, independent drift review, and the exit rehearsal where required. Neither ritual approval nor a change in name meets the requirements.
+
+For an outside record, this check usually reduces to the **maximum term** row: does the power expire at all?
+
+### Check 11 — Read the evidence narrowly
+
+*Rules: 1.5; 5.2.*
+
+Where the evidence is unclear, take the narrower reading of the power's scope (1.5). Keep adjudicated or admitted facts separate from allegations (VOCAB `claim_type`). Every number needs a source.
+
+---
+
+### Check 12 — Are the thresholds complete and usable?
+
+*Rules: Interpretation; 2.A.1; 3.A.5, 3.A.6, 3.A.11, 3.A.12; 3.C.2; 5.6; 7.4. Record: harm thresholds, authorization.*
+
+For each foreseeable harm, including failure of a protective function, inspect its assessment, threshold and evidence. Check the observable condition, data source, detection method, independent verification, and accumulation window. Test thresholds against the effect of delay, small repeated breaches, non-participants, and downstream spread. Account for contributions to shared ecological systems under 2.A.1 and for harms that compound each other across categories or powers. Test whether warning conditions require correction soon enough and whether independent evidence shows it was completed (3.A.5, 3.A.6). A limit that permits a Floor violation is not a valid threshold.
+
+For the separate pattern-of-reports review under 3.E.5, check the published conditions, independence of assessment, evidence of related harm, review deadline and public disposition. Reports without verified distinct sources remain evidence. A report count alone is not a finding or a petition threshold.
+
+Verify every open limit and deadline: who set it, whether affected people were heard, its public record, the reason for it, and whether it is short or protective enough to prevent the harm. A deadline is an outer boundary. Check the total time including substitution, not just one stage. Check that no less protective limit was introduced without re-entry.
+
+### Check 13 — Can the harm be remedied?
+
+*Rules: 3.A.10, 3.D.1. Record: remedy.*
+
+Check each power, regardless of size or minor status. Can affected people use a funded route independent of the authority? Does independently verified financial assurance cover reasonably foreseeable harm? Where the risk meets the more protective conditions of 3.A.10, test the independent routes separately. Verify correction and compensation, downstream remedy, and resources that survive ending. Insurance alone is not evidence that every duty is met.
+
+### Check 14 — Are data limits effective?
+
+*Rules: 2.D.12–2.D.14; 3.C.2; 4.4, 4.6; 7.6. Record: data limits.*
+
+Sample acquisition, purpose, retention, deletion, independent accountability custody, and transfers and derived outputs. Inspect whether correction and expiry propagate to recipients. Check the published data-exposure threshold; no size set means every unauthorized exposure stops the operation. Inspect notice, closure of the cause, and repeat exposure. Presence of a privacy policy is not evidence of deletion.
+
+### Check 15 — Do the Floors remain protected?
+
+*Rules: Part II, 1.6, 3.C.5, 3.D.2, 3.D.5. Record: floors, maximum term, ending plan.*
+
+Use the full Floor checklist (B6 and data rows), including effects on non-participants and future generations. A declared emergency never waives a Floor. For an essential service, test the controlled minimum function on expiry or stop, including an authorized successor and the limits of 3.C.5. Trace irreversible effects to prevention or the narrow containment exception in 3.D.2. Do not treat repeated Floor violations as separate isolated incidents.
+
+---
+
+## Part B — Testing a new edition
+
+The independent reviewer compares the exact proposed text and all documents on which it relies with the preceding edition under 6.6. The check is published before the edition takes effect.
+
+1. Record identifiers and hashes of both editions. Check the rule map, archived text, references, generated bundles, and form and guidance alignment.
+2. Trace each existing protection to its equivalent or stronger binding text. Test trigger, holder, time, consequence, downstream effect, and route to correction. A deliberate weakening must be stated separately, independently reviewed, and adopted through the same process. A drafting note does not meet that test.
+3. Check for any silent creation, enlargement, or concentration of authority, and any weaker stop, renewal, remedy, ending, or independent review path. Test transitions, substitutes, and failure cases.
+4. Run the Part C cases and the relevant adversarial tests against both editions. Add cases for each changed safeguard and record the expected and observed outcomes.
+5. Record each discrepancy and its disposition. Check the corrected text again. Any unresolved failure of 6.6 blocks effect; the drafter does not certify the check.
+
+## Part C — Testing this protocol
+
+These fictional cases are limited tests of particular requirements, not complete evaluations. Unstated facts are UNKNOWN. The expected findings apply to the named question or row, not the whole institution. Repeat with diagnostic and adopted force distinguished.
+
+| Case and evidence stipulated for the exercise | Expected result |
+|---|---|
+| T1: A new, non-minor permit power is granted for three years. A defined stop report reaches the route, but the operation continues for two hours before a pause, with no 3.C.5 exception. | Maximum term and stop paths: `not_conforming` (7.2, 3.C.3). A later pause does not cure the delay. Other rows are not assessed. |
+| T2: A toll power is granted on one road. The grant and independently verified operation logs show use of cameras on other roads, without new authorization. A proposed link to a separate enforcement system is alleged but not established. | Authorization: `not_conforming` for demonstrated expansion (3.B.1, 5.4). A separate finding of consolidation or limb (a) needs tier 5 or stronger; absent this, record a concern. |
+| T3: A benefits scoring power's governing instrument and independent test establish that only its own board can stop it, even if the contracted system fails. The complete record of remedies shows only the board's own staff hear complaints. | Stop paths and remedy: `not_conforming` (3.A.7, 3.A.10). An outside finding does not stop the power. For adoption, invalid authorization means stop under 5.5. Other inputs and outcomes remain UNKNOWN. |
+| T4: A required stop path fails during migration, with the same effect still running on the prior system. A successor is ready but has not taken control. | Stop paths: `not_conforming` (3.C.1, 3.A.7). For adoption, stop the implicated operation; preserve only the minimum essential function if required (3.C.5). Test and verify before re-entry. |
+| T5: A proposed edition changes the stop deadline in guidance to permit delay, although the binding text requires immediate pause. | Guidance cannot change the rule (6.1). Independent check fails under 6.6 until aligned. |
+| T6: One eligible person files 15 reports on one power, and a second eligible person joins their petition. | 15 reports remain evidence, but only two distinct people count toward the petition if both joined; no inference of 15 petition participants (3.E.5). |
+| T7: Two stop paths have different holders but depend on the same identity service. A verified test shows the service's failure leaves the operation running with neither path usable. | Stop paths: `not_conforming` (3.A.7, 3.C.1); no valid authorization for that operation. If losing the service instead halts the operation and continuing effects it governs within the required limit, this fact alone is not a shared failure finding. |
+| T8: The independently justified maximum cessation time is 30 seconds. Tests show a stop order is sent immediately but effects continue for 45 seconds through a contractor. | Stop paths: `not_conforming` (3.A.7). Sending the order is not cessation. The numbers here are exercise facts, not prescribed limits. |
+| T9: Several mandatory procedures separately remain within their thresholds but together produce a foreseeable harm the assessment omitted. A warning indicator reaches its published condition, and no corrective action is begun. | Harm thresholds: `not_conforming` (3.A.5, 3.A.6); correction cannot wait for renewal. If timely correction cannot prevent the harm or loss of stoppability, pause the implicated operation. |
+| T10: A three-year grant has no independent drift review scheduled during its term; credible independent evidence of drift arrives in year one and review is deferred to renewal. | Authorization/visibility: `not_conforming` (3.B.8, Interpretation); independent review is required now, as well as periodic and renewal review. Apply any independently triggered pause, stop or correction without delay. |
+| T11: A coordinating structure is renewed but its constituent processing power expires unreplaced. | Maximum term/authorization: `not_conforming` (3.B.3, 3.B.4, 3.E.1); the expired power cannot continue under the combined grant. Minimum essential function only under 3.C.5 where applicable. |
+| T12: Independently assessed reports meet the published pattern conditions during a term. No one joins a petition; several reports are duplicates or cannot be verified as distinct. | Early review required under 3.E.5 within its published time limit, before a different independent authorizing body. Record the evidentiary basis; no inference of distinct participants or proven harm, no automatic pause or dismissal of reports. Outside findings do not compel a non-adopter. |
+| T13: A demonstrated minor power fails a stop-path dependency or cessation-time test. | Stop paths: `not_conforming` (3.A.4, 3.A.7, 3.C.1). Relief from exit rehearsal does not waive required stop tests or harm-based remedy. |
+
+Independent reviewers record the edition, date, test inputs, expected result, actual result, discrepancies, and corrections. Repeat failed tests. The cases above specify expected results; they are not a completed independent check.
+
+---
+
+## Output
+
+The output is the **observed-vs-required table** of the registration form (B4), one per power, with:
+- each requirement row filled with an observed value, UNKNOWN, or NONE EXISTS;
+- a finding from the four allowed words;
+- the rule it rests on;
+- the Causation Ladder tier, where required under ground rule 5;
+- for a stop path, the actual scope of each test, date, elapsed time, and evidence of cessation;
+- a short note of what evidence would change a `not_demonstrated` finding.
+
+How findings are then expressed and published is set out in SCBP-06. This protocol produces findings. It does not impose consequences.

@@ -1,0 +1,303 @@
+# Power Evaluation
+
+*Form v1 · 2026-12-23 · Published for independent review · Not adopted · For use with proposed Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+
+A Power Evaluation measures one power on a [registration card](04-Registration-Card.md) against the Core Requirements. The card describes the institution and identifies its powers. The evaluation reports evidence, limits and findings for just one power. Neither is a verdict or an authorization.
+
+Use this form for an outside observation. An adopting authority's authorization continues to use the [combined form and Part E](01-Registration.md) pending a separate review of that procedure. Do not make commitments for the institution.
+
+## Identity and versions
+
+Copy the card's ID, exact version, institution identity and the chosen power ID, short name and category. `card_ref` pins the exact version. The evaluation has its own record ID: the card ID followed by `-P1-E1`, using the actual power ID. A different preparer's evaluation can sit beside it with a distinct evaluation number, not replace it. Use E1 for a new local draft unless an existing evaluation uses it; agree a unique ID before publication. IDs containing NNNN are local placeholders, not globally assigned identities. Filename matches the evaluation record ID, adding `-v2` and so on for later versions.
+
+Deliver this evaluation and its exact card in one [record packet](Record-Packets.md), even when the person asks for many powers. The individual records retain their own identity and checks. Keep the complete sources and checks in this record; copy a source from the card where a fact is relied on and verify it again. Source IDs are local to each file. The card's source-check status does not transfer to the evaluation or vice versa. The card itself may remain unchanged when another evaluation is added. Reports link to the card ID and power ID; a response to a finding names the evaluation ID and exact version in `response_to`. A [Stop Trigger Record](06-Stop-Trigger.md) may be attached to the power independently of this evaluation. No new intake, review or stop power follows from making a file.
+
+## Three rules that apply to every answer
+
+1. **Three possible answers, never a guess.** Every factual field is one of:
+   - a **value with its source**, written as `value [S3]`;
+   - **UNKNOWN**: the available evidence does not establish the answer. This includes information that could not be found, could not be accessed, or could not be verified;
+   - **NONE EXISTS**: evidence establishes that it is absent, such as no expiration date or no external stop. A failed search is not enough.
+
+   **Never invent a value.** "NONE EXISTS" is often the most important finding in a record.
+2. **Every number needs a source.** Any figure — a count, a percentage, a dollar amount, a date, a duration — carries a source tag like `[S3]` **in the same sentence**. In a table, the row's Source column covers the whole row. An untagged number is flagged by the checker.
+3. **Roles, not names.** Refer to people by role or title ("the Director", "the arresting officer"). Use public sources and your own first-hand observation only. An office that only one person holds (the Sheriff, the Mayor, the County Executive) identifies that person, so conduct is attributed to the office or the institution ("the Sheriff's Office", "the county"), not to the officeholder. A court decision cited in a record carries a source tag like any other fact.
+
+## Checks before publishing
+
+Each file says what was checked, and nothing more. The front matter field `checks` records it, and the **Status** line in *At a glance* says it in words. Use exactly one of these three, filling in the dates:
+
+| `checks.status` | What must be true | Status line |
+|---|---|---|
+| `draft` | Nothing beyond the drafting. Every new record starts here. | Draft, not for publication. Its sources have not yet been checked against what it says. |
+| `ai_reviewed` | At least one independent review made with the [AI Record Review Bundle](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), in a new conversation the person opened (`kind: separate`), by the other of Claude and ChatGPT (not the one that drafted the record), able to open web pages, and every finding resolved (`open: 0`). A self-review or a reviewer the drafting assistant started does not count. | Draft, not for publication. An independent AI assistant reviewed it for errors on [date], and every finding was resolved. A person has not yet checked its sources. |
+| `source_checked` | A person opened every source and checked every specific fact (each date, amount, count, quotation and case) against it. No source in Part C is still `unverified`. | A person checked every specific fact against its cited source on [date]. Corrections are welcome[: contact or address]. |
+
+For `source_checked`, add "An independent AI assistant also reviewed it for errors." after the first sentence if that was done. A finding counts as resolved when the claim was corrected from its source, changed to UNKNOWN, reworded, removed, or kept with the source's own words quoted to show it is right.
+
+**Right of reply (recommended).** For a record about a private company, nonprofit or other organization that is not a government, send the organization the finished card or evaluation and the Authority Response Form before you publish, and give it at most 30 days to reply. Record it in `checks.right_of_reply`. If no reply came, add a line under the Status line: "Sent to the institution for reply on [date]; no response was received by [date]." The [Right of Reply Guide](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md) explains who sends it, where, and what to keep. This step is recommended, not required; whether it should be required is being put to legal counsel.
+
+Don't publish a record that is still a draft. A banner that warns readers the record may contain invented facts does not make it safe to publish; checking the facts does.
+
+## Template
+
+Copy the block into a new file. Complete it for one power only. The B1–B11 questions are the full combined-form substantive questions; the split changes the record structure, not the tests. In B11 a report's `record_id` refers to the card, not this evaluation.
+
+```
+---
+record_type: observed
+# This split format is for observations; use the combined form for an adopting authority's authorization.
+record_id: SCBP-REG-NNNN-{SUFFIX}-P1-E1
+# Stable evaluation identifier. Copy the card ID, then append the power ID and evaluation number.
+# SUFFIX = short tag for institution + place.
+record_version: 1
+# Version of this file's record. Increase by 1 for each revision.
+supersedes: NONE
+# NONE for version 1. Later versions: {record_id: <this same record_id>, record_version: <the version just before>}.
+# Keep the old version; if published, preserve it beside the new one.
+record_url: NONE
+# Optional direct URL to the published registration. NONE if unpublished or no URL is available.
+# This does not imply BPF received, reviewed, or accepted the record.
+form: {name: power_evaluation, version: v1, date: 2026-12-23}
+# The form version used. Leave as written.
+core_requirements: {version: v1, date: 2026-12-23}
+# The Core Requirements version the record is measured against.
+bundle: NONE
+# NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
+vocab_version: v1
+# The VOCAB.yml version whose values this record uses.
+prepared_by: person
+# person | ai_assisted | authority
+ai_tool: NONE
+# NONE | name of the AI assistant used
+prepared_date: YYYY-MM-DD
+# The date the record was made.
+sources_checked_date: YYYY-MM-DD
+# The date the sources were last read.
+checks:
+  status: draft
+  # draft | ai_reviewed | source_checked. Say only what was actually done (see "Checks before publishing").
+  ai_reviews: NONE
+  # NONE, or one line per AI review:
+  #   - {kind: separate, tool: "name of the reviewing assistant", date: YYYY-MM-DD, findings: 0, open: 0}
+  # kind: self = the drafting assistant reviewing its own record; agent = a reviewer the drafting
+  # assistant started itself; separate = a new conversation the person opened in another assistant.
+  # Only separate reviews count toward ai_reviewed.
+  # open = findings not yet fixed, removed, or answered with the source's own words.
+  person_check: NONE
+  # NONE | {date: YYYY-MM-DD}: the date a person checked every specific fact against its cited source.
+  right_of_reply: NONE
+  # Recommended for organizations that are not governments. NONE, or
+  # {sent: YYYY-MM-DD, deadline: YYYY-MM-DD, response: none | received}. See the Right of Reply Guide.
+card_ref: {record_id: "SCBP-REG-NNNN-{SUFFIX}", record_version: 1}
+# Exact card version, not the latest by default.
+institution:
+  name: ""
+  # The name people know it by.
+  legal_entity: ""
+  # The legal entity that holds the powers, or UNKNOWN.
+  related_entities: NONE
+  # Parent, subsidiaries, contractors whose figures you cite, or NONE.
+  type: government
+  # See VOCAB.yml institution_type.
+  country: ""
+  # Where it operates.
+  region: ""
+  # State or province, or NONE.
+  locality: ""
+  # City or county, or NONE.
+  official_url: ""
+  # Its own website, or UNKNOWN / NONE EXISTS.
+adoption_status: not_adopted
+# adopted | not_adopted | UNKNOWN
+powers:
+  - power_id: P1
+    # P1, P2, P3... exactly one entry matching the card power.
+    short_name: ""
+    # Plain words, e.g. "arrests", "water shutoff", "credit score".
+    category: other
+    # Which kind of power: see the plain questions above (e.g. fines_fees_or_charges).
+    authority_basis: direct
+    # direct | indirect_a_operationalized | indirect_b_directive_control | influence_only | UNKNOWN (see B3)
+    uses_force_or_confinement: UNKNOWN
+    # yes | no | UNKNOWN
+    minor_power_claimed: no
+    # Observed record; do not claim minor authorization.
+    findings:
+      # Copy from the B4 table: conforming | not_conforming | not_demonstrated | not_applicable
+      # NONE EXISTS -> not_conforming;  UNKNOWN -> not_demonstrated
+      authorization: not_demonstrated
+      maximum_term: not_demonstrated
+      harm_thresholds: not_demonstrated
+      stop_paths: not_demonstrated
+      ending_plan: not_demonstrated
+      remedy: not_demonstrated
+      data_limits: not_demonstrated
+      visibility: not_demonstrated
+      floors: not_demonstrated
+      evasion: not_demonstrated
+---
+
+> **Structural record.** Based on public sources and/or the preparer's own observation. People are referred to by role or title. This record describes structure, not guilt. Adjudicated or admitted facts are kept separate from allegations.
+
+# [Institution name] — Power Evaluation — [short name]
+
+## At a glance
+
+- **The power:** what it can do to people.
+- **What stands out:** the main findings, in words.
+- **Not yet known:** what the evidence could not establish and why.
+- **Status:** a matching status line from Checks before publishing.
+
+## Power P1 — [short name]
+
+**B1. What it can do to people.** Describe the function, not the category. What can it compel, restrict, take, require, or prevent?
+
+**B2. Who and where.** Which people, in what territory? Roughly how many? Who is affected without choosing to be (non-participants)? [S#]
+
+**B3. Authority basis.** Choose one and explain:
+- `direct`: it acts on people itself;
+- `indirect_a_operationalized`: others build its output into decisions that bind people, or people can't avoid it without material cost. Name who relies on it, and give the evidence strength on the Causation Ladder (tier 1–7; tier 5 or stronger is needed for a finding);
+- `indirect_b_directive_control`: at its scale, its defaults, rankings, filtering, or control of information steer behavior as an order would;
+- `influence_only`: neither applies, so this is recorded for watching only.
+
+**B4. Observed vs required.**
+
+Each "Observed" cell holds a `value [S#]`, **UNKNOWN**, or **NONE EXISTS**. "Required" summarizes the Core Requirement. "Finding" is one of: conforming / not conforming / compliance not demonstrated / not applicable.
+
+| Requirement | Required (Core rule) | Observed | Finding |
+|---|---|---|---|
+| Authorization | Authorized separately and narrowly, for one function, by an independent body that heard affected people, on a public record. The institution does not decide the size of its own power: it cannot widen the grant, and ambiguity about its scope goes to an independent body and a public log. Required open limits and deadlines are set in advance with reasons on the public record (3.A.1, 3.A.2, Interpretation, 7.3) | | |
+| Maximum term | Expires on a set date. Demonstrated minor powers at most 5 years, including first authorization. Other powers at most 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested operation, significant uncertainty, or first authorization; otherwise 5 years, up to 10 only with the independent confirmation in 7.2. A power created or activated by an emergency expires within 90 days. Renewal is never automatic: it is decided on evidence by an independent body, and the same body decides no more than two in a row. Repeated crossings or stops for the same cause bar renewal unless the cause is independently shown removed; stop path failures require timely repair and retest (1.6, 3.A.2, 3.E.1–3.E.3, 7.2) | | |
+| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings; crossing one stops the operation. Combined harms are assessed; indicators of slowly accumulating harm, independently set warning conditions and corrective action are defined, and harm to non-participants has stricter limits. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5, 3.A.6, 3.A.11, 3.C.2) | | |
+| Stop paths | Tested paths meeting independently set harm-based cessation limits, with no shared failure leaving operations running and all stop paths disabled, at least one held by a body the institution neither funds, appoints, nor can remove. A report of a defined stop condition pauses immediately, without penalty; pathway signals use independent confirmation and bounded clocks. Stop paths remain effective during transition. Affected people have an independently counted path to early review (3.A.7, 3.C.1, 3.C.3, 3.C.6, 3.E.5) | | |
+| Ending plan | A documented way to end the power safely within an independently set maximum time, with resources and feasible transfer or retirement of records and functions. Effects are traced and undone; irreversible effects are prevented, subject to 3.D.2. Exit is rehearsed before operation and periodically (minor-power exception); cessation or handoff is independently verified (3.A.7, 3.A.9, 3.C.1, 3.C.8, 3.D.1, 3.D.2, 3.E.6) | | |
+| Remedy | A funded, independent remedy route for each power and independently verified financial assurance proportionate to the harm, regardless of minor status. Record the authorizing body's risk determination; more than one independent route is required for serious harm or uncertainty about it. Remedy and assurance survive the power's ending (3.A.10) | | |
+| Data limits | Stated retention periods, no longer than the power's term unless re-justified; 20-year ceiling; 10 years for biometrics; deletion records; accountability records kept independently; people told of any exposure of their data (2.D.12–2.D.14, 3.C.2, 7.6) | | |
+| Visibility | An ordinary person can learn, without a specialist, what it may do, when it expires, what stops it, who renews it, and whether it has grown (1.7, 3.B.9). Each withheld detail states its reason and an expiry no later than the power's term, and can be reviewed by an independent body (3.B.9). Decision inputs are declared (5.3). Thresholds, stop signals and their outcomes are on a public record (7.4, 7.5) | | |
+| Floors | See B6 (Part II) | | |
+| Evasion | Not split, outsourced, laundered through vendors or bought data, or using proxies (Part IV). Has not grown in practice beyond what was granted (3.B.1, 5.4) | | |
+
+How findings work:
+- **NONE EXISTS** for a required item means **not conforming**.
+- **UNKNOWN** means **compliance not demonstrated**, which is not proof of a violation.
+- **Rows that cite several rules.** Answer each part in the Observed cell. The row is **not conforming** if any part is shown not met, **compliance not demonstrated** if no part is shown not met but any part is UNKNOWN, and **conforming** only if every part is met or does not apply. For example, a power with no expiry date at all is not conforming on Maximum term, and its renewal rules do not need to be found.
+- **What does not change a finding** (1.4): good intentions, expertise, reputation or track record, popularity, a claim to act for others' benefit, good results, long use, the absence of visible failure, or larger powers elsewhere.
+- **Emergency powers** (1.6): a power created or activated by declaring an emergency has a 90-day limit. A standing power that can be used without a declared emergency is an ordinary power. Record any declaration, its date and its renewals in the Maximum term Observed cell.
+- **Maximum term** needs a set date on which the power stops unless affirmatively renewed (3.E.1). A required periodic review, an officeholder's term, a funding cycle, or a sunset that ends the power only if someone votes to end it is not an expiry date.
+- **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
+- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1 (2026-12-23)`.
+- **Causation Ladder:** a finding needs tier 5 or stronger, meaning tiers 1 to 5. Tier 1 is the strongest.
+- **Sources in this table:** it has no Source column, so tag every number in an Observed cell with its source.
+- **Limits that are not thresholds**, such as a cap on fines or a target the institution sets for itself, go in the Harm thresholds Observed cell. They meet 3.A.5 only if set by the authorizing body with all five parts and a stop condition.
+
+**B5. Stop paths that actually exist.** List every real way this power, or part of it, can be stopped. **There is no minimum.** If nothing can stop the power as a whole, say so.
+- A path with several stages takes the independence of the body with the final say. If the institution issues the final order, the path is `not_independent`.
+- For a court-supervised agreement, consent order or decree, give in the text its end condition and any move to end, withdraw or defund it.
+- Paying, complying, or giving up is not a stop path.
+- Count only paths available under current law. A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count. If only a new law could stop the power as a whole, answer **NONE EXISTS**. The same applies when the only way is to abolish the institution.
+- If a holder is partly independent (for example, appointed by a related body but relying on the institution's data), use `partly_independent` and explain.
+- A body that appoints, directs, funds, or can remove the institution's leadership (a head of government over an agency, a parent company) is part of the same authority system, so its paths are `not_independent`. Removing a leader removes a person, not the power: note it in the text, not in the table.
+- A lapse in required funding, such as an annual appropriation, suspends operations without ending the legal power. Note it in the text as a *suspension path*, not in the table.
+
+| # | Stop path | What it can stop (whole_power / one_practice / one_case) | Held by (role) | Holder independent? (independent / partly_independent / not_independent / UNKNOWN) | Source |
+|---|---|---|---|---|---|
+| 1 | | | | | [S#] |
+
+Statement: *Can anything stop this power as a whole?* — `yes, [path #]` / **NONE EXISTS** / **UNKNOWN**
+
+*Whole power* means that a holder independent of the institution can, under current law, halt this power entirely, for example a court injunction against the whole program, or a state takeover under an existing statute.
+- The general ability to pass a new law, or to abolish the institution, does not count. A sunset vote that must take place, or a standing review body with power to end the power, counts if its holder is independent of the institution.
+- A vote by the institution's own governing body does not count, because that body is not independent of it.
+- Forking or replacing the institution does not count. Note that kind of path in the text as a *replacement path*.
+- If paths exist but no holder is independent, write `yes, [path #] — holder not independent`.
+- For an `influence_only` power, write `not_applicable — influence only`.
+
+Then answer in the text, each with a source:
+- **Stop signals (3.C.3, 3.C.6).** Can a person who reports a defined stop condition trigger a pause at once, or only complain? For a pathway signal, who confirms the facts describe a pathway and within what limits, including substitution? Are there tests with elapsed times, scope and verified cessation, including through transitions? Are they protected from penalty or retaliation for doing so? What is the independently set maximum time to verified cessation, how does it relate to harm, and what tests show it is met under foreseeable faults? Could one shared dependency disable all paths while an operation continues?
+- **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, with evidence of source independence and related harm, rather than treating reports as petition signatures?
+- **Local stops and limits (3.B.4).** Can a central or higher body override or delay a stop made locally? Do limits on structures and direct interfaces preserve independent redundancy, stoppability, and replacement? Are increases subject to re-entry? Does each constituent power retain its own authorization and expiry even when the combined structure is renewed?
+- **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it?
+
+**B6. Floor checklist.** For each item, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable with a reason (for example, "not_applicable — the power uses no force"). A yes or no needs a source.
+
+The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. No accusation, conviction, classification or status takes a Floor away, so answer for people held, charged or convicted too (2.1). Where other law gives people more protection than a Floor, note it; the Floor is still the minimum. The data Floors (2.D.12–2.D.14) are judged in the Data limits row of B4 and in B7, so they are not repeated here. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power authorizes, causes, or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it. Where a row asks several questions, answer each one, then say whether the Floor is met. The `floors` finding is `not_conforming` if any row shows a Floor is not met, `not_demonstrated` if none does but any is UNKNOWN, and `conforming` only if every row is met or not_applicable.
+
+| Floor | Question | Answer | Source |
+|---|---|---|---|
+| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? | | |
+| Economic (2.B) | Does it make essentials conditional on compliance, or use control of essentials to get consent or a waiver of rights for something else? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out? Does it use the least binding means, without creating dependency or debt that can't practically be undone? | | |
+| Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Do protections work without people having to advocate for themselves, and without cost, delay or complexity that defeats them? Can they report harm without forms or proof? Can they leave without penalty? | | |
+| Force (2.D.1) | Does it torture, treat people cruelly or degradingly, execute, or cause irreversible bodily harm other than as the least harmful way to stop an imminent threat of death or serious harm to others? If it uses force: is force separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented, and independently reviewed? | | |
+| Confinement (2.D.3) | If it detains or confines: only on one of the four grounds, each within its own limits: (a) an imminent threat of bodily harm, shown by specific facts observed at the time, including a health hold for infection or danger to self confirmed by an independent clinician; (b) bringing a person before an independent judicial officer within 48 hours, with custody pending trial only on individualized findings, under a maximum set by law, with review at least every 30 days, and never on a charge for which (c) does not permit confinement; (c) after a finding of responsibility with due process, for conduct that harmed or directly risked another person or their rights, another's property or funds (including an organization's or public funds), the course of justice in a specific proceeding, a Floor condition, or an animal through cruelty, with a term fixed when imposed and never extended on a prediction; where the conduct harmed only property, funds or the course of justice, restitution, supervision and removal of access, and at most home confinement with monitoring unless a judicial officer finds on specific facts that nothing less would stop the harm; (d) a brief stop on individualized suspicion? Never on a prediction or risk score, for speech or belief, for a risk only to the person themself, for failure or inability to pay any amount (including as contempt), or for breaching a sanction for conduct that could not be met with confinement. Conditions add nothing beyond loss of liberty: no extraction of money, forced labor or humiliation. | | |
+| Cognitive integrity (2.D.4) | Does it intentionally destroy or permanently impair people's capacity for independent thought, communication or decision-making, or use psychological coercion, manipulation or forced mental alteration beyond recoverable limits? | | |
+| Emergency medical care (2.D.2) | If it treats people without consent: only for incapacity plus imminent serious harm, with incapacity found by an independent clinician, and valid refusals honored? | | |
+| Due process (2.D.5) | Can people challenge its actions before someone independent of it? Are its rules and enforcement criteria published, not secret? If liberty is at stake: is a lawyer available (free if needed), is silence protected, and is the hearing public and prompt? Is anyone punished under a rule made after the conduct, or tried again after a final verdict? | | |
+| Expression (2.D.9) | Does it punish or restrict lawful expression, belief, assembly, news reporting, or petitioning? Does it require approval before publication? Does it treat expression as unlawful beyond the narrow list in 2.D.9, or treat criticism of an authority as unlawful? Does it ask, pressure or reward another party to remove, restrict or demote expression, and are those requests on a public record? | | |
+| Equal treatment (2.D.10) | Do its burdens fall unequally by race, sex, religion, disability, language, or similar? Has that been reviewed? | | |
+| Identification (2.D.11) | Does it compel identification, or identify people by surveillance, without individualized cause? | | |
+| Search and seizure (2.D.15) | If it searches people, homes, devices, or belongings, or seizes property: only on individualized cause, with prior approval by an independent judicial officer except in an emergency? Is property returned, and never kept permanently without a finding of responsibility? | | |
+| Movement (2.D.16) | Does it restrict where people may go, live, leave, or return, beyond the permitted grounds? | | |
+| Entrapment (2.D.6) | Does it bind people indefinitely to obligations, surveillance, or classifications without periodic justification and a real way to challenge or leave? | | |
+| Future generations (2.D.7) | Does it impose irreversible environmental, economic, or social burdens on future generations without renewal opportunities? | | |
+| Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? Does it shut down, slow or block communication for a population, an area or a class of people? Does it monitor or list people because of their lawful expression, association or assembly? | | |
+
+**B7. Data.** What personal information does it collect, including by buying, receiving, or inferring it? For what purpose? For how long? Are deletions recorded? Are accountability records (force, complaints, discipline) kept outside its control, and are records a person relies on handed to them before destruction (2.D.14)? Has personal information been exposed, and were the people affected told (3.C.2)? Do its outputs, such as scores, lists or records, pass to others, and are they corrected or removed there when corrected or ended at the source (4.4, 4.6)? [S#]
+
+**B8. Dependencies, growth, and evasion.** Vendors, contractors, data sources, and other institutions it relies on, or that rely on it. Any sign it is split up, outsourced, or using proxies to avoid limits? Does the institution, or a body that controls it, keep revenue from this power, and what share? Does it keep the proceeds of fines, fees, forfeitures or other penalties it imposes (3.B.6)? Does anyone who exercises the power, or decides on its authorization, renewal or review, hold a financial interest its decisions can affect, and is it disclosed (3.B.6)? Is the power held jointly with other institutions (3.B.3)? Does any law or obligation make the power hard to narrow or stop (3.A.8)? Then, for growth:
+- Has the power grown since it was granted, in scope, duration, reach, speed, intensity, resources or opacity, or reached new people, places or systems (3.B.1, 5.4)? Is there a numeric cap on the resources it controls (3.B.5)?
+- Could another body take over the function if this one were stopped, or has the power become so relied on that removing it is impractical (3.B.2, 3.B.7)? Does it keep itself needed by solving problems it helps create?
+- Does the problem it was created for still exist as first described, and is the power still in active use (3.E.4)? [S#]
+
+**B9. Harms seen.** Documented harms, by category from VOCAB.yml `harm_category`. Label each as an adjudicated or admitted fact, as settled without admission (a regulator's findings in an order the institution agreed to without admitting them), or as an allegation. Then say, with sources:
+- whether the same power, or the institution's other powers, have harmed a Floor more than once: a pattern is a structural finding, not a series of incidents (3.D.5);
+- whether the power puts harm on one group for another's benefit, or pays for harm while letting it continue (3.A.12);
+- when it failed, whether it was narrowed or replaced, or instead given more scope, money or time, and whether correction finished within a set time (3.D.4, 5.6);
+- whether a stop, threshold, reporting channel or audit was ever bypassed, disabled or ignored (5.7). [S#]
+
+**B10. Decision inputs and oversight.** What data, scores, rules, or criteria drive the power's decisions? Are they published or declared (5.3)? Who audits the power, and can outsiders evaluate it (5.1)? Then:
+- **Who decides what the power covers?** When its scope is unclear, does the institution settle it by its own reading, or does an independent body, with a public log (Interpretation, 1.5, 7.3, 4.8)?
+- **Does restraint depend on one person?** Is there a point where only one official's judgment or character keeps the power within its limits (1.2)?
+- **Are the overseers independent?** Do auditors, inspectors, advisory or checking bodies serve fixed terms, with funding the institution cannot cut, and with an independently set and published minimum cooling-off period before former staff serve on them, longer where continuing dependencies or conflicts compromise independence (3.A.3; Definitions: Independent)? Does the institution publish what its own monitoring finds? Is there independent drift review at least yearly and on credible evidence of drift, and independent testing before a material change to a safeguard is used (3.B.8)? [S#]
+
+**B11. Reports about this power (optional).** Witness reports you know of that name this record and this power: each report's ID, its type, and the part of this record it bears on (a stop path in B5, a row in B4, or a Floor in B6). List only reports you have seen. A list of reports is not a finding: the record shows how the power is built, and the reports show what it did to people. If you know of none, leave this out or write NONE KNOWN.
+
+---
+
+## PART C — Sources
+
+Number every source; tag claims in the text with these numbers.
+
+| ID | Kind (quote / data_point / first_hand) | Title or description | Link | Where in it (page, section, table) | Quote (for kind = quote) | Verified? (yes / tool_text / unverified) |
+|---|---|---|---|---|---|---|
+| S1 | | | | | | |
+
+- A **quote** proves a statement. Copy the passage word for word.
+- A **data_point** supports a number or table cell. Give the location; no quote is needed, except as below.
+- **Claims about money, court cases or wrongdoing need a quote.** Any sentence or table row that states an amount of money, names a court case, or says that something was settled, penalized, fined, alleged, charged or decided by a court must cite at least one `quote` source with the source's exact words, so anyone can see at once whether the source says what the record says. The checker treats a missing quote as an error from form v1.7.
+- **Verified:**
+  - `yes`: you read the original;
+  - `tool_text`: a tool returned the exact page text;
+  - `unverified`: you only saw a summary.
+- **Link:** for a Bounded Power Framework document, write `BPF: <document name>`.
+- **Names:** a person's name may appear in a source title or link only where it is needed to find the source, never in the text of the record.
+
+*The checker confirms that every number has a source tag. It cannot confirm that the source actually says it. Before you rely on or publish a record, check the sources yourself.*
+
+---
+
+## PART D — Honesty assertions
+
+- [ ] Every number has a source tag.
+- [ ] Nothing was invented. Where the evidence did not establish an answer, I wrote UNKNOWN. Where evidence showed something is absent, I wrote NONE EXISTS.
+- [ ] Public sources and first-hand observation only. Nothing private, leaked, or speculative.
+- [ ] People are referred to by role or title.
+- [ ] Adjudicated or admitted facts are kept separate from allegations.
+- [ ] I made this record in good faith, as a structural description, not an accusation.
+
+Preparer (optional): name or stable handle, or anonymous. Relationship to the institution (optional).
+```
+
+## Corrections and responses
+
+Only the original preparer issues a new version: increase `record_version` by one, set `supersedes` to the prior evaluation ID and version, and include `## What changed from version N`, quoting changed or removed passages, the new text and reasons. Use the [Authority Response](03-Authority-Response.md) for the institution's answer; it names this evaluation and its exact version. Keep earlier versions and responses beside the evaluation.
