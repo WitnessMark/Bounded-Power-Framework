@@ -9,8 +9,8 @@ db60a8d12d030d8840b5ae34073a7838c0cdf67430eafe7a8187999570c1c44f  00-Reading/1-S
 3c00582a2489fe60b7312121ef39bb28ecb983b1e2af1f1688caf395acd1127a  00-Reading/1-Something-Happened/Bill-of-Rights-Crosswalk.md
 1e56c00412aa5770b63212be25bf17754a8659d314b66c7dc9c42317910c3255  00-Reading/1-Something-Happened/What-You-Can-Do.md
 a0ca79d9109fecd8eae4cd290efbae0e410da35b672fef3c86f6e3891d341f91  00-Reading/1-Something-Happened/Witness-Report-Guide.md
-b9cd10f24bd7003afaaa4290a32b81f2151e4fd18dd9d9991a6d4a2bca020cb8  00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md
-d84296d79248f63a170455b71a24050e8d98d1e0ff183234c96cffe6ec640e50  00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md
+67714f80362b22f41700fcdac4f3c7d2276ca5c1899a52cf124fad4fb523d9bc  00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md
+dcb350c2eb7037d043b4a9c619215af0b614891803ee75996ee35c6ef2accf58  00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md
 4fc0597233b5e5a9b11a65fb9b5b2575896f71871cdde2d7dc002e13a4b9c448  00-Reading/2-Examine-an-Institution/Classification-Key.md
 a6e45c3b38723e109fd30d00ae5c2d1bffbb34faa740bb68e568f957c1b41126  00-Reading/2-Examine-an-Institution/Inquiry-Guide.md
 6320d8a90f0926d4161e60a884b2d0095a12bbefa2a7048e6e02467aaeb6819c  00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md
@@ -24,7 +24,7 @@ f16cc9d377f9a01bdfdb04622366f576a2f28941014fa43d900093f2f237d71e  01-Framework/R
 728bdfd3a17b720173edd171b74e56b7346d7d7656140acad07fa77814fadbcc  01-Framework/SCBP-02-Foundational-Theory.md
 670a64bc0b4e09b6637ba8af6a476d24ef6a897d68ad906c8c7bf7c929ad1a7a  01-Framework/SCBP-03-Operations-Manual.md
 7380ad0f206e4081ea7a131a6d3fe2ff9fe9f083d1e89420f6fd4978be2bc92e  01-Framework/SCBP-04-Anti-Evasion-Map.md
-345660b64612d20358a83b59d58ef660fee5ed18eab3184a32373bdb99eee34a  01-Framework/SCBP-04-Core-Requirements.md
+843917aef739f91656ab89943798b7a1aef5370082f7a748fa74311a36389b39  01-Framework/SCBP-04-Core-Requirements.md
 afa566deee4bde956a1038bb44f51957c88b2b04bdb64209191bcb7d3434a0c4  01-Framework/SCBP-05-Testing-Protocol.md
 4f1fd41173cea7e556fea51df438c52ab80160d891d4ab5fdb3b3b7f6be777aa  01-Framework/SCBP-06-Expressing-Findings.md
 cdac62ca920ed376036c79459851af50ac9d8a9f2ee87dd91d01d0a3924a6ea4  01-Framework/SCBP-07-Integration-and-Adversarial-Testing.md
