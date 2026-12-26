@@ -5,6 +5,7 @@ This folder is the project's website, served by GitHub Pages.
 | Page | What it is |
 |---|---|
 | [`index.html`](index.html) | The front page of witnessmark.org: what the framework is, and the three ways in. |
+| [`orientation/`](orientation/index.html) | The [Orientation (SCBP-01)](../01-Framework/SCBP-01-Orientation.md), word for word. When that document changes, this page is changed with it. |
 | [`witness-report/`](witness-report/index.html) | A web form for writing a witness statement. It asks the questions of the [Witness Statement](../02-Forms/02-Witness-Statement.md) one step at a time and produces the same file. |
 
 ## How the witness statement page keeps its promise
