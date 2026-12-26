@@ -1,0 +1,138 @@
+{
+  "SCBP-REG-EXAMPLE-BAD-FAITH-CONSULTING": {
+    "alias": "EX-0001",
+    "browse_function": "LAB"
+  },
+  "SCBP-REG-EXAMPLE-CARD-NETWORK": {
+    "alias": "EX-0002",
+    "browse_function": "FIN"
+  },
+  "SCBP-REG-EXAMPLE-CENTRAL-BANK-MPC": {
+    "alias": "EX-0003",
+    "browse_function": "FIN"
+  },
+  "SCBP-REG-EXAMPLE-CITY-PD": {
+    "alias": "EX-0004",
+    "browse_function": "POL"
+  },
+  "SCBP-REG-EXAMPLE-CITY-WATER-UTILITY": {
+    "alias": "EX-0005",
+    "browse_function": "UTL"
+  },
+  "SCBP-REG-EXAMPLE-COMMUNITY-LAND-TRUST": {
+    "alias": "EX-0006",
+    "browse_function": "HSG"
+  },
+  "SCBP-REG-EXAMPLE-CONGREGATION-COUNCIL": {
+    "alias": "EX-0007",
+    "browse_function": "REL"
+  },
+  "SCBP-REG-EXAMPLE-CONSUMER-REPORTING-AGENCY": {
+    "alias": "EX-0008",
+    "browse_function": "CRD"
+  },
+  "SCBP-REG-EXAMPLE-COUNTY-FAMILY-COURT": {
+    "alias": "EX-0009",
+    "browse_function": "CRT"
+  },
+  "SCBP-REG-EXAMPLE-COUNTY-HEALTH-DEPT": {
+    "alias": "EX-0010",
+    "browse_function": "HLT"
+  },
+  "SCBP-REG-EXAMPLE-COUNTY-JAIL": {
+    "alias": "EX-0011",
+    "browse_function": "COR"
+  },
+  "SCBP-REG-EXAMPLE-COUNTY-TAX-COLLECTOR": {
+    "alias": "EX-0012",
+    "browse_function": "TAX"
+  },
+  "SCBP-REG-EXAMPLE-DATA-BROKER": {
+    "alias": "EX-0013",
+    "browse_function": "DAT"
+  },
+  "SCBP-REG-EXAMPLE-FIRE-EMS-DISTRICT": {
+    "alias": "EX-0014",
+    "browse_function": "EMS"
+  },
+  "SCBP-REG-EXAMPLE-GIG-DELIVERY-PLATFORM": {
+    "alias": "EX-0015",
+    "browse_function": "PLT"
+  },
+  "SCBP-REG-EXAMPLE-GROUNDWATER-DISTRICT": {
+    "alias": "EX-0016",
+    "browse_function": "ENV"
+  },
+  "SCBP-REG-EXAMPLE-HEALTH-PLAN-CLAIMS": {
+    "alias": "EX-0017",
+    "browse_function": "INS"
+  },
+  "SCBP-REG-EXAMPLE-HOA": {
+    "alias": "EX-0018",
+    "browse_function": "HSG"
+  },
+  "SCBP-REG-EXAMPLE-INTL-REFUGEE-OPERATION": {
+    "alias": "EX-0019",
+    "browse_function": "HUM"
+  },
+  "SCBP-REG-EXAMPLE-MUTUAL-AID-NETWORK": {
+    "alias": "EX-0020",
+    "browse_function": "HUM"
+  },
+  "SCBP-REG-EXAMPLE-NATL-IMMIG-ENF": {
+    "alias": "EX-0021",
+    "browse_function": "IMM"
+  },
+  "SCBP-REG-EXAMPLE-OPEN-SOURCE-PROJECT": {
+    "alias": "EX-0022",
+    "browse_function": "DAT"
+  },
+  "SCBP-REG-EXAMPLE-PRETRIAL-RISK-TOOL": {
+    "alias": "EX-0023",
+    "browse_function": "CRD"
+  },
+  "SCBP-REG-EXAMPLE-PRODUCT-RATINGS-NONPROFIT": {
+    "alias": "EX-0024",
+    "browse_function": "CRD"
+  },
+  "SCBP-REG-EXAMPLE-REGIONAL-HEALTH-SYSTEM": {
+    "alias": "EX-0025",
+    "browse_function": "HLT"
+  },
+  "SCBP-REG-EXAMPLE-SCHOOL-DISTRICT": {
+    "alias": "EX-0026",
+    "browse_function": "EDU"
+  },
+  "SCBP-REG-EXAMPLE-SOCIAL-PLATFORM": {
+    "alias": "EX-0027",
+    "browse_function": "PLT"
+  },
+  "SCBP-REG-EXAMPLE-STATE-BENEFITS-AGENCY": {
+    "alias": "EX-0028",
+    "browse_function": "BEN"
+  },
+  "SCBP-REG-EXAMPLE-STATE-CPS": {
+    "alias": "EX-0029",
+    "browse_function": "CHW"
+  },
+  "SCBP-REG-EXAMPLE-STATE-NURSING-BOARD": {
+    "alias": "EX-0030",
+    "browse_function": "LIC"
+  },
+  "SCBP-REG-EXAMPLE-TOWN-LIBRARY": {
+    "alias": "EX-0031",
+    "browse_function": "LIB"
+  },
+  "SCBP-REG-EXAMPLE-TRIBAL-GOVERNMENT": {
+    "alias": "EX-0032",
+    "browse_function": "GEN"
+  },
+  "SCBP-REG-EXAMPLE-WORKER-COOP": {
+    "alias": "EX-0033",
+    "browse_function": "LAB"
+  },
+  "SCBP-REG-EXAMPLE-PROPERTY-INSURER": {
+    "alias": "EX-0034",
+    "browse_function": "INS"
+  }
+}
