@@ -9,7 +9,7 @@ The Core Requirements are a proposed set of 101 rules describing how a power can
 
 One aspect of the BPF gathers public information about who holds a power over people, what rule grants it, when it ends, and who can review it, and puts it in one sourced record. Readers can then judge for themselves whether the arrangement is fair.
 
-> **v1 · 2026-12-23 · Published for independent review.** No institution or government has adopted it. It is published so that others can test and criticize it.
+> **v1 · 2026-12-23 · Published for independent review.** No institution or government has adopted it. It is published so that others can test and criticize it. The Core Requirements were corrected in v1.0.1 on 2026-12-26; the [change statement](05-Reference/03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md) lists each change.
 
 Power tends to grow when it is left unattended: it widens, outlasts its purpose, and becomes difficult to question or reverse. The framework answers with one inversion: *authority does not continue by default.* Each power must justify its continuation at set intervals. A power that still meets the requirements is renewed and continues; one that cannot be justified ends, and the institution carries on without it.
 

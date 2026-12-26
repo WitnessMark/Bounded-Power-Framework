@@ -1,6 +1,6 @@
 # SCBP-07 — Integration and Adversarial Testing
 
-*v1 · 2026-12-23 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.1 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
 
 **Status:** Guidance. It may never narrow, waive, or reinterpret the Core Requirements (6.1). Where it and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow.
 
@@ -121,5 +121,5 @@ Each test produces:
 Use the evidence ladder in [SCBP-05, Check 7b](SCBP-05-Testing-Protocol.md#check-7b--has-stopping-been-shown-to-work) to judge what each test establishes. Part B describes the edition check; Part C describes tests of the protocol itself.
 
 For an adopting authority, missing tests have consequences under the Core Requirements:
-- A power without tested, working required stop paths has an invalid authorization for the operation concerned (3.A.7, 5.5).
+- A power without a clear, tested, working external stop loses its whole authorization. If another required stop path fails, the operation that depends on it loses its authorization (3.A.7, 5.5).
 - Renewal evidence without the drift review is incomplete, and incomplete evidence means no renewal (3.E.2).

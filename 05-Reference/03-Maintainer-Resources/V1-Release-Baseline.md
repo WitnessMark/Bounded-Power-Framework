@@ -18,6 +18,10 @@ The 101 numbered Core Requirements and their substantive text are unchanged from
 | Vocabulary; checker | v1.3; v1.10 |
 | Registration, review and witness interview bundles | v1.18; v1.7; v5 |
 
+## Corrections after v1
+
+Core Requirements v1.0.1 (2026-12-26) corrects v1 (2026-12-23). The Operations Manual, Integration and Adversarial Testing, the registration, card and evaluation forms, the checker and the three AI bundles were updated to match and carry the same version and date. Files that did not change keep their v1 stamp. v1.0.1 follows public v1; it is later than every development revision, including v1.1 through v1.2.3. See the [change statement](Core-v1.0.1-Change-Statement.md).
+
 ## Record identity and continuity
 
 For a new record, the version and date together identify the form and the Core Requirements. A development record stamped v1 (2026-11-05) is not an evaluation against public v1 (2026-12-23). All prior records, including the fictional examples and the project's own record, retain their actual stamps, record versions and original findings. Historical versions, change statements, assessments and regression fixtures retain their development identifiers. The checker keeps support for the historical schemas, and aggregates separate editions by version and date. No previous independent review is claimed for the new edition merely because the numbering has changed.

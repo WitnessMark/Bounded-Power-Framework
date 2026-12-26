@@ -1,6 +1,6 @@
 # Framework README
 
-*v1 · 2026-12-23 · Published for independent review · Not adopted by anyone*
+*v1.0.1 · 2026-12-26 · Published for independent review · Not adopted by anyone*
 
 This folder holds the core documents of the Bounded Power Framework (BPF), numbered SCBP-01 to SCBP-09: the **Structural Constitution of Bounded Power**.
 
@@ -32,8 +32,9 @@ Only one document here is binding: the **[Core Requirements (SCBP-04)](SCBP-04-C
 | 01 | [SCBP-01 — Orientation](SCBP-01-Orientation.md) | Plain-language entry point: keeping power small enough to stop. |
 | 02 | [SCBP-02 — Foundational Theory](SCBP-02-Foundational-Theory.md) | The mechanics under the Orientation. Explanatory, not binding. |
 | 03 | [SCBP-03 — Operations Manual](SCBP-03-Operations-Manual.md) | Step-by-step guidance for recording an existing authority from the outside, and for authorizing, running, monitoring, stopping, renewing, and ending a power. Guidance only; it may never weaken the Core Requirements (6.1). |
-| 04 | [SCBP-04 — Core Requirements](SCBP-04-Core-Requirements.md) | **The binding rules.** 101 rules in seven parts: Foundations, the Four Floors, Core Constraints, Anti-evasion, Verification, Governance, and Binding Operational Requirements. Public review baseline v1 (2026-12-23); independent checks under rule 6.6 remain outstanding. See the [release baseline](../05-Reference/03-Maintainer-Resources/V1-Release-Baseline.md) for development provenance. |
-| 04 | [SCBP-04 — Core Requirements v1](previous/SCBP-04-Core-Requirements-v1.md) | Development edition dated 2026-11-05, kept unchanged for older evaluations and provenance (6.5); not the new v1. |
+| 04 | [SCBP-04 — Core Requirements](SCBP-04-Core-Requirements.md) | **The binding rules.** 101 rules in seven parts: Foundations, the Four Floors, Core Constraints, Anti-evasion, Verification, Governance, and Binding Operational Requirements. Public review edition v1.0.1 (2026-12-26), which corrects v1 (2026-12-23); see the [change statement](../05-Reference/03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md). Independent checks under rule 6.6 remain outstanding. See the [release baseline](../05-Reference/03-Maintainer-Resources/V1-Release-Baseline.md) for development provenance. |
+| 04 | [SCBP-04 — Core Requirements v1 (2026-12-23)](previous/SCBP-04-Core-Requirements-v1-2026-12-23.md) | The first public review edition, kept unchanged for evaluations made against it (6.5). |
+| 04 | [SCBP-04 — Core Requirements v1 (2026-11-05)](previous/SCBP-04-Core-Requirements-v1.md) | Development edition dated 2026-11-05, kept unchanged for older evaluations and provenance (6.5); not the public v1. |
 | 04 | [SCBP-04 — Anti-Evasion Map](SCBP-04-Anti-Evasion-Map.md) | One-page reading aid for Part IV: one principle, seven ways of evading a limit, and the rules that close each. Not a rule. |
 | 05 | [SCBP-05 — Testing Protocol](SCBP-05-Testing-Protocol.md) | How an authority is tested against the Core Requirements. |
 | 06 | [SCBP-06 — Expressing Findings](SCBP-06-Expressing-Findings.md) | How findings are expressed and communicated. |
