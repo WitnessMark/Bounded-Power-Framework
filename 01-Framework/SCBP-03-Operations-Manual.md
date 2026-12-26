@@ -459,7 +459,7 @@ No body may decide more than two consecutive renewals of the same power. The nex
 
 ### Step 5.4 — The people's path (3.E.5)
 
-At any time, people subject to the power can require an early review before a body other than the one that last authorized it. The authorizing body sets the threshold in advance after hearing affected people. It may not depend on your permission or cooperation. It is published with reasons and a privacy-preserving independent counting method. Only distinct eligible people who join count toward it. All reports remain evidence. The threshold may be lowered at any time and raised only through re-entry. You carry the burden of showing why the power should continue. Early review can narrow, shorten, or end the power, but never lengthen it.
+At any time, people subject to the power can require an early review before a body other than the one that last authorized it. The authorizing body sets the threshold in advance after hearing affected people. The body that would conduct the review confirms, before operation, that the threshold is attainable; the power may not operate until it does. The threshold may not depend on your permission or cooperation. It is published with reasons and a privacy-preserving independent counting method. Only distinct eligible people who join count toward it. All reports remain evidence. The threshold may be lowered at any time and raised only through re-entry. You carry the burden of showing why the power should continue. Early review can narrow, shorten, or end the power, but never lengthen it.
 
 ---
 

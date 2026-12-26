@@ -20,7 +20,7 @@ The 101 numbered Core Requirements and their substantive text are unchanged from
 
 ## Corrections after v1
 
-Core Requirements v1.0.1 (2026-12-26) corrects v1 (2026-12-23). The Operations Manual, Integration and Adversarial Testing, the registration, card and evaluation forms, the checker and the three AI bundles were updated to match and carry the same version and date. Files that did not change keep their v1 stamp. v1.0.1 follows public v1; it is later than every development revision, including v1.1 through v1.2.3. See the [change statement](Core-v1.0.1-Change-Statement.md).
+Core Requirements v1.0.1 (2026-12-26) corrects v1 (2026-12-23). The Operations Manual, Integration and Adversarial Testing, Witness Reports and Stop Signals, the registration, card and evaluation forms, the checker and the three AI bundles were updated to match and carry the same version and date. Files that did not change keep their v1 stamp. v1.0.1 follows public v1; it is later than every development revision, including v1.1 through v1.2.3. See the [change statement](Core-v1.0.1-Change-Statement.md).
 
 ## Record identity and continuity
 
