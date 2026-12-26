@@ -14,9 +14,11 @@ The same change narrows the exception. It is a last resort, for existing need on
 
 One case remains hard. The replacement source is late, the reserve is used up, and no water can be brought in. The rule still bars crossing the threshold. The framework places preventing the permanent loss of the aquifer ahead of continued supply from it.
 
-## Layout of 2.A.1
+## Layout
 
 2.A.1 is set out in short labelled parts and lists. Two passages moved within the rule: the sentence that applies the limit to every authority on the same terms, and the paragraph on repair. "For each" became "for each living system" so that the list item reads on its own. No requirement changes with the layout.
+
+Fourteen other rules are set out the same way: 2.D.9, 2.D.11, 2.D.12, 2.D.15, 2.D.16, 3.A.2, 3.A.3, 3.A.5, 3.A.7, 3.D.2, 3.E.2, 3.E.5, 6.6 and 7.1. Their words and the order of their words are unchanged, apart from the added labels. The labels help a reader find a passage. They state no requirement. Blank lines were added in other rules where a missing one made a paragraph run into the list or paragraph before it.
 
 ## Protections restored
 
