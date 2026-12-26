@@ -1,8 +1,8 @@
 # Renewal Evidence Standard
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.0.1 · 2026-12-26 · Published for independent review · Not adopted by anyone*
 
-*Guidance document. Subordinate to the Core Requirements v1. It may explain how to meet them; it may never narrow, waive, or reinterpret them (6.1). Where it differs from the Core Requirements or the Operations Manual (SCBP-03), they govern.*
+*Guidance document. Subordinate to the Core Requirements v1.0.1. It may explain how to meet them; it may never narrow, waive, or reinterpret them (6.1). Where it differs from the Core Requirements or the Operations Manual (SCBP-03), they govern.*
 
 ---
 
@@ -26,9 +26,17 @@ Rule **3.E.2** requires evidence of:
 
 Rule **3.E.3** adds **necessity**: independently verifiable evidence that the power is still needed **and** is reducing its scope, dependency, impact, or permanence over time.
 
+Renewal is barred by any of the following:
+- **Drift** found and not corrected (3.E.2).
+- **Persistent growth** in the 3.A.6 indicators without correction (3.A.6).
+- **Repeated crossings of the same threshold, or confirmed stops for the same cause,** unless independent evidence shows that the cause has been removed (3.E.2).
+- **A required stop path found not to work,** unless it has been repaired and shown by test to work within its correction window (3.E.2).
+
+The last two conditions do not permit operation while a stop path is defective, extend a missed correction window, or override ending after a bypassed safeguard (3.E.2, 3.A.7, 5.5, 5.6, 5.7).
+
 Three more points:
 - **Renewal cannot approve growth.** Growth beyond the original grant needs a new authorization (3.E.2).
-- **Drift found and not corrected bars renewal** (3.E.2).
+- **The record follows the power.** Crossings, stops, failures and corrections stay on its record through renewal, re-entry, transfer, and changes of name or form (3.E.2).
 - **A renewal without recorded findings on each requirement of 3.E.2 and 3.E.3 is void.** The power is treated as expired (3.A.2, 3.E.1).
 
 Timing: a renewal may not be decided more than 6 months before the term ends, and review must start early enough to finish in time (7.2). No body may decide more than two renewals in a row of the same power (3.A.2).
@@ -47,25 +55,25 @@ Grouping the evidence into five areas helps the authorizing body make a finding 
 
 ### Harm and thresholds (3.A.5, 3.A.11)
 
-**Good evidence:** threshold data for the whole term from independent sources; every crossing, stop, and response; the threshold registry and its change record (7.4); harm to non-participants measured separately.
+**Good evidence:** threshold data for the whole term from independent sources; every crossing, stop, and response, including those before an earlier renewal or transfer; independent evidence that the cause of any repeated crossing or stop has been removed; the threshold registry and its change record (7.4); harm to non-participants measured separately.
 
-**Failure:** thresholds missing or not monitored; thresholds fed only by the authority's own data; a threshold loosened without re-entry; reporting delayed or suppressed (3.B.8).
+**Failure:** thresholds missing or not monitored; thresholds fed only by the authority's own data; a threshold loosened without re-entry; the same threshold crossed again, or a stop confirmed again for the same cause, with no independent evidence that the cause was removed (this bars renewal, 3.E.2); reporting delayed or suppressed (3.B.8).
 
 ### Stop paths (3.A.7, 3.C.1, 3.C.6)
 
-**Good evidence:** fresh test results for every stop path; confirmation that each holder is still independent; the public stop-signal record (7.5); how long it took from a signal to a pause, and from a pause to a check **(practice)**; evidence that nobody was penalized for giving a signal.
+**Good evidence:** fresh test results for every stop path; the date of each failure, repair and retest; confirmation that each holder is still independent; the public stop-signal record (7.5); how long it took from a signal to a pause, and from a pause to a check **(practice)**; evidence that nobody was penalized for giving a signal.
 
-**Failure:** fewer stop paths, or paths moved into fewer hands; new cost, delay, or paperwork for people who signal (2.C.2); retaliation (3.C.6); stop signals falling while activity grows (3.B.8, 7.7).
+**Failure:** a required stop path that failed and was not repaired and retested within its correction window (this bars renewal, 3.E.2); fewer stop paths, or paths moved into fewer hands; new cost, delay, or paperwork for people who signal (2.C.2); retaliation (3.C.6); stop signals falling while activity grows (3.B.8, 7.7).
 
 ### Dependency and advantage (3.A.6, 3.B.6, 3.B.7)
 
-**Good evidence:** an updated list of funders, vendors, infrastructure, and data sources; the 3.A.6 indicators compared with their baseline. Useful comparisons, start of term against now **(practice)**:
+**Good evidence:** an updated list of funders, vendors, infrastructure, and data sources; the 3.A.6 indicators compared with their baseline; each warning condition reached, the corrective action taken, and independent evidence that it worked within its window. Useful comparisons, start of term against now **(practice)**:
 - how stop power is spread;
 - how independent the renewal process is;
 - how concentrated funding is;
 - how hard it is to challenge the power.
 
-**Failure:** persistent growth in advantage with no correction (this bars renewal, 3.A.6); funding or vendor concentration that weakens stop holders' independence; procedures that wear challengers down (3.C.6).
+**Failure:** persistent growth in advantage with no correction (this bars renewal, 3.A.6); a warning condition reached with no corrective action; funding or vendor concentration that weakens stop holders' independence; procedures that wear challengers down (3.C.6).
 
 ### Reversibility and ending (3.A.8, 3.A.9, 3.B.7, 3.D.1)
 
