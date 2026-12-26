@@ -1,6 +1,6 @@
 # Registration Card
 
-*Form v1 · 2026-12-23 · Published for independent review · Not adopted · For use with proposed Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.1 · Vocabulary: VOCAB.yml v1*
 
 A registration card identifies an institution and the powers it holds. It does not measure those powers or state whether they conform. Each [Power Evaluation](05-Power-Evaluation.md) is a separate record, attached to one power on the card. A card may be made, accepted into the registry and kept on its own, without an evaluation or witness statement. It may later have one evaluation or many; their absence is not a finding. Registration identifies; it does not assess.
 
@@ -89,9 +89,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration_card, version: v1, date: 2026-12-23}
+form: {name: registration_card, version: v1.0.1, date: 2026-12-26}
 # The form version used. Leave as written.
-core_requirements: {version: v1, date: 2026-12-23}
+core_requirements: {version: v1.0.1, date: 2026-12-26}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle

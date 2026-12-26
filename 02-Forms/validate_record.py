@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-BPF record checker, public baseline v1 (2026-12-23).
+BPF record checker v1.0.1 (2026-12-26), for public forms v1 (2026-12-23)
+and v1.0.1 (2026-12-26) and earlier development records.
 
 Checks registration records, witness statements, witness reports made with
 the earlier Witness Report form v1, and authority responses. Reads VOCAB.yml from its own folder.
@@ -103,9 +104,12 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1"
-BASELINE_DATE = "2026-12-23"
-BASELINE_CORE = ("v1", BASELINE_DATE)
+CHECKER_VERSION = "v1.0.1"
+# Each public form edition and the Core Requirements edition it must name.
+PUBLIC_EDITIONS = {
+    ("v1", "2026-12-23"): ("v1", "2026-12-23"),
+    ("v1.0.1", "2026-12-26"): ("v1.0.1", "2026-12-26"),
+}
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SPECIAL = {"UNKNOWN", "NONE EXISTS", "NONE"}
@@ -177,7 +181,7 @@ def version_identity(item):
 
 
 def current_form(fm):
-    return version_identity(fm.get("form")) == BASELINE_CORE
+    return version_identity(fm.get("form")) in PUBLIC_EDITIONS
 
 
 def check_versions(fm, r, form_name):
@@ -188,15 +192,17 @@ def check_versions(fm, r, form_name):
     cr = fm.get("core_requirements")
     if not isinstance(cr, dict) or not cr.get("version") or not cr.get("date"):
         r.err("'core_requirements' must state {version, date}")
-    if current_form(fm) and version_identity(cr) != BASELINE_CORE:
-        r.err("public v1 form must name Core Requirements v1 dated 2026-12-23; historical evaluations retain their original stamps")
+    if current_form(fm) and version_identity(cr) != PUBLIC_EDITIONS[version_identity(form)]:
+        core_v, core_d = PUBLIC_EDITIONS[version_identity(form)]
+        r.err(f"public {form['version']} form must name Core Requirements {core_v} dated {core_d}; "
+              "historical evaluations retain their original stamps")
     b = fm.get("bundle")
     if b not in ("NONE", None) and not (isinstance(b, dict) and b.get("version") and b.get("date")):
         r.err("'bundle' must be NONE or {version, date}")
     if not fm.get("vocab_version"):
         r.err("'vocab_version' missing")
     elif current_form(fm) and fm.get("vocab_version") != "v1":
-        r.err("public v1 form requires vocabulary v1")
+        r.err(f"public {form['version']} form requires vocabulary v1")
 
 
 def check_date(val, name, r, allow=("UNKNOWN", "NONE", "ongoing")):
@@ -563,7 +569,7 @@ def check_registration(fm, body, vocab, r):
         cr = fm.get("core_requirements")
         if not current_form(fm):
             if not isinstance(form, dict) or form.get("version") not in ("v1.15", "v1.16"):
-                r.err("split record form version must be public v1 dated 2026-12-23 or development v1.15 or v1.16")
+                r.err("split record form version must be public v1 dated 2026-12-23, public v1.0.1 dated 2026-12-26, or development v1.15 or v1.16")
             if version_identity(cr) != ("v1.2.3", "2026-12-20"):
                 r.err("split development record uses Core Requirements v1.2.3 dated 2026-12-20")
         if fm.get("record_type") != "observed":

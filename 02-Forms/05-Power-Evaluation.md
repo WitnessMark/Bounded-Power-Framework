@@ -1,6 +1,6 @@
 # Power Evaluation
 
-*Form v1 · 2026-12-23 · Published for independent review · Not adopted · For use with proposed Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.1 · Vocabulary: VOCAB.yml v1*
 
 A Power Evaluation measures one power on a [registration card](04-Registration-Card.md) against the Core Requirements. The card describes the institution and identifies its powers. The evaluation reports evidence, limits and findings for just one power. Neither is a verdict or an authorization.
 
@@ -58,9 +58,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: power_evaluation, version: v1, date: 2026-12-23}
+form: {name: power_evaluation, version: v1.0.1, date: 2026-12-26}
 # The form version used. Leave as written.
-core_requirements: {version: v1, date: 2026-12-23}
+core_requirements: {version: v1.0.1, date: 2026-12-26}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -186,7 +186,7 @@ How findings work:
 - **Emergency powers** (1.6): a power created or activated by declaring an emergency has a 90-day limit. A standing power that can be used without a declared emergency is an ordinary power. Record any declaration, its date and its renewals in the Maximum term Observed cell.
 - **Maximum term** needs a set date on which the power stops unless affirmatively renewed (3.E.1). A required periodic review, an officeholder's term, a funding cycle, or a sunset that ends the power only if someone votes to end it is not an expiry date.
 - **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
-- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1 (2026-12-23)`.
+- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1.0.1 (2026-12-26)`.
 - **Causation Ladder:** a finding needs tier 5 or stronger, meaning tiers 1 to 5. Tier 1 is the strongest.
 - **Sources in this table:** it has no Source column, so tag every number in an Observed cell with its source.
 - **Limits that are not thresholds**, such as a cap on fines or a target the institution sets for itself, go in the Harm thresholds Observed cell. They meet 3.A.5 only if set by the authorizing body with all five parts and a stop condition.
@@ -215,7 +215,7 @@ Statement: *Can anything stop this power as a whole?* — `yes, [path #]` / **NO
 
 Then answer in the text, each with a source:
 - **Stop signals (3.C.3, 3.C.6).** Can a person who reports a defined stop condition trigger a pause at once, or only complain? For a pathway signal, who confirms the facts describe a pathway and within what limits, including substitution? Are there tests with elapsed times, scope and verified cessation, including through transitions? Are they protected from penalty or retaliation for doing so? What is the independently set maximum time to verified cessation, how does it relate to harm, and what tests show it is met under foreseeable faults? Could one shared dependency disable all paths while an operation continues?
-- **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, with evidence of source independence and related harm, rather than treating reports as petition signatures?
+- **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, does it depend on the authority's permission or cooperation, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, with evidence of source independence and related harm, rather than treating reports as petition signatures?
 - **Local stops and limits (3.B.4).** Can a central or higher body override or delay a stop made locally? Do limits on structures and direct interfaces preserve independent redundancy, stoppability, and replacement? Are increases subject to re-entry? Does each constituent power retain its own authorization and expiry even when the combined structure is renewed?
 - **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it?
 
@@ -225,7 +225,7 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|
-| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? | | |
+| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? If depletion for drinking water is claimed as a transition or survival supply, which conditions of 2.A.1 does the evidence show? | | |
 | Economic (2.B) | Does it make essentials conditional on compliance, or use control of essentials to get consent or a waiver of rights for something else? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out? Does it use the least binding means, without creating dependency or debt that can't practically be undone? | | |
 | Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Do protections work without people having to advocate for themselves, and without cost, delay or complexity that defeats them? Can they report harm without forms or proof? Can they leave without penalty? | | |
 | Force (2.D.1) | Does it torture, treat people cruelly or degradingly, execute, or cause irreversible bodily harm other than as the least harmful way to stop an imminent threat of death or serious harm to others? If it uses force: is force separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented, and independently reviewed? | | |

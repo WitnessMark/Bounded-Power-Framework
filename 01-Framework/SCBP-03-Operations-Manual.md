@@ -1,6 +1,6 @@
 # SCBP-03 — Operations Manual
 
-*v1 · 2026-12-23 · Published for independent review · Not adopted by anyone · For use with proposed Core Requirements v1*
+*v1.0.1 · 2026-12-26 · Published for independent review · Not adopted by anyone · For use with proposed Core Requirements v1.0.1*
 
 **Status:** Guidance. It explains how to meet the Core Requirements and may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this manual and the Core Requirements differ, the Core Requirements govern, and the difference is an error in this manual.
 
@@ -97,7 +97,7 @@ Rules with no row of their own are recorded in the text of the record: growth an
 ### Step 0.3a — Floor checklist
 
 For each question, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable, and give the source. No accusation, conviction, classification or status takes a Floor away (2.1). The registration form sets out the full question for each row.
-- **Ecological (2.A.1):** does the power authorize, cause, or accumulate toward an irreversible ecological threshold? For each living system it can affect, is reversible damage measured, repaired, and paid for by the activity? For each irreversible risk, who defined the threshold, how do the operational limits account for all contributions to the same system, and what stops the power before the threshold is crossed?
+- **Ecological (2.A.1):** does the power authorize, cause, or accumulate toward an irreversible ecological threshold? For each living system it can affect, is reversible damage measured, repaired, and paid for by the activity? For each irreversible risk, who defined the threshold, how do the operational limits account for all contributions to the same system, and what stops the power before the threshold is crossed? A drinking-water transition must meet every condition in 2.A.1.
 - **Economic (2.B.1–2.B.4):** does it make essentials conditional on compliance, or use them as leverage? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out?
 - **Agency (2.C.1–2.C.3):** are people told plainly, without asking, what is being done to them and how to challenge it? Do protections work without people having to advocate for themselves? Can they report harm without forms or proof? Can they leave without penalty?
 - **Human Rights (2.D.1–2.D.16):**
@@ -232,7 +232,7 @@ Rules for thresholds:
 - Identify everything the paths depend on. Test whether the loss of one dependency leaves the operation running with no stop path. Set the maximum time from condition to verified cessation; include delays, checking, and dependent effects, not just time to send the stop order. Test against that maximum under foreseeable faults (3.A.7, 3.C.1).
 - **At least one path must be held by a body you neither fund, appoint, nor can remove.**
 - **Anyone positioned to see a stop condition must be able to signal it.** They need no form, no proof, and no permission.
-- **Test every path before the power starts.** Rehearse halting, replacing, and dismantling with procedures simple enough for ordinary staff, except for demonstrated minor powers (3.A.4). Repeat the rehearsal at least once a term, at least yearly, and when an ending procedure materially changes. Publish the results subject to 3.B.9 and 5.1. Retest affected stop paths before changed operations continue. A failed required path invalidates authorization for the operation concerned (3.A.7, 5.5).
+- **Test every path before the power starts.** Rehearse halting, replacing, and dismantling with procedures simple enough for ordinary staff, except for demonstrated minor powers (3.A.4). Repeat the rehearsal at least once a term, at least yearly, and when an ending procedure materially changes. Publish the results subject to 3.B.9 and 5.1. Retest affected stop paths before changed operations continue. Without a clear, tested, working external stop, the whole power loses its authorization and stops. If another required path fails, the operation that depends on it loses its authorization and stops. Either resumes only through re-entry (3.A.7, 5.5).
 
 Write down that **no penalty** of any kind attaches to giving a stop signal (3.C.6).
 
@@ -459,7 +459,7 @@ No body may decide more than two consecutive renewals of the same power. The nex
 
 ### Step 5.4 — The people's path (3.E.5)
 
-At any time, people subject to the power can require an early review before a body other than the one that last authorized it. The authorizing body sets the threshold in advance after hearing affected people. It is published with reasons and a privacy-preserving independent counting method. Only distinct eligible people who join count toward it. All reports remain evidence. The threshold may be lowered at any time and raised only through re-entry. You carry the burden of showing why the power should continue. Early review can narrow, shorten, or end the power, but never lengthen it.
+At any time, people subject to the power can require an early review before a body other than the one that last authorized it. The authorizing body sets the threshold in advance after hearing affected people. It may not depend on your permission or cooperation. It is published with reasons and a privacy-preserving independent counting method. Only distinct eligible people who join count toward it. All reports remain evidence. The threshold may be lowered at any time and raised only through re-entry. You carry the burden of showing why the power should continue. Early review can narrow, shorten, or end the power, but never lengthen it.
 
 ---
 

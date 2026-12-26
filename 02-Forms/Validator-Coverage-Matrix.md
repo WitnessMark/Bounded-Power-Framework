@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker v1, forms v1, and vocabulary v1 · 2026-12-23 · Published for independent review. The notes below retain development-version references to explain compatibility with earlier records.*
+*For checker v1.0.1, forms v1 and v1.0.1, and vocabulary v1 · 2026-12-26 · Published for independent review. The notes below retain development-version references to explain compatibility with earlier records.*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -53,7 +53,7 @@ The checker cannot establish that two records refer to the same real institution
 | A title or rank followed by a capitalized word that is not a role word ("Officer D…", "Dr. …") | WARN | Replace names with roles |
 | `checks.status` says no more than was done: `ai_reviewed` needs two or more separate AI reviews (not `self` or `agent`) by different assistants, other than the drafting one, with no finding open in any review; `source_checked` needs a `person_check` date and no source still `unverified` | ERROR | |
 | The At a glance Status line uses the wording for `checks.status` | ERROR | |
-| A sentence or table row about money, a court case, a settlement, a penalty, a conviction or an allegation cites at least one `quote` source (current form v1 dated 2026-12-23 and development form v1.7 and later; a warning for older records) | ERROR | Check that the quoted words say what the record says |
+| A sentence or table row about money, a court case, a settlement, a penalty, a conviction or an allegation cites at least one `quote` source (public forms v1 dated 2026-12-23 and v1.0.1 dated 2026-12-26, and development form v1.7 and later; a warning for older records) | ERROR | Check that the quoted words say what the record says |
 | `checks.right_of_reply` is NONE or {sent, deadline, response}; a source-checked record about an organization that is not a government, with no right of reply recorded | ERROR / WARN | Send it (recommended) |
 | "Documented", "established" or "adjudicated" used as a claim with no source tag in the same sentence | WARN | Cite what documents it, or reword |
 | Loaded or verdict words (concealment, cover-up, corrupt, compromised, captured, shielding, notorious, predatory, scandal…) outside a quotation | WARN | Describe what the source says instead |

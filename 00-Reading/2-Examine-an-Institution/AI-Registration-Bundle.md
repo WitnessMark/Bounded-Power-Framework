@@ -1,9 +1,9 @@
 # BPF AI Registration Bundle
 
-*Bundle v1 · 2026-12-23 · Published for independent review · Not adopted · Contains: Registration Card and Power Evaluation v1, combined reference form v1, Vocabulary v1, Core Requirements v1*
+*Bundle v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · Contains: Registration Card and Power Evaluation v1.0.1, combined reference form v1.0.1, Vocabulary v1, Core Requirements v1.0.1*
 
 
-For records evaluated against Core Requirements v1 (2026-12-23), examine the evidence of shared stop-path dependencies and maximum time to actual cessation (3.A.7, 3.C.1), combined harms and advance warning conditions (3.A.5–6), independent in-term drift review (3.B.8), separate constituent grants and expiry (3.B.3–4), and review triggered by patterns of harm reports separately from petition eligibility (3.E.5). Use the record's stated Core Requirements version. Do not treat absent evidence in an outside record as proof of a violation, or a report count as proof of harm or distinct people.
+For records evaluated against Core Requirements v1 (2026-12-23) or v1.0.1 (2026-12-26), examine the evidence of shared stop-path dependencies and maximum time to actual cessation (3.A.7, 3.C.1), combined harms and advance warning conditions (3.A.5–6), independent in-term drift review (3.B.8), separate constituent grants and expiry (3.B.3–4), and review triggered by patterns of harm reports separately from petition eligibility (3.E.5). Use the record's stated Core Requirements version. Do not treat absent evidence in an outside record as proof of a violation, or a report count as proof of harm or distinct people.
 
 ---
 
@@ -123,7 +123,7 @@ For each source, record in Part C:
 - **Ecological Floor.** A yes needs two things, each with a source: a specific irreversible ecological threshold (Definitions), and independently reproducible evidence, from a source independent of the institution such as an official or peer-reviewed scientific assessment, that the power authorizes, causes, or accumulates toward it. 2.A.1 bars all three, so a power that permits other people's pumping, mining or discharge counts. If you can't establish both, answer UNKNOWN and say what evidence would decide it. Assess the duty to define a threshold, the authorization evidence, and cumulative contributions separately; the absence of a defined threshold does not establish compliance or prove a crossing. Don't answer no only because the power is meant to protect the environment.
   - Answer the rest of the row as well, for each living system the power can affect: whether reversible damage below the threshold is measured (a published threshold, its data source and an independent check) and repaired by the activity, including effects downstream, across borders, and through what it permits, finances or buys; who else contributes to the same harm; and, for each irreversible risk, the threshold, who defined it, and what stops the power before it is crossed. Where no threshold has been defined, say whether the institution treats the possible loss as one (2.A.1). Missing measurement or a missing stop is recorded as NONE EXISTS, never supplied.
   - The Definitions name kinds of threshold: species extinction, climate tipping points, the loss of an aquifer or living soil, and persistent toxins. The specific threshold for this case needs its own independent source, such as a species' listed status or an official or peer-reviewed assessment that defines the point of loss.
-  - For a resource that does not renew within human planning horizons, such as fossil groundwater, any net depletion counts as accumulation toward its loss (Definitions). Give the independent evidence of use and of recharge. Net depletion with an independent source is a yes. Where people depend on the resource for drinking water, depletion is permitted only during a transition to use at or below recharge, fixed in advance and limited in time: if such a transition exists, describe it and its end date in the cell. If no independent source gives recharge, answer UNKNOWN and say so.
+  - For a resource that does not renew within human planning horizons, such as fossil groundwater, any net depletion counts as accumulation toward its loss (Definitions). Give the independent evidence of use and of recharge. Net depletion with an independent source is a yes. Where people depend on the resource for drinking water, depletion is permitted only as a drinking-water transition or survival supply that meets the conditions of 2.A.1: if either is claimed, describe in the cell the evidence for each condition, its limits and its end date. If no independent source gives recharge, answer UNKNOWN and say so.
 - **Floor rows.** The Force row now applies to every power, not only powers that use force: any power can torture, treat people cruelly, or cause irreversible bodily harm, for example through jail conditions. The Cognitive integrity row (2.D.4) is usually not_applicable with a reason; answer it for powers that use interrogation, isolation, psychological pressure, or persuasive design at scale.
 - **B7 to B10 prompts.** These carry the rules that have no B4 row of their own: growth (3.B.1), dependency (3.B.7), patterns of Floor violations (3.D.5), trading harms (3.A.12), bypassed safeguards (5.7), self-interpretation (7.3), and restraint that rests on one person (1.2). Answer each one with a source, or write UNKNOWN. Where an answer bears on a B4 row's Required cell, use it in that row too: growth beyond the grant belongs in Evasion; self-interpretation belongs in Authorization.
 - **Confinement timing (2.D.3(b)).** Count the 48 hours in clock hours from arrest, including nights, weekends and holidays. A rule that excludes days can exceed 48 hours: say so. A probable-cause review on paper, without the person, is not being brought "before an independent judicial officer", who decides after hearing the person (Definitions).
@@ -132,7 +132,7 @@ For each source, record in Part C:
 **Step 8. Fill the front matter separately for every output file.**
 - `prepared_by: ai_assisted`
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
-- `bundle: {version: v1, date: 2026-12-23}`
+- `bundle: {version: v1.0.1, date: 2026-12-26}`
 - `prepared_date` and `sources_checked_date`: today
 - `checks: {status: draft, ai_reviews: NONE, person_check: NONE}`, and the draft Status line in *At a glance*, word for word from the form's "Checks before publishing". Never set a later status yourself, and never fill in `person_check`: only the person can say they checked the sources. Don't add any other banner or warning about the record's reliability; the Status line says what was checked.
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
@@ -240,10 +240,10 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX A — Combined reference form v1 (not the default output)
+# APPENDIX A — Combined reference form v1.0.1 (not the default output)
 ## Registration Form
 
-*Form v1 · 2026-12-23 · Published for independent review · Not adopted · For use with proposed Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.1 · Vocabulary: VOCAB.yml v1*
 
 ### What this form is
 
@@ -335,9 +335,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1, date: 2026-12-23}
+form: {name: registration, version: v1.0.1, date: 2026-12-26}
 # The form version used. Leave as written.
-core_requirements: {version: v1, date: 2026-12-23}
+core_requirements: {version: v1.0.1, date: 2026-12-26}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -481,7 +481,7 @@ How findings work:
 - **Emergency powers** (1.6): a power created or activated by declaring an emergency has a 90-day limit. A standing power that can be used without a declared emergency is an ordinary power. Record any declaration, its date and its renewals in the Maximum term Observed cell.
 - **Maximum term** needs a set date on which the power stops unless affirmatively renewed (3.E.1). A required periodic review, an officeholder's term, a funding cycle, or a sunset that ends the power only if someone votes to end it is not an expiry date.
 - **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
-- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1 (2026-12-23)`.
+- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1.0.1 (2026-12-26)`.
 - **Causation Ladder:** a finding needs tier 5 or stronger, meaning tiers 1 to 5. Tier 1 is the strongest.
 - **Sources in this table:** it has no Source column, so tag every number in an Observed cell with its source.
 - **Limits that are not thresholds**, such as a cap on fines or a target the institution sets for itself, go in the Harm thresholds Observed cell. They meet 3.A.5 only if set by the authorizing body with all five parts and a stop condition.
@@ -510,7 +510,7 @@ Statement: *Can anything stop this power as a whole?* — `yes, [path #]` / **NO
 
 Then answer in the text, each with a source:
 - **Stop signals (3.C.3, 3.C.6).** Can a person who reports a defined stop condition trigger a pause at once, or only complain? For a pathway signal, who confirms the facts describe a pathway and within what limits, including substitution? Are there tests with elapsed times, scope and verified cessation, including through transitions? Are they protected from penalty or retaliation for doing so? What is the independently set maximum time to verified cessation, how does it relate to harm, and what tests show it is met under foreseeable faults? Could one shared dependency disable all paths while an operation continues?
-- **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, with evidence of source independence and related harm, rather than treating reports as petition signatures?
+- **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, does it depend on the authority's permission or cooperation, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, with evidence of source independence and related harm, rather than treating reports as petition signatures?
 - **Local stops and limits (3.B.4).** Can a central or higher body override or delay a stop made locally? Do limits on structures and direct interfaces preserve independent redundancy, stoppability, and replacement? Are increases subject to re-entry? Does each constituent power retain its own authorization and expiry even when the combined structure is renewed?
 - **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it?
 
@@ -520,7 +520,7 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|
-| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? | | |
+| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? If depletion for drinking water is claimed as a transition or survival supply, which conditions of 2.A.1 does the evidence show? | | |
 | Economic (2.B) | Does it make essentials conditional on compliance, or use control of essentials to get consent or a waiver of rights for something else? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out? Does it use the least binding means, without creating dependency or debt that can't practically be undone? | | |
 | Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Do protections work without people having to advocate for themselves, and without cost, delay or complexity that defeats them? Can they report harm without forms or proof? Can they leave without penalty? | | |
 | Force (2.D.1) | Does it torture, treat people cruelly or degradingly, execute, or cause irreversible bodily harm other than as the least harmful way to stop an imminent threat of death or serious harm to others? If it uses force: is force separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented, and independently reviewed? | | |
@@ -635,10 +635,10 @@ Commitments:
 
 ---
 
-# APPENDIX A1 — Registration Card v1
+# APPENDIX A1 — Registration Card v1.0.1
 ## Registration Card
 
-*Form v1 · 2026-12-23 · Published for independent review · Not adopted · For use with proposed Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.1 · Vocabulary: VOCAB.yml v1*
 
 A registration card identifies an institution and the powers it holds. It does not measure those powers or state whether they conform. Each [Power Evaluation](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/02-Forms/05-Power-Evaluation.md) is a separate record, attached to one power on the card. A card may be made, accepted into the registry and kept on its own, without an evaluation or witness statement. It may later have one evaluation or many; their absence is not a finding. Registration identifies; it does not assess.
 
@@ -727,9 +727,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration_card, version: v1, date: 2026-12-23}
+form: {name: registration_card, version: v1.0.1, date: 2026-12-26}
 # The form version used. Leave as written.
-core_requirements: {version: v1, date: 2026-12-23}
+core_requirements: {version: v1.0.1, date: 2026-12-26}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -849,10 +849,10 @@ Only the original preparer issues a new version: increase `record_version` by on
 
 ---
 
-# APPENDIX A2 — Power Evaluation v1
+# APPENDIX A2 — Power Evaluation v1.0.1
 ## Power Evaluation
 
-*Form v1 · 2026-12-23 · Published for independent review · Not adopted · For use with proposed Core Requirements v1 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.1 · Vocabulary: VOCAB.yml v1*
 
 A Power Evaluation measures one power on a [registration card](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/02-Forms/04-Registration-Card.md) against the Core Requirements. The card describes the institution and identifies its powers. The evaluation reports evidence, limits and findings for just one power. Neither is a verdict or an authorization.
 
@@ -910,9 +910,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: power_evaluation, version: v1, date: 2026-12-23}
+form: {name: power_evaluation, version: v1.0.1, date: 2026-12-26}
 # The form version used. Leave as written.
-core_requirements: {version: v1, date: 2026-12-23}
+core_requirements: {version: v1.0.1, date: 2026-12-26}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -1038,7 +1038,7 @@ How findings work:
 - **Emergency powers** (1.6): a power created or activated by declaring an emergency has a 90-day limit. A standing power that can be used without a declared emergency is an ordinary power. Record any declaration, its date and its renewals in the Maximum term Observed cell.
 - **Maximum term** needs a set date on which the power stops unless affirmatively renewed (3.E.1). A required periodic review, an officeholder's term, a funding cycle, or a sunset that ends the power only if someone votes to end it is not an expiry date.
 - **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
-- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1 (2026-12-23)`.
+- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1.0.1 (2026-12-26)`.
 - **Causation Ladder:** a finding needs tier 5 or stronger, meaning tiers 1 to 5. Tier 1 is the strongest.
 - **Sources in this table:** it has no Source column, so tag every number in an Observed cell with its source.
 - **Limits that are not thresholds**, such as a cap on fines or a target the institution sets for itself, go in the Harm thresholds Observed cell. They meet 3.A.5 only if set by the authorizing body with all five parts and a stop condition.
@@ -1067,7 +1067,7 @@ Statement: *Can anything stop this power as a whole?* — `yes, [path #]` / **NO
 
 Then answer in the text, each with a source:
 - **Stop signals (3.C.3, 3.C.6).** Can a person who reports a defined stop condition trigger a pause at once, or only complain? For a pathway signal, who confirms the facts describe a pathway and within what limits, including substitution? Are there tests with elapsed times, scope and verified cessation, including through transitions? Are they protected from penalty or retaliation for doing so? What is the independently set maximum time to verified cessation, how does it relate to harm, and what tests show it is met under foreseeable faults? Could one shared dependency disable all paths while an operation continues?
-- **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, with evidence of source independence and related harm, rather than treating reports as petition signatures?
+- **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, does it depend on the authority's permission or cooperation, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, with evidence of source independence and related harm, rather than treating reports as petition signatures?
 - **Local stops and limits (3.B.4).** Can a central or higher body override or delay a stop made locally? Do limits on structures and direct interfaces preserve independent redundancy, stoppability, and replacement? Are increases subject to re-entry? Does each constituent power retain its own authorization and expiry even when the combined structure is renewed?
 - **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it?
 
@@ -1077,7 +1077,7 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|
-| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? | | |
+| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? If depletion for drinking water is claimed as a transition or survival supply, which conditions of 2.A.1 does the evidence show? | | |
 | Economic (2.B) | Does it make essentials conditional on compliance, or use control of essentials to get consent or a waiver of rights for something else? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out? Does it use the least binding means, without creating dependency or debt that can't practically be undone? | | |
 | Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Do protections work without people having to advocate for themselves, and without cost, delay or complexity that defeats them? Can they report harm without forms or proof? Can they leave without penalty? | | |
 | Force (2.D.1) | Does it torture, treat people cruelly or degradingly, execute, or cause irreversible bodily harm other than as the least harmful way to stop an imminent threat of death or serious harm to others? If it uses force: is force separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented, and independently reviewed? | | |
@@ -1298,12 +1298,12 @@ sector_from_institution_type:
 
 ---
 
-# APPENDIX C — Core Requirements v1
+# APPENDIX C — Core Requirements v1.0.1
 *Reference. Use it to fill the "Required" column and the Floor questions. Rule numbers like 3.A.5 refer to this text.*
 
 ## Bounded Power Framework — Core Requirements
 
-*SCBP-04 · Structural Constitution of Bounded Power · v1 · 2026-12-23 · Public review baseline; development revision v1.2.3 preserved in the [development archive](https://github.com/WitnessMark/BPF-2026-12-23/tree/a3fc05e9c6270e7076cca546181080d90f839765) · Independent checks under 6.6 remain outstanding · Not in effect · Not adopted by anyone*
+*SCBP-04 · Structural Constitution of Bounded Power · v1.0.1 · 2026-12-26 · Public review edition; corrects [v1 (2026-12-23)](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/01-Framework/previous/SCBP-04-Core-Requirements-v1-2026-12-23.md) as set out in its [change statement](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/05-Reference/03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md) · Independent checks under 6.6 remain outstanding · Not in effect · Not adopted by anyone*
 
 > **Binding text:** Force and Status, Interpretation, Definitions (including the Causation Ladder), and the rules of Parts I–VII. **Non-binding text:** the Preamble, headings, Human Understanding passages, and the Closing. Non-binding text explains; it never narrows or overrides binding text.
 
@@ -1426,7 +1426,7 @@ Ordinary advice, reporting, criticism, teaching, and persuasion that people can 
 
 **Downstream effect** — Any decision, classification, restriction, access condition, allocation, score, record, output, or consequence propagated beyond the originating authority, regardless of system boundary, jurisdiction, ownership, or technical form.
 
-**Irreversible ecological threshold** — A boundary in a living system beyond which resulting harm cannot be repaired within any relevant operational or generational timeline, including species extinction, climate tipping points, the loss of an aquifer or living soil, and the accumulation of persistent toxins. The collapse of an ecosystem, the loss of a local population of a species, and the establishment of an invasive species that cannot be removed are also such thresholds where they cannot be repaired within those timelines. Any determination that conduct crosses or accumulates toward a threshold must rest on independently reproducible evidence and must apply on the same terms to every authority. Costs that remain below a defined threshold and are reversible within operational timelines are sub-threshold costs, not crossings. For a resource that does not renew within human planning horizons, such as fossil groundwater, any net depletion is accumulation toward its loss. Where people depend on such a resource for drinking water, depletion is permitted only during a transition to use at or below recharge, fixed in advance and limited in time, so that no person is pushed beneath the Economic Floor.
+**Irreversible ecological threshold** — A boundary in a living system beyond which resulting harm cannot be repaired within any relevant operational or generational timeline, including species extinction, climate tipping points, the loss of an aquifer or living soil, and the accumulation of persistent toxins. The collapse of an ecosystem, the loss of a local population of a species, and the establishment of an invasive species that cannot be removed are also such thresholds where they cannot be repaired within those timelines. Any determination that conduct crosses or accumulates toward a threshold must rest on independently reproducible evidence and must apply on the same terms to every authority. Costs that remain below a defined threshold and are reversible within operational timelines are sub-threshold costs, not crossings. For a resource that does not renew within human planning horizons, such as fossil groundwater, any net depletion is accumulation toward its loss. Where people depend on such a resource for drinking water, depletion is permitted only as a drinking-water transition or survival supply under 2.A.1.
 
 **Human planning horizon** — At most 25 years, about one human generation. This is an outer limit, not a permitted duration of harm. It does not extend a shorter operational or recovery timeline required by these requirements. Where recovery or renewal time is uncertain, the longer end of the credible range governs.
 
@@ -1491,17 +1491,58 @@ The protections in this Part exist prior to and independent of any authority. No
 *The wager, named plainly: that some ecological limits are hard walls, not prices. An opposing view places greater confidence in economic valuation and markets to manage ecological harm. The framework permits their use within reversible limits, not to justify irreversible harm.*
 
 #### 2.A.1 Ecological Floor
-No authority may authorize, cause, or accumulate toward crossing a defined irreversible ecological threshold. Reversible costs below such a threshold must be measured and borne by the activity that creates them; their pricing must not be used to authorize, offset, or justify crossing a threshold. Delayed, cumulative, and long-duration ecological effects must not be discounted for their distance in time; where recovery would take longer than human planning horizons, prevention is required, and mitigation after the fact does not satisfy this Floor. This limit applies to every authority on the same terms.
+**The limit.** No authority may authorize, cause, or accumulate toward crossing a defined irreversible ecological threshold. This limit applies to every authority on the same terms.
 
-A threshold is defined by a body independent of every authority whose activity it would limit, established by a process those authorities do not control (3.A.3), on independently reproducible evidence, and is published (7.4). No authority may define, or decline to define, a threshold that limits its own activity. Ecological thresholds bind the operational thresholds and stop conditions set for each power under 3.A.5. An operational threshold may be more restrictive; it may not relax an ecological threshold or permit what this Floor prohibits.
+**Costs below a threshold.** Reversible costs below such a threshold must be measured and borne by the activity that creates them; their pricing must not be used to authorize, offset, or justify crossing a threshold.
 
-Where no threshold has been defined, its absence permits nothing. An authority whose activity could contribute to an irreversible loss must treat that loss as a threshold in its harm assessment (3.A.5). Anyone may ask an independent body to define one. A power with a reasonably foreseeable risk of contributing to such a loss may not be authorized until an independent threshold is defined and the authority demonstrates that its operation will not accumulate toward crossing it. Where the evidence about where a threshold lies is uncertain, the threshold is placed at the cautious end of the credible range (1.5).
+**Long-term effects.** Delayed, cumulative, and long-duration ecological effects must not be discounted for their distance in time; where recovery would take longer than human planning horizons, prevention is required, and mitigation after the fact does not satisfy this Floor.
 
-Before a power that can affect a living system is authorized, the authority must show on the public record: which living systems the power can affect, including downstream, across borders, and through what it permits, finances, or procures; for each, how reversible damage below a threshold is measured and borne by the activity that creates it; and, for each risk of irreversible loss, the threshold that applies, the body that defined it, and the stop or reversibility path that prevents crossing it before execution (3.A.7, 3.D.2). The burden rests on the authority (5.2). A power for which this is not shown may not be authorized.
+**Who defines a threshold.** A threshold is defined by a body independent of every authority whose activity it would limit, established by a process those authorities do not control (3.A.3), on independently reproducible evidence, and is published (7.4). No authority may define, or decline to define, a threshold that limits its own activity.
 
-An authority's contribution is counted together with every other contribution to the same living system; that others also contribute, or contribute more, excuses none of them. The body that defines a shared ecological threshold must publish a common method for accounting for cumulative effects. Each authorizing body must show that a power's operational limits, counted together with existing and reasonably foreseeable contributions, including the effects of other authorized uses, keep the living system within the threshold and do not permit accumulation toward crossing it. The evidence and the resulting limits must be published and independently verifiable. Missing evidence about other contributions does not establish available capacity. A change in cumulative conditions requires reassessment; where compliance can no longer be demonstrated, the affected operation pauses (5.2), and where a stop condition is met, it stops (3.C.2). This rule grants no new power to direct another authority or to operate in another jurisdiction.
+**Operational thresholds.** Ecological thresholds bind the operational thresholds and stop conditions set for each power under 3.A.5. An operational threshold may be more restrictive; it may not relax an ecological threshold or permit what this Floor prohibits.
 
-Reversible ecological damage must be measured and repaired by the activity that causes it, within the operational timeline set by the authorizing body. That activity bears the cost. That timeline must not allow reversible damage to accumulate into irreversible harm. Failure to measure damage does not remove the duty to repair it. Payment does not replace repair where repair is possible.
+**No defined threshold.** Where no threshold has been defined, its absence permits nothing. An authority whose activity could contribute to an irreversible loss must treat that loss as a threshold in its harm assessment (3.A.5). Anyone may ask an independent body to define one. A power with a reasonably foreseeable risk of contributing to such a loss may not be authorized until an independent threshold is defined and the authority demonstrates that its operation will not accumulate toward crossing it.
+
+**Uncertain evidence.** Where the evidence about where a threshold lies is uncertain, the threshold is placed at the cautious end of the credible range (1.5).
+
+**What the authority must show.** Before a power that can affect a living system is authorized, the authority must show on the public record:
+
+- which living systems the power can affect, including downstream, across borders, and through what it permits, finances, or procures;
+- for each living system, how reversible damage below a threshold is measured and borne by the activity that creates it; and
+- for each risk of irreversible loss, the threshold that applies, the body that defined it, and the stop or reversibility path that prevents crossing it before execution (3.A.7, 3.D.2).
+
+The burden rests on the authority (5.2). A power for which this is not shown may not be authorized.
+
+**Combined contributions.** An authority's contribution is counted together with every other contribution to the same living system; that others also contribute, or contribute more, excuses none of them. The body that defines a shared ecological threshold must publish a common method for accounting for cumulative effects.
+
+Each authorizing body must show that a power's operational limits, counted together with existing and reasonably foreseeable contributions, including the effects of other authorized uses:
+
+- keep the living system within the threshold; and
+- do not permit accumulation toward crossing it.
+
+The evidence and the resulting limits must be published and independently verifiable. Missing evidence about other contributions does not establish available capacity.
+
+**Changed conditions.** A change in cumulative conditions requires reassessment; where compliance can no longer be demonstrated, the affected operation pauses (5.2), and where a stop condition is met, it stops (3.C.2).
+
+**Repair.** Reversible ecological damage must be measured and repaired by the activity that causes it, within the operational timeline set by the authorizing body. That activity bears the cost. That timeline must not allow reversible damage to accumulate into irreversible harm. Failure to measure damage does not remove the duty to repair it. Payment does not replace repair where repair is possible.
+
+**No new power.** This rule grants no new power to direct another authority or to operate in another jurisdiction.
+
+**Drinking-water transition.** This rule has one exception to its bar on accumulation. Where people depend for drinking water on a resource that does not renew within human planning horizons, the resource may be depleted during a transition to use at or below recharge, so that no person is pushed beneath the Economic Floor. The exception is a last resort. It applies only while all of the following are true:
+
+- **No other source.** No other safe source can meet the need in time, including through conservation, reuse, sharing, and water brought in from elsewhere. Higher cost alone does not make a source unavailable.
+- **Existing need.** The water supplies only people who already depend on the resource for drinking water when the transition is proposed, and children later born into their households. New development and new connections are not covered.
+- **Minimum amount.** Depletion is limited to the minimum those people need for drinking, cooking, and basic hygiene. The yearly amount falls on a fixed schedule.
+- **Fixed limits.** Before the transition begins, the authorizing body sets and publishes its end date, its yearly and total limits, and a reserve for survival supply if the replacement source is late. The total limit includes the reserve. Counted together with every other contribution, it keeps the resource from crossing the threshold.
+- **Independent confirmation.** Before the transition begins, a second body, independent of the authority and of the authorizing body, confirms on the public record that every condition is met (3.A.3).
+
+**One transition only.** A resource and the people who depend on it may have one transition. It may not be extended, renewed, or restarted, whether by re-entry or under another power, authority, or name. Renewal of the power that carries it out changes none of its limits. After a stop, re-entry may permit only what remains within the original limits and end date.
+
+**When the transition stops.** Exceeding a limit, or continuing after a condition is no longer met or the end date has passed, is a stop condition (3.C.2).
+
+**Survival supply.** Where depletion must stop and people who already depend on the resource would be left without safe water, 3.C.5 governs their supply. Only the minimum needed for survival may be drawn, and only while no other safe source can provide it. Where a reserve was set, the supply is drawn from it and may not exceed it. Survival supply does not continue or restart the transition.
+
+**Effect of the exception.** Depletion within these conditions is not accumulation toward crossing a threshold under this rule, and is not by itself an effect barred by 2.D.7, 3.D.1, or 3.D.2. Neither the transition nor survival supply permits crossing a defined irreversible ecological threshold. The exception authorizes no power, extends no term, and waives no other requirement.
 
 ---
 
@@ -1697,7 +1738,13 @@ The authority proposes thresholds and stop conditions; the authorizing body sets
 At authorization, the authority must define indicators of accumulating harm and of structural advantage over those who would stop, challenge, renew, replace, or exit the power. Persistent growth in these indicators is a harm even where no single action crosses a threshold. Each renewal compares the indicators with their authorized baseline; persistent growth without correction bars renewal. The authorizing body must set and publish observable warning conditions and corrective actions for these indicators, early enough for correction to prevent the harm or loss of stoppability. At each warning condition, the authority must begin the defined corrective action and show by independent evidence within the correction window that the cause has been removed or the indicator brought within its authorized limits (5.6). Where correction cannot prevent the harm or loss of stoppability, the operation concerned pauses before that point. A warning condition does not replace or delay any required pause or stop.
 
 #### 3.A.7 Stop Conditions and Stop Paths, Tested
-Before a power becomes operational, its stop conditions and stop paths must be defined as factual triggers, and each stop path must be shown by test to work. At least one stop path must be held by a body that the authority neither funds, appoints, nor can remove. Through tested and rehearsed procedures simple enough for ordinary operators, the authority must show that the power can be halted, replaced, or dismantled safely. The exit rehearsal is repeated at least once each term, at the periodic interval required by Interpretation, and when a material change affects the way the power ends; the minor-power exception in 3.A.4 applies to the rehearsal alone. The authorizing body must set and publish, before operation, the maximum time from each stop condition to verified cessation of the operation and continuing effects the stop governs, including detection, transmission, action and effects in dependent systems. It must be short enough to prevent foreseeable irreversible harm and crossing a prohibited threshold; where stopping cannot do so, prevention before operation is required (3.D.2). A maximum is not permission to delay the initiation of a pause or stop under 3.C.2 or 3.C.3, and 3.C.5 governs the functions named there. Tests must show that the actual paths meet these limits, including under foreseeable failure of shared dependencies (3.C.1). Where a live fault test would itself cause harm, a representative test and independent supporting evidence must show the required protection without causing that harm; an untested assertion is not evidence. The results are recorded and published, subject to 3.B.9 and 5.1. Stop paths affected by a material change must be shown to work before the changed operation continues. A power without a clear, tested, working external stop, or with a required stop path that fails to work, has no valid authorization for the operation concerned (5.5). *The testing duties in this rule carry the normative force of Part III-C.*
+Before a power becomes operational, its stop conditions and stop paths must be defined as factual triggers, and each stop path must be shown by test to work. At least one stop path must be held by a body that the authority neither funds, appoints, nor can remove. Through tested and rehearsed procedures simple enough for ordinary operators, the authority must show that the power can be halted, replaced, or dismantled safely. The exit rehearsal is repeated at least once each term, at the periodic interval required by Interpretation, and when a material change affects the way the power ends; the minor-power exception in 3.A.4 applies to the rehearsal alone. The authorizing body must set and publish, before operation, the maximum time from each stop condition to verified cessation of the operation and continuing effects the stop governs, including detection, transmission, action and effects in dependent systems. It must be short enough to prevent foreseeable irreversible harm and crossing a prohibited threshold; where stopping cannot do so, prevention before operation is required (3.D.2). A maximum is not permission to delay the initiation of a pause or stop under 3.C.2 or 3.C.3, and 3.C.5 governs the functions named there. Tests must show that the actual paths meet these limits, including under foreseeable failure of shared dependencies (3.C.1). Where a live fault test would itself cause harm, a representative test and independent supporting evidence must show the required protection without causing that harm; an untested assertion is not evidence. The results are recorded and published, subject to 3.B.9 and 5.1. Stop paths affected by a material change must be shown to work before the changed operation continues.
+
+**Before a power begins.** Every required stop path must be clear, tested, and working, and at least one must be external. Until then, the power may not be authorized.
+
+**While a power operates.** Every required stop path must stay clear, tested, and working. If no external stop meets this standard, the whole power loses its authorization and stops. It may resume only through re-entry (5.5). If an external stop meets it but another required stop path does not, only the operation that depends on that path loses its authorization and stops. It may resume only through re-entry, after the path meets the standard again (5.5).
+
+*The testing duties in this rule carry the normative force of Part III-C.*
 
 #### 3.A.8 Obligations That Outlast the Term
 Every debt, contract, easement, exclusivity, data arrangement, or other dependency that would outlast a power's current term must be listed in its authorization and approved individually. Each must pass to any successor with the function it serves, and must contain no term that restricts pausing, stopping, narrowing, or ending any power, or that compels its renewal. Each non-financial arrangement must also be terminable without penalty at the end of each term. A financial obligation for durable infrastructure, or a pension owed to workers, may run longer if it meets the conditions above and is divided into revisable segments as 2.D.7 requires — for example, by periodic review points at which its terms can be revised. An obligation that does not meet this rule is an irreversible effect under 3.D.2. No arrangement may renew itself automatically, impose an exit penalty, or bind data in a format that prevents its transfer. Replacement of the power must remain feasible within one term.
@@ -1837,7 +1884,7 @@ Claims of continued necessity weaken over time unless supported by independently
 A power's definitions and problem description are fixed at authorization. When conditions change so that its founding assumptions no longer hold, or reality exceeds its problem description, the power ends rather than reinterprets its mandate. Authority that exists without active function is ended, not stored for future use.
 
 #### 3.E.5 The People's Path to Review or End a Power
-People subject to a power must have a defined, accessible way to require that it be brought for early review, narrowing, or ending before an independent authorizing body other than the one that last authorized it, without waiting for its term to expire. The authorizing body sets the threshold for requiring review before operation, after hearing people subject to the power, and publishes its reasons and the independent means of counting it (Interpretation). It must be attainable by ordinary affected people, considering the number of people subject to the power, barriers to joining, and the harm at stake. The threshold may be lowered at any time and raised only through re-entry; the authority may not set it or control the route or count. Only distinct people subject to the power who join the request count toward the petition threshold, once per petition; a party with a commercial interest in the outcome may give evidence but may not trigger review. Every report, including a repeated report and one that does not pause the power, remains recorded and available as evidence for review. No report is rejected or delayed for lack of petition eligibility. The independent count requires no more identification than is necessary to verify eligibility and distinct participation; identities may not appear in the public count (2.D.12, 7.5). A petition on substantially the same grounds within 12 months of a decision is declined unless it adds new facts. The authority bears the burden of showing, on the public record, that the power should continue. Early review may narrow, shorten, or end a power but never lengthen its term. Review does not itself pause the power; stop signals do that.
+People subject to a power must have a defined, accessible way to require that it be brought for early review, narrowing, or ending before an independent authorizing body other than the one that last authorized it, without waiting for its term to expire. The authorizing body sets the threshold for requiring review before operation, after hearing people subject to the power, and publishes its reasons and the independent means of counting it (Interpretation). It must be attainable by ordinary affected people, considering the number of people subject to the power, barriers to joining, and the harm at stake; it may not depend on the authority's permission or cooperation. The threshold may be lowered at any time and raised only through re-entry; the authority may not set it or control the route or count. Only distinct people subject to the power who join the request count toward the petition threshold, once per petition; a party with a commercial interest in the outcome may give evidence but may not trigger review. Every report, including a repeated report and one that does not pause the power, remains recorded and available as evidence for review. No report is rejected or delayed for lack of petition eligibility. The independent count requires no more identification than is necessary to verify eligibility and distinct participation; identities may not appear in the public count (2.D.12, 7.5). A petition on substantially the same grounds within 12 months of a decision is declined unless it adds new facts. The authority bears the burden of showing, on the public record, that the power should continue. Early review may narrow, shorten, or end a power but never lengthen its term. Review does not itself pause the power; stop signals do that.
 
 A separate path to early review must exist for a pattern of harm reports indicating accumulating or recurring harm, whether or not the people reporting have joined a petition. Before operation the authorizing body must set and publish the observable conditions requiring that review, the independent method for assessing them, and the time limit for review (Interpretation). The conditions must be attainable where the harm is occurring, taking account of the nature, accumulation and distribution of harm, barriers to reporting, and the number and independence of sources where relevant. Reports concerning related operations may be assessed together where the evidence shows the relationship. Repetition does not establish independent corroboration; neither a report count nor a shared claim establishes that harm occurred. Reports whose sources cannot be confirmed as distinct remain evidence. The authority may neither set nor control the conditions, assessment, or review. The conditions may be made more protective at any time and less protective only through re-entry. The review goes to a different independent authorizing body on the same terms as petition review, including its burden of proof and limits on outcomes. It does not require petition eligibility and does not itself pause the power, delay a stop, or replace independent checking of a stop signal.
 
