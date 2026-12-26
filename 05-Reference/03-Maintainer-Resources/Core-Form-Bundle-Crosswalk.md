@@ -140,7 +140,7 @@ Both uses are served in the same place. In an **observed** record, each row give
 | 3.E.2 Renewal | B4 Maximum term; Part E | Step 5 renewal | missing | Recurring breaches, path failures, timely corrections, persistent history |
 | 3.E.3 Necessity Decay | B4 Maximum term | Step 5 renewal | missing | |
 | 3.E.4 Authority Ends When Its Basis Ends | B8 growth | | missing | |
-| 3.E.5 The People's Path | B4 Stop paths; B5 text; Part E | Step 6 After the table | missing | Independently set and independently counted threshold; distinct petition participants; separate conditions, assessment and window for pattern review |
+| 3.E.5 The People's Path | B4 Stop paths; B5 text; Part E | Step 6 After the table | missing | Independently set and independently counted threshold; distinct petition participants; separate conditions, their confirmation, named independent assessor, assessment and window for pattern review |
 | 3.E.6 Safe Ending, No Reinstatement | B4 Ending plan | | partial | |
 | 3.E.7 Protective Designations | B1 (via bundle) | What to look for: land, water or air | missing | |
 
