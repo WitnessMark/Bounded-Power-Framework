@@ -287,7 +287,7 @@ A person retains the right to end their participation in, or continuing subjecti
 
 ## D. Human Rights Floor
 
-*Human Understanding: This section names what authority may never do to a person, whatever its purpose. These are not grants and not policies; they are protections that bind authority. They cannot be set aside in an emergency, because emergencies are when protections are most at risk.*
+*Human Understanding: This section names what authority may never do to a person, whatever its purpose. These are not grants and not policies; they are protections that bind authority. They cannot be set aside in an emergency, because emergencies are when protections are most often violated.*
 
 *Above the Floors, the framework does not choose among policies that meet its requirements. At the Floors it is not neutral about harm. All four Floors express commitments openly held, as do the structural rules that keep power small and stoppable. A reader can accept the structural discipline and contest the Floors. An adopting authority may not set them aside.*
 
@@ -613,7 +613,7 @@ No authority may choose one person or group to absorb harm for another's benefit
 
 *Human Understanding: Power grows in six directions — scope, duration, reach, speed, intensity, and opacity. Growth in any one of them is growth, even if the formal grant never changes. These rules keep each direction bounded and keep powers from combining into something larger than any of them.*
 
-*Power can expand without anyone deciding to expand it. Small adjustments, reinterpretation, administrative convenience, interconnection, and complexity can broaden a narrow mandate. Drift must be detected and corrected.*
+*Power can expand without anyone deciding to expand it. A narrow mandate becomes a broad one through small adjustments, reinterpretation, administrative convenience, interconnection, and complexity. Drift must be detected and corrected.*
 
 ### 3.B.1 Six Dimensions of Growth
 A power's scope, duration, reach, speed, intensity (including force, enforcement, and resources), and opacity are each bounded by its authorization, and it must remain within its defined domain; authority legitimately held in one domain carries no implied authority in another. An increase in any dimension is growth, including growth through incremental aggregation of small changes, and growth without new authorization is stopped. A new function, a new population, a new territory, or a new system is a new power that requires its own authorization; it is not an extension of the old one. Any change to the criteria a power uses to restrict or remove access is a change of scope. Convenience, efficiency, and adjacent problems do not expand scope.
@@ -745,6 +745,8 @@ A power's definitions and problem description are fixed at authorization. When c
 **The right to early review.** People subject to a power must have a defined, accessible way to require that it be brought for early review, narrowing, or ending before an independent authorizing body other than the one that last authorized it, without waiting for its term to expire.
 
 **The petition threshold.** The authorizing body sets the threshold for requiring review before operation, after hearing people subject to the power, and publishes its reasons and the independent means of counting it (Interpretation). It must be attainable by ordinary affected people, considering the number of people subject to the power, barriers to joining, and the harm at stake; it may not depend on the authority's permission or cooperation. The threshold may be lowered at any time and raised only through re-entry; the authority may not set it or control the route or count.
+
+**Confirming the threshold.** Before operation, the body that would conduct the review confirms on the public record that the threshold is attainable. That body is designated in advance by the process that establishes authorizing bodies (3.A.3). The power may not operate until the threshold is confirmed. When the reviewing body changes, the new one must confirm the threshold.
 
 **Who counts.** Only distinct people subject to the power who join the request count toward the petition threshold, once per petition; a party with a commercial interest in the outcome may give evidence but may not trigger review.
 

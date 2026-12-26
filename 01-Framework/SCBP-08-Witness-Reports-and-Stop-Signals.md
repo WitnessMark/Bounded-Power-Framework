@@ -1,6 +1,6 @@
 # SCBP-08 — Witness Reports and Stop Signals
 
-*v1 · 2026-12-23 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.1 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
 
 *Guidance document. Subordinate to the Core Requirements. Guidance may explain how to meet the Core Requirements; it may never narrow, waive, or reinterpret them (6.1).*
 
@@ -127,7 +127,7 @@ A threshold may be **tightened** at any time. Loosening one requires re-entry (3
 
 People subject to a power can require that it be brought for **early review, narrowing, or ending** before an independent authorizing body **other than the one that last authorized it**, without waiting for its term to end.
 
-- **The threshold:** the authorizing body sets and publishes the number and its reasons before operation, after hearing the people affected (3.E.5). It must be attainable, considering the affected population, barriers to joining, and the harm at stake. It can be lowered at any time and raised only through re-entry.
+- **The threshold:** the authorizing body sets and publishes the number and its reasons before operation, after hearing the people affected (3.E.5). The body that would conduct the review confirms that it is attainable before the power operates. It must be attainable, considering the affected population, barriers to joining, and the harm at stake, and it may not depend on the authority's permission or cooperation. It can be lowered at any time and raised only through re-entry.
 - **Who counts:** each distinct person subject to the power who joins the request counts once. A party with a commercial interest in the outcome may give evidence but may not trigger review. The count is independently verified, with no more identifying information than needed. The public record contains no identities.
 - **No number, no demonstrated path:** when evidence establishes that no threshold was set, the people's path does not meet 3.E.5. If the evidence is unavailable, record UNKNOWN.
 - **Setting an attainable number (practice):** document the affected population and the barriers to taking part. A percentage with an absolute ceiling can limit the burden when the population is very large; it must still be reachable. A lower threshold may be needed for people confined by a power, or where harm is hard to reverse. No fixed number is supplied by this guidance.

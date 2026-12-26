@@ -14,6 +14,16 @@ The same change narrows the exception. It is a last resort, for existing need on
 
 One case remains hard. The replacement source is late, the reserve is used up, and no water can be brought in. The rule still bars crossing the threshold. The framework places preventing the permanent loss of the aquifer ahead of continued supply from it.
 
+## Protection added
+
+| Rule | Change and reason |
+|---|---|
+| 3.E.5 | The body that would conduct an early review confirms, before operation, that the petition threshold is attainable. In v1 the body that authorized the power set the number of people needed to challenge that authorization, and no one else had to confirm it. |
+
+## Explanations restored
+
+Two non-binding passages return to their v1.2 meaning. Emergencies are when protections are "most often violated", not "most at risk". A narrow mandate "becomes a broad one through small adjustments".
+
 ## Layout
 
 2.A.1 is set out in short labelled parts and lists. Two passages moved within the rule: the sentence that applies the limit to every authority on the same terms, and the paragraph on repair. "For each" became "for each living system" so that the list item reads on its own. No requirement changes with the layout.
@@ -29,7 +39,7 @@ Fourteen other rules are set out the same way: 2.D.9, 2.D.11, 2.D.12, 2.D.15, 2.
 
 ## Guidance, forms and records
 
-The Operations Manual, Integration and Adversarial Testing, the registration, card and evaluation forms, the checker and the AI bundles match the corrected rules. The superseded Core Requirements, Operations Manual and Integration and Adversarial Testing are kept unchanged in [previous](../../01-Framework/previous/). The other superseded files remain in the repository history at the v1 tag. Existing records keep their original stamps and findings.
+The Operations Manual, Integration and Adversarial Testing, Witness Reports and Stop Signals, the registration, card and evaluation forms, the checker and the AI bundles match the corrected rules. The superseded Core Requirements, Operations Manual and Integration and Adversarial Testing are kept unchanged in [previous](../../01-Framework/previous/). The other superseded files remain in the repository history at the v1 tag. Existing records keep their original stamps and findings.
 
 ## For the independent checker
 
