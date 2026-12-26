@@ -663,7 +663,7 @@ A power is minor only if all of the following are true:
 - none of its effects lasts beyond 30 days or resists ordinary reversal;
 - the people it affects can obtain a substitute at low cost, or it only allocates a benefit the institution provides voluntarily;
 - its annual spending is below a limit set, the same for all institutions alike, by the process that establishes authorizing bodies (3.A.3); powers that together serve one function are counted together (4.2); and
-- it has had no confirmed stop, Floor finding, or successful review petition (3.E.5).
+- it has had no confirmed stop, Floor finding, successful review petition, or pattern review decided against it (3.E.5).
 
 For minor powers, and only for them:
 
@@ -904,6 +904,8 @@ A power's definitions and problem description are fixed at authorization. When c
 **Conditions for pattern review.** Before operation the authorizing body must set and publish the observable conditions requiring that review, the independent method for assessing them, and the time limit for review (Interpretation). The conditions must be attainable where the harm is occurring, taking account of the nature, accumulation and distribution of harm, barriers to reporting, and the number and independence of sources where relevant.
 
 **Confirming the conditions.** Before operation, the body that would conduct the pattern review confirms on the public record that the conditions are attainable. That body is designated in advance by the process that establishes authorizing bodies (3.A.3). The power may not operate until the conditions are confirmed. When the reviewing body changes, the new one must confirm the conditions.
+
+**Who assesses the reports.** Before operation, the authorizing body names on the public record a person or body independent of the authority to assess harm reports against the conditions. When the conditions are met, the assessor publicly declares that a review is due and may not withhold or delay that declaration.
 
 **What reports show.** Reports concerning related operations may be assessed together where the evidence shows the relationship. Repetition does not establish independent corroboration; neither a report count nor a shared claim establishes that harm occurred. Reports whose sources cannot be confirmed as distinct remain evidence.
 

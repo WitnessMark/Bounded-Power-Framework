@@ -170,7 +170,7 @@ A **minor power** (3.A.4) gets a lighter process. It must meet **every** conditi
 - none of its effects lasts more than 30 days or resists ordinary reversal;
 - people can get a substitute cheaply, or it only hands out a benefit the institution provides voluntarily;
 - its annual spending is under the limit set for all institutions alike. Powers that together serve one function are counted together, so a power can't be split into small pieces to qualify;
-- it has had no confirmed stop, Floor finding, or successful review petition.
+- it has had no confirmed stop, Floor finding, successful review petition, or pattern review decided against it.
 
 Examples: booking a library meeting room, or running a volunteer sign-up list. If any condition fails, it is not minor. The institution must show that a power is minor, and anyone may challenge that claim.
 
@@ -461,7 +461,7 @@ No body may decide more than two consecutive renewals of the same power. The nex
 
 At any time, people subject to the power can require an early review before a body other than the one that last authorized it. The authorizing body sets the threshold in advance after hearing affected people. The body that would conduct the review confirms, before operation, that the threshold is attainable; the power may not operate until it does. The threshold may not depend on your permission or cooperation. It is published with reasons and a privacy-preserving independent counting method. Only distinct eligible people who join count toward it. All reports remain evidence. The threshold may be lowered at any time and raised only through re-entry. You carry the burden of showing why the power should continue. Early review can narrow, shorten, or end the power, but never lengthen it.
 
-**Patterns of harm reports.** A pattern of harm reports is a separate route to early review. No one has to start or join a petition. The authorizing body sets and publishes the conditions, the independent method for assessing them, and the time limit for review before operation. The body that would conduct the review confirms that the conditions are attainable; the power may not operate until it does. You may not set or control the conditions, the assessment, or the review. The conditions may be made more protective at any time and less protective only through re-entry. The review follows the same terms as a petition review and does not pause the power by itself. Record its basis and outcome in the public stop-signal record (7.5).
+**Patterns of harm reports.** A pattern of harm reports is a separate route to early review. No one has to start or join a petition. The authorizing body sets and publishes the conditions, the independent method for assessing them, and the time limit for review before operation. It also names someone independent of you to assess the reports and declare publicly when a review is due. The body that would conduct the review confirms that the conditions are attainable; the power may not operate until it does. You may not set or control the conditions, the assessment, or the review. The conditions may be made more protective at any time and less protective only through re-entry. The review follows the same terms as a petition review and does not pause the power by itself. Record its basis and outcome in the public stop-signal record (7.5).
 
 ---
 

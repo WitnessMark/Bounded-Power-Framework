@@ -23,6 +23,8 @@ One case under 2.A.1 remains hard. The replacement source is late, the reserve i
 |---|---|
 | 3.E.5 | The body that would conduct an early review confirms, before operation, that the petition threshold is attainable. In v1 the body that authorized the power set the number of people needed to challenge that authorization, and no one else had to confirm it. |
 | 3.E.5 | The body that would conduct a pattern review confirms, before operation, that the conditions for review of a pattern of harm reports are attainable. The reason is the same. |
+| 3.E.5 | The authorizing body names someone independent of the authority to assess harm reports and declare publicly when a pattern review is due. v1 required an independent method but named no one to apply it. |
+| 3.A.4 | A pattern review decided against a power ends its minor status, as a successful petition already did. |
 
 ## Explanations restored
 

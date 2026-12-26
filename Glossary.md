@@ -53,7 +53,7 @@ An organization or body that holds one or more powers. A record starts with the 
 A specific activity carried out under a power.
 
 ### Minor power (3.A.4)
-A power that meets every condition of 3.A.4: no force or confinement; no effect lasting beyond 30 days or resisting ordinary reversal; low-cost substitutes available (or it only allocates a voluntary benefit); spending below a set limit; and no confirmed stop, Floor finding, or successful review petition. Minor powers get a lighter process. The Floors and stop paths still apply in full. Remedy readiness and financial assurance follow the harm the power can cause; a minor power found not capable of serious harm may meet them with a named outside complaint route and ordinary liability insurance (3.A.10). A power loses minor status automatically when any condition fails.
+A power that meets every condition of 3.A.4: no force or confinement; no effect lasting beyond 30 days or resisting ordinary reversal; low-cost substitutes available (or it only allocates a voluntary benefit); spending below a set limit; and no confirmed stop, Floor finding, successful review petition, or pattern review decided against it. Minor powers get a lighter process. The Floors and stop paths still apply in full. Remedy readiness and financial assurance follow the harm the power can cause; a minor power found not capable of serious harm may meet them with a named outside complaint route and ordinary liability insurance (3.A.10). A power loses minor status automatically when any condition fails.
 
 ### Person
 A natural human being. The Floors protect persons and living systems. An organization may invoke due process (2.D.5) for its own property and legal standing, but no other Floor.
@@ -111,7 +111,7 @@ An outer boundary for action, not permission to delay. A shorter time governs wh
 
 ### People's path (3.E.5)
 
-The accessible route by which distinct affected people can require early independent review of a power. The number and means of counting are independently set and published, and the body that would conduct the review confirms them. A pattern of harm reports is a separate route to the same review and needs no petition. Reports are evidence; a report count is not a count of participants.
+The accessible route by which distinct affected people can require early independent review of a power. The number and means of counting are independently set and published, and the body that would conduct the review confirms them. A pattern of harm reports is a separate route to the same review and needs no petition; a named independent assessor declares when that review is due. Reports are evidence; a report count is not a count of participants.
 
 ### Term and renewal (3.E.1, 3.E.2, 7.2)
 Every authorization has a maximum term (never more than 10 years; at most 2 years where 7.2 requires it, except demonstrated minor powers on first authorization). At the end of its term, a power expires unless renewed. Renewal is a new decision on current evidence; it is never automatic, and it cannot approve growth.

@@ -138,11 +138,11 @@ People subject to a power can require that it be brought for **early review, nar
 
 To join an existing petition, say so under "What I want to happen" in the statement, with the petition's ID if you know it.
 
-A successful review petition also takes away a power's minor status (3.A.4).
+A successful review petition, or a pattern review decided against the power, also takes away its minor status (3.A.4).
 
 ### Patterns of harm reports (3.E.5)
 
-A pattern of harm reports can require early independent review without anyone starting or joining a petition. The conditions and review time are set and published before operation, independently of the authority. The body that would conduct the review confirms that the conditions are attainable before the power operates. They reflect the harm, barriers to reporting, and the evidence of related effects. A report is evidence, not a verified finding. Several reports may come from one source; unconfirmed source independence does not erase a report. The public record explains the basis and outcome of review without identifying people. The authority does not control either the assessment or the review. This route does not pause an operation by itself, and does not delay a stop signal. For a non-adopting authority, the framework can publish findings only. No registry alert by itself invokes authority.
+A pattern of harm reports can require early independent review without anyone starting or joining a petition. The conditions and review time are set and published before operation, independently of the authority. The body that would conduct the review confirms that the conditions are attainable before the power operates. A named assessor, independent of the authority, checks the reports against the conditions and publicly declares when a review is due. The conditions reflect the harm, barriers to reporting, and the evidence of related effects. A report is evidence, not a verified finding. Several reports may come from one source; unconfirmed source independence does not erase a report. The public record explains the basis and outcome of review without identifying people. The authority does not control either the assessment or the review. This route does not pause an operation by itself, and does not delay a stop signal. For a non-adopting authority, the framework can publish findings only. No registry alert by itself invokes authority.
 
 ---
 
