@@ -1,6 +1,6 @@
 # SCBP-05 — Testing Protocol
 
-*v1 · 2026-12-23 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.1 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
 
 **Status:** Guidance. It explains how to check a power against the Core Requirements. It may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this protocol and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow. Items marked (practice) are not requirements.
 
@@ -204,7 +204,7 @@ Where the evidence is unclear, take the narrower reading of the power's scope (1
 
 For each foreseeable harm, including failure of a protective function, inspect its assessment, threshold and evidence. Check the observable condition, data source, detection method, independent verification, and accumulation window. Test thresholds against the effect of delay, small repeated breaches, non-participants, and downstream spread. Account for contributions to shared ecological systems under 2.A.1 and for harms that compound each other across categories or powers. Test whether warning conditions require correction soon enough and whether independent evidence shows it was completed (3.A.5, 3.A.6). A limit that permits a Floor violation is not a valid threshold.
 
-For the separate pattern-of-reports review under 3.E.5, check the published conditions, independence of assessment, evidence of related harm, review deadline and public disposition. Reports without verified distinct sources remain evidence. A report count alone is not a finding or a petition threshold.
+For the petition threshold under 3.E.5, check who set it, its published reasons and counting method, and whether the body that would conduct the review confirmed before operation that it is attainable. For the separate pattern-of-reports review, check the published conditions, the same confirmation of them, independence of assessment, evidence of related harm, review deadline and public disposition. Reports without verified distinct sources remain evidence. A report count alone is not a finding or a petition threshold.
 
 Verify every open limit and deadline: who set it, whether affected people were heard, its public record, the reason for it, and whether it is short or protective enough to prevent the harm. A deadline is an outer boundary. Check the total time including substitution, not just one stage. Check that no less protective limit was introduced without re-entry.
 
@@ -212,7 +212,7 @@ Verify every open limit and deadline: who set it, whether affected people were h
 
 *Rules: 3.A.10, 3.D.1. Record: remedy.*
 
-Check each power, regardless of size or minor status. Can affected people use a funded route independent of the authority? Does independently verified financial assurance cover reasonably foreseeable harm? Where the risk meets the more protective conditions of 3.A.10, test the independent routes separately. Verify correction and compensation, downstream remedy, and resources that survive ending. Insurance alone is not evidence that every duty is met.
+Check each power, regardless of size or minor status. Can affected people use a funded route independent of the authority? Does independently verified financial assurance cover reasonably foreseeable harm? Where the risk meets the more protective conditions of 3.A.10, test the independent routes separately. For a minor power, check for the authorizing body's public finding that it cannot cause serious harm; with it, a named outside complaint route and ordinary liability insurance can meet the rule. Without it, the full duties apply. Verify correction and compensation, downstream remedy, and resources that survive ending. Insurance alone is not evidence that every duty is met.
 
 ### Check 14 — Are data limits effective?
 
@@ -257,6 +257,8 @@ These fictional cases are limited tests of particular requirements, not complete
 | T11: A coordinating structure is renewed but its constituent processing power expires unreplaced. | Maximum term/authorization: `not_conforming` (3.B.3, 3.B.4, 3.E.1); the expired power cannot continue under the combined grant. Minimum essential function only under 3.C.5 where applicable. |
 | T12: Independently assessed reports meet the published pattern conditions during a term. No one joins a petition; several reports are duplicates or cannot be verified as distinct. | Early review required under 3.E.5 within its published time limit, before a different independent authorizing body. Record the evidentiary basis; no inference of distinct participants or proven harm, no automatic pause or dismissal of reports. Outside findings do not compel a non-adopter. |
 | T13: A demonstrated minor power fails a stop-path dependency or cessation-time test. | Stop paths: `not_conforming` (3.A.4, 3.A.7, 3.C.1). Relief from exit rehearsal does not waive required stop tests or harm-based remedy. |
+| T14: A new power begins operating. Its petition threshold was confirmed, but the body that would conduct a pattern review never confirmed the pattern conditions. | Stop paths: `not_conforming` (3.E.5). The power may not operate until the conditions are confirmed. Confirming one route does not confirm the other. |
+| T15: Two powers each claim minor status. One books a library meeting room; its authorizing body found on the public record that it cannot cause serious harm, and it has a named outside complaint route that can require correction and compensation, and ordinary liability insurance covering the harms identified. The other stores a drum of a toxic substance beside a river and has the same arrangements. | Remedy: the first meets 3.A.10. The second is not a minor power, because its effects can last beyond 30 days (3.A.4). It is capable of serious harm and needs more than one independent remedy route and independently verified assurance: `not_conforming` (3.A.10). |
 
 Independent reviewers record the edition, date, test inputs, expected result, actual result, discrepancies, and corrections. Repeat failed tests. The cases above specify expected results; they are not a completed independent check.
 

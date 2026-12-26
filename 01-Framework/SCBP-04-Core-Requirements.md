@@ -535,7 +535,7 @@ For minor powers, and only for them:
 - terms may run up to 5 years, including the first (7.2); and
 - deletion may be recorded by schedule (7.6).
 
-The Floors, stop paths, and every rule of Parts III-C, IV, and V apply in full. Remedy readiness and financial assurance are governed by 3.A.10 according to the harm the power can cause, regardless of minor status. A power loses minor status automatically when any condition fails. The institution bears the burden of showing that a power is minor, and minor status is itself open to challenge.
+The Floors, stop paths, and every rule of Parts III-C, IV, and V apply in full. Remedy readiness and financial assurance are governed by 3.A.10 according to the harm the power can cause; minor status alone does not reduce them. A power loses minor status automatically when any condition fails. The institution bears the burden of showing that a power is minor, and minor status is itself open to challenge.
 
 ### 3.A.5 Harm Assessment and Thresholds
 **What must be assessed.** Before a power becomes operational, the authority must identify and document the reasonably foreseeable harms arising from the exercise, error, misuse, failure, and downstream spread of the power, across every harm category — bodily, psychological, economic, ecological, informational, communicative, agency, generational, and harm to non-participants — explaining any category it judges inapplicable. It must document who may be affected; the plausible severity, scale, duration, reversibility, and uncertainty of each harm; and the evidence for its assessment.
@@ -593,11 +593,13 @@ Before a power becomes operational, the authority must document how it will end 
 ### 3.A.10 Remedy Readiness and Financial Assurance
 Before exercising a power, the authority must have a funded, workable, independently accessible process for identifying, investigating, correcting, and remedying harm caused by erroneous, unlawful, or abusive exercise of the power. The process must reach foreseeable downstream consequences, must not require affected people to obtain the authority's permission to seek independent review, and must remain available after the power is paused, stopped, expires, or ends.
 
-The remedy process and financial assurance must be proportionate to the reasonably foreseeable harms assessed under 3.A.5, regardless of minor status. Every power must have at least one independent remedy route; a power capable of causing serious harm must have more than one. No remedy route may be controlled by the authority.
+The remedy process and financial assurance must be proportionate to the reasonably foreseeable harms assessed under 3.A.5; minor status alone does not reduce them. Every power must have at least one independent remedy route; a power capable of causing serious harm must have more than one. No remedy route may be controlled by the authority.
 
 The authority must hold independently verified financial assurance sufficient for these duties. Insurance may satisfy this requirement if it meets these conditions. The assurance must remain accessible despite the power's pause, stop, expiration, or ending, or the authority's insolvency or restructuring, and must be reassessed periodically and when the risk or assurance materially changes.
 
 Whether a power is capable of causing serious harm, and what arrangements and assurance its harms require, is decided by its authorizing body on the public record, on the basis of the harm assessment (3.A.5), never by the authority concerned. Where it is unclear whether a power is capable of causing serious harm, the power is treated as capable of it.
+
+**Minor powers without serious harm.** A minor power (3.A.4) that its authorizing body has found not capable of causing serious harm meets the duties of this rule with a named complaint route outside the authority's control, able to require correction and compensation, and ordinary liability insurance that covers the harms identified in its assessment. Both must remain available for harm the power caused after it ends. Where that finding is missing or unclear, or the power loses minor status, the full duties apply.
 
 Financial assurance never licenses harm: the ability to compensate does not permit causing what could be prevented.
 
@@ -761,6 +763,8 @@ A power's definitions and problem description are fixed at authorization. When c
 **Patterns of harm reports.** A separate path to early review must exist for a pattern of harm reports indicating accumulating or recurring harm, whether or not the people reporting have joined a petition.
 
 **Conditions for pattern review.** Before operation the authorizing body must set and publish the observable conditions requiring that review, the independent method for assessing them, and the time limit for review (Interpretation). The conditions must be attainable where the harm is occurring, taking account of the nature, accumulation and distribution of harm, barriers to reporting, and the number and independence of sources where relevant.
+
+**Confirming the conditions.** Before operation, the body that would conduct the pattern review confirms on the public record that the conditions are attainable. That body is designated in advance by the process that establishes authorizing bodies (3.A.3). The power may not operate until the conditions are confirmed. When the reviewing body changes, the new one must confirm the conditions.
 
 **What reports show.** Reports concerning related operations may be assessed together where the evidence shows the relationship. Repetition does not establish independent corroboration; neither a report count nor a shared claim establishes that harm occurred. Reports whose sources cannot be confirmed as distinct remain evidence.
 

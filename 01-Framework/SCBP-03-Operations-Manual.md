@@ -181,7 +181,7 @@ Examples: booking a library meeting room, or running a volunteer sign-up list. I
 - no resource caps or rehearsal duty;
 - terms of up to 5 years.
 
-**What never changes:** the Floors, stop paths, and every rule on stopping, evasion, and verification (Parts III-C, IV and V). Remedy readiness and financial assurance follow the harm the power can cause, not its minor status (3.A.10).
+**What never changes:** the Floors, stop paths, and every rule on stopping, evasion, and verification (Parts III-C, IV and V). Remedy readiness and financial assurance follow the harm the power can cause; minor status alone does not reduce them. If the authorizing body finds on the public record that a minor power cannot cause serious harm, a named outside complaint route that can require correction and compensation, together with ordinary liability insurance covering the harms identified, is enough (3.A.10). A library meeting-room booking could qualify. A small business storing a toxic substance could not, because a spill can last beyond 30 days.
 
 ### Step 1.3 — Set boundaries in all six dimensions (3.B.1)
 
@@ -241,7 +241,7 @@ The bodies that check stop signals and hold stop paths are set up by a process t
 ### Step 1.6 — Plan the ending, the remedy, and the long obligations
 
 - **Ending plan (3.A.9):** how dependencies unwind, where records and functions go, what happens to derived outputs, when wind-down preparation begins, and the independently set maximum time to end or transfer a necessary function. Show the resources, data, and dependencies that make the plan feasible. Missing evidence bars authorization. No plan extends the term or permits continued harmful operation.
-- **Remedy (3.A.10):** For each power, establish a funded, independent way for people to get harm investigated, corrected, and compensated, including downstream harm. Keep it available after the power ends. Match the remedy and independently verified financial assurance to the reasonably foreseeable harm, regardless of minor status. Insurance can count if it meets the same conditions. A power capable of causing serious harm needs more than one independent route. Record the authorizing body's risk determination; if it is unclear, use the stricter rule. Reassess assurance when risk or assurance materially changes.
+- **Remedy (3.A.10):** For each power, establish a funded, independent way for people to get harm investigated, corrected, and compensated, including downstream harm. Keep it available after the power ends. Match the remedy and independently verified financial assurance to the reasonably foreseeable harm; minor status alone does not reduce them (see Step 1.2 for a minor power that cannot cause serious harm). Insurance can count if it meets the same conditions. A power capable of causing serious harm needs more than one independent route. Record the authorizing body's risk determination; if it is unclear, use the stricter rule. Reassess assurance when risk or assurance materially changes.
 - **Long obligations (3.A.8):** list every debt, contract, easement, exclusivity, or data arrangement that would outlast the term, and have each **approved individually**.
   - **Every** such arrangement must pass to any successor, and must contain nothing that restricts pausing, stopping, narrowing, or ending any power, or that forces a renewal.
   - Non-financial arrangements must also be cancellable without penalty at each term's end.
@@ -353,7 +353,7 @@ Watch for differences in how the power's burdens fall across race, ethnicity, se
 | Quarterly (practice) | What the power actually does vs its authorization, in all six dimensions | Growth without authorization is stopped (3.B.1). Remove it, or seek a new authorization |
 | At the independently set interval and when a warning condition occurs | Slow-accumulation indicators (3.A.6) | Begin correction at the warning; independently show correction within the defined window. Pause before harm or loss of stoppability if correction cannot prevent it. |
 | Periodically (at least annually), on credible evidence of drift, and before changed safeguards are used | Independent drift review and affected safeguard tests | Apply the relevant correction, pause or stop; do not wait for renewal (3.B.8) |
-| On reaching the independently set pattern conditions | Harm reports, distinct from petition participation | Early independent review under 3.E.5, not a stop by itself |
+| On reaching the independently set pattern conditions | Harm reports, distinct from petition participation | Early review before a different independent authorizing body, within the published time limit; not a stop by itself (3.E.5) |
 | Annually (practice) | Test every stop path; confirm holders are still independent; ask them whether stopping has become harder | If no clear external stop remains, the authorization is invalid and the power is stopped (3.A.7, 5.5). Otherwise restore any degraded path immediately |
 | Annually (practice) | Lock-in check: could a successor take over within one term? Is data exportable? | No → fix within the defined window (3.A.8, 3.B.7), not at renewal |
 
@@ -460,6 +460,8 @@ No body may decide more than two consecutive renewals of the same power. The nex
 ### Step 5.4 — The people's path (3.E.5)
 
 At any time, people subject to the power can require an early review before a body other than the one that last authorized it. The authorizing body sets the threshold in advance after hearing affected people. The body that would conduct the review confirms, before operation, that the threshold is attainable; the power may not operate until it does. The threshold may not depend on your permission or cooperation. It is published with reasons and a privacy-preserving independent counting method. Only distinct eligible people who join count toward it. All reports remain evidence. The threshold may be lowered at any time and raised only through re-entry. You carry the burden of showing why the power should continue. Early review can narrow, shorten, or end the power, but never lengthen it.
+
+**Patterns of harm reports.** A pattern of harm reports is a separate route to early review. No one has to start or join a petition. The authorizing body sets and publishes the conditions, the independent method for assessing them, and the time limit for review before operation. The body that would conduct the review confirms that the conditions are attainable; the power may not operate until it does. You may not set or control the conditions, the assessment, or the review. The conditions may be made more protective at any time and less protective only through re-entry. The review follows the same terms as a petition review and does not pause the power by itself. Record its basis and outcome in the public stop-signal record (7.5).
 
 ---
 

@@ -15,7 +15,7 @@ The Core Requirements already say what must happen. This document puts those rul
 - reporting must be easy (2.C.2);
 - a stop signal pauses, then is checked (3.C.3);
 - no penalty for signalling or challenging (3.C.6);
-- the people's path to early review or ending (3.E.5);
+- the people's path to early review or ending, by petition or through a pattern of harm reports (3.E.5);
 - the public stop-signal record (7.5);
 - warning signs at renewal (7.7).
 
@@ -142,7 +142,7 @@ A successful review petition also takes away a power's minor status (3.A.4).
 
 ### Patterns of harm reports (3.E.5)
 
-A pattern of harm reports can require early independent review without anyone starting or joining a petition. The conditions and review time are set and published before operation, independently of the authority. They reflect the harm, barriers to reporting, and the evidence of related effects. A report is evidence, not a verified finding. Several reports may come from one source; unconfirmed source independence does not erase a report. The public record explains the basis and outcome of review without identifying people. The authority does not control either the assessment or the review. This route does not pause an operation by itself, and does not delay a stop signal. For a non-adopting authority, the framework can publish findings only. No registry alert by itself invokes authority.
+A pattern of harm reports can require early independent review without anyone starting or joining a petition. The conditions and review time are set and published before operation, independently of the authority. The body that would conduct the review confirms that the conditions are attainable before the power operates. They reflect the harm, barriers to reporting, and the evidence of related effects. A report is evidence, not a verified finding. Several reports may come from one source; unconfirmed source independence does not erase a report. The public record explains the basis and outcome of review without identifying people. The authority does not control either the assessment or the review. This route does not pause an operation by itself, and does not delay a stop signal. For a non-adopting authority, the framework can publish findings only. No registry alert by itself invokes authority.
 
 ---
 

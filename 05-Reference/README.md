@@ -35,7 +35,7 @@ Examinations of the framework, made at a particular time. They are evaluations, 
 - **[Core Requirements v1.2: Change Statement](03-Maintainer-Resources/Core-v1.2-Change-Statement.md).** Each change from v1.1 to v1.2 (expression and censorship, 2.D.8 and 2.D.9) and its reason, for the independent check under rule 6.6.
 - **[Core Requirements v1.2.1: Change Statement](03-Maintainer-Resources/Core-v1.2.1-Change-Statement.md).** Review revision, including ecological limits and harm-based remedy.
 - **[Core Requirements v1.2.2: Change Statement](03-Maintainer-Resources/Core-v1.2.2-Change-Statement.md).** Review revision restoring the safeguards proposed in earlier reviews and aligning testing, forms and guidance.
-- **[Core Requirements v1.0.1: Change Statement](03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md).** Corrections to the public v1 (2026-12-23) in 2.A.1, 3.A.7, 3.E.5 and one definition, with one change declared as a possible weakening under rule 6.6.
+- **[Core Requirements v1.0.1: Change Statement](03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md).** Corrections to the public v1 (2026-12-23) in 2.A.1, 3.A.4, 3.A.7, 3.A.10, 3.E.5 and one definition, with two changes declared as possible weakenings under rule 6.6.
 - **[Writing Style](03-Maintainer-Resources/Writing-Style.md).** The voice of the reading material, drawn from BPF Reasoning, and how to use it with an AI assistant.
 
 ## Supporting data — [`04-Supporting-Data/`](04-Supporting-Data/)

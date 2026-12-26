@@ -1,6 +1,6 @@
 # SCBP-09 — Record Quality Standards
 
-*v1 · 2026-12-23 · Published for independent review · Not adopted by anyone*
+*v1.0.1 · 2026-12-26 · Published for independent review · Not adopted by anyone*
 
 *Guidance document. Subordinate to the Core Requirements. Guidance may explain how to meet the Core Requirements; it may never narrow, waive, or reinterpret them (6.1).*
 
@@ -103,7 +103,7 @@ Rules for sound findings:
 
 ### Stop paths in observed records
 
-Record evidence for shared dependencies, elapsed time to cessation, and any harm-based time limit. Separately record the evidence for independent periodic drift review and the pattern-of-reports review conditions. Distinguish a report count, independently corroborated evidence, and eligible petition participation. Missing evidence in an outside record is not proof of non-conformance.
+Record evidence for shared dependencies, elapsed time to cessation, and any harm-based time limit. Separately record the evidence for independent periodic drift review and the pattern-of-reports review conditions, including whether the body that would conduct the review confirmed them. Distinguish a report count, independently corroborated evidence, and eligible petition participation. Missing evidence in an outside record is not proof of non-conformance.
 
 - **There is no minimum number.** Record every real stop path, and what each can actually stop: the `whole_power`, `one_practice`, or `one_case`.
 - **State plainly whether anything can stop the power as a whole.** A whole-power path means a holder independent of the institution can, under current law, halt the power entirely.

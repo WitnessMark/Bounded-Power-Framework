@@ -1,6 +1,6 @@
 # SCBP-06 — Expressing Findings
 
-*v1 · 2026-12-23 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.1 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
 
 **Status:** Guidance. It may never narrow, waive, or reinterpret the Core Requirements (6.1). Where it and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow.
 
@@ -115,9 +115,10 @@ There is no other consequence.
 | Founding assumptions no longer hold, reality exceeds the problem description, or there is no active function | **Ending** | 3.E.4 |
 | Undefined or unjustified thresholds, or materially incomplete harm assessment | Invalid authorization; **stop** if operating | 3.A.5, 5.5 |
 | Authorization or renewal does not meet 3.A.2, including findings on each applicable requirement | Invalid authorization; **stop** if operating | 3.A.2, 5.5 |
-| Required stop path fails | Authorization invalid for the operation; **stop**, timely repair and retest before re-entry; no renewal without that showing | 3.A.7, 3.E.2, 5.5, 5.6 |
+| No clear, tested, working external stop remains | Authorization of the whole power invalid; **stop**; resumes only through re-entry | 3.A.7, 5.5 |
+| Another required stop path fails | Authorization invalid for the operation; **stop**, timely repair and retest before re-entry; no renewal without that showing | 3.A.7, 3.E.2, 5.5, 5.6 |
 | Repeated crossings of the same threshold or confirmed stops for the same cause | No renewal unless independent evidence establishes removal of the cause; earlier stop and ending duties remain | 3.E.2 |
-| Early review reached by the people's path | May narrow, shorten, or end; never lengthens the term; review does not itself pause | 3.E.5 |
+| Early review reached by the people's path, through a petition or a pattern of harm reports | May narrow, shorten, or end; never lengthens the term; review does not itself pause | 3.E.5 |
 | Unauthorized exposure of personal information not promptly notified, repeated within 12 months, or larger than the size set; every exposure if no size set | **Stop** of the operation that exposed it | 3.C.2 |
 | Risk of an irreversible effect | Blocked before it happens | 3.D.2 |
 | Drift or harm | **Rollback** to the last conforming state; if impossible, isolate the effects | 3.D.1 |
