@@ -1,8 +1,8 @@
 # Threshold Definition Handbook
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.0.1 · 2026-12-26 · Published for independent review · Not adopted by anyone*
 
-*Guidance document. Subordinate to the Core Requirements v1. It may explain how to meet them; it may never narrow, waive, or reinterpret them (6.1). Where it differs from the Core Requirements or the Operations Manual (SCBP-03), they govern.*
+*Guidance document. Subordinate to the Core Requirements v1.0.1. It may explain how to meet them; it may never narrow, waive, or reinterpret them (6.1). Where it differs from the Core Requirements or the Operations Manual (SCBP-03), they govern.*
 
 ---
 
@@ -60,27 +60,36 @@ Where a harm cannot be measured directly, the threshold must still be an observa
 
 The time window is required (3.A.5). When you choose it, also decide **(practice)**:
 - **how harm is added up**: per person, per place, or across the whole power;
-- **how harms combine**: whether harm in one category makes another worse, for example an economic loss that also cuts off access to care;
 - **what "material" means**, as a number where possible, wherever a rule or record uses the word.
+
+The assessment of combined harm is required, not practice (3.A.5). It must include harms that make each other worse, for example an economic loss that also cuts off access to care, and harms from other powers whose effects combine with those of this one. No harm may be treated as absent because its parts fall below separate thresholds.
 
 Keep these definitions stable. Loosening any of them is loosening the threshold, which needs re-entry (3.A.5).
 
 ---
 
-## 4. Early warning (practice)
+## 4. Early warning
 
-A threshold is a stop line. Crossing it stops the operation. It is wise to set a lower **early-warning level** as well, so people can act before the stop.
+A threshold is a stop line. Crossing it stops the operation. A warning comes before the stop, while correction can still prevent the harm.
+
+**Required for the slow-harm indicators (3.A.6).** The authorizing body sets and publishes observable **warning conditions** and the **corrective action** for each. At a warning condition:
+
+1. The authority begins the corrective action.
+2. Within the correction window, independent evidence shows that the cause has been removed or the indicator is back within its authorized limits (5.6).
+3. Where correction cannot prevent the harm or the loss of stoppability, the operation concerned pauses before that point.
+
+**For other thresholds (practice).** A lower early-warning level is also useful:
 
 - **Early warning:** distance to the threshold is tracked and published. The manual suggests monthly tracking, with escalation to independent review if it rises for three months (Stage 3).
 - **Threshold:** crossing it stops the operation at once (3.C.2). Restarting needs re-entry.
 
-An early-warning level never replaces or delays the stop.
+A warning condition or early-warning level never replaces or delays a required pause or stop (3.A.6).
 
 ---
 
 ## 5. Slow harm and structural advantage
 
-Rule **3.A.6** requires indicators of harm that builds up slowly, and of the authority's growing advantage over those who could stop, challenge, renew, replace, or exit the power. Persistent growth in them is a harm, even if no single event crosses a threshold.
+Rule **3.A.6** requires indicators of harm that builds up slowly, and of the authority's growing advantage over those who could stop, challenge, renew, replace, or exit the power. Persistent growth in them is a harm, even if no single event crosses a threshold. Each indicator needs warning conditions and corrective action, as section 4 sets out.
 
 Useful indicators **(practice)**:
 - how many independent stop paths exist and who holds them, compared with the start;
@@ -89,7 +98,7 @@ Useful indicators **(practice)**:
 - how much time, cost, or expertise it takes to challenge the power (2.C.2);
 - how hard it would be for a successor to take over (3.A.8, 3.B.7).
 
-Each renewal compares them with their authorized baseline (3.A.6, 3.E.2).
+Each renewal compares them with their authorized baseline (3.A.6, 3.E.2). Persistent growth without correction bars renewal (3.A.6).
 
 ---
 
