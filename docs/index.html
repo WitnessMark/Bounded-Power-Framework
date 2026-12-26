@@ -53,11 +53,24 @@ a:focus { outline: 3px solid var(--focus); outline-offset: 2px; }
 .path span { color: var(--quiet); }
 .path .go { display: block; margin-top: 8px; color: var(--ink); text-decoration: underline; }
 .safety { background: var(--card); border-left: 4px solid var(--ink); padding: 12px 16px; margin: 0 0 16px; }
+.tabs { max-width: 720px; margin: 0 auto; padding: 0 16px; display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.top { background: var(--card); border-bottom: 1px solid var(--line); }
+.tabs a { display: block; padding: 12px 0 9px; text-decoration: none; border-bottom: 3px solid transparent; }
+.tabs a:hover { text-decoration: underline; }
+.tabs a[aria-current] { border-bottom-color: var(--ink); font-weight: 600; }
 footer { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; color: var(--quiet); font-size: 15px; }
 footer p { margin: 0 0 6px; }
 </style>
 </head>
 <body>
+<header class="top">
+  <nav class="tabs" aria-label="Site">
+    <a href="./" aria-current="page">Home</a>
+    <a href="orientation/">Orientation</a>
+    <a href="witness-report/">Witness report</a>
+    <a href="https://github.com/WitnessMark/Bounded-Power-Framework">Full framework</a>
+  </nav>
+</header>
 <main>
   <svg class="mark" width="56" height="56" viewBox="0 0 512 512" aria-hidden="true">
     <circle cx="256" cy="256" r="122" fill="none" stroke="currentColor" stroke-width="16"/>
@@ -80,7 +93,7 @@ footer p { margin: 0 0 6px; }
   <p>The Core Requirements are a proposed set of 101 rules describing how a power can be built so that it stays small enough to stop, its harms can be interrupted, and its mistakes can be corrected. They are offered as guidance for designing and reviewing authority in the future, not as verdicts on any institution today.</p>
   <p>One aspect of the BPF gathers public information about who holds a power over people, what rule grants it, when it ends, and who can review it, and puts it in one sourced record. Readers can then judge for themselves whether the arrangement is fair.</p>
 
-  <p class="status">v1, published for independent review. No institution or government has adopted it.</p>
+  <p class="status">v1, published for independent review. No institution or government has adopted it. The Core Requirements were corrected in v1.0.1 on 2026-12-26; the <a href="https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/05-Reference/03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md">change statement</a> lists each change.</p>
 
   <h2>Three ways in</h2>
   <div class="paths">
