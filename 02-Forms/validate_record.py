@@ -662,7 +662,7 @@ def check_required_tables(pid, sec, fd, r):
 HARM_CATEGORIES = ("bodily", "psychological", "economic", "ecological", "informational",
                    "communicative", "agency", "generational", "non_participant")
 ECO_TESTS = ("Affected system and condition", "Own contribution", "Combined contributions",
-             "Reversible damage and repair", "Safe handling and disposal", "Animal welfare", "Irreversible boundary", "Authorization and limits",
+             "Reversible damage and repair", "Safe handling and disposal", "Animal welfare", "Animal testing", "Irreversible boundary", "Authorization and limits",
              "Warning and stop paths", "Changed conditions and exceptions")
 ECO_FINDINGS = ("conforming", "not_conforming", "not_demonstrated", "not_applicable")
 
@@ -735,7 +735,7 @@ def check_safeguard_schedules(pid, sec, fd, r, minor_claim=False):
             r.err(f"{pid}: B6a absent evidence or duty cannot be conforming without explanation")
     for group, labels in groups.items():
         if sorted(labels) != sorted(ECO_TESTS):
-            r.err(f"{pid}: B6a {group} must include each of the ten ecological tests exactly once")
+            r.err(f"{pid}: B6a {group} must include each of the eleven ecological tests exactly once")
     if es:
         fs = {row[3] for row in es}
         summary = ("no" if "not_conforming" in fs else

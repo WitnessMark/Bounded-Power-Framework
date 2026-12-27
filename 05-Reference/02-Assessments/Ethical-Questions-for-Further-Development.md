@@ -65,7 +65,7 @@ The proposed 2.A.1 therefore asks independently about the welfare of individual 
 
 In pest management, preventing entry, exposure or infestation, and using an effective non-harmful method where one exists, avoids a choice between harm to people and harm to animals. Where a harmful intervention is claimed to be necessary, the burden is on the power to show why, and to establish independent limits and actual stop paths. The same analysis applies to an institution's own operations, what it buys, funds or permits.
 
-The broader question is whether the framework should prohibit all harmful animal experimentation, including where no currently effective non-animal alternative has been established, or set a time-bounded transition toward that prohibition. The proposed minimum neither establishes a general permission for testing nor establishes a categorical ban. A future review should examine research, animal husbandry, pest management and protective interventions together, including how to prevent displacement of harm to other jurisdictions and what alternative capacity could be built over the implementation horizon.
+The framework chooses to prohibit animal testing. It does not permit testing in return for anticipated benefits, even where a currently effective alternative has not been established. The prohibition applies to the power that performs the test and to powers that authorize, commission, procure, finance or require it. A test cannot be moved to a different institution or jurisdiction to avoid the rule. The individual-welfare duty is separate: it does not establish a balancing test for permitting animal testing. Veterinary care solely for the animal and genuine noninterventional observation remain distinct. The questions for future implementation concern alternative capacity, safe care on cessation, and prevention of displacement, not whether testing is permitted.
 
 ## Leaving without ceasing to be a person
 
@@ -88,7 +88,7 @@ Common rules do not require common administration, consolidated records, global 
 - Can children and other dependent people use protections without becoming dependent on a second, unchecked authority?
 - Can an authority's incentives be separated from a person's exercise of rights, without shifting adjudication or protective work to an unavailable service?
 - Can confinement be ended when the need ends, without allowing prediction-based detention or making a victim responsible for monitoring it?
-- Which additional protections should be specified for animals, including a potential prohibition of harmful experimentation, and how would the transition be evidenced?
+- How can animal testing be ended without shifting it elsewhere, what alternative capacity is needed, and how should safe care for animals and additional welfare protections be evidenced?
 - Can a person live with fewer institutional dependencies while retaining care, rights, obligations owed to others and a practical route to return?
 
 These questions are not a separate list of requirements. They are a record of what the framework has yet to settle and where the next implementation tests should be directed.

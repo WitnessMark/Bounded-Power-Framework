@@ -25,7 +25,38 @@ def continuing_custody(*, maximum_elapsed, necessity, timely_review, less_restri
     return "shown_for_tested_duty"
 
 
+def testing_finding(*, test_confirmed, implicated_role, genuine_care=False):
+    # Stipulated independently established scope, not an inference from labels.
+    # Genuine care does not clear an independently confirmed test.
+    if test_confirmed is True and implicated_role in {
+        "conduct", "authorize", "commission", "procure", "finance", "require"
+    }:
+        return "not_conforming"
+    if test_confirmed is None:
+        return "not_demonstrated"
+    if test_confirmed is False and genuine_care:
+        return "not_applicable"
+    return "not_demonstrated"
+
+
 class EthicalCases(unittest.TestCase):
+    def test_testing_prohibition_covers_indirect_roles(self):
+        for role in ("conduct", "authorize", "commission", "procure", "finance", "require"):
+            self.assertEqual(testing_finding(test_confirmed=True, implicated_role=role),
+                             "not_conforming")
+
+    def test_care_label_does_not_override_confirmed_test(self):
+        self.assertEqual(testing_finding(test_confirmed=True, implicated_role="conduct",
+                                         genuine_care=True), "not_conforming")
+
+    def test_genuine_care_not_testing(self):
+        self.assertEqual(testing_finding(test_confirmed=False, implicated_role="conduct",
+                                         genuine_care=True), "not_applicable")
+
+    def test_uncertain_testing_not_certified(self):
+        self.assertEqual(testing_finding(test_confirmed=None, implicated_role="finance"),
+                         "not_demonstrated")
+
     def test_trial_waiver_incentive(self):
         self.assertEqual(rights_difference(conditioned=True, independent_facts=True),
                          "not_conforming")
@@ -79,6 +110,10 @@ class EthicalCases(unittest.TestCase):
             "ordinary family life",
             "not a caregiver's poverty, beliefs or status alone",
             "no ecosystem or species threshold is at risk",
+            "No authority may conduct, authorize, commission, procure, finance or require animal testing",
+            "absence of an alternative",
+            "Neither may be used to disguise testing",
+            "no testing may continue",
         ):
             with self.subTest(fragment=fragment):
                 self.assertTrue(fragment in text, f"Missing expected text: {fragment}")
@@ -89,7 +124,7 @@ class EthicalCases(unittest.TestCase):
             for fragment in ("guardian consent", "private independent help",
                              "30 days", "actual offers and outcomes", "waiver of trial",
                              "condition care, standing", "loss of personhood", "Animal welfare",
-                             "non-animal methods"):
+                             "non-animal methods", "Animal testing", "new animal testing", "legal requirement"):
                 with self.subTest(filename=filename, fragment=fragment):
                     self.assertTrue(fragment in text, f"Missing expected text: {fragment}")
 
@@ -97,7 +132,7 @@ class EthicalCases(unittest.TestCase):
         sources = [ROOT / "02-Forms" / name for name in ("bundle-core.md", "review-core.md")]
         for path in sources:
             text = path.read_text().lower()
-            for fragment in ("animal welfare", "children", "waiver", "necessity", "exit"):
+            for fragment in ("animal welfare", "animal testing", "children", "waiver", "necessity", "exit"):
                 with self.subTest(filename=path.name, fragment=fragment):
                     self.assertTrue(fragment in text, f"Missing expected text: {fragment}")
 
