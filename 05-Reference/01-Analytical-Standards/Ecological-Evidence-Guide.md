@@ -26,6 +26,12 @@ A protected reserve, return deposit, disposal cost included in a transaction or 
 
 For an observed power, record known failure separately from missing evidence. Where the test is inapplicable, state the evidence supporting that finding. Payment does not permit irreversible harm. If a stop would itself breach the ecological Floor, test the separately lawful minimum protective function under 3.A.9 and 3.C.5, including the case where both independent controllers fail (3.C.8).
 
+## Individual animal welfare
+
+An activity can harm animals without measurably affecting the population or the living system. Record that harm separately in B6a. A research protocol or pest-control program needs independent evidence of its lawful necessary purpose, the animals affected, severity and duration, available non-animal or non-harmful approaches, and the least harmful effective means. For pest management, record preventive measures and alternatives. Cost or convenience does not establish necessity. Review independently set limits and evidence of actual monitoring, correction and cessation. A claim of a healthy population does not resolve suffering of individual animals. No authority to use force, confine people or cross an ecological threshold follows from this duty.
+
+Where a pathway affects individual animals but poses no evidenced ecosystem risk, give separate supported reasons for the inapplicability of each other ecological test. Do not use one blanket inapplicability assertion. The proposed rule is a minimum; a broader prohibition of harmful experimentation remains a question for further development.
+
 ## Observed records and findings
 
 A diagnostic record about a non-adopter uses B6a to record the separate findings. B6 records their combined result. A not-conforming finding needs affirmative evidence that a duty is not met; not-demonstrated records unresolved evidence. Record operator self-monitoring as a sourced statement, not independently replicated evidence. An adopter bears the proof duty; an outsider unable to locate evidence does not establish absence or violation. Known failure takes precedence over unresolved items in B6 and B4 Floors. Conformance needs evidence of every applicable duty.

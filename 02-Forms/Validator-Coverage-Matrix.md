@@ -137,7 +137,7 @@ The synthetic audit-hardening and adversarial-lifecycle tests exercise these bou
 ## Focused safeguard schedules (v1.0.2)
 
 - B4a requires every harm category, evidence columns, valid classification, evidence tags for non-unknown classification and no explicitly unknown low-harm dimension. A minor claim needs low or reasoned not_applicable for every category/pathway. The checker never establishes an independent classification.
-- B6a requires an exact nine-test group per pathway, including safe handling and disposal, sources/reasons for determinate findings and B6/B4 consistency. Known failure outranks unknown; unresolved ecological evidence cannot certify the Floors. No scientific verification.
+- B6a requires an exact ten-test group per pathway, including safe handling and disposal and animal welfare, sources/reasons for determinate findings and B6/B4 consistency. Known failure outranks unknown; unresolved ecological evidence cannot certify the Floors. No scientific verification.
 - B9a requires event status, source for determinate events and separate pattern/required and actual response fields; does not verify causal responsibility, occurrence, structural failure or actual correction.
 - Part E requires readiness and severity/ecology/recurrence fields, but nonempty text is not proof of readiness.
 - Versioned Stop Trigger Records require signal kind, benchmark consequence, labelled severity and recurrence, signal history and factual/clock record. Actual continued operation despite required stop is allowed and flagged; no metadata proves a breach or actual cessation.
@@ -149,3 +149,5 @@ B8 and the existing authorization and stop-path fields ask for evidence of the s
 ## Failed control and lifecycle disposal evidence
 
 The B5, B10, Part E and Stop Trigger Record prompts ask for lawful means, failed-control and succession evidence, actual effects, unresolved risk and independently recorded disposition under 3.A.3, 3.A.7, 3.A.9, 3.C.5 and 3.C.8. No field implies actual enforcement or continuity. In B6a, the distinct safe handling and disposal test must be present; negative or unknown findings affect the ecological summary. The checker cannot verify the funding's independence, adequacy, actual disposal, actual cessation or the existence of a lawful capable successor.
+
+The child, exit, procedural-rights and continued-confinement questions in B6 require substantive independent human review. An identical filled table or passing checker does not establish a voluntary plea, child access to support, a necessary restraint or actual release. The separate animal welfare test is checked for presence and B6/B4 finding consistency, not for the truth of evidence.
