@@ -52,6 +52,7 @@ jobs:
           python 02-Forms/tests/test_hostile_control.py
           python 02-Forms/tests/test_foundational_alignment.py
           python 02-Forms/tests/test_approved_design.py
+          python 02-Forms/tests/test_ethical_safeguards.py
 
       - name: Test reproducible example aggregation
         run: |

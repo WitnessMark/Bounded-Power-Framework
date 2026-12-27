@@ -23,11 +23,11 @@ class SafeguardSchedules(h.AuditHardening):
             "| bodily | pathway | severe | other contributors | serious | no source |"), "assessed classification needs evidence")
 
     def test_missing_ecology_group_test(self):
-        self.assert_error(re.sub(r"^\| E1 \| Own contribution \|.*\n", "", self.auth(), flags=re.M), "nine ecological tests exactly once")
+        self.assert_error(re.sub(r"^\| E1 \| Own contribution \|.*\n", "", self.auth(), flags=re.M), "eleven ecological tests exactly once")
 
     def test_duplicate_ecology_test(self):
         row = "| E1 | Own contribution | UNKNOWN | not_demonstrated | UNKNOWN |"
-        self.assert_error(self.auth().replace(row, row+"\n"+row), "nine ecological tests exactly once")
+        self.assert_error(self.auth().replace(row, row+"\n"+row), "eleven ecological tests exactly once")
 
     def test_unknown_ecology_cannot_conform(self):
         row = "| E1 | Own contribution | UNKNOWN | not_demonstrated | UNKNOWN |"
@@ -41,7 +41,7 @@ class SafeguardSchedules(h.AuditHardening):
 
     def test_disposal_test_cannot_be_omitted(self):
         self.assert_error(re.sub(r"^\| E1 \| Safe handling and disposal \|.*\n", "", self.auth(), flags=re.M),
-                          "nine ecological tests exactly once")
+                          "eleven ecological tests exactly once")
 
     def test_disposal_failure_must_drive_floor_summary(self):
         row = "| E1 | Safe handling and disposal | UNKNOWN | not_demonstrated | UNKNOWN |"
@@ -52,6 +52,31 @@ class SafeguardSchedules(h.AuditHardening):
 
     def test_unverified_disposal_is_not_conforming(self):
         row = "| E1 | Safe handling and disposal | UNKNOWN | not_demonstrated | UNKNOWN |"
+        self.assert_error(self.auth().replace(row, row.replace("not_demonstrated", "conforming").replace(
+            "conforming | UNKNOWN", "conforming | [S1]")), "unknown evidence cannot support conforming")
+
+    def test_animal_test_cannot_be_omitted(self):
+        self.assert_error(re.sub(r"^\| E1 \| Animal welfare \|.*\n", "", self.auth(), flags=re.M),
+                          "eleven ecological tests exactly once")
+
+    def test_animal_failure_separate_from_unknown_ecological_boundary(self):
+        row = "| E1 | Animal welfare | UNKNOWN | not_demonstrated | UNKNOWN |"
+        t = self.auth().replace(row, "| E1 | Animal welfare | Verified avoidable suffering [S1] | not_conforming | [S1] |")
+        self.assert_error(t, "B6 ecological summary must be no")
+        self.assert_error(t, "known ecological nonconformance cannot be hidden")
+
+    def test_animal_testing_test_cannot_be_omitted(self):
+        self.assert_error(re.sub(r"^\| E1 \| Animal testing \|.*\n", "", self.auth(), flags=re.M),
+                          "eleven ecological tests exactly once")
+
+    def test_confirmed_testing_cannot_be_hidden_by_other_ecological_unknowns(self):
+        row = "| E1 | Animal testing | UNKNOWN | not_demonstrated | UNKNOWN |"
+        t = self.auth().replace(row, "| E1 | Animal testing | Verified testing contractor [S1] | not_conforming | [S1] |")
+        self.assert_error(t, "B6 ecological summary must be no")
+        self.assert_error(t, "known ecological nonconformance cannot be hidden")
+
+    def test_unknown_animal_testing_cannot_conform(self):
+        row = "| E1 | Animal testing | UNKNOWN | not_demonstrated | UNKNOWN |"
         self.assert_error(self.auth().replace(row, row.replace("not_demonstrated", "conforming").replace(
             "conforming | UNKNOWN", "conforming | [S1]")), "unknown evidence cannot support conforming")
 

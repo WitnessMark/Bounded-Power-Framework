@@ -22,7 +22,13 @@ No. v1 is a draft published for independent review. For an institution that has 
 
 ## Does it need governments to adopt it?
 
-No. It can be read, tested, criticized and applied in part or in full. Anyone may compare an institution with the Core Requirements without the institution's cooperation.
+No. Anyone may read, test, criticize or compare an institution with the Core Requirements without the institution's cooperation. An institution may use them for design before adopting them. Formal adoption binds the adopting authority to the Core as a whole (7.1); examination or selective use alone is not adoption.
+
+## What would widespread adoption change?
+
+A person would not need to learn a different way to find out what a power is permitted to do at every school, employer, utility or public office. A new institution could use the same vocabulary, record form and minimum protections. Onboarding, staff training, independent review and transfer of an essential function could build on practices people already know.
+
+These benefits can grow with adoption. They do not depend on all institutions adopting at once, or on a common controller or database. Every power would still need its own authorization, independent oversight and stop path. This is a shared standard for independent powers, not a single authority.
 
 ## Why do most records say nothing can stop a power?
 

@@ -14,6 +14,8 @@ This is where independent reviews of v1 belong.
 
 - [Three Development Decisions (2026-12-26)](Approved-Design-Decisions-2026-12-26.md): records the maintainer-approved development changes for ecological continuity, safe handling and disposal, and failed independent control.
 
+- [Ethical Questions for Further Development](Ethical-Questions-for-Further-Development.md): child protections, conscience, trial penalty, restorative response, animal welfare and exit; proposed safeguards and remaining choices. Not binding or independent.
+
 ## Adding a review
 
 A review should state the version it examined (for example, Core Requirements v1), its date, and who carried it out, by role or organization. It should say whether the reviewer is independent of the project under the Core Requirements' definition of Independent. Reviews are added as new files. An earlier review is never edited to match a later version of the framework.

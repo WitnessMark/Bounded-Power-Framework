@@ -55,6 +55,10 @@ A specific activity carried out under a power.
 ### Minor power (3.A.4)
 A power that meets every condition of 3.A.4: no force or confinement; no effect lasting beyond 30 days or resisting ordinary reversal; low-cost substitutes available (or it only allocates a voluntary benefit); spending below a set limit; no confirmed stop, Floor finding, successful review petition, or pattern review decided against it; and an independent finding of low harm. Low harm alone does not make a power minor. Minor powers get a lighter process. The Floors and stop paths still apply in full. Remedy readiness and financial assurance follow the harm the power can cause; a minor power found not capable of serious harm may meet them with a named outside complaint route and ordinary liability insurance (3.A.10). A power loses minor status automatically when any condition fails.
 
+### Child
+
+A person under 18 years of age. A minimum protection, not a finding of incapacity (Definitions; 2.1). Children hold the Floors in their own right.
+
 ### Person
 A natural human being. The Floors protect persons and living systems. An organization may invoke due process (2.D.5) for its own property and legal standing, but no other Floor.
 

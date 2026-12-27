@@ -111,3 +111,15 @@ All numbered Core rules are listed, retaining the prior crosswalk as the startin
 ## Cross-cutting record integrity
 
 Test duplicate YAML keys and source IDs, missing verification, malformed table rows, withheld coordinates, unknown edition identities, authorization completeness, trigger/adoption consistency and witness links. The checker cannot verify the truth of an assertion, actual adoption, independence, source accuracy or a physical stop. Those decisions remain human evidence judgments. No existing version is restamped.
+
+
+## Ethical safeguards under the development proposal
+
+| Core | Record and workflow | Independent substantive review |
+|---|---|---|
+| Definitions; 2.1, 2.C.1–3, 2.D.3, 2.D.5, 2.D.9, 3.D.2 | B4a vulnerability; B6 child protections, confinement, due process, expression and exit; B10 independent route | Child's actual access, views, care, privacy, placement evidence and absence of guardian waiver; age alone is not incapacity. |
+| 2.D.3(c), 2.D.5 | B6 Confinement and Due process; bundles; Testing Protocol R28–29 | Compare offers, charging and outcomes, review fact-based necessity, independence, actual release, and no rights-conditioned penalty or reward. |
+| 2.C.3 | B6 Agency; R31 | No loss of personhood or essentials, safe return routes, existing lawful obligations and dependent care preserved. |
+| 2.A.1 | B6a separate Animal welfare and Animal testing tests; R32–35; both bundle prompts | Independent evidence of welfare duties and separately the categorical testing prohibition, including commissioning, procurement, funding, approval conditions and actual cessation and safe care. Separate from ecosystem risk. |
+
+The checker verifies structure and ecological summary consistency, not any of these substantive claims. See [Ethical Questions for Further Development](../02-Assessments/Ethical-Questions-for-Further-Development.md).

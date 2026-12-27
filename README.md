@@ -21,6 +21,14 @@ Power tends to grow when it is left unattended. A structure that could have been
 
 The [historical data](05-Reference/04-Supporting-Data/README.md) informed [BPF Reasoning](00-Reading/3-Understand-the-Framework/BPF-Reasoning.md), which explains the design. The [Core Requirements](01-Framework/SCBP-04-Core-Requirements.md) state the proposed binding conditions. The Power Evaluation and its supporting documents derive their questions and evidence requirements from the Core. The Reasoning and the forms do not independently grant authority.
 
+## A common standard, not a common authority
+
+A person who moves from one institution to another often has to learn its rules, vocabulary and routes of challenge again. Widespread adoption would make the questions familiar: what a power may do, when it ends, who can stop it, and how to report harm. A worker entering a new workplace, a child entering a school, or a household connecting to a utility could find these answers in a record of the same form. Institutions could reuse training, evidence practices and procedures for handover and review.
+
+The more independently held powers use the same minimum protections, the less each person must learn a new system just to use them. An institution need not wait for another to adopt. Common standards do not combine powers, authorize data sharing, create a central controller, or allow one institution to rely on another's authorization. Each power must still justify itself independently at the smallest capable scale.
+
+These are potential benefits of adoption, not protections created by publication or by completing a record.
+
 ## Three ways in
 
 1. **[Something happened to me](00-Reading/00-Start-Here.md#1-something-happened-to-me):** putting on record what an institution did.
