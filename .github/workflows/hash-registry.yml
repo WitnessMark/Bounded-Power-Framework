@@ -27,6 +27,8 @@ on:
       - '02-Forms/**'
       - '03-Examples/**'
       - '04-Registry/**'
+      - '05-Reference/**'
+      - '!05-Reference/03-Maintainer-Resources/00-SCBP-Hash-Registry.txt'
       - 'docs/**'
       - '.github/workflows/hash-registry.yml'
   # A bundle rebuilt by the "Build AI Bundle" workflow is committed by a bot, and bot
@@ -63,8 +65,8 @@ jobs:
             echo "A fingerprint shows whether a file's contents match the recorded version. It does not show whether that version was authorized or is in effect (rule 6.6)."
             echo "This file is regenerated automatically; its commit history dates each entry."
             echo
-            git ls-files -- '*.md' 'LICENSE*' '00-Reading' '01-Framework' '02-Forms' '03-Examples' '04-Registry' 'docs' \
-              | grep -v -e '^05-Reference/' \
+            git ls-files -- '*.md' 'LICENSE*' '00-Reading' '01-Framework' '02-Forms' '03-Examples' '04-Registry' '05-Reference' 'docs' \
+              | grep -v -x -e '05-Reference/03-Maintainer-Resources/00-SCBP-Hash-Registry.txt' \
               | LC_ALL=C sort -u \
               | while IFS= read -r f; do sha256sum -- "$f"; done
           } > "$out"

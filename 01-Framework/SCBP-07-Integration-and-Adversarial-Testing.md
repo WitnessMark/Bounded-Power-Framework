@@ -123,3 +123,7 @@ Use the evidence ladder in [SCBP-05, Check 7b](SCBP-05-Testing-Protocol.md#check
 For an adopting authority, missing tests have consequences under the Core Requirements:
 - A power without a clear, tested, working external stop loses its whole authorization. If another required stop path fails, the operation that depends on it loses its authorization (3.A.7, 5.5).
 - Renewal evidence without the drift review is incomplete, and incomplete evidence means no renewal (3.E.2).
+
+## Focused development cases
+
+Testing-protocol R18–R24 exercise low-harm relief under rare severe outcomes; combined harm across independent powers; reversible ecological damage with unknown irreversible boundaries; simultaneous operator and oversight failure with protected minimum; confirmed recurrence after claimed correction; duplicate reports versus corroboration; actual operation continuing despite required stop. Inspect independently available evidence of actual effects, not only prescribed outcomes. Synthetic tests do not prove operational implementation or independent 6.6 review.

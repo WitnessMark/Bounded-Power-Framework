@@ -288,3 +288,7 @@ Reports can be misused. A coordinated campaign could try to bury a checking body
 ---
 
 *SCBP-08 — Witness Reports and Stop Signals — guidance under the Core Requirements*
+
+### Recurring harm versus reports (proposed v1.0.2)
+
+The optional Stop Trigger Record is made by the receiver, not the witness. Distinguish detected defined crossing, reported defined condition, uncovered pathway, repeated disproved facts and actual observed operation, independent evidence, clocks and verified cessation. A non-adopter record is diagnostic. Independently established recurring Floor breaches and harmful protective failures require 3.D.5's response; when the same harmful cause recurs after claimed correction, pause until independently demonstrated removal. A count of reports is not independent proof of occurrence, relationship or cause. Use B9a for distinct incidents, correction evidence and privacy-safe links; keep the separate pattern review route. No reporting burden or new authority follows.

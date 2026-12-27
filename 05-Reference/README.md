@@ -13,6 +13,7 @@ If you are new, start with [Start Here](../00-Reading/00-Start-Here.md) and [Wha
 The [Stop-Path and Protections Reference](01-Analytical-Standards/Stop-Path-Protections-Reference.md): a longer list of the ways people can try to stop or challenge an authority's action. It supports the plain-language guide [What You Can Do](../00-Reading/1-Something-Happened/What-You-Can-Do.md). It is not legal advice.
 
 Deeper guides that add examples and common mistakes to the Operations Manual. The manual is the procedure; these are reference:
+- [Oversight Formation Guide](01-Analytical-Standards/Oversight-Formation-Guide.md): evidence, formation models, independent challenge and contested formation (3.A.3).
 - [Visibility Sufficiency Standard](01-Analytical-Standards/Visibility-Sufficiency-Standard.md): what "knowable to those affected" means (3.B.9).
 - [Threshold Definition Handbook](01-Analytical-Standards/Threshold-Definition-Handbook.md): writing a threshold with all five parts (3.A.5).
 - [Renewal Evidence Standard](01-Analytical-Standards/Renewal-Evidence-Standard.md): what evidence a renewal needs (3.E.2, 3.E.3).
@@ -21,15 +22,17 @@ Deeper guides that add examples and common mistakes to the Operations Manual. Th
 
 ## Assessments — [`02-Assessments/`](02-Assessments/)
 
-Examinations of the framework, made at a particular time. They are evaluations, not requirements. This is where independent reviews of v1 belong. It starts with [Standing Positions](02-Assessments/Standing-Positions.md), which says which choices are deliberate and which questions are open, and a short answer to the strongest objection to the framework: that it is circular. The [Adversarial Desk Review](02-Assessments/Outstanding-Considerations-2026-12-22.md) examines remaining questions about independent oversight, essential functions, cumulative harm and usable protections.
+Examinations of the framework, made at a particular time. They are evaluations, not requirements. This is where independent reviews of v1 belong. It starts with [Standing Positions](02-Assessments/Standing-Positions.md), which says which choices are deliberate and which questions are open, and a short answer to the strongest objection to the framework: that it is circular. The [implementation audit](02-Assessments/Implementation-Audit-2026-12-26.md) records the validation corrections. The [end-to-end fictional adversarial operational audit](02-Assessments/Adversarial-Operational-Audit-2026-12-26.md) separates loss of authorization from actual cessation. The [Adversarial Desk Review](02-Assessments/Outstanding-Considerations-2026-12-22.md) examines remaining questions about independent oversight, essential functions, cumulative harm and usable protections.
 
 ## Maintainer resources
 
 - **[v1 release baseline](03-Maintainer-Resources/V1-Release-Baseline.md).** The public review edition, exact development source, version mapping and preserved record provenance. — [`03-Maintainer-Resources/`](03-Maintainer-Resources/)
 
-- **Hash registry.** A SHA-256 fingerprint of every published file outside this `05-Reference/` folder, kept current automatically (Core Requirements 6.5). Check any file with `sha256sum FILE`. A file that differs from its registered fingerprint is not an official version. A matching fingerprint shows only that the file's contents match the recorded version. It does not show that the version was authorized or is in effect; that is governed by 6.5–6.6. The registry file is created by the repository workflow on first publication; until then, no fingerprints are recorded.
+- **Hash registry.** A SHA-256 fingerprint of published files, including this reference folder but excluding the hash registry itself (which cannot hash its own final contents), kept current automatically (Core Requirements 6.5). Check any file with `sha256sum FILE`. A file that differs from its registered fingerprint is not an official version. A matching fingerprint shows only that the file's contents match the recorded version. It does not show that the version was authorized or is in effect; that is governed by 6.5–6.6. The registry file is created by the repository workflow on first publication; until then, no fingerprints are recorded.
 - **[Canonical Text Standard](03-Maintainer-Resources/Canonical-Text-Standard.md).** The file format rules that keep fingerprints stable.
 - **[Findability](03-Maintainer-Resources/Findability.md).** How the project stays discoverable and checkable without constant promotion or the maintainer's presence.
+- **[Current implementation crosswalk](03-Maintainer-Resources/Current-Implementation-Crosswalk.md).** Development v1.0.2 traceability baseline, including machine and human responsibility.
+- **[Core v1.0.2 Change Statement](03-Maintainer-Resources/Core-v1.0.2-Change-Statement.md).** Proposed oversight formation and implementation corrections.
 - **[Core, Form and Bundle Crosswalk](03-Maintainer-Resources/Core-Form-Bundle-Crosswalk.md).** Where each Core Requirement is captured in the registration form and the AI Registration Bundle, and what was missing before form and bundle v1.3.
 - **[Core Requirements v1.1: Change Statement](03-Maintainer-Resources/Core-v1.1-Change-Statement.md).** Each change from v1 to v1.1, its reason, and where every v1 protection now sits, for the independent check under rule 6.6.
 - **[Core Requirements v1.2: Change Statement](03-Maintainer-Resources/Core-v1.2-Change-Statement.md).** Each change from v1.1 to v1.2 (expression and censorship, 2.D.8 and 2.D.9) and its reason, for the independent check under rule 6.6.
@@ -57,3 +60,6 @@ Images used by the repository.
 - **No records of real institutions.** v1 holds only worked examples ([03-Examples](../03-Examples/)) and BPF's own record ([04-Registry](../04-Registry/)).
 - **No registry operating rules or submission process.** v1 has no place to submit records or reports.
 - **No checker or builder.** They live with the forms in [02-Forms](../02-Forms/). What the checker can and cannot check is set out in the [Validator Coverage Matrix](../02-Forms/Validator-Coverage-Matrix.md).
+
+- [Ecological Evidence Guide](01-Analytical-Standards/Ecological-Evidence-Guide.md) — condition, measured contributions, repair, thresholds and independently verified stop per living system.
+- [Recurring Harm and Combined Effects Evidence Guide](01-Analytical-Standards/Recurring-Harm-Evidence-Guide.md) — distinct events, recurrence, combined power contributions and actual correction.

@@ -1,6 +1,6 @@
 # SCBP-05 — Testing Protocol
 
-*v1.0.1 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.2 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
 
 **Status:** Guidance. It explains how to check a power against the Core Requirements. It may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this protocol and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow. Items marked (practice) are not requirements.
 
@@ -178,6 +178,10 @@ Can an independent reviewer get the information needed to evaluate scope, effect
 - **Adopting authority:** if independent evaluation can't be done, the power is non-compliant, and restricting evaluation is a violation (5.1).
 - **Non-adopting authority:** refused access supports `not_demonstrated`, unless independent evidence shows a violation.
 
+### Check 9b — Was independent oversight established? (3.A.3)
+
+Inspect the founding instrument, affected-group map, evidence of meaningful participation, rules published before selection, independence from supervised powers, conflict decisions, replacement rules, independent challenge, and privacy-safe public record. Trace actual control of appointments, removal, funding, procedure, and challenge, not merely the nominal appointing body. Test a contested selection, an unrepresented affected group, and a conflict that removes a member during the term. Test whether the substitute is independent and ready before the function is needed. No demonstrated formation means no established oversight function; an adopter cannot operate through the gap, subject to 3.C.5. An observed record distinguishes absent evidence (not demonstrated) from evidenced violation (not conforming).
+
 ### Check 10 — Is renewal justified?
 
 *Rules: 3.E.1–3.E.3; 7.7. Procedure: Stage 5.*
@@ -202,7 +206,7 @@ Where the evidence is unclear, take the narrower reading of the power's scope (1
 
 *Rules: Interpretation; 2.A.1; 3.A.5, 3.A.6, 3.A.11, 3.A.12; 3.C.2; 5.6; 7.4. Record: harm thresholds, authorization.*
 
-For each foreseeable harm, including failure of a protective function, inspect its assessment, threshold and evidence. Check the observable condition, data source, detection method, independent verification, and accumulation window. Test thresholds against the effect of delay, small repeated breaches, non-participants, and downstream spread. Account for contributions to shared ecological systems under 2.A.1 and for harms that compound each other across categories or powers. Test whether warning conditions require correction soon enough and whether independent evidence shows it was completed (3.A.5, 3.A.6). A limit that permits a Floor violation is not a valid threshold.
+For each foreseeable harm, including failure of a protective function, inspect its assessment, threshold and evidence. Check the observable condition, data source, detection method, independent verification, and accumulation window. Test thresholds against the effect of delay, small repeated breaches, non-participants, and downstream spread. Account for contributions to shared ecological systems under 2.A.1 and for harms that compound each other across categories or powers, even across institutions and jurisdictions. Inspect B4a pathway, affected group/system, severity, distribution, reversal, uncertainty, independent classification and combined accounting, including absence of material evidence. Low-harm relief requires affirmative evidence of every applicable pathway plus the 3.A.4 structural conditions; significant but rare outcomes and unresolved risks do not qualify. Test a short-lived action whose combined effect is severe. Do not redefine the narrow force, medical or confinement exceptions. Test whether warning conditions require correction soon enough and whether independent evidence shows it was completed (3.A.5, 3.A.6). A limit that permits a Floor violation is not a valid threshold.
 
 For the petition threshold under 3.E.5, check who set it, its published reasons and counting method, and whether the body that would conduct the review confirmed before operation that it is attainable. For the separate pattern-of-reports review, check the published conditions, the same confirmation of them, who was named to assess the reports and declare a review due, that assessor's independence of the authority, evidence of related harm, review deadline and public disposition. Reports without verified distinct sources remain evidence. A report count alone is not a finding or a petition threshold.
 
@@ -224,7 +228,7 @@ Sample acquisition, purpose, retention, deletion, independent accountability cus
 
 *Rules: Part II, 1.6, 3.C.5, 3.D.2, 3.D.5. Record: floors, maximum term, ending plan.*
 
-Use the full Floor checklist (B6 and data rows), including effects on non-participants and future generations. A declared emergency never waives a Floor. For an essential service, test the controlled minimum function on expiry or stop, including an authorized successor and the limits of 3.C.5. Trace irreversible effects to prevention or the narrow containment exception in 3.D.2. Do not treat repeated Floor violations as separate isolated incidents.
+Use the full Floor checklist (B6 and data rows), including effects on non-participants and future generations. A declared emergency never waives a Floor. For an essential service, test the controlled minimum function on expiry or stop, including an authorized successor and the limits of 3.C.5. Before authorization, require the demonstrated independent alternate, ready substitute, access, legal authority, resources and representative fault test of 3.A.9. Test loss of both operator and primary oversight, and shared failures; verify essential minimum without continued harmful operation. Inspect all eight B6a tests per pathway, including actual monitoring, reversible repair deadlines/outcomes, combined contributions, separately identified irreversible boundary and regulatory/operational thresholds, and changed conditions. A known repair failure is not masked by an unknown boundary. Trace irreversible effects to prevention or the narrow containment exception in 3.D.2. Do not treat repeated Floor violations as separate isolated incidents. B9a must distinguish distinct incidents, source status, combined causal relationships, correction deadlines, actual correction evidence and recurrence. Check independently evidenced recurrence after a claimed correction: pause implicated operation until removal demonstrated, defined crossing stops, missed correction ends, no renewal on promises. Pattern review of reports alone does not establish any of these facts.
 
 ---
 
@@ -258,7 +262,7 @@ These fictional cases are limited tests of particular requirements, not complete
 | T12: Independently assessed reports meet the published pattern conditions during a term. No one joins a petition; several reports are duplicates or cannot be verified as distinct. | Early review required under 3.E.5 within its published time limit, before a different independent authorizing body. Record the evidentiary basis; no inference of distinct participants or proven harm, no automatic pause or dismissal of reports. Outside findings do not compel a non-adopter. |
 | T13: A demonstrated minor power fails a stop-path dependency or cessation-time test. | Stop paths: `not_conforming` (3.A.4, 3.A.7, 3.C.1). Relief from exit rehearsal does not waive required stop tests or harm-based remedy. |
 | T14: A new power begins operating. Its petition threshold was confirmed, but the body that would conduct a pattern review never confirmed the pattern conditions. | Stop paths: `not_conforming` (3.E.5). The power may not operate until the conditions are confirmed. Confirming one route does not confirm the other. |
-| T15: Two powers each claim minor status. One books a library meeting room; its authorizing body found on the public record that it cannot cause serious harm, and it has a named outside complaint route that can require correction and compensation, and ordinary liability insurance covering the harms identified. The other stores a drum of a toxic substance beside a river and has the same arrangements. | Remedy: the first meets 3.A.10. The second is not a minor power, because its effects can last beyond 30 days (3.A.4). It is capable of serious harm and needs more than one independent remedy route and independently verified assurance: `not_conforming` (3.A.10). |
+| T15: Two powers each claim minor status. One books a library meeting room; its authorizing body demonstrated low harm under 3.A.4 and separately found on the public record that it cannot cause serious harm, and it has a named outside complaint route that can require correction and compensation, and ordinary liability insurance covering the harms identified. The other stores a drum of a toxic substance beside a river and has the same arrangements. | Remedy: the first meets 3.A.10. The second is not a minor power, because its effects can last beyond 30 days (3.A.4). It is capable of serious harm and needs more than one independent remedy route and independently verified assurance: `not_conforming` (3.A.10). |
 | T16: Harm reports meet the published pattern conditions. The authorizing body named no independent assessor, and no review is declared due. | Stop paths: `not_conforming` (3.E.5). The review is still required. The missing assessor does not excuse the delay. |
 | T17: A pattern review narrows a minor power. No one joined a petition. | The power is no longer minor (3.A.4). The ordinary rules apply, including the full duties of 3.A.10. |
 
@@ -277,3 +281,18 @@ The output is the **observed-vs-required table** of the registration form (B4), 
 - a short note of what evidence would change a `not_demonstrated` finding.
 
 How findings are then expressed and published is set out in SCBP-06. This protocol produces findings. It does not impose consequences.
+
+
+### Recovered safeguards — focused regression cases (proposed v1.0.2)
+
+| Scenario | Expected treatment |
+|---|---|
+| R18: brief action with a plausible serious outcome; authority labels all effects low because incidents are infrequent. | Low-harm relief refused; preserve serious/unknown distinctions and ordinary or enhanced remedy (3.A.4–5, 3.A.10). |
+| R19: two independent powers affect the same household or watershed; individual limits alone do not account for combined injury. | Record each contribution and interaction, independent method and limits; no new authority over the other institution (3.A.5, 2.A.1). |
+| R20: reversible ecological damage and missed repair are documented, irreversible boundary unknown. | B6a retains known failed duty and unresolved boundary; B6 and B4 Floors not_conforming. No inference of crossing or attribution (2.A.1). |
+| R21: independent stop works but essential minimum depends on original operator or primary overseer whose failure is foreseeable. | No authorization until representative tested alternative and substitute, independent resources and lawful control (3.A.9, 3.C.5). |
+| R22: distinct, independently confirmed protective failures recur after claimed correction; more training is promised. | Structural finding and pause of implicated operation pending independent removal of cause, stop on defined crossing, missed correction window ends; renewal barred, minimum safe service protected (3.D.5, 3.E.2, 5.6). |
+| R23: duplicated unverified reports describe similar deaths or damage but there is no independent causal relationship established. | Preserve all reports, count distinct eligibility separately, assess pattern route; do not assert verified facts or causation and do not automatically pause for pattern review (3.C.3, 3.E.5). |
+| R24: confirmed defined crossing, actual operation still running; diagnostic observer observes it in a non-adopter. | Record stop benchmark separately from actual continued operation; do not reject honest record or assert operative BPF stop (3.C.2, 3.C.8). |
+
+These cases specify expected evidence and behavior, not real deployment or independent §6.6 certification. See the focused regression code and worked diagnostic examples.

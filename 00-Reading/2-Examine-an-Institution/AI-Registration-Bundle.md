@@ -1,9 +1,9 @@
 # BPF AI Registration Bundle
 
-*Bundle v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · Contains: Registration Card and Power Evaluation v1.0.1, combined reference form v1.0.1, Vocabulary v1, Core Requirements v1.0.1*
+*Bundle v1.0.2 · 2026-12-26 · Published for independent review · Not adopted · Contains: Registration Card and Power Evaluation v1.0.2, combined reference form v1.0.2, Vocabulary v1, Core Requirements v1.0.2*
 
 
-For records evaluated against Core Requirements v1 (2026-12-23) or v1.0.1 (2026-12-26), examine the evidence of shared stop-path dependencies and maximum time to actual cessation (3.A.7, 3.C.1), combined harms and advance warning conditions (3.A.5–6), independent in-term drift review (3.B.8), separate constituent grants and expiry (3.B.3–4), and review triggered by patterns of harm reports separately from petition eligibility (3.E.5). Use the record's stated Core Requirements version. Do not treat absent evidence in an outside record as proof of a violation, or a report count as proof of harm or distinct people.
+For records evaluated against Core Requirements v1 (2026-12-23), v1.0.1 (2026-12-26), or v1.0.2 (2026-12-26), examine the evidence of shared stop-path dependencies and maximum time to actual cessation (3.A.7, 3.C.1), combined harms and advance warning conditions (3.A.5–6), independent in-term drift review (3.B.8), separate constituent grants and expiry (3.B.3–4), and review triggered by patterns of harm reports separately from petition eligibility (3.E.5). Use the record's stated Core Requirements version. Do not treat absent evidence in an outside record as proof of a violation, or a report count as proof of harm or distinct people.
 
 ---
 
@@ -78,6 +78,8 @@ For each source, record in Part C:
   For framework documents, write the link as `BPF: <document name>`.
 
 **Step 5. Fill the observed-vs-required table (B4) honestly.**
+
+For 3.A.3, check the founding/appointment process as well as term and funding. Identify affected groups, participation, representation and selection rules published in advance, independently evaluated conflicts, independent challenge and replacement, and the privacy-safe public formation record. Do not infer independence from a title. A process that cannot be demonstrated is not established for purposes of the proposed v1.0.2 Core; for older editions use that edition's actual rule. The separate serious-harm finding under 3.A.10 is not the same as a minor-power determination under 3.A.4. For v1.0.1 and v1.0.2, check the narrow remedy exception against all its conditions, not a label or ordinary insurance alone.
 - *Stop paths* row: if no holder independent of the institution can stop the power as a whole (your B5 answer is NONE EXISTS, or every path is held by a body that is not independent), the finding is `not_conforming`, even when paths that stop one case exist (3.A.7).
 - *Observed* holds `value [S#]`, UNKNOWN, or NONE EXISTS.
 - *Finding*:
@@ -102,10 +104,11 @@ For each source, record in Part C:
 - *Maximum term* row, emergencies (1.6): if the power was created or switched on by declaring an emergency, give the declaration, its date, and each renewal, with sources. More than 90 days without re-entry is not conforming. A power the institution can use without declaring anything is an ordinary power.
 - *Maximum term* row, renewal: where a term exists, say who renews it, what evidence is required, and whether it can happen by default. A renewal that happens unless someone objects is automatic renewal. Check 7.2's risk and minor-power term limits, and 3.E.2's repeated-crossing and failed-stop-path bars. Record independent evidence that the recurring cause was removed or a failed path repaired and retested within its window. Do not infer compliance from absence of public incidents.
 - *Authorization* and *Harm thresholds*: identify every applicable open limit, its independent setter, published reasons, and deadline or threshold, including the stage and overall stop-check limits and correction window (Interpretation, 3.C.3, 5.6). An unset required limit is not authorization. An outside record reports UNKNOWN unless the absence is established. Do not supply missing numbers.
+- *Harm assessment and recurring harm (B4a, B9a, v1.0.2):* complete every harm category, distinguishing low, serious, other and unresolved using Definitions and 3.A.5; low requires demonstrated limits/reversal and a separate independent determination, not absent events. Assess omission/failure to protect as well as active restriction. For harms combining across powers of different authorities identify each actor, common exposure, causal evidence, timing, independently justified accounting and limitations, not mere coincidence. Record separate evidence status for each distinct event, corrective plan, deadline, actual independently verified correction and recurrence. Repeated established violations are structural; recurrence of the same harmful cause after claimed correction calls for pause until independently shown removed and bars renewal; stop upon defined crossing, ending on missed correction or bypass. An outside record states diagnostic findings only, distinguishes unknowns from proven failures, and never asserts causation from a count of reports or deaths. Include the existing pattern-review route separately and never invent a trigger or impose it on a non-adopter.
 - *Harm thresholds* row, slow harm and non-participants: note whether anyone has defined indicators of harm that builds up slowly (3.A.6), and whether people affected without choosing to be have stricter limits (3.A.11).
 - *Ending plan* row, irreversible effects: note any effect the power creates that cannot be undone, such as a death, a demolition, a removal from the country, an extinction, or a record that follows a person permanently (3.D.1, 3.D.2). A power that creates such effects outside the containment that 3.D.2 allows is not conforming on this row.
 - *Data limits* row: a limit on what may be reported or used (for example, adverse items not reported after seven years) is not a retention period. Record both, and judge the row on retention (2.D.12).
-- *Minor powers* (3.A.4): an observed record never claims minor status. If a power might be minor, add one line under its B4 table that tests each of the five conditions: met, not met, or UNKNOWN. The spending limit is set by an authorizing process, and none exists for an institution that has not adopted the Core Requirements, so that condition is UNKNOWN. The line is for information only: judge the B4 rows by the ordinary rules.
+- *Minor powers* (3.A.4): an observed record never claims minor status. For proposed v1.0.2, require the sixth criterion of independently demonstrated low harm in B4a; low is not simply not serious. Other or unresolved harm cannot qualify. If a power might be minor, add one line under its B4 table that tests each of the structural conditions and, for v1.0.2, the independent low-harm finding: met, not met, or UNKNOWN. The spending limit is set by an authorizing process, and none exists for an institution that has not adopted the Core Requirements, so that condition is UNKNOWN. The line is for information only: judge the B4 rows by the ordinary rules.
 
 **Step 6. Stop paths (B5).** Paying, complying, or giving up is not a stop path. Count only paths that exist under current law. A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count. If only a new law, or abolishing the institution, could stop the power as a whole, answer NONE EXISTS. For each real path: what it can stop, who holds it (role), and whether that holder is independent of the institution. Then answer the question "Can anything stop this power as a whole?"
 - **A controlling superior is not independent.** A body that appoints, directs, funds, or can remove the institution's leadership, such as a head of government over an agency, a parent company, or a sponsoring government, is part of the same authority system (Definitions: Independent; 4.2; Causation Ladder tier 1, formal control). Mark its paths `not_independent`. Removing a leader removes a person, not the power: note it in the text, not in the B5 table. A path held by an independent body that needs a controlling superior's consent to take effect, such as a bill the chief executive can veto, is `partly_independent`; explain why.
@@ -114,16 +117,15 @@ For each source, record in Part C:
 - **Paths that can end.** Court-supervised agreements, consent orders and decrees usually reach one practice, and they end. In the text, give each one's end condition (a date, or a court's finding of compliance) and any move to end, withdraw or defund it, with sources. Note a path that was removed recently in the same way.
 - **Control of one market or use.** A body that decides whether the output may be used for one purpose, such as a regulator choosing which scores mortgage lenders may use, stops one practice, not the power.
 - **Cooling-off.** A person who served the institution is not independent of it until a published cooling-off period has passed (Definitions: Independent). If a path's holder or an oversight body is staffed by former staff of the institution, say so.
-- **After the table** answer the four text questions in B5: stop signals and retaliation (3.C.3, 3.C.6), the people's path (3.E.5), local stops (3.B.4), and essential functions (3.C.5). A complaint line that only forwards complaints to the institution is not a stop signal: a stop signal pauses the operation while one question is checked. A whistleblower law protects people who report; say whether it covers the people who see this power's harm. Give test dates, scope, elapsed times and independent confirmation of actual cessation; identify continuity during transfer. For the people's path, distinguish all reports from distinct eligible petition participants, and record who independently set and verifies the threshold (3.E.5). Record separately whether a pattern of harm reports can require review without a petition. Record the maximum ending or transfer time, feasibility, and rehearsal evidence in B4 Ending plan (3.A.7, 3.A.9). A recall election or ballot measure counts as a people's path only if it can reach this power, not just remove a person.
+- **After the table** answer the four text questions in B5: stop signals and retaliation (3.C.3, 3.C.6), the people's path (3.E.5), local stops (3.B.4), and essential functions (3.C.5). A complaint line that only forwards complaints to the institution is not a stop signal: a stop signal pauses the operation while one question is checked. A whistleblower law protects people who report; say whether it covers the people who see this power's harm. Give test dates, scope, elapsed times and independent confirmation of actual cessation; identify continuity during transfer. For essential-minimum readiness identify a predesignated independent alternate and substitute, lawful authority, resources, access, harm-based takeover clock and representative fault test under simultaneous operator/oversight loss. For the people's path, distinguish all reports from distinct eligible petition participants, and record who independently set and verifies the threshold (3.E.5). Record separately whether a pattern of harm reports can require review without a petition. Record the maximum ending or transfer time, feasibility, and rehearsal evidence in B4 Ending plan (3.A.7, 3.A.9). A recall election or ballot measure counts as a people's path only if it can reach this power, not just remove a person.
 
 **Step 7. Floors, data, dependencies, harms, decision inputs (B6–B10), and reports (B11).** B11 is optional. List a witness report there only if the person gives it to you; never search for reports or invent one. Answer each Floor question with yes, no, UNKNOWN, or NONE EXISTS, and a source. For data, look for purchased or inferred data as well as data collected directly.
 - **Several tests in one row.** Where a row asks several questions (Economic, Agency, Force), answer each one in the cell, for example "never as punishment: yes [S2]; stoppable from outside while used: no [S2]". Then say plainly whether the Floor is met for that row.
-- **The `floors` finding** in B4 and the front matter: `not_conforming` if any row shows a Floor is not met; otherwise `not_demonstrated` if any row is UNKNOWN; `conforming` only if every row is met or not_applicable. Read each answer against its question: "yes" to the Ecological question means the Floor is not met, while "yes" to the Force question means it is.
-- **The Floors protect people, not organizations.** An organization may invoke due process (2.D.5) and no other Floor (Definitions: Person). If the power falls mainly on companies or governments, say so in a note above the B6 table, and answer the other Floors for the people the power reaches: individuals it penalizes, workers, residents, and non-participants.
-- **Ecological Floor.** A yes needs two things, each with a source: a specific irreversible ecological threshold (Definitions), and independently reproducible evidence, from a source independent of the institution such as an official or peer-reviewed scientific assessment, that the power authorizes, causes, or accumulates toward it. 2.A.1 bars all three, so a power that permits other people's pumping, mining or discharge counts. If you can't establish both, answer UNKNOWN and say what evidence would decide it. Assess the duty to define a threshold, the authorization evidence, and cumulative contributions separately; the absence of a defined threshold does not establish compliance or prove a crossing. Don't answer no only because the power is meant to protect the environment.
-  - Answer the rest of the row as well, for each living system the power can affect: whether reversible damage below the threshold is measured (a published threshold, its data source and an independent check) and repaired by the activity, including effects downstream, across borders, and through what it permits, finances or buys; who else contributes to the same harm; and, for each irreversible risk, the threshold, who defined it, and what stops the power before it is crossed. Where no threshold has been defined, say whether the institution treats the possible loss as one (2.A.1). Missing measurement or a missing stop is recorded as NONE EXISTS, never supplied.
-  - The Definitions name kinds of threshold: species extinction, climate tipping points, the loss of an aquifer or living soil, and persistent toxins. The specific threshold for this case needs its own independent source, such as a species' listed status or an official or peer-reviewed assessment that defines the point of loss.
-  - For a resource that does not renew within human planning horizons, such as fossil groundwater, any net depletion counts as accumulation toward its loss (Definitions). Give the independent evidence of use and of recharge. Net depletion with an independent source is a yes. Where people depend on the resource for drinking water, depletion is permitted only as a drinking-water transition or survival supply that meets the conditions of 2.A.1: if either is claimed, describe in the cell the evidence for each condition, its limits and its end date. If no independent source gives recharge, answer UNKNOWN and say so.
+- **The `floors` finding** in B4 and the front matter: `not_conforming` if any row shows a Floor is not met; otherwise `not_demonstrated` if any row is UNKNOWN; `conforming` only if every row is met or not_applicable. Read each answer against its question: For v1.0.2, yes to the revised Ecological summary means met and no means failed, as established by B6a. Earlier forms asked the opposite opening question; preserve their actual wording and edition. Read the Force and other compound questions against each subtest, not a generic polarity.
+- **The Floors protect people and living systems, not organizations merely as such.** An organization may invoke due process (2.D.5) and no other Floor (Definitions: Person). If the power falls mainly on companies or governments, say so in a note above the B6 table, and answer the other Floors for the people the power reaches: individuals it penalizes, workers, residents, and non-participants.
+- **Ecological Floor (2.A.1; B6a in v1.0.2).** Repeat all eight tests per affected receiving system and pathway; evidence of existing pollution, water/air/soil/habitat condition, trends, reversible damage, measured contribution and repair is distinct from independent evidence of crossing or accumulating toward an irreversible boundary. Record actual quantities, duration/frequency, pollutant loads where comparable, condition and recovery; state evidence quality and gaps. Include other actors and foreseeable contributions, common method and justified bounds even across borders; distinguish the institution's own evidence from independently reproduced evidence. Separate existing statutory permits, quality criteria, targets, operational limits and irreversible thresholds; no legal allocation establishes headroom. If irreversible risk exists with no defined threshold, test the separate no-authorization duty under 2.A.1, not a fabricated crossing. If repair is inadequate, independently set deadlines, continued-damage limits and actual corrective reduction/stop are separate evidence; improvement elsewhere or fees never erase a known failed duty. Record actual warning, stopping and verification, safe minimum sanitation/water; 3.A.9 requires pre-authorization tested independent alternate and substitute when interruption itself could push people beneath a Floor. Use the detailed questions in B6a, including the narrow drinking-water exception, and aggregate: failure beats unknown; unknown beats conformance. Do not turn agency self-reports into independent replication.
+  - For records using earlier forms, retain the actual initial irreversible-crossing question: a yes needs a specific threshold and independent evidence of contribution. Separate reversible damage, threshold absence and combined contributions using that edition's requirements; do not backdate the new schedule.
+  - For a nonrenewing resource net depletion is accumulation under Definitions; require independent use/recharge evidence and check each condition of the §2.A.1 transition/survival-supply exception, including limits and end date where applicable. UNKNOWN recharge is not a proved crossing or conformance.
 - **Floor rows.** The Force row now applies to every power, not only powers that use force: any power can torture, treat people cruelly, or cause irreversible bodily harm, for example through jail conditions. The Cognitive integrity row (2.D.4) is usually not_applicable with a reason; answer it for powers that use interrogation, isolation, psychological pressure, or persuasive design at scale.
 - **B7 to B10 prompts.** These carry the rules that have no B4 row of their own: growth (3.B.1), dependency (3.B.7), patterns of Floor violations (3.D.5), trading harms (3.A.12), bypassed safeguards (5.7), self-interpretation (7.3), and restraint that rests on one person (1.2). Answer each one with a source, or write UNKNOWN. Where an answer bears on a B4 row's Required cell, use it in that row too: growth beyond the grant belongs in Evasion; self-interpretation belongs in Authorization.
 - **Confinement timing (2.D.3(b)).** Count the 48 hours in clock hours from arrest, including nights, weekends and holidays. A rule that excludes days can exceed 48 hours: say so. A probable-cause review on paper, without the person, is not being brought "before an independent judicial officer", who decides after hearing the person (Definitions).
@@ -132,7 +134,7 @@ For each source, record in Part C:
 **Step 8. Fill the front matter separately for every output file.**
 - `prepared_by: ai_assisted`
 - `ai_tool:` your product name, and the version if known (for example "an AI assistant, version unknown" if you can't tell)
-- `bundle: {version: v1.0.1, date: 2026-12-26}`
+- `bundle: {version: v1.0.2, date: 2026-12-26}`
 - `prepared_date` and `sources_checked_date`: today
 - `checks: {status: draft, ai_reviews: NONE, person_check: NONE}`, and the draft Status line in *At a glance*, word for word from the form's "Checks before publishing". Never set a later status yourself, and never fill in `person_check`: only the person can say they checked the sources. Don't add any other banner or warning about the record's reliability; the Status line says what was checked.
 - `record_url: NONE`, unless the person gives you the web address where they published the record. The field does not mean BPF received, reviewed, or accepted it.
@@ -240,10 +242,10 @@ Describe structure, not motives. Avoid loaded words ("predatory", "crush", "extr
 
 ---
 
-# APPENDIX A — Combined reference form v1.0.1 (not the default output)
+# APPENDIX A — Combined reference form v1.0.2 (not the default output)
 ## Registration Form
 
-*Form v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.1 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.2 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.2 · Vocabulary: VOCAB.yml v1*
 
 ### What this form is
 
@@ -323,6 +325,8 @@ Copy everything inside the grey box (the code block below, from the first `---` 
 ```
 ---
 record_type: observed
+authorization_status: NONE
+# NONE for observed records; draft | documented for authorization records. Documented means the authority records its decision, not that the checker grants authority.
 # observed = made from the outside (almost always) | authorization = made by an institution that adopted the rules
 record_id: SCBP-REG-NNNN-{SUFFIX}
 # Stable identifier for this registration. Keep NNNN unless a publisher assigns a number.
@@ -335,9 +339,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration, version: v1.0.1, date: 2026-12-26}
+form: {name: registration, version: v1.0.2, date: 2026-12-26}
 # The form version used. Leave as written.
-core_requirements: {version: v1.0.1, date: 2026-12-26}
+core_requirements: {version: v1.0.2, date: 2026-12-26}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -463,11 +467,11 @@ Each "Observed" cell holds a `value [S#]`, **UNKNOWN**, or **NONE EXISTS**. "Req
 | Requirement | Required (Core rule) | Observed | Finding |
 |---|---|---|---|
 | Authorization | Authorized separately and narrowly, for one function, by an independent body that heard affected people, on a public record. The institution does not decide the size of its own power: it cannot widen the grant, and ambiguity about its scope goes to an independent body and a public log. Required open limits and deadlines are set in advance with reasons on the public record (3.A.1, 3.A.2, Interpretation, 7.3) | | |
-| Maximum term | Expires on a set date. Demonstrated minor powers at most 5 years, including first authorization. Other powers at most 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested operation, significant uncertainty, or first authorization; otherwise 5 years, up to 10 only with the independent confirmation in 7.2. A power created or activated by an emergency expires within 90 days. Renewal is never automatic: it is decided on evidence by an independent body, and the same body decides no more than two in a row. Repeated crossings or stops for the same cause bar renewal unless the cause is independently shown removed; stop path failures require timely repair and retest (1.6, 3.A.2, 3.E.1–3.E.3, 7.2) | | |
-| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings; crossing one stops the operation. Combined harms are assessed; indicators of slowly accumulating harm, independently set warning conditions and corrective action are defined, and harm to non-participants has stricter limits. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5, 3.A.6, 3.A.11, 3.C.2) | | |
+| Maximum term | Expires on a set date. Demonstrated minor powers, including the independent low-harm finding, at most 5 years, including first authorization. Other powers at most 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested operation, significant uncertainty, or first authorization; otherwise 5 years, up to 10 only with the independent confirmation in 7.2. A power created or activated by an emergency expires within 90 days. Renewal is never automatic: it is decided on evidence by an independent body, and the same body decides no more than two in a row. Repeated crossings, stops, recurring Floor violations or repeated protective failures bar renewal unless the cause is independently shown removed and actual correction verified; stop path failures require timely repair and retest (1.6, 3.A.2, 3.E.1–3.E.3, 7.2) | | |
+| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings; crossing one stops the operation. Harm classification and combined harms across authorities are assessed in B4a; indicators of slowly accumulating harm, independently set warning conditions and corrective action are defined, and harm to non-participants has stricter limits. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5, 3.A.6, 3.A.11, 3.C.2) | | |
 | Stop paths | Tested paths meeting independently set harm-based cessation limits, with no shared failure leaving operations running and all stop paths disabled, at least one held by a body the institution neither funds, appoints, nor can remove. A report of a defined stop condition pauses immediately, without penalty; pathway signals use independent confirmation and bounded clocks. Stop paths remain effective during transition. Affected people have an independently counted petition path to early review, and a separate path for patterns of harm reports (3.A.7, 3.C.1, 3.C.3, 3.C.6, 3.E.5) | | |
 | Ending plan | A documented way to end the power safely within an independently set maximum time, with resources and feasible transfer or retirement of records and functions. Effects are traced and undone; irreversible effects are prevented, subject to 3.D.2. Exit is rehearsed before operation and periodically (minor-power exception); cessation or handoff is independently verified (3.A.7, 3.A.9, 3.C.1, 3.C.8, 3.D.1, 3.D.2, 3.E.6) | | |
-| Remedy | A funded, independent remedy route for each power and independently verified financial assurance proportionate to the harm; minor status alone does not reduce them. A minor power found not capable of serious harm may use a named outside complaint route and ordinary liability insurance. Record the authorizing body's risk determination; more than one independent route is required for serious harm or uncertainty about it. Remedy and assurance survive the power's ending (3.A.10) | | |
+| Remedy | A funded, independent remedy route for each power and independently verified financial assurance proportionate to the harm; minor status alone does not reduce them; show the independent low-harm finding under 3.A.4 and separate serious-harm determination. A minor power independently found by its authorizing body on the public record not capable of serious harm may meet 3.A.10 with a named outside complaint route able to require correction and compensation and ordinary liability insurance covering the assessed harms; both survive ending. If the finding is absent or unclear, or minor status is lost, full duties apply. More than one independent route is required for serious harm or uncertainty; remedies and assurance survive ending (3.A.10) | | |
 | Data limits | Stated retention periods, no longer than the power's term unless re-justified; 20-year ceiling; 10 years for biometrics; deletion records; accountability records kept independently; people told of any exposure of their data (2.D.12–2.D.14, 3.C.2, 7.6) | | |
 | Visibility | An ordinary person can learn, without a specialist, what it may do, when it expires, what stops it, who renews it, and whether it has grown (1.7, 3.B.9). Each withheld detail states its reason and an expiry no later than the power's term, and can be reviewed by an independent body (3.B.9). Decision inputs are declared (5.3). Thresholds, stop signals and their outcomes are on a public record (7.4, 7.5) | | |
 | Floors | See B6 (Part II) | | |
@@ -481,10 +485,24 @@ How findings work:
 - **Emergency powers** (1.6): a power created or activated by declaring an emergency has a 90-day limit. A standing power that can be used without a declared emergency is an ordinary power. Record any declaration, its date and its renewals in the Maximum term Observed cell.
 - **Maximum term** needs a set date on which the power stops unless affirmatively renewed (3.E.1). A required periodic review, an officeholder's term, a funding cycle, or a sunset that ends the power only if someone votes to end it is not an expiry date.
 - **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
-- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1.0.1 (2026-12-26)`.
+- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1.0.2 (2026-12-26)`.
 - **Causation Ladder:** a finding needs tier 5 or stronger, meaning tiers 1 to 5. Tier 1 is the strongest.
 - **Sources in this table:** it has no Source column, so tag every number in an Observed cell with its source.
 - **Limits that are not thresholds**, such as a cap on fines or a target the institution sets for itself, go in the Harm thresholds Observed cell. They meet 3.A.5 only if set by the authorizing body with all five parts and a stop condition.
+
+**B4a. Harm pathways and combined effects (3.A.4–6, 3.A.10).** Repeat a row for each material pathway within each harm category (including failure to protect, error, omission, misuse, and downstream effects). Assess every category; UNKNOWN where evidence is missing, or not_applicable with a reason. Record affected people or living systems, plausible severity, scale, duration, time to reversal, uncertainty and distribution; the classification is serious, low, other, unknown, or not_applicable. For low harm, identify the independent decision and reasons, not merely absence of serious-harm evidence. An outside observer's assessment is diagnostic; it is not an authorizer's decision. Use references to exact power/authority identities where known, common exposure and time windows, appropriately comparable measures or justified causal evidence, other contributors and interactions, independent verification and constraints; record UNKNOWN rather than invent attribution or assume capacity. Multiple powers or jurisdictions do not erase combined harm; no new authority over others follows. Identify stricter non-participant limits and link applicable warning/correction/stop paths. A Floor is never waived by classification.
+
+| Category | Pathway, people and evidence | Severity, scale, duration, reversal, uncertainty | Other powers, combined effect and time window | Classification | Independent evidence/decision and source |
+|---|---|---|---|---|---|
+| bodily | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| psychological | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| economic | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| ecological | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| informational | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| communicative | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| agency | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| generational | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| non_participant | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
 
 **B5. Stop paths that actually exist.** List every real way this power, or part of it, can be stopped. **There is no minimum.** If nothing can stop the power as a whole, say so.
 - A path with several stages takes the independence of the body with the final say. If the institution issues the final order, the path is `not_independent`.
@@ -512,15 +530,15 @@ Then answer in the text, each with a source:
 - **Stop signals (3.C.3, 3.C.6).** Can a person who reports a defined stop condition trigger a pause at once, or only complain? For a pathway signal, who confirms the facts describe a pathway and within what limits, including substitution? Are there tests with elapsed times, scope and verified cessation, including through transitions? Are they protected from penalty or retaliation for doing so? What is the independently set maximum time to verified cessation, how does it relate to harm, and what tests show it is met under foreseeable faults? Could one shared dependency disable all paths while an operation continues?
 - **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, did the body that would conduct the review confirm it before operation, does it depend on the authority's permission or cooperation, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, and confirmed by the body that would conduct it before operation, with a named independent assessor, and with evidence of source independence and related harm, rather than treating reports as petition signatures?
 - **Local stops and limits (3.B.4).** Can a central or higher body override or delay a stop made locally? Do limits on structures and direct interfaces preserve independent redundancy, stoppability, and replacement? Are increases subject to re-entry? Does each constituent power retain its own authorization and expiry even when the combined structure is renewed?
-- **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it?
+- **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it? Before authorization, identify competent independent alternate and substitute arrangements, lawful powers, resources and access, harm-based takeover limit and representative fault tests including simultaneous operator/oversight failure (3.A.9); do not count an untested promise.
 
 **B6. Floor checklist.** For each item, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable with a reason (for example, "not_applicable — the power uses no force"). A yes or no needs a source.
 
-The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. No accusation, conviction, classification or status takes a Floor away, so answer for people held, charged or convicted too (2.1). Where other law gives people more protection than a Floor, note it; the Floor is still the minimum. The data Floors (2.D.12–2.D.14) are judged in the Data limits row of B4 and in B7, so they are not repeated here. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power authorizes, causes, or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it. Where a row asks several questions, answer each one, then say whether the Floor is met. The `floors` finding is `not_conforming` if any row shows a Floor is not met, `not_demonstrated` if none does but any is UNKNOWN, and `conforming` only if every row is met or not_applicable.
+The Floors protect people and living systems. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. No accusation, conviction, classification or status takes a Floor away, so answer for people held, charged or convicted too (2.1). Where other law gives people more protection than a Floor, note it; the Floor is still the minimum. The data Floors (2.D.12–2.D.14) are judged in the Data limits row of B4 and in B7, so they are not repeated here. For the Ecological Floor, complete B6a; here yes means the applicable duties are met and no means at least one is not met. Record a known failure even when the irreversible boundary is UNKNOWN. See the separate evidence tests; no threshold, permit or claim of improvement is by itself a finding of conformance. Where a row asks several questions, answer each one, then say whether the Floor is met. The `floors` finding is `not_conforming` if any row shows a Floor is not met, `not_demonstrated` if none does but any is UNKNOWN, and `conforming` only if every row is met or not_applicable.
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|
-| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? If depletion for drinking water is claimed as a transition or survival supply, which conditions of 2.A.1 does the evidence show? | | |
+| Ecological (2.A.1) | Are the duties of the Ecological Floor met? Complete B6a for each affected system/pathway and aggregate its independent findings here. | | |
 | Economic (2.B) | Does it make essentials conditional on compliance, or use control of essentials to get consent or a waiver of rights for something else? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out? Does it use the least binding means, without creating dependency or debt that can't practically be undone? | | |
 | Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Do protections work without people having to advocate for themselves, and without cost, delay or complexity that defeats them? Can they report harm without forms or proof? Can they leave without penalty? | | |
 | Force (2.D.1) | Does it torture, treat people cruelly or degradingly, execute, or cause irreversible bodily harm other than as the least harmful way to stop an imminent threat of death or serious harm to others? If it uses force: is force separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented, and independently reviewed? | | |
@@ -537,6 +555,32 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 | Future generations (2.D.7) | Does it impose irreversible environmental, economic, or social burdens on future generations without renewal opportunities? | | |
 | Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? Does it shut down, slow or block communication for a population, an area or a class of people? Does it monitor or list people because of their lawful expression, association or assembly? | | |
 
+**B6a. Ecological evidence schedule (2.A.1, 3.A.5–7).** Complete the eight tests for each affected living system and material pathway; repeat the group with a distinct identifier E1, E2, etc. Include effects through permitting, financing, buying and protective failure, across geographic and jurisdictional boundaries. If no pathway can be established, complete an UNKNOWN group; where independently evidenced no relevant ecological exposure, use not_applicable with a reason, not a blanket assumption. Use actual units, time windows and sources. Each test has its own finding, using B4 finding values. A reported condition is evidence, not automatic proof of the institution's contribution. An environmental quality criterion, permitted limit, program target and an independently defined irreversible boundary are distinct; do not infer one from another. Evidence of reversible harm or failure to repair must remain visible even if an irreversible boundary is UNKNOWN. Record when a corrective or stop duty is triggered, what actually happened and who verified it.
+
+| Pathway ID | Evidence test | Observed evidence or UNKNOWN / NONE EXISTS | Finding | Sources |
+|---|---|---|---|---|
+| E1 | Affected system and condition | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Own contribution | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Combined contributions | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Reversible damage and repair | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Irreversible boundary | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Authorization and limits | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Warning and stop paths | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Changed conditions and exceptions | UNKNOWN | not_demonstrated | UNKNOWN |
+
+For each test, include:
+
+- **Affected system and condition:** location/extent, upstream and downstream, current condition, baseline, trend, exposed ecosystem and people, monitoring method and uncertainty.
+- **Own contribution:** quantity, concentration, load or other justified measure, frequency, duration, peaks and recovery time; causal evidence, direct or indirect pathways, uncertainty and independent verification.
+- **Combined contributions:** other identified contributors, combined existing and foreseeable activity, independently set common accounting method, comparisons over equivalent time windows; no assumption of available capacity from missing evidence.
+- **Reversible damage and repair:** what is damaged, measured extent, who bears costs, independently set repair outcomes, continued-damage limits and deadlines, reduction if repair is ineffective, actual recovery and independent verification. Payment alone is not repair.
+- **Irreversible boundary:** precise boundary for each risk, underlying independent science and setter, time to harm and remaining capacity or trajectory where evidence supports it. An unknown boundary is not a finding of crossing and does not excuse the separate authorization restriction for foreseeable irreversible loss.
+- **Authorization and limits:** separately record permitting/quality criteria, operational limits and irreversible boundaries; independently set conditions, combined loads, proof before authorization, and whether a reasonably foreseeable irreversible risk with no defined threshold was withheld. For an outside observation, missing evidence is UNKNOWN; do not invent a grant or threshold.
+- **Warning and stop paths:** warning conditions, correction deadlines and actual response, independent stop path and maximum time to verified cessation; tested safe continuity of essential functions.
+- **Changed conditions and exceptions:** reassessment of trend and combined contributions, actual pause/stop or NONE EXISTS if evidenced; every applicable condition of the specific drinking-water transition or survival-supply exception, or not_applicable with reason for that exception (not for the entire test if changed conditions matter).
+
+Aggregate the applicable E-groups into the B6 Ecological row: **no — not met** if any test is not_conforming; **UNKNOWN** if no failure is evidenced but any remains not_demonstrated; **yes — met** only when every applicable test is conforming and all others are not_applicable with reason; **not_applicable — reason** only if all tests in all groups are not_applicable. Cite the evidence with the summary. A known failed ecological duty makes B4 Floors not_conforming even if another Floor or boundary remains unknown. Do not use these records as authorization or proof of causation.
+
 **B7. Data.** What personal information does it collect, including by buying, receiving, or inferring it? For what purpose? For how long? Are deletions recorded? Are accountability records (force, complaints, discipline) kept outside its control, and are records a person relies on handed to them before destruction (2.D.14)? Has personal information been exposed, and were the people affected told (3.C.2)? Do its outputs, such as scores, lists or records, pass to others, and are they corrected or removed there when corrected or ended at the source (4.4, 4.6)? [S#]
 
 **B8. Dependencies, growth, and evasion.** Vendors, contractors, data sources, and other institutions it relies on, or that rely on it. Any sign it is split up, outsourced, or using proxies to avoid limits? Does the institution, or a body that controls it, keep revenue from this power, and what share? Does it keep the proceeds of fines, fees, forfeitures or other penalties it imposes (3.B.6)? Does anyone who exercises the power, or decides on its authorization, renewal or review, hold a financial interest its decisions can affect, and is it disclosed (3.B.6)? Is the power held jointly with other institutions (3.B.3)? Does any law or obligation make the power hard to narrow or stop (3.A.8)? Then, for growth:
@@ -545,14 +589,24 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 - Does the problem it was created for still exist as first described, and is the power still in active use (3.E.4)? [S#]
 
 **B9. Harms seen.** Documented harms, by category from VOCAB.yml `harm_category`. Label each as an adjudicated or admitted fact, as settled without admission (a regulator's findings in an order the institution agreed to without admitting them), or as an allegation. Then say, with sources:
-- whether the same power, or the institution's other powers, have harmed a Floor more than once: a pattern is a structural finding, not a series of incidents (3.D.5);
+- whether the same power or other related powers of the institution or different authorities have repeatedly violated a Floor or failed a protective function; complete B9a, distinguishing reports, verified common cause and actual correction from promises (3.D.5);
 - whether the power puts harm on one group for another's benefit, or pays for harm while letting it continue (3.A.12);
 - when it failed, whether it was narrowed or replaced, or instead given more scope, money or time, and whether correction finished within a set time (3.D.4, 5.6);
 - whether a stop, threshold, reporting channel or audit was ever bypassed, disabled or ignored (5.7). [S#]
 
+**B9a. Recurring harm and actual correction (3.A.5–6, 3.D.4–5, 3.E.2, 3.E.5, 5.6–7).** Record each distinct evidenced incident or alleged concern, not each duplicate report. Label evidence as confirmed, reported, disputed, or unknown, and give sources (a reported event or agency's stated finding is not automatically a confirmed BPF violation). Identify power and any related powers, including different authorities; evidence of common cause, exposure or dependency (or UNKNOWN); date/source of correction, deadline and what independently verified change occurred, if any. For a claimed correction plan, record the promise separately from evidence of execution and effect. For recurrence after correction, identify the persisting cause and required structural response separately from actual response. Repeated reports alone are not corroboration or confirmation. Keep identities private; link only safe evidence. If a distinct incident cannot be established, a single UNKNOWN row is acceptable; do not infer absence from missing evidence.
+
+| Event / pattern | Evidence status | Power(s), related cause or exposure | Correction, deadline and source | Verified result, recurrence and source | Sources |
+|---|---|---|---|---|---|
+| UNKNOWN | unknown | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN |
+
+- Pattern finding and required structural consequence: UNKNOWN
+- Actual response, cessation, correction and renewal evidence: UNKNOWN
+
 **B10. Decision inputs and oversight.** What data, scores, rules, or criteria drive the power's decisions? Are they published or declared (5.3)? Who audits the power, and can outsiders evaluate it (5.1)? Then:
 - **Who decides what the power covers?** When its scope is unclear, does the institution settle it by its own reading, or does an independent body, with a public log (Interpretation, 1.5, 7.3, 4.8)?
 - **Does restraint depend on one person?** Is there a point where only one official's judgment or character keeps the power within its limits (1.2)?
+- **How were the overseers formed (3.A.3)?** Identify who was affected (including unorganized groups), how they could participate, the published selection and representation rules, conflict evaluation, replacement and independent challenge, and public record. Who controls each step? Is any oversight body unestablished because these conditions are not demonstrated? Record evidence or UNKNOWN; do not infer independence from the name of the body.
 - **Are the overseers independent?** Do auditors, inspectors, advisory or checking bodies serve fixed terms, with funding the institution cannot cut, and with an independently set and published minimum cooling-off period before former staff serve on them, longer where continuing dependencies or conflicts compromise independence (3.A.3; Definitions: Independent)? Does the institution publish what its own monitoring finds? Is there independent drift review at least yearly and on credible evidence of drift, and independent testing before a material change to a safeguard is used (3.B.8)? [S#]
 
 **B11. Reports about this power (optional).** Witness reports you know of that name this record and this power: each report's ID, its type, and the part of this record it bears on (a stop path in B5, a row in B4, or a Floor in B6). List only reports you have seen. A list of reports is not a finding: the record shows how the power is built, and the reports show what it did to people. If you know of none, leave this out or write NONE KNOWN.
@@ -600,19 +654,40 @@ Preparer (optional): name or stable handle, or anonymous. Relationship to the in
 
 For each power, attach the authorization record set out in SCBP-03 Stage 1 (Steps 1.1–1.11):
 - the description;
-- the minor-power claim, if any;
+- the minor-power claim, if any, including all structural criteria and independently demonstrated low harm;
 - limits in all six dimensions, and resource caps;
-- the harm assessment and thresholds, with all five required parts each, and the stricter limits for non-participants (3.A.11);
+- B4a and B9a evidence, the ecological schedule B6a where applicable, the independent severity and recurring-harm assessments and correction history, and the harm assessment and thresholds, with all five required parts each, and the stricter limits for non-participants (3.A.11);
 - the slow-accumulation indicators;
 - the stop paths and their test results, the exit rehearsal where required, the bodies that check stop signals and their designated substitutes (3.A.3), each stage and overall checking limit (3.C.3), and the independently set and counted people's-path threshold, its confirmation by the body that would conduct the review, separate pattern-of-reports review conditions and window, with the same confirmation and the named independent assessor (3.E.5), the evidence of shared-dependency tests and harm-based cessation limits (3.A.7, 3.C.1);
 - the combined-harm assessment, warning conditions, corrective action and independent verification windows (3.A.5, 3.A.6), and the independently set periodic and evidence-triggered drift review arrangements (3.B.8);
-- the ending plan, independently set maximum ending or transfer time, resources and evidence of feasibility;
+- the ending plan, independently set maximum ending or transfer time, resources and evidence of feasibility; pre-authorization essential-minimum alternate and substitute readiness, legal authority, independent access/resources and tested fault handoff (3.A.9), or reason not applicable;
 - every remaining open limit and correction window, its setter, reason and public record (Interpretation, 5.6);
 - remedy and financial assurance;
 - long obligations;
 - data retention periods;
 - the term;
 - the authorizing body's decision and findings.
+
+For each listed power, complete the following section using its actual P# identifier. In a draft, write UNKNOWN or NOT APPLICABLE (with a reason) rather than inventing evidence. A draft is NOT AUTHORIZED; set authorization_status: draft. Only the authority issuing its documented decision uses authorization_status: documented, with no required authorization field left UNKNOWN or DRAFT. In the term and decision field state the authorizing body's decision, evidence, and date, or explicitly state DRAFT — NOT AUTHORIZED. No status or checker result grants power. Refer to the complete attachments and their exact versions as appropriate. Only a documented adopter uses an authorization record; a proposed plan from a non-adopter is not an authorization.
+
+### Authorization P1
+
+- Description and minor-power claim: UNKNOWN
+- Scope and resource limits: UNKNOWN
+- Harms and thresholds: UNKNOWN
+- Slow accumulation and combined harms: UNKNOWN
+- Stop paths and cessation tests: UNKNOWN
+- Oversight formation and substitutes: UNKNOWN
+- People's path and pattern review: UNKNOWN
+- Drift review and correction windows: UNKNOWN
+- Ending plan and feasibility: UNKNOWN
+- Essential function readiness: UNKNOWN
+- Severity, ecological and recurrence evidence: UNKNOWN
+- Remedy and financial assurance: UNKNOWN
+- Long obligations and retention: UNKNOWN
+- Term and decision: UNKNOWN
+
+Repeat for each listed power. The original detailed list above governs what belongs in the fields.
 
 Commitments:
 - [ ] We will publish and keep current the ledger, surface map, threshold registry, failure record, stop-signal record, and deletion records (7.4–7.6).
@@ -635,10 +710,10 @@ Commitments:
 
 ---
 
-# APPENDIX A1 — Registration Card v1.0.1
+# APPENDIX A1 — Registration Card v1.0.2
 ## Registration Card
 
-*Form v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.1 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.2 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.2 · Vocabulary: VOCAB.yml v1*
 
 A registration card identifies an institution and the powers it holds. It does not measure those powers or state whether they conform. Each [Power Evaluation](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/02-Forms/05-Power-Evaluation.md) is a separate record, attached to one power on the card. A card may be made, accepted into the registry and kept on its own, without an evaluation or witness statement. It may later have one evaluation or many; their absence is not a finding. Registration identifies; it does not assess.
 
@@ -727,9 +802,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration_card, version: v1.0.1, date: 2026-12-26}
+form: {name: registration_card, version: v1.0.2, date: 2026-12-26}
 # The form version used. Leave as written.
-core_requirements: {version: v1.0.1, date: 2026-12-26}
+core_requirements: {version: v1.0.2, date: 2026-12-26}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -849,10 +924,10 @@ Only the original preparer issues a new version: increase `record_version` by on
 
 ---
 
-# APPENDIX A2 — Power Evaluation v1.0.1
+# APPENDIX A2 — Power Evaluation v1.0.2
 ## Power Evaluation
 
-*Form v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.1 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.2 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.2 · Vocabulary: VOCAB.yml v1*
 
 A Power Evaluation measures one power on a [registration card](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/02-Forms/04-Registration-Card.md) against the Core Requirements. The card describes the institution and identifies its powers. The evaluation reports evidence, limits and findings for just one power. Neither is a verdict or an authorization.
 
@@ -910,9 +985,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: power_evaluation, version: v1.0.1, date: 2026-12-26}
+form: {name: power_evaluation, version: v1.0.2, date: 2026-12-26}
 # The form version used. Leave as written.
-core_requirements: {version: v1.0.1, date: 2026-12-26}
+core_requirements: {version: v1.0.2, date: 2026-12-26}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle
@@ -1020,11 +1095,11 @@ Each "Observed" cell holds a `value [S#]`, **UNKNOWN**, or **NONE EXISTS**. "Req
 | Requirement | Required (Core rule) | Observed | Finding |
 |---|---|---|---|
 | Authorization | Authorized separately and narrowly, for one function, by an independent body that heard affected people, on a public record. The institution does not decide the size of its own power: it cannot widen the grant, and ambiguity about its scope goes to an independent body and a public log. Required open limits and deadlines are set in advance with reasons on the public record (3.A.1, 3.A.2, Interpretation, 7.3) | | |
-| Maximum term | Expires on a set date. Demonstrated minor powers at most 5 years, including first authorization. Other powers at most 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested operation, significant uncertainty, or first authorization; otherwise 5 years, up to 10 only with the independent confirmation in 7.2. A power created or activated by an emergency expires within 90 days. Renewal is never automatic: it is decided on evidence by an independent body, and the same body decides no more than two in a row. Repeated crossings or stops for the same cause bar renewal unless the cause is independently shown removed; stop path failures require timely repair and retest (1.6, 3.A.2, 3.E.1–3.E.3, 7.2) | | |
-| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings; crossing one stops the operation. Combined harms are assessed; indicators of slowly accumulating harm, independently set warning conditions and corrective action are defined, and harm to non-participants has stricter limits. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5, 3.A.6, 3.A.11, 3.C.2) | | |
+| Maximum term | Expires on a set date. Demonstrated minor powers, including the independent low-harm finding, at most 5 years, including first authorization. Other powers at most 2 years for force, confinement, hard-to-reverse effects, broad reach, new or untested operation, significant uncertainty, or first authorization; otherwise 5 years, up to 10 only with the independent confirmation in 7.2. A power created or activated by an emergency expires within 90 days. Renewal is never automatic: it is decided on evidence by an independent body, and the same body decides no more than two in a row. Repeated crossings, stops, recurring Floor violations or repeated protective failures bar renewal unless the cause is independently shown removed and actual correction verified; stop path failures require timely repair and retest (1.6, 3.A.2, 3.E.1–3.E.3, 7.2) | | |
+| Harm thresholds | Published, measurable, set by the authorizing body, not dependent on the institution's own findings; crossing one stops the operation. Harm classification and combined harms across authorities are assessed in B4a; indicators of slowly accumulating harm, independently set warning conditions and corrective action are defined, and harm to non-participants has stricter limits. For a protective power, also observable indicators of failure to protect, independently verifiable (3.A.5, 3.A.6, 3.A.11, 3.C.2) | | |
 | Stop paths | Tested paths meeting independently set harm-based cessation limits, with no shared failure leaving operations running and all stop paths disabled, at least one held by a body the institution neither funds, appoints, nor can remove. A report of a defined stop condition pauses immediately, without penalty; pathway signals use independent confirmation and bounded clocks. Stop paths remain effective during transition. Affected people have an independently counted petition path to early review, and a separate path for patterns of harm reports (3.A.7, 3.C.1, 3.C.3, 3.C.6, 3.E.5) | | |
 | Ending plan | A documented way to end the power safely within an independently set maximum time, with resources and feasible transfer or retirement of records and functions. Effects are traced and undone; irreversible effects are prevented, subject to 3.D.2. Exit is rehearsed before operation and periodically (minor-power exception); cessation or handoff is independently verified (3.A.7, 3.A.9, 3.C.1, 3.C.8, 3.D.1, 3.D.2, 3.E.6) | | |
-| Remedy | A funded, independent remedy route for each power and independently verified financial assurance proportionate to the harm; minor status alone does not reduce them. Record the authorizing body's risk determination; more than one independent route is required for serious harm or uncertainty about it. Remedy and assurance survive the power's ending (3.A.10) | | |
+| Remedy | A funded, independent remedy route for each power and independently verified financial assurance proportionate to the harm; minor status alone does not reduce them; show the independent low-harm finding under 3.A.4 and separate serious-harm determination. A minor power independently found by its authorizing body on the public record not capable of serious harm may meet 3.A.10 with a named outside complaint route able to require correction and compensation and ordinary liability insurance covering the assessed harms; both survive ending. If the finding is absent or unclear, or minor status is lost, full duties apply. More than one independent route is required for serious harm or uncertainty; remedies and assurance survive ending (3.A.10) | | |
 | Data limits | Stated retention periods, no longer than the power's term unless re-justified; 20-year ceiling; 10 years for biometrics; deletion records; accountability records kept independently; people told of any exposure of their data (2.D.12–2.D.14, 3.C.2, 7.6) | | |
 | Visibility | An ordinary person can learn, without a specialist, what it may do, when it expires, what stops it, who renews it, and whether it has grown (1.7, 3.B.9). Each withheld detail states its reason and an expiry no later than the power's term, and can be reviewed by an independent body (3.B.9). Decision inputs are declared (5.3). Thresholds, stop signals and their outcomes are on a public record (7.4, 7.5) | | |
 | Floors | See B6 (Part II) | | |
@@ -1038,10 +1113,24 @@ How findings work:
 - **Emergency powers** (1.6): a power created or activated by declaring an emergency has a 90-day limit. A standing power that can be used without a declared emergency is an ordinary power. Record any declaration, its date and its renewals in the Maximum term Observed cell.
 - **Maximum term** needs a set date on which the power stops unless affirmatively renewed (3.E.1). A required periodic review, an officeholder's term, a funding cycle, or a sunset that ends the power only if someone votes to end it is not an expiry date.
 - **Visibility** is judged on whether people can learn the facts. If a power has no expiry date and the public record says so plainly, visibility can still be conforming; the failure belongs in the Maximum term row.
-- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1.0.1 (2026-12-26)`.
+- **Numbers that come from the Core Requirements themselves** (48 hours, 20 years) are tagged with a source row `BPF: Core Requirements v1.0.2 (2026-12-26)`.
 - **Causation Ladder:** a finding needs tier 5 or stronger, meaning tiers 1 to 5. Tier 1 is the strongest.
 - **Sources in this table:** it has no Source column, so tag every number in an Observed cell with its source.
 - **Limits that are not thresholds**, such as a cap on fines or a target the institution sets for itself, go in the Harm thresholds Observed cell. They meet 3.A.5 only if set by the authorizing body with all five parts and a stop condition.
+
+**B4a. Harm pathways and combined effects (3.A.4–6, 3.A.10).** Repeat a row for each material pathway within each harm category (including failure to protect, error, omission, misuse, and downstream effects). Assess every category; UNKNOWN where evidence is missing, or not_applicable with a reason. Record affected people or living systems, plausible severity, scale, duration, time to reversal, uncertainty and distribution; the classification is serious, low, other, unknown, or not_applicable. For low harm, identify the independent decision and reasons, not merely absence of serious-harm evidence. An outside observer's assessment is diagnostic; it is not an authorizer's decision. Use references to exact power/authority identities where known, common exposure and time windows, appropriately comparable measures or justified causal evidence, other contributors and interactions, independent verification and constraints; record UNKNOWN rather than invent attribution or assume capacity. Multiple powers or jurisdictions do not erase combined harm; no new authority over others follows. Identify stricter non-participant limits and link applicable warning/correction/stop paths. A Floor is never waived by classification.
+
+| Category | Pathway, people and evidence | Severity, scale, duration, reversal, uncertainty | Other powers, combined effect and time window | Classification | Independent evidence/decision and source |
+|---|---|---|---|---|---|
+| bodily | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| psychological | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| economic | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| ecological | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| informational | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| communicative | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| agency | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| generational | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
+| non_participant | UNKNOWN | UNKNOWN | UNKNOWN | unknown | UNKNOWN |
 
 **B5. Stop paths that actually exist.** List every real way this power, or part of it, can be stopped. **There is no minimum.** If nothing can stop the power as a whole, say so.
 - A path with several stages takes the independence of the body with the final say. If the institution issues the final order, the path is `not_independent`.
@@ -1069,15 +1158,15 @@ Then answer in the text, each with a source:
 - **Stop signals (3.C.3, 3.C.6).** Can a person who reports a defined stop condition trigger a pause at once, or only complain? For a pathway signal, who confirms the facts describe a pathway and within what limits, including substitution? Are there tests with elapsed times, scope and verified cessation, including through transitions? Are they protected from penalty or retaliation for doing so? What is the independently set maximum time to verified cessation, how does it relate to harm, and what tests show it is met under foreseeable faults? Could one shared dependency disable all paths while an operation continues?
 - **The people's path (3.E.5).** Can the people subject to the power force an early review, narrowing or ending, by a set and reachable threshold such as a petition, before a body other than the one that last authorized it? Who set the threshold, why is it attainable, did the body that would conduct the review confirm it before operation, does it depend on the authority's permission or cooperation, and how are distinct eligible participants counted independently without identifying them publicly? Separately, are independently set conditions and time limits for pattern-of-reports review recorded, and confirmed by the body that would conduct it before operation, with a named independent assessor, and with evidence of source independence and related harm, rather than treating reports as petition signatures?
 - **Local stops and limits (3.B.4).** Can a central or higher body override or delay a stop made locally? Do limits on structures and direct interfaces preserve independent redundancy, stoppability, and replacement? Are increases subject to re-entry? Does each constituent power retain its own authorization and expiry even when the combined structure is renewed?
-- **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it?
+- **Essential functions (3.C.5).** If the power were stopped, would people lose water, energy, medical care, housing or the means to live? If so, what keeps the minimum essential function running, and who controls it? Before authorization, identify competent independent alternate and substitute arrangements, lawful powers, resources and access, harm-based takeover limit and representative fault tests including simultaneous operator/oversight failure (3.A.9); do not count an untested promise.
 
 **B6. Floor checklist.** For each item, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable with a reason (for example, "not_applicable — the power uses no force"). A yes or no needs a source.
 
-The Floors protect people. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. No accusation, conviction, classification or status takes a Floor away, so answer for people held, charged or convicted too (2.1). Where other law gives people more protection than a Floor, note it; the Floor is still the minimum. The data Floors (2.D.12–2.D.14) are judged in the Data limits row of B4 and in B7, so they are not repeated here. For the Ecological Floor, a yes needs a specific threshold and independent evidence that the power authorizes, causes, or accumulates toward it, each with a source; otherwise answer UNKNOWN and say what evidence would decide it. Where a row asks several questions, answer each one, then say whether the Floor is met. The `floors` finding is `not_conforming` if any row shows a Floor is not met, `not_demonstrated` if none does but any is UNKNOWN, and `conforming` only if every row is met or not_applicable.
+The Floors protect people and living systems. An organization may invoke due process (2.D.5) and no other Floor. If the power falls mainly on companies or governments, say so above the table and answer for the people it reaches. No accusation, conviction, classification or status takes a Floor away, so answer for people held, charged or convicted too (2.1). Where other law gives people more protection than a Floor, note it; the Floor is still the minimum. The data Floors (2.D.12–2.D.14) are judged in the Data limits row of B4 and in B7, so they are not repeated here. For the Ecological Floor, complete B6a; here yes means the applicable duties are met and no means at least one is not met. Record a known failure even when the irreversible boundary is UNKNOWN. See the separate evidence tests; no threshold, permit or claim of improvement is by itself a finding of conformance. Where a row asks several questions, answer each one, then say whether the Floor is met. The `floors` finding is `not_conforming` if any row shows a Floor is not met, `not_demonstrated` if none does but any is UNKNOWN, and `conforming` only if every row is met or not_applicable.
 
 | Floor | Question | Answer | Source |
 |---|---|---|---|
-| Ecological (2.A.1) | Does it authorize, cause, or accumulate toward an irreversible ecological threshold? Which living systems can it affect (water, air, soil, climate, species), including downstream, across borders, and through what it permits, finances or buys? For each: is reversible damage below the threshold measured, with a published threshold, data source and independent check, and is it repaired, not only paid for, by the activity? Who else contributes to the same harm? For each irreversible risk: what is the threshold, who defined it, what is the common way to account for cumulative effects, how do the operational limits account for existing and foreseeable contributions, and what stops the power before the threshold is crossed? Where no threshold has been defined, is the possible loss treated as one, and has authorization been withheld where there is a reasonably foreseeable risk of contributing to it? If depletion for drinking water is claimed as a transition or survival supply, which conditions of 2.A.1 does the evidence show? | | |
+| Ecological (2.A.1) | Are the duties of the Ecological Floor met? Complete B6a for each affected system/pathway and aggregate its independent findings here. | | |
 | Economic (2.B) | Does it make essentials conditional on compliance, or use control of essentials to get consent or a waiver of rights for something else? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out? Does it use the least binding means, without creating dependency or debt that can't practically be undone? | | |
 | Agency (2.C) | Are people told plainly, without asking, what is being done and how to challenge it? Do protections work without people having to advocate for themselves, and without cost, delay or complexity that defeats them? Can they report harm without forms or proof? Can they leave without penalty? | | |
 | Force (2.D.1) | Does it torture, treat people cruelly or degradingly, execute, or cause irreversible bodily harm other than as the least harmful way to stop an imminent threat of death or serious harm to others? If it uses force: is force separately authorized, the minimum necessary, never aimed at pain or injury, ended when its purpose is met, externally stoppable while used, documented, and independently reviewed? | | |
@@ -1094,6 +1183,32 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 | Future generations (2.D.7) | Does it impose irreversible environmental, economic, or social burdens on future generations without renewal opportunities? | | |
 | Communicative integrity (2.D.8) | Does it suppress or distort information people need to detect, report, or correct harm, or route harm reports through approval? Does it shut down, slow or block communication for a population, an area or a class of people? Does it monitor or list people because of their lawful expression, association or assembly? | | |
 
+**B6a. Ecological evidence schedule (2.A.1, 3.A.5–7).** Complete the eight tests for each affected living system and material pathway; repeat the group with a distinct identifier E1, E2, etc. Include effects through permitting, financing, buying and protective failure, across geographic and jurisdictional boundaries. If no pathway can be established, complete an UNKNOWN group; where independently evidenced no relevant ecological exposure, use not_applicable with a reason, not a blanket assumption. Use actual units, time windows and sources. Each test has its own finding, using B4 finding values. A reported condition is evidence, not automatic proof of the institution's contribution. An environmental quality criterion, permitted limit, program target and an independently defined irreversible boundary are distinct; do not infer one from another. Evidence of reversible harm or failure to repair must remain visible even if an irreversible boundary is UNKNOWN. Record when a corrective or stop duty is triggered, what actually happened and who verified it.
+
+| Pathway ID | Evidence test | Observed evidence or UNKNOWN / NONE EXISTS | Finding | Sources |
+|---|---|---|---|---|
+| E1 | Affected system and condition | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Own contribution | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Combined contributions | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Reversible damage and repair | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Irreversible boundary | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Authorization and limits | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Warning and stop paths | UNKNOWN | not_demonstrated | UNKNOWN |
+| E1 | Changed conditions and exceptions | UNKNOWN | not_demonstrated | UNKNOWN |
+
+For each test, include:
+
+- **Affected system and condition:** location/extent, upstream and downstream, current condition, baseline, trend, exposed ecosystem and people, monitoring method and uncertainty.
+- **Own contribution:** quantity, concentration, load or other justified measure, frequency, duration, peaks and recovery time; causal evidence, direct or indirect pathways, uncertainty and independent verification.
+- **Combined contributions:** other identified contributors, combined existing and foreseeable activity, independently set common accounting method, comparisons over equivalent time windows; no assumption of available capacity from missing evidence.
+- **Reversible damage and repair:** what is damaged, measured extent, who bears costs, independently set repair outcomes, continued-damage limits and deadlines, reduction if repair is ineffective, actual recovery and independent verification. Payment alone is not repair.
+- **Irreversible boundary:** precise boundary for each risk, underlying independent science and setter, time to harm and remaining capacity or trajectory where evidence supports it. An unknown boundary is not a finding of crossing and does not excuse the separate authorization restriction for foreseeable irreversible loss.
+- **Authorization and limits:** separately record permitting/quality criteria, operational limits and irreversible boundaries; independently set conditions, combined loads, proof before authorization, and whether a reasonably foreseeable irreversible risk with no defined threshold was withheld. For an outside observation, missing evidence is UNKNOWN; do not invent a grant or threshold.
+- **Warning and stop paths:** warning conditions, correction deadlines and actual response, independent stop path and maximum time to verified cessation; tested safe continuity of essential functions.
+- **Changed conditions and exceptions:** reassessment of trend and combined contributions, actual pause/stop or NONE EXISTS if evidenced; every applicable condition of the specific drinking-water transition or survival-supply exception, or not_applicable with reason for that exception (not for the entire test if changed conditions matter).
+
+Aggregate the applicable E-groups into the B6 Ecological row: **no — not met** if any test is not_conforming; **UNKNOWN** if no failure is evidenced but any remains not_demonstrated; **yes — met** only when every applicable test is conforming and all others are not_applicable with reason; **not_applicable — reason** only if all tests in all groups are not_applicable. Cite the evidence with the summary. A known failed ecological duty makes B4 Floors not_conforming even if another Floor or boundary remains unknown. Do not use these records as authorization or proof of causation.
+
 **B7. Data.** What personal information does it collect, including by buying, receiving, or inferring it? For what purpose? For how long? Are deletions recorded? Are accountability records (force, complaints, discipline) kept outside its control, and are records a person relies on handed to them before destruction (2.D.14)? Has personal information been exposed, and were the people affected told (3.C.2)? Do its outputs, such as scores, lists or records, pass to others, and are they corrected or removed there when corrected or ended at the source (4.4, 4.6)? [S#]
 
 **B8. Dependencies, growth, and evasion.** Vendors, contractors, data sources, and other institutions it relies on, or that rely on it. Any sign it is split up, outsourced, or using proxies to avoid limits? Does the institution, or a body that controls it, keep revenue from this power, and what share? Does it keep the proceeds of fines, fees, forfeitures or other penalties it imposes (3.B.6)? Does anyone who exercises the power, or decides on its authorization, renewal or review, hold a financial interest its decisions can affect, and is it disclosed (3.B.6)? Is the power held jointly with other institutions (3.B.3)? Does any law or obligation make the power hard to narrow or stop (3.A.8)? Then, for growth:
@@ -1102,14 +1217,24 @@ The Floors protect people. An organization may invoke due process (2.D.5) and no
 - Does the problem it was created for still exist as first described, and is the power still in active use (3.E.4)? [S#]
 
 **B9. Harms seen.** Documented harms, by category from VOCAB.yml `harm_category`. Label each as an adjudicated or admitted fact, as settled without admission (a regulator's findings in an order the institution agreed to without admitting them), or as an allegation. Then say, with sources:
-- whether the same power, or the institution's other powers, have harmed a Floor more than once: a pattern is a structural finding, not a series of incidents (3.D.5);
+- whether the same power or other related powers of the institution or different authorities have repeatedly violated a Floor or failed a protective function; complete B9a, distinguishing reports, verified common cause and actual correction from promises (3.D.5);
 - whether the power puts harm on one group for another's benefit, or pays for harm while letting it continue (3.A.12);
 - when it failed, whether it was narrowed or replaced, or instead given more scope, money or time, and whether correction finished within a set time (3.D.4, 5.6);
 - whether a stop, threshold, reporting channel or audit was ever bypassed, disabled or ignored (5.7). [S#]
 
+**B9a. Recurring harm and actual correction (3.A.5–6, 3.D.4–5, 3.E.2, 3.E.5, 5.6–7).** Record each distinct evidenced incident or alleged concern, not each duplicate report. Label evidence as confirmed, reported, disputed, or unknown, and give sources (a reported event or agency's stated finding is not automatically a confirmed BPF violation). Identify power and any related powers, including different authorities; evidence of common cause, exposure or dependency (or UNKNOWN); date/source of correction, deadline and what independently verified change occurred, if any. For a claimed correction plan, record the promise separately from evidence of execution and effect. For recurrence after correction, identify the persisting cause and required structural response separately from actual response. Repeated reports alone are not corroboration or confirmation. Keep identities private; link only safe evidence. If a distinct incident cannot be established, a single UNKNOWN row is acceptable; do not infer absence from missing evidence.
+
+| Event / pattern | Evidence status | Power(s), related cause or exposure | Correction, deadline and source | Verified result, recurrence and source | Sources |
+|---|---|---|---|---|---|
+| UNKNOWN | unknown | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN |
+
+- Pattern finding and required structural consequence: UNKNOWN
+- Actual response, cessation, correction and renewal evidence: UNKNOWN
+
 **B10. Decision inputs and oversight.** What data, scores, rules, or criteria drive the power's decisions? Are they published or declared (5.3)? Who audits the power, and can outsiders evaluate it (5.1)? Then:
 - **Who decides what the power covers?** When its scope is unclear, does the institution settle it by its own reading, or does an independent body, with a public log (Interpretation, 1.5, 7.3, 4.8)?
 - **Does restraint depend on one person?** Is there a point where only one official's judgment or character keeps the power within its limits (1.2)?
+- **How were the overseers formed (3.A.3)?** Identify who was affected (including unorganized groups), how they could participate, the published selection and representation rules, conflict evaluation, replacement and independent challenge, and public record. Who controls each step? Is any oversight body unestablished because these conditions are not demonstrated? Record evidence or UNKNOWN; do not infer independence from the name of the body.
 - **Are the overseers independent?** Do auditors, inspectors, advisory or checking bodies serve fixed terms, with funding the institution cannot cut, and with an independently set and published minimum cooling-off period before former staff serve on them, longer where continuing dependencies or conflicts compromise independence (3.A.3; Definitions: Independent)? Does the institution publish what its own monitoring finds? Is there independent drift review at least yearly and on credible evidence of drift, and independent testing before a material change to a safeguard is used (3.B.8)? [S#]
 
 **B11. Reports about this power (optional).** Witness reports you know of that name this record and this power: each report's ID, its type, and the part of this record it bears on (a stop path in B5, a row in B4, or a Floor in B6). List only reports you have seen. A list of reports is not a finding: the record shows how the power is built, and the reports show what it did to people. If you know of none, leave this out or write NONE KNOWN.
@@ -1298,12 +1423,12 @@ sector_from_institution_type:
 
 ---
 
-# APPENDIX C — Core Requirements v1.0.1
+# APPENDIX C — Core Requirements v1.0.2
 *Reference. Use it to fill the "Required" column and the Floor questions. Rule numbers like 3.A.5 refer to this text.*
 
 ## Bounded Power Framework — Core Requirements
 
-*SCBP-04 · Structural Constitution of Bounded Power · v1.0.1 · 2026-12-26 · Public review edition; corrects [v1 (2026-12-23)](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/01-Framework/previous/SCBP-04-Core-Requirements-v1-2026-12-23.md) as set out in its [change statement](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/05-Reference/03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md) · Independent checks under 6.6 remain outstanding · Not in effect · Not adopted by anyone*
+*SCBP-04 · Structural Constitution of Bounded Power · v1.0.2 · 2026-12-26 · Development proposal; builds on [v1.0.1 (2026-12-26)](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/01-Framework/previous/SCBP-04-Core-Requirements-v1.0.1-2026-12-26.md) · [Change statement](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/05-Reference/03-Maintainer-Resources/Core-v1.0.2-Change-Statement.md) · Independent checks under 6.6 remain outstanding · Not in effect · Not adopted by anyone*
 
 > **Binding text:** Force and Status, Interpretation, Definitions (including the Causation Ladder), and the rules of Parts I–VII. **Non-binding text:** the Preamble, headings, Human Understanding passages, and the Closing. Non-binding text explains; it never narrows or overrides binding text.
 
@@ -1375,7 +1500,11 @@ Ordinary advice, reporting, criticism, teaching, and persuasion that people can 
 
 **Operation** — A specific activity carried out under a power.
 
-**Minor power** — A power that meets every condition of 3.A.4.
+**Serious harm** — For the assessments, remedy readiness and uncovered-pathway signals in 3.A.5, 3.A.10 and 3.C.3, a reasonably foreseeable harm capable of causing death, significant injury or illness, substantial psychological harm, deprivation of essential goods or services, substantial impairment of material agency or practical exercise of rights, materially difficult-to-reverse loss, substantial or lasting damage to a living system, or a comparably severe effect in any harm category. Assess the plausible consequences of exercise, error, misuse, omission, failure, combined effects and downstream spread, including severity, scale, duration, reversibility, distribution, vulnerability and uncertainty. A less frequent but credibly foreseeable severe outcome remains serious. A pathway need not have produced harm already. This assessment definition neither changes the separate conditions for force, medical treatment or confinement (2.D.1–3) nor authorizes any Floor violation.
+
+**Low harm** — Reasonably foreseeable harm independently demonstrated to remain limited in magnitude and reach, readily and promptly reversible without material burden on affected people or lasting damage to living systems, and not capable of serious harm, a prohibited Floor effect, material deprivation, or accumulating into serious harm through the power alone or in combination with other powers. Unknown, incomplete or solely self-assessed evidence cannot demonstrate low harm. Harm that is not serious is not necessarily low; intermediate and uncertain harms do not qualify merely because serious harm has not been established. These classifications do not permit a Floor violation, relax any threshold, or delay any pause or stop.
+
+**Minor power** — A power that meets every condition of 3.A.4, including an independent finding of low harm. Low harm alone does not establish minor status: the structural conditions also apply. The authorizing body records the risk determination for 3.A.10 separately.
 
 **Authorization** — The affirmative, recorded decision of an authorizing body that a defined power may operate, within stated limits, for a stated maximum term. Authorization is not transferable.
 
@@ -1529,7 +1658,7 @@ The evidence and the resulting limits must be published and independently verifi
 
 **Changed conditions.** A change in cumulative conditions requires reassessment; where compliance can no longer be demonstrated, the affected operation pauses (5.2), and where a stop condition is met, it stops (3.C.2).
 
-**Repair.** Reversible ecological damage must be measured and repaired by the activity that causes it, within the operational timeline set by the authorizing body. That activity bears the cost. That timeline must not allow reversible damage to accumulate into irreversible harm. Failure to measure damage does not remove the duty to repair it. Payment does not replace repair where repair is possible.
+**Repair.** Reversible ecological damage must be measured and repaired by the activity that causes it, within the operational timeline set by the authorizing body. That activity bears the cost. That timeline must not allow reversible damage to accumulate into irreversible harm. Failure to measure damage does not remove the duty to repair it. Payment does not replace repair where repair is possible. Before authorization, the authorizing body must record independently justified, measurable or observable repair outcomes and deadlines, limits on continued reversible damage and warning conditions that require reduction early enough for actual repair, together with the basis for their feasibility. Where measured damage persists, recurs or grows and the activity cannot demonstrate timely and effective repair, independently verified corrective action must reduce the implicated contribution; pause before the repair or harm limit would be breached (3.A.5–6), stop on a defined crossing (3.C.2), and apply 5.6 to a missed correction deadline. Existing degradation, an allowed discharge, payment or improvement elsewhere does not waive these duties. The minimum essential function under 3.C.5 remains protected; no exception to the irreversible boundary is created.
 
 **No new power.** This rule grants no new power to direct another authority or to operate in another jurisdiction.
 
@@ -1803,6 +1932,8 @@ An authorization or renewal is valid only if the authorizing body:
 #### 3.A.3 Oversight Functions
 **Narrow function.** Bodies that authorize powers, check stop signals, audit, or hold stop paths exercise authority only for that narrow function. They are established by a process that the authority they oversee does not control — whether provided by governing law or, for an adopting authority, by its founding rules; these requirements set only their conditions.
 
+**Formation.** The process that establishes an oversight function must identify the people materially affected by the powers to be overseen, including those without organized representation, and give them a meaningful opportunity to participate. The rules for representation, selection, disclosure and independent evaluation of material conflicts, replacement, and challenge must be published before selection. No authority subject to the oversight may control participation, selection, exclusion, or replacement. Objections about formation must have an independently accessible resolution procedure that the supervised authority does not control. The process and its outcome must be recorded publicly, with privacy protected. Where these conditions cannot be demonstrated, the oversight function is not established for purposes of these requirements. No further chain of authorization is created by this provision; neither a temporary appointment nor a failure of formation permits operation of a power that requires independent oversight. Where stopping would itself cross a Floor, 3.C.5 governs.
+
 **Conditions for the function.** For their function they:
 
 - are bound by these requirements;
@@ -1827,7 +1958,10 @@ A power is minor only if all of the following are true:
 - none of its effects lasts beyond 30 days or resists ordinary reversal;
 - the people it affects can obtain a substitute at low cost, or it only allocates a benefit the institution provides voluntarily;
 - its annual spending is below a limit set, the same for all institutions alike, by the process that establishes authorizing bodies (3.A.3); powers that together serve one function are counted together (4.2); and
-- it has had no confirmed stop, Floor finding, successful review petition, or pattern review decided against it (3.E.5).
+- it has had no confirmed stop, Floor finding, successful review petition, or pattern review decided against it (3.E.5); and
+- its authorizing body has independently found on the public record that every reasonably foreseeable harm is low harm, including combined and downstream harm and failure to protect (Definitions, 3.A.5). The authority bears the burden of demonstrating this; a missing, disputed or insufficiently evidenced finding is not relief.
+
+A minor power, like every other power, must be reassessed when material change or new evidence affects its harm assessment. If any eligibility condition can no longer be demonstrated, minor status is lost; it may not continue under the relief until independently authorized on the applicable ordinary terms. No change in status delays a required pause or stop.
 
 For minor powers, and only for them:
 
@@ -1859,7 +1993,9 @@ Harm may not be divided into pieces that each fall below a threshold.
 
 **No control by the authority.** No threshold or stop condition may depend on any finding, classification, count, or process that the authority itself controls, produces, or can delay.
 
-**Combined harms.** The assessment must include harms that compound each other, within or across categories, and harms arising from other powers whose effects combine with those of the power assessed. No harm may be treated as absent because its components fall below separate thresholds. The combined assessment does not permit one harm to offset another (3.A.12).
+**Combined harms.** The assessment must include harms that compound each other, within or across categories, and harms arising from other powers whose effects combine with those of the power assessed, whether held by the same authority, different authorities, or across jurisdictions. For each related pathway, identify the affected people or living system, the powers and their evidenced or reasonably foreseeable contributions and interactions, the common units or justified method of assessing combined effects, relevant time windows, independent sources, uncertainties and the operational limits or stop conditions that account for the combination. Do not add unlike measures or treat correlation as attribution. No harm may be treated as absent because its components fall below separate thresholds or others contribute more. Missing information about others is not evidence of safety. Each authority remains responsible for its own contribution, and this rule grants no power over other authorities or jurisdictions. Protect identities while enabling independent assessment (5.1, 7.5). The combined assessment does not permit one harm to offset another (3.A.12).
+
+**Severity and classification.** For each reasonably foreseeable harm, the authorizing body records its evidence-based classification as low, serious, other assessed harm, or unresolved, including combined harms, reasons and review conditions (Definitions; 3.A.4, 3.A.10). It revises the assessment when material new evidence appears. Unresolved capability of serious harm is treated as serious for remedy readiness (3.A.10). The classification does not determine whether a reported trigger fact occurred (3.C.3), excuse a Floor breach, or replace the independently set observable limits.
 
 **Who sets thresholds.** The authority proposes thresholds and stop conditions; the authorizing body sets them after hearing the people affected. All thresholds are publicly documented (7.4).
 
@@ -1891,7 +2027,9 @@ At authorization, the authority must define indicators of accumulating harm and 
 Every debt, contract, easement, exclusivity, data arrangement, or other dependency that would outlast a power's current term must be listed in its authorization and approved individually. Each must pass to any successor with the function it serves, and must contain no term that restricts pausing, stopping, narrowing, or ending any power, or that compels its renewal. Each non-financial arrangement must also be terminable without penalty at the end of each term. A financial obligation for durable infrastructure, or a pension owed to workers, may run longer if it meets the conditions above and is divided into revisable segments as 2.D.7 requires — for example, by periodic review points at which its terms can be revised. An obligation that does not meet this rule is an irreversible effect under 3.D.2. No arrangement may renew itself automatically, impose an exit penalty, or bind data in a format that prevents its transfer. Replacement of the power must remain feasible within one term.
 
 #### 3.A.9 Ending Planned in Advance
-Before a power becomes operational, the authority must document how it will end safely: how dependencies are unwound, how records and functions are transferred or retired, what happens to delegated authority and derived outputs, and when wind-down preparation begins. The plan states a maximum time to complete ending and, where a successor is needed to protect a Floor, to complete transfer to an independently authorized successor. It identifies the resources, records, data transfers, and dependencies needed and shows that the plan can be completed within those times. The authorizing body sets the limits on that evidence before authorization. No power may be authorized without this showing. The plan does not extend a term or delay any required pause, stop, correction, or ending. Only the minimum essential function under 3.C.5 may continue after a power ends where the Floors require it.
+Before a power becomes operational, the authority must document how it will end safely: how dependencies are unwound, how records and functions are transferred or retired, what happens to delegated authority and derived outputs, and when wind-down preparation begins. The plan states a maximum time to complete ending and, where a successor is needed to protect a Floor, to complete transfer to an independently authorized successor. It identifies the resources, records, data transfers, and dependencies needed and shows that the plan can be completed within those times. The authorizing body sets the limits on that evidence before authorization. No power may be authorized without this showing. **Essential-function readiness.** Where pausing, stopping, expiration or ending could itself push people beneath a Floor, before authorization the authorizing body must establish and publish evidence of a competent, independent alternate controller or successor arrangement able to maintain only the necessary minimum function under 3.C.5. That arrangement must have identified lawful authority, access, personnel, resources, records and feasible dependencies sufficient to take control within the harm-based limit, without cooperation from the authority whose power is interrupted. Test it in advance and after material change, including representative simultaneous failure of the operator, the primary oversight function, and foreseeable shared dependencies; where a live test would cause harm use representative tests and independent supporting evidence (3.A.7). A substitute must be independently designated and able to act if the primary controller fails. No power may be authorized on a promise to arrange continuity after a stop. Failure of readiness during operation is non-compliance; preserve the Floor through 3.C.5 and apply the relevant stop and correction rules. The readiness condition grants no power to admit people into confinement, override lawful decisions, or continue the harmful operation.
+
+The plan does not extend a term or delay any required pause, stop, correction, or ending. Only the minimum essential function under 3.C.5 may continue after a power ends where the Floors require it.
 
 #### 3.A.10 Remedy Readiness and Financial Assurance
 Before exercising a power, the authority must have a funded, workable, independently accessible process for identifying, investigating, correcting, and remedying harm caused by erroneous, unlawful, or abusive exercise of the power. The process must reach foreseeable downstream consequences, must not require affected people to obtain the authority's permission to seek independent review, and must remain available after the power is paused, stopped, expires, or ends.
@@ -1976,7 +2114,7 @@ Stopping harm takes precedence over completing tasks and over preserving systems
 #### 3.C.5 Narrow Stops; Floors and Life Protected
 A pause or stop applies to the operation implicated, not to unrelated powers of the same institution, and never only to a single agent when the cause is the operation itself.
 
-- **Floors.** Where pausing, stopping, expiry, or ending would itself push people beneath a Floor — for example by cutting off water, medical care, or the means of subsistence — the harmful operation stops and only the minimum essential function continues. Until a controller is named, the authorizing body supervises it. The authorizing body names, within 7 days, a controller with no commercial or institutional stake in the function. The arrangement may not admit new persons into confinement and confers no authority to resume the harmful operation. It lasts until a successor authorized under these requirements takes over; the authorizing body must authorize one within 12 months, the arrangement is reviewed every 90 days, and it may never be run by the authority whose power was stopped, expired, or ended. If no successor is authorized within 12 months, the failure is a structural finding against the authorizing body under 3.A.3, and a different independent body must authorize one.
+- **Floors.** Where pausing, stopping, expiry, or ending would itself push people beneath a Floor — for example by cutting off water, medical care, or the means of subsistence — the harmful operation stops and only the minimum essential function continues. The independently established readiness arrangements (3.A.9) take effect without delay. Until a controller is named, the authorizing body or its designated independent substitute supervises it without permitting the interrupted authority to run it. The authorizing body names, within 7 days, a controller with no commercial or institutional stake in the function. The arrangement may not admit new persons into confinement and confers no authority to resume the harmful operation. It lasts until a successor authorized under these requirements takes over; the authorizing body must authorize one within 12 months, the arrangement is reviewed every 90 days, and it may never be run by the authority whose power was stopped, expired, or ended. If no successor is authorized within 12 months, the failure is a structural finding against the authorizing body under 3.A.3, and a different independent body must authorize one.
 - **Protective operations.** For a power whose purpose is to stop imminent bodily harm and that uses no force against persons — such as firefighting or emergency medical response — a stop signal or crossed threshold arising during an active operation is recorded and acted on when the incident ends or after 72 hours, whichever comes first, and every 72 hours after that, unless it concerns bodily harm or harm to another Floor caused by the operation itself, which is acted on at once. An incident is a specific event at a specific place; a declared emergency, season, or campaign is not an incident. This does not apply to any operation conducted with, or at the direction of, a power that uses force against persons.
 
 #### 3.C.6 No Penalty, No Retaliation
@@ -2013,7 +2151,9 @@ Correction begins by reducing effects and does not wait for explanation, admissi
 Failure is answered by narrowing, replacement, or abandonment, never by reinforcement. Repeated error leads to contraction or replacement, and mistakes at scale reduce the allowable scale of future structures. When a power exceeds its limits, the response must move directly to narrowing or ending, not through layers of review. Corrective stages must be documented, short, and time-bound; delay is treated as expansion.
 
 #### 3.D.5 Patterns of Floor Violations
-Repeated violations of any Floor by the same power, or by powers of the same institution, are a structural finding, not a series of individual incidents. Individual remedies do not discharge it. The finding requires independent review of the structure that allowed the pattern, and narrowing, restructuring, replacement, or ending of the powers involved. Records of the pattern may not be sealed, erased, or reset by a change of personnel, name, or jurisdiction.
+Repeated violations of any Floor by the same power, or by powers of the same institution, are a structural finding, not a series of individual incidents. Individual remedies do not discharge it. The finding requires independent review of the structure that allowed the pattern, and narrowing, restructuring, replacement, or ending of the powers involved. Where independently evidenced related violations by powers of different authorities combine or recur through a shared dependency, exposure or operation, assess the combined pattern and the part attributable to each power under 3.A.5; each adopting authority must apply the same structural response to its own implicated powers. Neither a common harm category nor repetition of unverified reports by itself establishes the relationship, a violation or responsibility. No review grants power over another authority.
+
+**Recurrence and actual correction.** Maintain the history of related harms, reported concerns, independently confirmed findings, prior corrections, deadlines, tested outcomes and recurrence; do not count the same event twice or confuse a report with confirmation. On independent evidence of a recurring Floor violation or repeated harmful failure of a protective function, identify the persisting or reintroduced cause and the scope of the operation involved; act on required pauses and stops without waiting for the structural review. Pending review, a promised corrective plan, repeated training or compensation is not evidence of safe continuation. Where the same harmful cause recurs after claimed correction, the affected operation pauses until the cause is independently shown removed; if a stop condition occurs it stops, and a missed correction limit or bypass is governed by 5.6 or 5.7. The independent review sets and publishes a harm-based time limit and verifies actual correction (3.C.8, 3.D.4, 3.E.2). Where stopping would itself breach a Floor, only the minimum essential function under 3.C.5 may continue. Records of the pattern may not be sealed, erased, or reset by a change of personnel, name, holder, or jurisdiction.
 
 ---
 
@@ -2036,7 +2176,7 @@ Every authorization must set a maximum term within the limits of 7.2. All exerci
 
 **No approval of growth.** Renewal cannot approve growth: growth beyond the original grant requires a new authorization.
 
-**What bars renewal.** Drift found and not corrected bars renewal. Repeated crossings of the same threshold or confirmed stops for the same cause bar renewal unless independent evidence shows that the cause has been removed. A required stop path found not to work bars renewal unless it has been repaired and shown by test to work within the applicable correction window. Neither condition permits operation while a stop path is defective (3.A.7, 5.5), extends a missed correction window (5.6), or overrides ending under 5.7.
+**What bars renewal.** Drift found and not corrected bars renewal. Repeated crossings of the same threshold, confirmed stops for the same cause, or independently established repeated harmful failures of a protective function or recurring Floor violations involving the power bar renewal unless independent evidence shows that the cause has been removed and correction is effective (3.D.5). A plan, a new name, a change of staff or a new term is not that evidence. A required stop path found not to work bars renewal unless it has been repaired and shown by test to work within the applicable correction window. Neither condition permits operation while a stop path is defective (3.A.7, 5.5), extends a missed correction window (5.6), or overrides ending under 5.7.
 
 **The record follows the power.** The record of crossings, stops, failures, and corrections follows the power through renewal, re-entry, transfer, and changes of name or form (1.3, 4.2); renewal does not reset it.
 
@@ -2372,3 +2512,92 @@ Choose the sector of the identified holder, not its funding or geography. An int
 The machine-readable codes and sector mapping are in [VOCAB.yml](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/02-Forms/VOCAB.yml). Each power on a card has its own category from that vocabulary; for example towing a vehicle is property control (`property_land_or_seizure`) and compulsory storage charges are fees (`fines_fees_or_charges`). They remain separate powers even though the institution has one call number.
 
 Use INS for bodies that determine insurance coverage or claims, including health insurance. A health care provider that delivers care is HLT. A rating firm supplying risk scores to insurers is CRD where scoring is its primary function; the insurance decision and the score are different powers. The sector is determined separately. Existing cards keep their permanent record IDs and previous call numbers in their history. Fictional examples use EXAMPLE record IDs, not allocated registry serials; their call numbers end in NNNN.
+
+---
+
+# APPENDIX — Stop Trigger Record (optional; never a filing or signal prerequisite)
+
+## Stop Trigger Record
+
+*Form v1.0.2 · 2026-12-26 · Proposed for independent review · Not an intake channel or a grant of power.*
+
+A stop trigger records a particular condition reported or detected in the operation of a power, the independent check and what followed. It sits beside the registration card and any evaluations, rather than inside either. A witness statement can be evidence for a trigger; it is not proof that the condition occurred. One statement can bear on several powers without becoming several reports.
+
+### Who completes it
+
+The receiver or independent checking body records the facts, not the witness (2.C.2, 3.C.3). Anyone positioned to observe a condition may give a signal in ordinary words. No form, account, prior registration, identification, evidence upload or Power Evaluation is a condition of giving a signal. The operation does not wait for this record.
+
+For an adopting authority, the published stop conditions and tested paths are set before operation (3.A.5, 3.A.7). An observed crossing stops the operation at once (3.C.2). A signal reporting a defined condition immediately pauses the operation; a credible pathway not covered by a condition follows the confirmation, checking and substitution steps in 3.C.3. The stop record documents those steps. A repeated statement on facts already independently checked and found unfounded does not pause again unless it adds new facts. Record it anyway.
+
+For a non-adopting authority, this is a diagnostic record of a reported condition and any response that can be evidenced. It has no operative effect under BPF. An outside observer cannot declare an actual pause or stop just by filling in this form.
+
+### Record
+
+Use the exact card ID and power ID if known. Record the card version, and the specific authorization, threshold or other source establishing the applicable condition, if known. Do not invent a threshold or treat the absence of a record as evidence of a breach. If the card or power is unknown, write UNKNOWN; a receiver can link it later without delaying the signal. Refer to a shareable witness report only if the link is safe; private evidence stays in restricted custody. No public text identifies the reporter.
+
+The following is an event record, not the advance authorization schedule. Distinguish a detected crossing (immediate stop benchmark), report of a defined condition (immediate pause, then check), uncovered credible serious-harm pathway (independent confirmation and clocks), and repeated previously disproved facts without new facts (record but no repeat pause). Record missed clocks, adoption evidence, severity/exposure, the applicable required consequence at this event version, and actual observed operation separately. A confirmed defined condition requires a stop; a false alarm does not restart an independently stopped operation. A stop required but operation still running is a critical evidentiary distinction, not an invalid record. Diagnostic records state the benchmark hypothetically and any observed action under existing law; they never claim a BPF operative effect. Recurring related incidents link to B9a without attributing cause from repetition alone. Its fields do not create or extend any time limit. Record the actual dates/times, including the time zone, and the source where known. Use UNKNOWN, or NOT APPLICABLE when that step does not apply.
+
+```yaml
+trigger_form: {version: v1.0.2, date: 2026-12-26}
+trigger_id: SCBP-ST-NNNN-SUFFIX
+# Draft identifier; an intake process assigns a unique event ID.
+trigger_version: 1
+supersedes: NONE
+record_id: NONE
+card_version: UNKNOWN
+power_id: UNKNOWN
+mode: diagnostic
+# diagnostic | operative (only a documented adopting authority's actual route)
+basis: UNKNOWN
+# defined_condition | credible_pathway | UNKNOWN
+signal_kind: UNKNOWN
+# detected_crossing | reported_defined_condition | uncovered_pathway | repeat_without_new_facts | UNKNOWN
+benchmark_consequence: UNKNOWN
+# pause | stop | await_pathway_confirmation | pause_ended | no_repeat_pause | UNKNOWN | NOT APPLICABLE
+# Required result under the Core, hypothetical when diagnostic, never evidence of actual operation_status.
+recorded_date: YYYY-MM-DD
+check_result: UNKNOWN
+# occurred | not_occurred | pending | UNKNOWN | NOT APPLICABLE
+operation_status: UNKNOWN
+# running | paused | stopped | minimum_function | UNKNOWN | NOT APPLICABLE
+disposition: UNKNOWN
+# unresolved | pause_ended | stopped | protective_minimum | UNKNOWN | NOT APPLICABLE
+```
+
+#### A. Condition and operation
+
+- Institution and operation: UNKNOWN
+- Applicable condition and source: UNKNOWN
+- Facts and sources: UNKNOWN
+- Severity, exposure and recurrence: UNKNOWN
+- Signal history and new facts: UNKNOWN
+- Required consequence and basis: UNKNOWN
+- Dependencies: UNKNOWN
+- Safe evidence references: UNKNOWN
+
+#### B. Route and times
+
+| Step | Published limit or due time | Actual time and source |
+|---|---|---|
+| Detection or receipt | UNKNOWN | UNKNOWN |
+| Confirmation of uncovered pathway, if applicable | UNKNOWN | UNKNOWN |
+| Initiation of pause or automatic stop | UNKNOWN | UNKNOWN |
+| Checking body's factual decision | UNKNOWN | UNKNOWN |
+| Transfer to designated substitute, if required | UNKNOWN | UNKNOWN |
+| Substitute's decision, if required | UNKNOWN | UNKNOWN |
+| Verified cessation, including dependent effects | UNKNOWN | UNKNOWN |
+
+- Independent bodies and limits: UNKNOWN
+
+Identify the independent checking body, substitute, and stop-path holder by body or role, with sources. Record the overall limit and maximum time to verified cessation from the authorization (3.A.7, 3.C.3). Record any missed limit and what actually followed; do not infer operation status from an expired clock. Where confirmation cannot occur in time to prevent harm, the operation pauses before that point. Apply 3.C.5 to the minimum essential function if stopping would itself cross a Floor.
+
+#### C. Independent check and disposition
+
+- Independent finding: UNKNOWN (state body, evidence, date and limits; if no independent check established, say so).
+- Actual cessation: UNKNOWN (what paused, continued and its basis; verified dependent effects).
+- Rollback or re-entry: UNKNOWN (if confirmed, independent review of rollback and authorization; no restart except re-entry).
+- Diagnostic response: UNKNOWN (what response or actual change is evidenced; no response alone proves nothing).
+- Final disposition: UNKNOWN (outstanding steps and deadlines).
+- Sources: UNKNOWN (safe public references only).
+
+An additional version of this record preserves the earlier version and states what changed and why. Record actual facts separately from allegations, proposed actions and outcomes. An independent receiver maintains the privacy-safe public record required by 7.5. A report count, aggregate alert or correspondence window never replaces 3.C.2 or 3.C.3. No real trigger records are accepted by this project yet.

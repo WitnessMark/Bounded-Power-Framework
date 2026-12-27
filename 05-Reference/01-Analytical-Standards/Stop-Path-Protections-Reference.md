@@ -1,8 +1,8 @@
 # Stop-Path and Protections Reference
 
-*v1 · 2026-11-05 · Published for independent review · Not adopted by anyone*
+*v1.0.2 · 2026-12-26 · Published for independent review · Not adopted by anyone*
 
-*Reference document. Subordinate to the Core Requirements v1. It explains; it never narrows, waives, or reinterprets them (6.1).*
+*Reference document. Subordinate to the Core Requirements v1.0.2. It explains; it never narrows, waives, or reinterprets them (6.1).*
 
 > **Not legal advice.** This list is **US-focused**. Names, availability, and strength vary by state and over time, and some protections are weakly enforced. That weakness is itself worth recording. For a plain-language guide to using these options, see [What You Can Do](../../00-Reading/1-Something-Happened/What-You-Can-Do.md).
 
@@ -19,6 +19,8 @@ This reference helps you tell the difference when you fill in the stop-path tabl
 ## 1. What counts as a stop path
 
 A **stop path** is a real way to pause or stop a power that does not depend on the authority's cooperation (3.C.1). The standard, for every authority, is that the stop paths are tested, and at least one is held by a body the authority neither funds, appoints, nor can remove (3.A.7). For an authority that has not adopted the Core Requirements, a gap is a public finding, not an imposed obligation (Force and status).
+
+Existence of a legal route is not proof of a working stop. Record separately (1) existence, (2) reachability, (3) independence, (4) actual tested time to verified cessation relative to the independently set harm-based limit, and (5) evidence of cessation including downstream effects. Test common dependencies, including shared staff, credentials, communications, funding and operators. No single shared failure may leave operations running while all stop paths are disabled. A complaint process or right to litigate may be valuable but does not establish BPF-conforming cessation by itself (3.A.7, 3.C.1, 3.C.8). Absent evidence is UNKNOWN, not NONE EXISTS. A defined stop condition, an uncovered credible pathway, and a petition or report-pattern review have different triggers and clocks; see 3.C.2–3.C.3 and 3.E.5. The witness never has to file a form before signaling.
 
 For each stop path, record **what it can actually stop**:
 - **whole power**: a holder independent of the institution can, **under current law**, halt the power entirely. Example: a court order against the whole program, or a takeover under an existing statute;
@@ -108,3 +110,7 @@ Citizen suits and permit revocations can sometimes stop a whole operation. Publi
 Each item above is a **designed** protection. The question a record asks is whether it is **real, reachable, and effective**, or only on paper. A protection that exists but cannot be used is the kind of quiet failure the framework is meant to show (see pattern 8 in the [Structural Failure Casebook](Structural-Failure-Casebook.md)).
 
 The most important line in many records is the honest answer to one question: *Can anything stop this power as a whole?* If the answer is **NONE EXISTS**, say so. That is a finding, not a failure of the record (SCBP-03 Step 0.4).
+
+## Essential continuity and event evidence (proposed v1.0.2)
+
+Where stopping can push people beneath a Floor, demonstrate the independent alternate and designated substitute before authorization, including lawful authority, actual access, resources and representative concurrent operator/oversight/shared dependency failure tests (3.A.9, 3.C.5). The Stop Trigger Record records signal kind, benchmark consequence, actual operation, clocks and independent evidence, not a filing prerequisite or enforcement act. A required stop with continued actual operation is a substantive gap, not an invalid record. Diagnostic records never claim an operative BPF action.

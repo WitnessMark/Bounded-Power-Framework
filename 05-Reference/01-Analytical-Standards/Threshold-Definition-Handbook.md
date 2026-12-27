@@ -137,3 +137,9 @@ Undefined or unjustified thresholds, or a materially incomplete harm assessment,
 ## 9. When recording from the outside
 
 When you record a power you do not run, record the thresholds that **actually exist**, with sources. If the evidence establishes that none is published, write **NONE EXISTS**. If the evidence does not establish the answer, write **UNKNOWN**. A failed search is not enough for NONE EXISTS. Never write a threshold the authority does not have. See the [Registration form](../../02-Forms/01-Registration.md) and [SCBP-09](../../01-Framework/SCBP-09-Record-Quality-Standards.md).
+
+## Proposed v1.0.2: severity and shared effects
+
+Use Definitions and B4a to record serious, low, other or unresolved foreseeable harm per category/pathway. Demonstrate low harm independently, including credible severe outcomes, combined burdens and time to reversal; low likelihood of serious harm is not low harm. A low-harm finding neither waives Floors nor establishes the other minor-power conditions. Record the separate 3.A.10 risk determination; 3.C.3 still checks facts, not proof of injury. The specialized force, medical and confinement conditions are unchanged.
+
+Identify distinct power identities, including powers of other authorities, common exposure, windows, causal evidence, common method or justified model and uncertainty. Missing evidence is not no contribution. See the [Ecological Evidence Guide](Ecological-Evidence-Guide.md) and [Recurring Harm and Combined Effects Evidence Guide](Recurring-Harm-Evidence-Guide.md). No new jurisdiction follows.

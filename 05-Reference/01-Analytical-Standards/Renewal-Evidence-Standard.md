@@ -109,3 +109,7 @@ A power whose renewal is not completed in time **expires**. Pending review does 
 ## 5. When recording from the outside
 
 Most real authorities have no renewal process of this kind. When you record one, write what actually exists: whether the power has an expiry date, who (if anyone) reviews it, and on what evidence. If there is no renewal review, write **NONE EXISTS**. For an authority that has not adopted the Core Requirements, this is a public finding, not an obligation (Force and status). See the [Registration form](../../02-Forms/01-Registration.md).
+
+## Recurring harms (proposed v1.0.2)
+
+B9a: recurring independently established Floor violations and repeated harmful protective failures bar renewal unless cause is independently shown removed and correction effective (3.D.5, 3.E.2). A promise, new policy or training is not removal. Retain distinct events and correction evidence through transfer, re-entry or term changes; consider shared causal effects across authorities without assigning responsibility from a report count. Recurring-cause pause, defined stops, missed-clock ending and minimum essential-function rules apply before and during review, not only at renewal.

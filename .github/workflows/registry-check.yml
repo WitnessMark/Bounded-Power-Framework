@@ -44,7 +44,11 @@ jobs:
         run: python -m pip install pyyaml
 
       - name: Test the checker (good files pass, bad files fail)
-        run: python 02-Forms/tests/run_tests.py
+        run: |
+          python 02-Forms/tests/run_tests.py
+          python 02-Forms/tests/test_audit_hardening.py
+          python 02-Forms/tests/test_safeguard_reconciliation.py
+          python 02-Forms/tests/test_adversarial_lifecycle.py
 
       - name: Test reproducible example aggregation
         run: |

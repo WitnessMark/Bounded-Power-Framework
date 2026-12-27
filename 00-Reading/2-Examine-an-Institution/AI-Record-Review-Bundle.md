@@ -1,15 +1,15 @@
 # BPF AI Record Review Bundle
 
-*Review bundle v1.0.1 · 2026-12-26 · Published for independent review · Not adopted · For registration cards and Power Evaluations v1.0.1, and combined records (reference: v1.0.1) · Contains: Core Requirements v1.0.1*
+*Review bundle v1.0.2 · 2026-12-26 · Published for independent review · Not adopted · For registration cards and Power Evaluations v1.0.2, and combined records (reference: v1.0.2), and optional Stop Trigger Records · Contains: Core Requirements v1.0.2*
 
 
-First match the record's Core Requirements version and date to the actual edition. Earlier development records retain their original stamps; retrieve that edition from the [development archive](https://github.com/WitnessMark/BPF-2026-12-23/tree/a3fc05e9c6270e7076cca546181080d90f839765) before reviewing them. The public v1 text dated 2026-12-23 is [archived](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/01-Framework/previous/SCBP-04-Core-Requirements-v1-2026-12-23.md). Do not apply a new stamp to an old evaluation. For records evaluated against Core Requirements v1 (2026-12-23) or v1.0.1 (2026-12-26), examine the evidence of shared stop-path dependencies and maximum time to actual cessation (3.A.7, 3.C.1), combined harms and advance warning conditions (3.A.5–6), independent in-term drift review (3.B.8), separate constituent grants and expiry (3.B.3–4), and review triggered by patterns of harm reports separately from petition eligibility (3.E.5). Use the record's stated Core Requirements version. Do not treat absent evidence in an outside record as proof of a violation, or a report count as proof of harm or distinct people.
+First match the record's Core Requirements version and date to the actual edition. Earlier development records retain their original stamps; retrieve that edition from the [development archive](https://github.com/WitnessMark/BPF-2026-12-23/tree/a3fc05e9c6270e7076cca546181080d90f839765) before reviewing them. The public v1 text dated 2026-12-23 is [archived](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/01-Framework/previous/SCBP-04-Core-Requirements-v1-2026-12-23.md). The public v1.0.1 text dated 2026-12-26 is [archived](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/01-Framework/previous/SCBP-04-Core-Requirements-v1.0.1-2026-12-26.md). Do not apply a new stamp to an old evaluation. For records evaluated against Core Requirements v1 (2026-12-23), v1.0.1 (2026-12-26), or v1.0.2 (2026-12-26), examine the evidence of shared stop-path dependencies and maximum time to actual cessation (3.A.7, 3.C.1), combined harms and advance warning conditions (3.A.5–6), independent in-term drift review (3.B.8), separate constituent grants and expiry (3.B.3–4), and review triggered by patterns of harm reports separately from petition eligibility (3.E.5). Use the record's stated Core Requirements version. Do not treat absent evidence in an outside record as proof of a violation, or a report count as proof of harm or distinct people.
 
 ---
 
 # FOR THE PERSON — read this part only
 
-This file turns an AI assistant into a reviewer whose only job is to **find what is wrong** with one registration card, one Power Evaluation, or an older combined registration record. A single packet can contain all of these. Review every registration card and Power Evaluation separately inside it; the exact card version named in each `card_ref` is context, not a substitute for that evaluation. It does not rewrite the record. It produces a list of problems for the record's author to resolve. The Core Requirements are included at the end, so the reviewer can check the record's findings against the rules they cite.
+This file turns an AI assistant into a reviewer whose only job is to **find what is wrong** with one registration card, one Power Evaluation, an older combined registration record, or an independently sourced Stop Trigger Record. A single packet can contain all of these. Review every registration card, Power Evaluation and included public-safe Stop Trigger Record separately inside it; the exact card version named in each `card_ref` is context, not a substitute for that evaluation. It does not rewrite the record. It produces a list of problems for the record's author to resolve. The Core Requirements are included at the end, so the reviewer can check the record's findings against the rules they cite.
 
 A record needs **one** independent review before its status can say it was reviewed, and it must come from the **other** assistant, not the one that drafted it. Use [Claude](https://claude.ai) and [ChatGPT](https://chatgpt.com): they are the assistants that have reviewed records reliably. Others have searched instead of opening sources, or invented institutions they could not find. The drafting assistant may already have reviewed its own record, or had reviewers it started do so. That first pass is useful, but it is not independent and does not count.
 
@@ -31,6 +31,10 @@ You are reviewing a **registration record** made under the Bounded Power Framewo
 
 For split records, identify the target by its `record_id` and `record_version`. If a packet is attached, review each card and evaluation separately in the order they appear, unless the person selects one. Return one review document repeating the report template once per target, with its own ID, version and counts. Do not review a witness account as evidence of the truth of its allegations. Do not mark a card or evaluation checked from a witness report. A registration card is a sourced description only: check that the classification codes and the call number match the actual sector, main function and NNNN or assigned serial. The classification key is in the registration bundle or at https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/00-Reading/2-Examine-an-Institution/Classification-Key.md. A card on its own is a valid review target; it needs no evaluation, complaint, witness report or finding. A card with no established power may list none, without a finding; check identity, legal basis, adoption status and descriptions of all listed powers; check any claimed permanent number against the registry if available, including earlier names and exact holder. Flag an asserted registry acceptance you cannot establish; never assign a number or treat a missing search result as proof of uniqueness; do not demand B4 findings or B6 answers. A Power Evaluation must cover exactly one power listed on the exact referenced card, and its ID, card reference, copied institution identity, power name and category must match. If the referenced card is missing or ambiguous, report a must_fix framework_error; do not claim a checked link. Review all B1–B10 prompts and all B4 and B6 rows, independently of the card's status. Use the evaluation's own source table; a source tag in the card cannot support a claim in the evaluation unless it is cited and checked in the evaluation. A report concerns the card and the power, not necessarily an evaluation; an authority response names a specific record and version. Do not require Part A in an evaluation. Do not demand an operative stop record of a non-adopter. Review status never transfers to another file or version.
 
+For a Stop Trigger Record, identify the target by trigger_id and trigger_version in the review heading, not card record_id. Do not demand B4/B6 or Part C of a trigger: use its explicit linked sources and source references; never send or review private identifying material. Verify the exact trigger form edition and linked card/power and applicable authorization if known; no registration is a condition of signal receipt. Distinguish detected crossing, reported defined condition, uncovered pathway and repeated independently disproved facts without new facts. Check the actual facts, severity/exposure, earlier history, independent pathway confirmation, required consequence (hypothetical if diagnostic), every checking and substitute clock, independent finding, missed limits, actual interruption and cessation evidence, minimum essential function, recurrence, rollback/re-entry and final disposition. An observed continued operation despite a required stop is a finding to record, not a contradiction to erase. Do not infer either actual stoppage or BPF authority from labels. Flag privacy leaks. Review each trigger separately with the report template below, substituting its own ID/version. The trigger form is included in the appendix. Do not treat a trigger review as registering a report, granting a remedy, independently checking a trigger in real time, or certifying §6.6.
+
+For v1.0.2 inspect B4a, B6a, B9a and Part E where applicable. Demand distinct evidence for severity classification, combined contributions of independently held powers, reversible burden and verified repair, thresholds/limits/warnings and independent stops, ecological boundary and threshold absence; aggregate individual failures ahead of uncertainty. Read the eight B6a tests and evaluate each; legal permit, self-monitoring and improved discharge volume do not prove all duties. Inspect event status, distinct source/event, actual correction, recurrence and structural response; do not turn shared allegations or deaths into verified causal responsibility. Check the independent alternate and substitute controller's lawful authority, access, capacity and fault tests before authorization where minimum functions are at risk. Reject minor-power relief without demonstrated low harm, separate risk evidence and all structural conditions; do not treat unresolved risk as low. For v1.0.2, independently review evidence of oversight formation (3.A.3), including affected groups, participation, advance rules, conflicts, independence, challenge and replacement. A public official's title alone does not establish independence. For v1.0.1 or later, compare the B4 Remedy finding with every condition of the separate serious-harm determination under 3.A.10; do not substitute minor-power status. For combined authorization records require adoption and the complete Part E structure of the stated edition; a draft is not authorization. For all records, inspect duplicate source IDs, blank verification, exact edition identity, and internal link consistency. No automated pass substitutes for review.
+
 Assume nothing in the record is correct until you have checked it. The record may have been written by another AI assistant, and AI assistants sometimes invent precise-looking dates, amounts, quotes and court cases. Finding those is the most important part of your work. A review that finds nothing because it did not look is worse than no review.
 
 ## The rules for you
@@ -44,7 +48,7 @@ Assume nothing in the record is correct until you have checked it. The record ma
 7. **Parts the form requires are not findings.** Every record made with the current form has these, and you should check their accuracy but not flag their presence: the Status line under "At a glance", which must be one of three fixed sentences; a section headed "What changed from version N" in every version after the first, which must quote what changed and may name earlier reviews; the honesty assertions in Part D; and a record ID with `NNNN` in place of a number.
 8. **The Core Requirements are in Appendix A.** Use them to judge the record's findings and what counts as a limit on the power (L below). They are not evidence of any fact about the institution.
 
-**If the record has no Part C or no `[S#]` tags** (records made with older versions of the form), say so once, as finding R1 (`no_source`, `must_fix`). If its layout differs from the current form in other ways (other section numbers, other field names), say that once too, as one `framework_error` note, and don't list each difference: your job is the facts, not the layout. Then still check the specific claims: search for the primary source each claim seems to rely on (the court decision, the agency's own release, the institution's filing), open it, and give its link in your finding or under "Confirmed", so the author can add it to Part C.
+**If a registration/evaluation has no Part C or no `[S#]` tags** (records made with older versions of the form), say so once, as finding R1 (`no_source`, `must_fix`). If its layout differs from the current form in other ways (other section numbers, other field names), say that once too, as one `framework_error` note, and don't list each difference: your job is the facts, not the layout. Then still check the specific claims: search for the primary source each claim seems to rely on (the court decision, the agency's own release, the institution's filing), open it, and give its link in your finding or under "Confirmed", so the author can add it to Part C.
 
 ## What to look for
 
@@ -95,7 +99,7 @@ Produce exactly this, in Markdown, and nothing after it; repeat the complete tem
 # Review of [record_id], version [record_version]
 
 - Reviewer: [your product name and version, or "an AI assistant, version unknown"]
-- Review bundle: v1.0.1, 2026-12-26
+- Review bundle: v1.0.2, 2026-12-26
 - Review date: YYYY-MM-DD
 - Could browse the web: yes | no
 - Sources opened: S1, S2, ... (for a record with no Part C, list each page you opened with its link)
@@ -134,12 +138,12 @@ If you find no problems in a part of the record, do not invent any. But before y
 
 ---
 
-# APPENDIX A — Core Requirements v1.0.1
+# APPENDIX A — Core Requirements v1.0.2
 *Reference for judging the record's findings (K) and what counts as a limit on a power (L). Rule numbers like 3.A.5 refer to this text. It is not a source of facts about any institution.*
 
 ## Bounded Power Framework — Core Requirements
 
-*SCBP-04 · Structural Constitution of Bounded Power · v1.0.1 · 2026-12-26 · Public review edition; corrects [v1 (2026-12-23)](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/01-Framework/previous/SCBP-04-Core-Requirements-v1-2026-12-23.md) as set out in its [change statement](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/05-Reference/03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md) · Independent checks under 6.6 remain outstanding · Not in effect · Not adopted by anyone*
+*SCBP-04 · Structural Constitution of Bounded Power · v1.0.2 · 2026-12-26 · Development proposal; builds on [v1.0.1 (2026-12-26)](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/01-Framework/previous/SCBP-04-Core-Requirements-v1.0.1-2026-12-26.md) · [Change statement](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/05-Reference/03-Maintainer-Resources/Core-v1.0.2-Change-Statement.md) · Independent checks under 6.6 remain outstanding · Not in effect · Not adopted by anyone*
 
 > **Binding text:** Force and Status, Interpretation, Definitions (including the Causation Ladder), and the rules of Parts I–VII. **Non-binding text:** the Preamble, headings, Human Understanding passages, and the Closing. Non-binding text explains; it never narrows or overrides binding text.
 
@@ -211,7 +215,11 @@ Ordinary advice, reporting, criticism, teaching, and persuasion that people can 
 
 **Operation** — A specific activity carried out under a power.
 
-**Minor power** — A power that meets every condition of 3.A.4.
+**Serious harm** — For the assessments, remedy readiness and uncovered-pathway signals in 3.A.5, 3.A.10 and 3.C.3, a reasonably foreseeable harm capable of causing death, significant injury or illness, substantial psychological harm, deprivation of essential goods or services, substantial impairment of material agency or practical exercise of rights, materially difficult-to-reverse loss, substantial or lasting damage to a living system, or a comparably severe effect in any harm category. Assess the plausible consequences of exercise, error, misuse, omission, failure, combined effects and downstream spread, including severity, scale, duration, reversibility, distribution, vulnerability and uncertainty. A less frequent but credibly foreseeable severe outcome remains serious. A pathway need not have produced harm already. This assessment definition neither changes the separate conditions for force, medical treatment or confinement (2.D.1–3) nor authorizes any Floor violation.
+
+**Low harm** — Reasonably foreseeable harm independently demonstrated to remain limited in magnitude and reach, readily and promptly reversible without material burden on affected people or lasting damage to living systems, and not capable of serious harm, a prohibited Floor effect, material deprivation, or accumulating into serious harm through the power alone or in combination with other powers. Unknown, incomplete or solely self-assessed evidence cannot demonstrate low harm. Harm that is not serious is not necessarily low; intermediate and uncertain harms do not qualify merely because serious harm has not been established. These classifications do not permit a Floor violation, relax any threshold, or delay any pause or stop.
+
+**Minor power** — A power that meets every condition of 3.A.4, including an independent finding of low harm. Low harm alone does not establish minor status: the structural conditions also apply. The authorizing body records the risk determination for 3.A.10 separately.
 
 **Authorization** — The affirmative, recorded decision of an authorizing body that a defined power may operate, within stated limits, for a stated maximum term. Authorization is not transferable.
 
@@ -365,7 +373,7 @@ The evidence and the resulting limits must be published and independently verifi
 
 **Changed conditions.** A change in cumulative conditions requires reassessment; where compliance can no longer be demonstrated, the affected operation pauses (5.2), and where a stop condition is met, it stops (3.C.2).
 
-**Repair.** Reversible ecological damage must be measured and repaired by the activity that causes it, within the operational timeline set by the authorizing body. That activity bears the cost. That timeline must not allow reversible damage to accumulate into irreversible harm. Failure to measure damage does not remove the duty to repair it. Payment does not replace repair where repair is possible.
+**Repair.** Reversible ecological damage must be measured and repaired by the activity that causes it, within the operational timeline set by the authorizing body. That activity bears the cost. That timeline must not allow reversible damage to accumulate into irreversible harm. Failure to measure damage does not remove the duty to repair it. Payment does not replace repair where repair is possible. Before authorization, the authorizing body must record independently justified, measurable or observable repair outcomes and deadlines, limits on continued reversible damage and warning conditions that require reduction early enough for actual repair, together with the basis for their feasibility. Where measured damage persists, recurs or grows and the activity cannot demonstrate timely and effective repair, independently verified corrective action must reduce the implicated contribution; pause before the repair or harm limit would be breached (3.A.5–6), stop on a defined crossing (3.C.2), and apply 5.6 to a missed correction deadline. Existing degradation, an allowed discharge, payment or improvement elsewhere does not waive these duties. The minimum essential function under 3.C.5 remains protected; no exception to the irreversible boundary is created.
 
 **No new power.** This rule grants no new power to direct another authority or to operate in another jurisdiction.
 
@@ -639,6 +647,8 @@ An authorization or renewal is valid only if the authorizing body:
 #### 3.A.3 Oversight Functions
 **Narrow function.** Bodies that authorize powers, check stop signals, audit, or hold stop paths exercise authority only for that narrow function. They are established by a process that the authority they oversee does not control — whether provided by governing law or, for an adopting authority, by its founding rules; these requirements set only their conditions.
 
+**Formation.** The process that establishes an oversight function must identify the people materially affected by the powers to be overseen, including those without organized representation, and give them a meaningful opportunity to participate. The rules for representation, selection, disclosure and independent evaluation of material conflicts, replacement, and challenge must be published before selection. No authority subject to the oversight may control participation, selection, exclusion, or replacement. Objections about formation must have an independently accessible resolution procedure that the supervised authority does not control. The process and its outcome must be recorded publicly, with privacy protected. Where these conditions cannot be demonstrated, the oversight function is not established for purposes of these requirements. No further chain of authorization is created by this provision; neither a temporary appointment nor a failure of formation permits operation of a power that requires independent oversight. Where stopping would itself cross a Floor, 3.C.5 governs.
+
 **Conditions for the function.** For their function they:
 
 - are bound by these requirements;
@@ -663,7 +673,10 @@ A power is minor only if all of the following are true:
 - none of its effects lasts beyond 30 days or resists ordinary reversal;
 - the people it affects can obtain a substitute at low cost, or it only allocates a benefit the institution provides voluntarily;
 - its annual spending is below a limit set, the same for all institutions alike, by the process that establishes authorizing bodies (3.A.3); powers that together serve one function are counted together (4.2); and
-- it has had no confirmed stop, Floor finding, successful review petition, or pattern review decided against it (3.E.5).
+- it has had no confirmed stop, Floor finding, successful review petition, or pattern review decided against it (3.E.5); and
+- its authorizing body has independently found on the public record that every reasonably foreseeable harm is low harm, including combined and downstream harm and failure to protect (Definitions, 3.A.5). The authority bears the burden of demonstrating this; a missing, disputed or insufficiently evidenced finding is not relief.
+
+A minor power, like every other power, must be reassessed when material change or new evidence affects its harm assessment. If any eligibility condition can no longer be demonstrated, minor status is lost; it may not continue under the relief until independently authorized on the applicable ordinary terms. No change in status delays a required pause or stop.
 
 For minor powers, and only for them:
 
@@ -695,7 +708,9 @@ Harm may not be divided into pieces that each fall below a threshold.
 
 **No control by the authority.** No threshold or stop condition may depend on any finding, classification, count, or process that the authority itself controls, produces, or can delay.
 
-**Combined harms.** The assessment must include harms that compound each other, within or across categories, and harms arising from other powers whose effects combine with those of the power assessed. No harm may be treated as absent because its components fall below separate thresholds. The combined assessment does not permit one harm to offset another (3.A.12).
+**Combined harms.** The assessment must include harms that compound each other, within or across categories, and harms arising from other powers whose effects combine with those of the power assessed, whether held by the same authority, different authorities, or across jurisdictions. For each related pathway, identify the affected people or living system, the powers and their evidenced or reasonably foreseeable contributions and interactions, the common units or justified method of assessing combined effects, relevant time windows, independent sources, uncertainties and the operational limits or stop conditions that account for the combination. Do not add unlike measures or treat correlation as attribution. No harm may be treated as absent because its components fall below separate thresholds or others contribute more. Missing information about others is not evidence of safety. Each authority remains responsible for its own contribution, and this rule grants no power over other authorities or jurisdictions. Protect identities while enabling independent assessment (5.1, 7.5). The combined assessment does not permit one harm to offset another (3.A.12).
+
+**Severity and classification.** For each reasonably foreseeable harm, the authorizing body records its evidence-based classification as low, serious, other assessed harm, or unresolved, including combined harms, reasons and review conditions (Definitions; 3.A.4, 3.A.10). It revises the assessment when material new evidence appears. Unresolved capability of serious harm is treated as serious for remedy readiness (3.A.10). The classification does not determine whether a reported trigger fact occurred (3.C.3), excuse a Floor breach, or replace the independently set observable limits.
 
 **Who sets thresholds.** The authority proposes thresholds and stop conditions; the authorizing body sets them after hearing the people affected. All thresholds are publicly documented (7.4).
 
@@ -727,7 +742,9 @@ At authorization, the authority must define indicators of accumulating harm and 
 Every debt, contract, easement, exclusivity, data arrangement, or other dependency that would outlast a power's current term must be listed in its authorization and approved individually. Each must pass to any successor with the function it serves, and must contain no term that restricts pausing, stopping, narrowing, or ending any power, or that compels its renewal. Each non-financial arrangement must also be terminable without penalty at the end of each term. A financial obligation for durable infrastructure, or a pension owed to workers, may run longer if it meets the conditions above and is divided into revisable segments as 2.D.7 requires — for example, by periodic review points at which its terms can be revised. An obligation that does not meet this rule is an irreversible effect under 3.D.2. No arrangement may renew itself automatically, impose an exit penalty, or bind data in a format that prevents its transfer. Replacement of the power must remain feasible within one term.
 
 #### 3.A.9 Ending Planned in Advance
-Before a power becomes operational, the authority must document how it will end safely: how dependencies are unwound, how records and functions are transferred or retired, what happens to delegated authority and derived outputs, and when wind-down preparation begins. The plan states a maximum time to complete ending and, where a successor is needed to protect a Floor, to complete transfer to an independently authorized successor. It identifies the resources, records, data transfers, and dependencies needed and shows that the plan can be completed within those times. The authorizing body sets the limits on that evidence before authorization. No power may be authorized without this showing. The plan does not extend a term or delay any required pause, stop, correction, or ending. Only the minimum essential function under 3.C.5 may continue after a power ends where the Floors require it.
+Before a power becomes operational, the authority must document how it will end safely: how dependencies are unwound, how records and functions are transferred or retired, what happens to delegated authority and derived outputs, and when wind-down preparation begins. The plan states a maximum time to complete ending and, where a successor is needed to protect a Floor, to complete transfer to an independently authorized successor. It identifies the resources, records, data transfers, and dependencies needed and shows that the plan can be completed within those times. The authorizing body sets the limits on that evidence before authorization. No power may be authorized without this showing. **Essential-function readiness.** Where pausing, stopping, expiration or ending could itself push people beneath a Floor, before authorization the authorizing body must establish and publish evidence of a competent, independent alternate controller or successor arrangement able to maintain only the necessary minimum function under 3.C.5. That arrangement must have identified lawful authority, access, personnel, resources, records and feasible dependencies sufficient to take control within the harm-based limit, without cooperation from the authority whose power is interrupted. Test it in advance and after material change, including representative simultaneous failure of the operator, the primary oversight function, and foreseeable shared dependencies; where a live test would cause harm use representative tests and independent supporting evidence (3.A.7). A substitute must be independently designated and able to act if the primary controller fails. No power may be authorized on a promise to arrange continuity after a stop. Failure of readiness during operation is non-compliance; preserve the Floor through 3.C.5 and apply the relevant stop and correction rules. The readiness condition grants no power to admit people into confinement, override lawful decisions, or continue the harmful operation.
+
+The plan does not extend a term or delay any required pause, stop, correction, or ending. Only the minimum essential function under 3.C.5 may continue after a power ends where the Floors require it.
 
 #### 3.A.10 Remedy Readiness and Financial Assurance
 Before exercising a power, the authority must have a funded, workable, independently accessible process for identifying, investigating, correcting, and remedying harm caused by erroneous, unlawful, or abusive exercise of the power. The process must reach foreseeable downstream consequences, must not require affected people to obtain the authority's permission to seek independent review, and must remain available after the power is paused, stopped, expires, or ends.
@@ -812,7 +829,7 @@ Stopping harm takes precedence over completing tasks and over preserving systems
 #### 3.C.5 Narrow Stops; Floors and Life Protected
 A pause or stop applies to the operation implicated, not to unrelated powers of the same institution, and never only to a single agent when the cause is the operation itself.
 
-- **Floors.** Where pausing, stopping, expiry, or ending would itself push people beneath a Floor — for example by cutting off water, medical care, or the means of subsistence — the harmful operation stops and only the minimum essential function continues. Until a controller is named, the authorizing body supervises it. The authorizing body names, within 7 days, a controller with no commercial or institutional stake in the function. The arrangement may not admit new persons into confinement and confers no authority to resume the harmful operation. It lasts until a successor authorized under these requirements takes over; the authorizing body must authorize one within 12 months, the arrangement is reviewed every 90 days, and it may never be run by the authority whose power was stopped, expired, or ended. If no successor is authorized within 12 months, the failure is a structural finding against the authorizing body under 3.A.3, and a different independent body must authorize one.
+- **Floors.** Where pausing, stopping, expiry, or ending would itself push people beneath a Floor — for example by cutting off water, medical care, or the means of subsistence — the harmful operation stops and only the minimum essential function continues. The independently established readiness arrangements (3.A.9) take effect without delay. Until a controller is named, the authorizing body or its designated independent substitute supervises it without permitting the interrupted authority to run it. The authorizing body names, within 7 days, a controller with no commercial or institutional stake in the function. The arrangement may not admit new persons into confinement and confers no authority to resume the harmful operation. It lasts until a successor authorized under these requirements takes over; the authorizing body must authorize one within 12 months, the arrangement is reviewed every 90 days, and it may never be run by the authority whose power was stopped, expired, or ended. If no successor is authorized within 12 months, the failure is a structural finding against the authorizing body under 3.A.3, and a different independent body must authorize one.
 - **Protective operations.** For a power whose purpose is to stop imminent bodily harm and that uses no force against persons — such as firefighting or emergency medical response — a stop signal or crossed threshold arising during an active operation is recorded and acted on when the incident ends or after 72 hours, whichever comes first, and every 72 hours after that, unless it concerns bodily harm or harm to another Floor caused by the operation itself, which is acted on at once. An incident is a specific event at a specific place; a declared emergency, season, or campaign is not an incident. This does not apply to any operation conducted with, or at the direction of, a power that uses force against persons.
 
 #### 3.C.6 No Penalty, No Retaliation
@@ -849,7 +866,9 @@ Correction begins by reducing effects and does not wait for explanation, admissi
 Failure is answered by narrowing, replacement, or abandonment, never by reinforcement. Repeated error leads to contraction or replacement, and mistakes at scale reduce the allowable scale of future structures. When a power exceeds its limits, the response must move directly to narrowing or ending, not through layers of review. Corrective stages must be documented, short, and time-bound; delay is treated as expansion.
 
 #### 3.D.5 Patterns of Floor Violations
-Repeated violations of any Floor by the same power, or by powers of the same institution, are a structural finding, not a series of individual incidents. Individual remedies do not discharge it. The finding requires independent review of the structure that allowed the pattern, and narrowing, restructuring, replacement, or ending of the powers involved. Records of the pattern may not be sealed, erased, or reset by a change of personnel, name, or jurisdiction.
+Repeated violations of any Floor by the same power, or by powers of the same institution, are a structural finding, not a series of individual incidents. Individual remedies do not discharge it. The finding requires independent review of the structure that allowed the pattern, and narrowing, restructuring, replacement, or ending of the powers involved. Where independently evidenced related violations by powers of different authorities combine or recur through a shared dependency, exposure or operation, assess the combined pattern and the part attributable to each power under 3.A.5; each adopting authority must apply the same structural response to its own implicated powers. Neither a common harm category nor repetition of unverified reports by itself establishes the relationship, a violation or responsibility. No review grants power over another authority.
+
+**Recurrence and actual correction.** Maintain the history of related harms, reported concerns, independently confirmed findings, prior corrections, deadlines, tested outcomes and recurrence; do not count the same event twice or confuse a report with confirmation. On independent evidence of a recurring Floor violation or repeated harmful failure of a protective function, identify the persisting or reintroduced cause and the scope of the operation involved; act on required pauses and stops without waiting for the structural review. Pending review, a promised corrective plan, repeated training or compensation is not evidence of safe continuation. Where the same harmful cause recurs after claimed correction, the affected operation pauses until the cause is independently shown removed; if a stop condition occurs it stops, and a missed correction limit or bypass is governed by 5.6 or 5.7. The independent review sets and publishes a harm-based time limit and verifies actual correction (3.C.8, 3.D.4, 3.E.2). Where stopping would itself breach a Floor, only the minimum essential function under 3.C.5 may continue. Records of the pattern may not be sealed, erased, or reset by a change of personnel, name, holder, or jurisdiction.
 
 ---
 
@@ -872,7 +891,7 @@ Every authorization must set a maximum term within the limits of 7.2. All exerci
 
 **No approval of growth.** Renewal cannot approve growth: growth beyond the original grant requires a new authorization.
 
-**What bars renewal.** Drift found and not corrected bars renewal. Repeated crossings of the same threshold or confirmed stops for the same cause bar renewal unless independent evidence shows that the cause has been removed. A required stop path found not to work bars renewal unless it has been repaired and shown by test to work within the applicable correction window. Neither condition permits operation while a stop path is defective (3.A.7, 5.5), extends a missed correction window (5.6), or overrides ending under 5.7.
+**What bars renewal.** Drift found and not corrected bars renewal. Repeated crossings of the same threshold, confirmed stops for the same cause, or independently established repeated harmful failures of a protective function or recurring Floor violations involving the power bar renewal unless independent evidence shows that the cause has been removed and correction is effective (3.D.5). A plan, a new name, a change of staff or a new term is not that evidence. A required stop path found not to work bars renewal unless it has been repaired and shown by test to work within the applicable correction window. Neither condition permits operation while a stop path is defective (3.A.7, 5.5), extends a missed correction window (5.6), or overrides ending under 5.7.
 
 **The record follows the power.** The record of crossings, stops, failures, and corrections follows the power through renewal, re-entry, transfer, and changes of name or form (1.3, 4.2); renewal does not reset it.
 
@@ -1081,3 +1100,93 @@ Any of the following requires expanded independent review before a renewal is de
 *Non-binding.* These requirements end without a promise of permanence. Above the Floors, they hold only where they fit cleanly, and they yield rather than stretch.
 
 **Power remains small. Harm remains stoppable. Mistakes remain correctable.**
+
+
+---
+
+# APPENDIX — Stop Trigger Record
+
+## Stop Trigger Record
+
+*Form v1.0.2 · 2026-12-26 · Proposed for independent review · Not an intake channel or a grant of power.*
+
+A stop trigger records a particular condition reported or detected in the operation of a power, the independent check and what followed. It sits beside the registration card and any evaluations, rather than inside either. A witness statement can be evidence for a trigger; it is not proof that the condition occurred. One statement can bear on several powers without becoming several reports.
+
+### Who completes it
+
+The receiver or independent checking body records the facts, not the witness (2.C.2, 3.C.3). Anyone positioned to observe a condition may give a signal in ordinary words. No form, account, prior registration, identification, evidence upload or Power Evaluation is a condition of giving a signal. The operation does not wait for this record.
+
+For an adopting authority, the published stop conditions and tested paths are set before operation (3.A.5, 3.A.7). An observed crossing stops the operation at once (3.C.2). A signal reporting a defined condition immediately pauses the operation; a credible pathway not covered by a condition follows the confirmation, checking and substitution steps in 3.C.3. The stop record documents those steps. A repeated statement on facts already independently checked and found unfounded does not pause again unless it adds new facts. Record it anyway.
+
+For a non-adopting authority, this is a diagnostic record of a reported condition and any response that can be evidenced. It has no operative effect under BPF. An outside observer cannot declare an actual pause or stop just by filling in this form.
+
+### Record
+
+Use the exact card ID and power ID if known. Record the card version, and the specific authorization, threshold or other source establishing the applicable condition, if known. Do not invent a threshold or treat the absence of a record as evidence of a breach. If the card or power is unknown, write UNKNOWN; a receiver can link it later without delaying the signal. Refer to a shareable witness report only if the link is safe; private evidence stays in restricted custody. No public text identifies the reporter.
+
+The following is an event record, not the advance authorization schedule. Distinguish a detected crossing (immediate stop benchmark), report of a defined condition (immediate pause, then check), uncovered credible serious-harm pathway (independent confirmation and clocks), and repeated previously disproved facts without new facts (record but no repeat pause). Record missed clocks, adoption evidence, severity/exposure, the applicable required consequence at this event version, and actual observed operation separately. A confirmed defined condition requires a stop; a false alarm does not restart an independently stopped operation. A stop required but operation still running is a critical evidentiary distinction, not an invalid record. Diagnostic records state the benchmark hypothetically and any observed action under existing law; they never claim a BPF operative effect. Recurring related incidents link to B9a without attributing cause from repetition alone. Its fields do not create or extend any time limit. Record the actual dates/times, including the time zone, and the source where known. Use UNKNOWN, or NOT APPLICABLE when that step does not apply.
+
+```yaml
+trigger_form: {version: v1.0.2, date: 2026-12-26}
+trigger_id: SCBP-ST-NNNN-SUFFIX
+# Draft identifier; an intake process assigns a unique event ID.
+trigger_version: 1
+supersedes: NONE
+record_id: NONE
+card_version: UNKNOWN
+power_id: UNKNOWN
+mode: diagnostic
+# diagnostic | operative (only a documented adopting authority's actual route)
+basis: UNKNOWN
+# defined_condition | credible_pathway | UNKNOWN
+signal_kind: UNKNOWN
+# detected_crossing | reported_defined_condition | uncovered_pathway | repeat_without_new_facts | UNKNOWN
+benchmark_consequence: UNKNOWN
+# pause | stop | await_pathway_confirmation | pause_ended | no_repeat_pause | UNKNOWN | NOT APPLICABLE
+# Required result under the Core, hypothetical when diagnostic, never evidence of actual operation_status.
+recorded_date: YYYY-MM-DD
+check_result: UNKNOWN
+# occurred | not_occurred | pending | UNKNOWN | NOT APPLICABLE
+operation_status: UNKNOWN
+# running | paused | stopped | minimum_function | UNKNOWN | NOT APPLICABLE
+disposition: UNKNOWN
+# unresolved | pause_ended | stopped | protective_minimum | UNKNOWN | NOT APPLICABLE
+```
+
+#### A. Condition and operation
+
+- Institution and operation: UNKNOWN
+- Applicable condition and source: UNKNOWN
+- Facts and sources: UNKNOWN
+- Severity, exposure and recurrence: UNKNOWN
+- Signal history and new facts: UNKNOWN
+- Required consequence and basis: UNKNOWN
+- Dependencies: UNKNOWN
+- Safe evidence references: UNKNOWN
+
+#### B. Route and times
+
+| Step | Published limit or due time | Actual time and source |
+|---|---|---|
+| Detection or receipt | UNKNOWN | UNKNOWN |
+| Confirmation of uncovered pathway, if applicable | UNKNOWN | UNKNOWN |
+| Initiation of pause or automatic stop | UNKNOWN | UNKNOWN |
+| Checking body's factual decision | UNKNOWN | UNKNOWN |
+| Transfer to designated substitute, if required | UNKNOWN | UNKNOWN |
+| Substitute's decision, if required | UNKNOWN | UNKNOWN |
+| Verified cessation, including dependent effects | UNKNOWN | UNKNOWN |
+
+- Independent bodies and limits: UNKNOWN
+
+Identify the independent checking body, substitute, and stop-path holder by body or role, with sources. Record the overall limit and maximum time to verified cessation from the authorization (3.A.7, 3.C.3). Record any missed limit and what actually followed; do not infer operation status from an expired clock. Where confirmation cannot occur in time to prevent harm, the operation pauses before that point. Apply 3.C.5 to the minimum essential function if stopping would itself cross a Floor.
+
+#### C. Independent check and disposition
+
+- Independent finding: UNKNOWN (state body, evidence, date and limits; if no independent check established, say so).
+- Actual cessation: UNKNOWN (what paused, continued and its basis; verified dependent effects).
+- Rollback or re-entry: UNKNOWN (if confirmed, independent review of rollback and authorization; no restart except re-entry).
+- Diagnostic response: UNKNOWN (what response or actual change is evidenced; no response alone proves nothing).
+- Final disposition: UNKNOWN (outstanding steps and deadlines).
+- Sources: UNKNOWN (safe public references only).
+
+An additional version of this record preserves the earlier version and states what changed and why. Record actual facts separately from allegations, proposed actions and outcomes. An independent receiver maintains the privacy-safe public record required by 7.5. A report count, aggregate alert or correspondence window never replaces 3.C.2 or 3.C.3. No real trigger records are accepted by this project yet.

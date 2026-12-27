@@ -40,6 +40,7 @@ core = read(os.path.join(H, "bundle-core.md"))
 review = read(os.path.join(H, "review-core.md"))
 witness = read(os.path.join(H, "witness-core.md"))
 packet = read(os.path.join(H, "Record-Packets.md"))
+trigger = read(os.path.join(H, "06-Stop-Trigger.md"))
 classification = read(os.path.join(ROOT, "00-Reading", "2-Examine-an-Institution", "Classification-Key.md"))
 form = read(os.path.join(H, "01-Registration.md"))
 card = read(os.path.join(H, "04-Registration-Card.md"))
@@ -116,16 +117,16 @@ outputs = {
          "{{CLASSIFICATION}}": demote(standalone_split(classification)).rstrip("\n")}),
     os.path.join(DIR, "AI-Registration-Bundle.md"): fill(
         "bundle-core.md", core,
-        ("{{FORM}}", "{{CARD}}", "{{EVALUATION}}", "{{SPLIT_VERSION}}", "{{VOCAB}}", "{{CORE}}", "{{CORE_VERSION}}", "{{BUNDLE_VERSION}}", "{{BUNDLE_DATE}}", "{{PACKET}}", "{{CLASSIFICATION}}"),
+        ("{{FORM}}", "{{CARD}}", "{{EVALUATION}}", "{{SPLIT_VERSION}}", "{{VOCAB}}", "{{CORE}}", "{{CORE_VERSION}}", "{{BUNDLE_VERSION}}", "{{BUNDLE_DATE}}", "{{PACKET}}", "{{CLASSIFICATION}}", "{{TRIGGER}}"),
         {"{{BUNDLE_VERSION}}": bundle_version, "{{BUNDLE_DATE}}": bundle_date,
          "{{FORM_VERSION}}": form_version, "{{VOCAB_VERSION}}": vocab_version, "{{CORE_VERSION}}": core_version,
-         "{{PACKET}}": demote(standalone_split(packet)).rstrip("\n"), "{{CLASSIFICATION}}": demote(standalone_split(classification)).rstrip("\n"), "{{FORM}}": demote(form).rstrip("\n"), "{{CARD}}": demote(standalone_split(card)).rstrip("\n"), "{{EVALUATION}}": demote(standalone_split(evaluation)).rstrip("\n"), "{{SPLIT_VERSION}}": split_version, "{{VOCAB}}": vocab, "{{CORE}}": demote(cr)}),
+         "{{PACKET}}": demote(standalone_split(packet)).rstrip("\n"), "{{CLASSIFICATION}}": demote(standalone_split(classification)).rstrip("\n"), "{{FORM}}": demote(form).rstrip("\n"), "{{CARD}}": demote(standalone_split(card)).rstrip("\n"), "{{EVALUATION}}": demote(standalone_split(evaluation)).rstrip("\n"), "{{SPLIT_VERSION}}": split_version, "{{VOCAB}}": vocab, "{{CORE}}": demote(cr), "{{TRIGGER}}": demote(standalone_split(trigger)).rstrip("\n")}),
     os.path.join(DIR, "AI-Record-Review-Bundle.md"): fill(
         "review-core.md", review,
-        ("{{CORE}}", "{{CORE_VERSION}}", "{{BUNDLE_VERSION}}", "{{BUNDLE_DATE}}", "{{FORM_VERSION}}", "{{SPLIT_VERSION}}"),
+        ("{{CORE}}", "{{CORE_VERSION}}", "{{BUNDLE_VERSION}}", "{{BUNDLE_DATE}}", "{{FORM_VERSION}}", "{{SPLIT_VERSION}}", "{{TRIGGER}}"),
         {"{{BUNDLE_VERSION}}": review_version, "{{BUNDLE_DATE}}": review_date,
          "{{FORM_VERSION}}": form_version, "{{CORE_VERSION}}": core_version, "{{SPLIT_VERSION}}": split_version,
-         "{{CORE}}": demote(cr)}),
+         "{{CORE}}": demote(cr), "{{TRIGGER}}": demote(standalone_split(trigger)).rstrip("\n")}),
 }
 
 if "--check" in sys.argv[1:]:
