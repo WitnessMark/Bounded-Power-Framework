@@ -49,6 +49,7 @@ jobs:
           python 02-Forms/tests/test_audit_hardening.py
           python 02-Forms/tests/test_safeguard_reconciliation.py
           python 02-Forms/tests/test_adversarial_lifecycle.py
+          python 02-Forms/tests/test_hostile_control.py
 
       - name: Test reproducible example aggregation
         run: |
