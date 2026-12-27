@@ -179,7 +179,7 @@ Examples: booking a library meeting room, or running a volunteer sign-up list. I
 - one authorization may cover all the institution's minor powers;
 - the authorizing body may be chosen by lot or by election from the affected people (excluding operators and anyone paid by the institution), with appeal to an independent body; every other condition of 3.A.2 still applies;
 - a short-form harm assessment is enough;
-- no resource caps or rehearsal duty;
+- the resource caps in 3.B.5 and the rehearsal duty in 3.A.7 do not apply; the spending limit in 3.A.4 and the tested stop paths still apply;
 - terms of up to 5 years.
 
 **What never changes:** the Floors, stop paths, and every rule on stopping, evasion, and verification (Parts III-C, IV and V). Remedy readiness and financial assurance follow the harm the power can cause; minor status alone does not reduce them. If the authorizing body finds on the public record that a minor power cannot cause serious harm, a named outside complaint route that can require correction and compensation, together with ordinary liability insurance covering the harms identified, is enough (3.A.10). A library meeting-room booking could qualify. A small business storing a toxic substance could not, because a spill can last beyond 30 days.
@@ -195,7 +195,9 @@ For each dimension, write the limit and, just as important, what is excluded:
 - **Intensity** — the strongest action it may take (fine? suspension? detention? force?), its enforcement level, and its resources. Each level must be authorized explicitly.
 - **Opacity** — what must be visible, to whom, and when.
 
-Also set **numeric resource caps** (3.B.5): budget, staff, data volume.
+Set numeric resource caps (3.B.5): budget, staff, data volume. For a demonstrated minor power, apply only the relief in 3.A.4.
+
+Record why this is the smallest capable unit. Identify independent capacity for a necessary function and test transfer where required (3.B.2). A single provider must be shown to be unavoidable, and its transfer or mutual-aid arrangement demonstrated. Record the coordinating power, constituent grants, and conservative limits on the number of structures and direct interfaces (3.B.3–4). The limits must leave room for independent redundancy and replacement. No central body may override a local stop. These findings belong in the authorization record before the grant (3.A.1); use B8 as the evidence record.
 
 Any action that could have irreversible or hard-to-reverse effects must be blocked before it happens (3.D.2). If drift or harm occurs, roll back to the last conforming state (3.D.1).
 
@@ -230,7 +232,7 @@ Rules for thresholds:
 
 - Define the **stop conditions** as factual triggers.
 - Provide **several independent paths** to trigger a pause, as close as possible to where effects happen.
-- Identify everything the paths depend on. Test whether the loss of one dependency leaves the operation running with no stop path. Set the maximum time from condition to verified cessation; include delays, checking, and dependent effects, not just time to send the stop order. Test against that maximum under foreseeable faults (3.A.7, 3.C.1).
+- Identify everything the paths depend on. Test whether the loss of one dependency leaves the operation running with no stop path. Set the maximum time from condition to verified cessation; include delays, checking, and dependent effects, not just time to send the stop order. Test against that maximum when the authority refuses to cooperate and when shared dependencies fail (3.A.7, 3.C.1). An order sent is not cessation verified.
 - **At least one path must be held by a body you neither fund, appoint, nor can remove.**
 - **Anyone positioned to see a stop condition must be able to signal it.** They need no form, no proof, and no permission.
 - **Test every path before the power starts.** Rehearse halting, replacing, and dismantling with procedures simple enough for ordinary staff, except for demonstrated minor powers (3.A.4). Repeat the rehearsal at least once a term, at least yearly, and when an ending procedure materially changes. Publish the results subject to 3.B.9 and 5.1. Retest affected stop paths before changed operations continue. Without a clear, tested, working external stop, the whole power loses its authorization and stops. If another required path fails, the operation that depends on it loses its authorization and stops. Either resumes only through re-entry (3.A.7, 5.5).
@@ -242,7 +244,7 @@ The bodies that authorize, check stop signals, audit, and hold stop paths are se
 ### Step 1.6 — Plan the ending, the remedy, and the long obligations
 
 - **Ending plan (3.A.9):** how dependencies unwind, where records and functions go, what happens to derived outputs, when wind-down preparation begins, and the independently set maximum time to end or transfer a necessary function. Show the resources, data, and dependencies that make the plan feasible. Missing evidence bars authorization. No plan extends the term or permits continued harmful operation.
-- **Essential-function readiness (3.A.9, 3.C.5):** before authorization establish a competent independent alternate controller and designated independent substitute with lawful authority, actual access, resources, personnel, and a representative fault test under simultaneous operator/oversight/dependency failure. Establish takeover in time to prevent Floor harm, without the interrupted authority controlling the minimum. A named body or planned negotiation is not tested readiness.
+- **Essential-function readiness (3.A.9, 3.C.5):** before authorization establish a competent independent alternate controller and designated independent substitute with lawful authority, actual access, resources, personnel, and a representative fault test under simultaneous operator/oversight/dependency failure. Establish takeover in time to prevent Floor harm, without the interrupted authority controlling the minimum. A named body or planned negotiation is not tested readiness. Use existing independent capacity where it meets the rule. The arrangement is limited by 3.B.2–5; separately authorize any power it would exercise. It cannot reserve the original authority or place several local stops under one controller.
 - **Remedy (3.A.10):** For each power, establish a funded, independent way for people to get harm investigated, corrected, and compensated, including downstream harm. Keep it available after the power ends. Match the remedy and independently verified financial assurance to the reasonably foreseeable harm; minor status alone does not reduce them (see Step 1.2 for a minor power that cannot cause serious harm). Insurance can count if it meets the same conditions. A power capable of causing serious harm needs more than one independent route. Record the authorizing body's risk determination; if it is unclear, use the stricter rule. Reassess assurance when risk or assurance materially changes.
 - **Long obligations (3.A.8):** list every debt, contract, easement, exclusivity, or data arrangement that would outlast the term, and have each **approved individually**.
   - **Every** such arrangement must pass to any successor, and must contain nothing that restricts pausing, stopping, narrowing, or ending any power, or that forces a renewal.

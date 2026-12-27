@@ -69,9 +69,11 @@ Influence alone is not authority. It is authority only when it is **direct**, or
 
 ### Check 2 — Boundaries in all six dimensions
 
-*Rules: 3.B.1; 3.B.9; 7.4 (surface map). Record: visibility; authorization.*
+*Rules: 3.A.1; 3.B.1–5; 3.B.9; 7.4 (surface map). Record: visibility; authorization; B8.*
 
 Map the power's scope, duration, reach, speed, intensity (force, enforcement, resources), and opacity. Also map its inputs, outputs, data systems, and dependencies.
+
+Compare the unit with smaller capable structures. Where a function is necessary, trace independently controlled capacity, common dependencies, and transfer or mutual-aid evidence under 3.B.2. A duplicate provider is not independent merely because it has a different name. Where a single provider is unavoidable, examine the tested transfer or mutual-aid arrangement. Trace each coordinating power and current constituent grant; reject aggregation that reduces stoppability. Compare actual structure and direct interface limits and resource holdings with their independently set bounds, including the relief for demonstrated minor powers. A scarcity limit must not entrench a provider or prevent replacement; a central body cannot override a local stop. Use B8 to support Authorization, Stop paths and Evasion findings as applicable.
 
 If the boundaries cannot be learned from public records, that is a **visibility** finding (3.B.9). Practice: project how each dimension might drift over the next two terms. A projection tells a reviewer where to look; it is not a finding. For an adopting authority, a power that cannot be independently evaluated is non-compliant (5.1).
 
@@ -147,7 +149,7 @@ Record the evidence for each path separately. A stronger kind of test provides e
 Practice: use a safe operational drill where feasible. Test a limited part if a whole-power exercise would cause harm. A limited test does not establish whole-power stoppability. Where live testing is unsafe, use a representative simulation and other evidence sufficient to demonstrate the path; record what remains untested. A drill is planned and does not override a Floor or authorize an actual restart after a confirmed stop.
 
 For every path ask:
-- What dependencies are shared? Disable one at a time in safe, representative tests. Can the operation continue with no functioning path (3.C.1)?
+- Does the path work if the authority refuses to cooperate? Identify lawful independent access, activation and actual control. Test refusal and foreseeable shared dependency failure in safe, representative conditions. Can the operation continue with no functioning path (3.A.7, 3.C.1)?
 - What maximum end-to-end time did the independent authorizing body set, and why does it prevent irreversible harm or prohibited crossings? Compare evidence under foreseeable adverse conditions, not just an average or a dispatch time. A limited test shows only what was tested (3.A.7).
 - Was it tested before operation, re-tested before any materially changed operation continued, and shown to work at renewal (3.A.7, 3.E.2)?
 - Did the operation halt when required? Record elapsed time from crossing or signal, including handoffs to a substitute, and actual cessation in contractors and downstream systems (3.C.8).

@@ -141,3 +141,7 @@ The synthetic audit-hardening and adversarial-lifecycle tests exercise these bou
 - B9a requires event status, source for determinate events and separate pattern/required and actual response fields; does not verify causal responsibility, occurrence, structural failure or actual correction.
 - Part E requires readiness and severity/ecology/recurrence fields, but nonempty text is not proof of readiness.
 - Versioned Stop Trigger Records require signal kind, benchmark consequence, labelled severity and recurrence, signal history and factual/clock record. Actual continued operation despite required stop is allowed and flagged; no metadata proves a breach or actual cessation.
+
+## Foundational alignment (proposed v1.0.2)
+
+B8 and the existing authorization and stop-path fields ask for evidence of the smallest capable unit, independent redundancy, coordination, structure and interface limits, resource caps and actual independent stoppability. These questions do not add a field to the record schema. Validation does not establish structural independence, comparative capability, adequacy of caps or actual cessation. The foundational-alignment tests exercise stipulated cases and check that the questions remain present in the forms and source bundles. A person must check the evidence against the Core Requirements.
