@@ -1,6 +1,6 @@
 # SCBP-03 — Operations Manual
 
-*v1.0.1 · 2026-12-26 · Published for independent review · Not adopted by anyone · For use with proposed Core Requirements v1.0.1*
+*v1.0.2 · 2026-12-26 · Published for independent review · Not adopted by anyone · For use with proposed Core Requirements v1.0.2*
 
 **Status:** Guidance. It explains how to meet the Core Requirements and may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this manual and the Core Requirements differ, the Core Requirements govern, and the difference is an error in this manual.
 
@@ -43,8 +43,8 @@ The Core Requirements define these terms. In short:
 - **Ending** — permanent termination of a power.
 - **Limb (a) / limb (b)** — the two ways indirect influence counts as authority (Step 0.1).
 - **Influence-bearing** — has influence that does not meet either limb. It may be recorded and watched, but is not authority.
-- **Minimum essential function** — the smallest part of a stopped power that must keep running so people are not pushed beneath a Floor.
-- **Floors** — the four conditions no power may push people beneath: Ecological, Economic, Agency, and Human Rights (Part II).
+- **Minimum essential function** — the smallest separately lawful protective function needed to prevent an independent Floor violation for a person or living system, under independent control.
+- **Floors** — the four minimum protections for persons and living systems that no power may violate: Ecological, Economic, Agency, and Human Rights (Part II).
 
 ---
 
@@ -97,7 +97,7 @@ Rules with no row of their own are recorded in the text of the record: growth an
 ### Step 0.3a — Floor checklist
 
 For each question, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable, and give the source. No accusation, conviction, classification or status takes a Floor away (2.1). The registration form sets out the full question for each row.
-- **Ecological (2.A.1):** does the power authorize, cause, or accumulate toward an irreversible ecological threshold? For each living system it can affect, is reversible damage measured, repaired, and paid for by the activity? For each irreversible risk, who defined the threshold, how do the operational limits account for all contributions to the same system, and what stops the power before the threshold is crossed? A drinking-water transition must meet every condition in 2.A.1.
+- **Ecological (2.A.1):** complete B6a by living system/pathway and aggregate separate findings; first identify measured condition/trend, causal contribution, reversible damage, actual repair and independent verification separately from proof of an irreversible boundary. Does the power authorize, cause, or accumulate toward an irreversible ecological threshold? For each living system it can affect, is reversible damage measured, repaired, and paid for by the activity? For each irreversible risk, who defined the threshold, how do the operational limits account for all contributions to the same system, and what stops the power before the threshold is crossed? A drinking-water transition must meet every condition in 2.A.1. Distinguish regulatory criteria, operational warning/stop conditions and hard ecological boundaries. Set independent repair outcomes, deadlines, limits on continued damage and corrective reductions before authorization; unknown boundary does not erase a known reversible-harm or repair failure. If timely repair cannot be demonstrated, reduce contribution and pause before limits are breached; stop on a defined crossing. For a foreseeable serious ecological risk from unsafe handling, abandonment or disposal, use B6a's separate disposal test. Ask how safe collection, transfer, treatment and disposal are provided and financed before the risk is created; check actual outcomes, accessibility, costs and independently protected provision through insolvency or ending. Payment is not proof of safe handling. See the [Ecological Evidence Guide](../05-Reference/01-Analytical-Standards/Ecological-Evidence-Guide.md).
 - **Economic (2.B.1–2.B.4):** does it make essentials conditional on compliance, or use them as leverage? Do obligations grow because people can't pay, and is there a simple way to show inability to pay? Is there a path to pay off and get out?
 - **Agency (2.C.1–2.C.3):** are people told plainly, without asking, what is being done to them and how to challenge it? Do protections work without people having to advocate for themselves? Can they report harm without forms or proof? Can they leave without penalty?
 - **Human Rights (2.D.1–2.D.16):**
@@ -170,7 +170,8 @@ A **minor power** (3.A.4) gets a lighter process. It must meet **every** conditi
 - none of its effects lasts more than 30 days or resists ordinary reversal;
 - people can get a substitute cheaply, or it only hands out a benefit the institution provides voluntarily;
 - its annual spending is under the limit set for all institutions alike. Powers that together serve one function are counted together, so a power can't be split into small pieces to qualify;
-- it has had no confirmed stop, Floor finding, successful review petition, or pattern review decided against it.
+- it has had no confirmed stop, Floor finding, successful review petition, or pattern review decided against it; and
+- the independent authorizer demonstrates on the record that all foreseeable harms are low, including combined, downstream and protective-failure harm. Low harm requires affirmative evidence under Definitions and 3.A.5; uncertainty or serious capability defeats relief.
 
 Examples: booking a library meeting room, or running a volunteer sign-up list. If any condition fails, it is not minor. The institution must show that a power is minor, and anyone may challenge that claim.
 
@@ -178,7 +179,7 @@ Examples: booking a library meeting room, or running a volunteer sign-up list. I
 - one authorization may cover all the institution's minor powers;
 - the authorizing body may be chosen by lot or by election from the affected people (excluding operators and anyone paid by the institution), with appeal to an independent body; every other condition of 3.A.2 still applies;
 - a short-form harm assessment is enough;
-- no resource caps or rehearsal duty;
+- the resource caps in 3.B.5 and the rehearsal duty in 3.A.7 do not apply; the spending limit in 3.A.4 and the tested stop paths still apply;
 - terms of up to 5 years.
 
 **What never changes:** the Floors, stop paths, and every rule on stopping, evasion, and verification (Parts III-C, IV and V). Remedy readiness and financial assurance follow the harm the power can cause; minor status alone does not reduce them. If the authorizing body finds on the public record that a minor power cannot cause serious harm, a named outside complaint route that can require correction and compensation, together with ordinary liability insurance covering the harms identified, is enough (3.A.10). A library meeting-room booking could qualify. A small business storing a toxic substance could not, because a spill can last beyond 30 days.
@@ -194,7 +195,9 @@ For each dimension, write the limit and, just as important, what is excluded:
 - **Intensity** — the strongest action it may take (fine? suspension? detention? force?), its enforcement level, and its resources. Each level must be authorized explicitly.
 - **Opacity** — what must be visible, to whom, and when.
 
-Also set **numeric resource caps** (3.B.5): budget, staff, data volume.
+Set numeric resource caps (3.B.5): budget, staff, data volume. For a demonstrated minor power, apply only the relief in 3.A.4.
+
+Compare feasible smaller structures and record independently verifiable evidence showing why the proposed unit is the smallest capable of performing the function within the requirements. The existing structure or a missing comparison is not evidence. Identify independent capacity for a necessary function and test transfer where required (3.B.2). A single provider must be shown to be unavoidable, and its transfer or mutual-aid arrangement demonstrated. Record the coordinating power, constituent grants, and conservative limits on the number of structures and direct interfaces (3.B.3–4). The limits must leave room for independent redundancy and replacement. No central body may override a local stop. These findings belong in the authorization record before the grant (3.A.1); use B8 as the evidence record.
 
 Any action that could have irreversible or hard-to-reverse effects must be blocked before it happens (3.D.2). If drift or harm occurs, roll back to the last conforming state (3.D.1).
 
@@ -202,7 +205,7 @@ Any action that could have irreversible or hard-to-reverse effects must be block
 
 Go through every harm category: **bodily, psychological, economic, ecological, informational, communicative, agency, generational, and harm to non-participants**. For each, note who could be hurt, how badly, for how long, whether it can be reversed, and how sure you are. If you judge a category inapplicable, explain why.
 
-Assess harms in combination, including across categories and across powers affecting the same people or living systems. As a practice check, account for the time, expense, effort and barriers that several mandatory processes impose together, including the effort of using a remedy (2.B, 2.C, 3.A.5). This is evidence of the combined burden, not a new numerical limit.
+Use B4a to record each category/pathway and independently classify foreseeable harm as low, serious, other or unresolved. Severity, magnitude, distribution, duration, reversal and uncertainty all matter. Rare serious outcomes do not become low, no Floor is waived and an uncovered serious-harm pathway does not require prior injury. Uncertain capability is treated as serious for remedy readiness. Assess harms in combination, including across categories and across powers affecting the same people or living systems, even in different authorities or jurisdictions. Record each power's causal pathway, independently supported contribution, common exposure, window, unit or justified model, other contributors, uncertainties and the limits necessary to keep combined effects bounded. No new power over another authority follows. Missing data are not available capacity. As a practice check, account for the time, expense, effort and barriers that several mandatory processes impose together, including the effort of using a remedy (2.B, 2.C, 3.A.5). This is evidence of the combined burden, not a new numerical limit.
 
 Then **propose** thresholds. The authorizing body **sets** them, after hearing the people affected. Each threshold must state its first five parts (3.A.5); the sixth is good **practice**:
 
@@ -229,18 +232,20 @@ Rules for thresholds:
 
 - Define the **stop conditions** as factual triggers.
 - Provide **several independent paths** to trigger a pause, as close as possible to where effects happen.
-- Identify everything the paths depend on. Test whether the loss of one dependency leaves the operation running with no stop path. Set the maximum time from condition to verified cessation; include delays, checking, and dependent effects, not just time to send the stop order. Test against that maximum under foreseeable faults (3.A.7, 3.C.1).
+- Identify everything the paths depend on. Test whether the loss of one dependency leaves the operation running with no stop path. Set the maximum time from condition to verified cessation; include delays, checking, and dependent effects, not just time to send the stop order. Test against that maximum when the authority refuses to cooperate and when shared dependencies fail (3.A.7, 3.C.1). An order sent is not cessation verified.
 - **At least one path must be held by a body you neither fund, appoint, nor can remove.**
 - **Anyone positioned to see a stop condition must be able to signal it.** They need no form, no proof, and no permission.
 - **Test every path before the power starts.** Rehearse halting, replacing, and dismantling with procedures simple enough for ordinary staff, except for demonstrated minor powers (3.A.4). Repeat the rehearsal at least once a term, at least yearly, and when an ending procedure materially changes. Publish the results subject to 3.B.9 and 5.1. Retest affected stop paths before changed operations continue. Without a clear, tested, working external stop, the whole power loses its authorization and stops. If another required path fails, the operation that depends on it loses its authorization and stops. Either resumes only through re-entry (3.A.7, 5.5).
 
 Write down that **no penalty** of any kind attaches to giving a stop signal (3.C.6).
 
-The bodies that check stop signals and hold stop paths are set up by a process the authority does not control. Each has a designated substitute that acts at once if it misses its time limit, and its funding cannot be cut by the powers it oversees (3.A.3). Set and publish each required limit before operation, including each stage and the overall stop-signal clock, the correction windows, and the people's-path petition threshold, separate conditions for pattern-of-reports review, and its review window (Interpretation, 3.C.3, 3.E.5, 5.6). A deadline is an outer boundary; earlier action is required where the harm demands it. A body may not set the limits for independent review of itself.
+The bodies that authorize, check stop signals, audit, and hold stop paths are set up by a process the authority does not control. Before relying on any, identify affected stakeholders, participation routes, advance representation and selection rules, independent conflict evaluation and challenge, replacement, and the privacy-safe public formation record (3.A.3). An unestablished function cannot be relied upon; use the [Oversight Formation Guide](../05-Reference/01-Analytical-Standards/Oversight-Formation-Guide.md). This does not add a chain of authorization above the founding process. Each has a designated independent substitute that acts at once if it misses its time limit or required independence can no longer be demonstrated. Its funding cannot be cut by the powers it oversees (3.A.3). Before authorization, identify an independent body and harm-based time limit for review of credible in-term loss of independence. Record the lawful control, access, resources, independent evidence custody and verification and existing independent protective routes needed when the primary body, substitute or stop path fails (3.A.7, 3.C.8). No operator may appoint its own replacement. Set and publish each required limit before operation, including each stage and the overall stop-signal clock, the correction windows, and the people's-path petition threshold, separate conditions for pattern-of-reports review, and its review window (Interpretation, 3.C.3, 3.E.5, 5.6). A deadline is an outer boundary; earlier action is required where the harm demands it. A body may not set the limits for independent review of itself.
 
 ### Step 1.6 — Plan the ending, the remedy, and the long obligations
 
 - **Ending plan (3.A.9):** how dependencies unwind, where records and functions go, what happens to derived outputs, when wind-down preparation begins, and the independently set maximum time to end or transfer a necessary function. Show the resources, data, and dependencies that make the plan feasible. Missing evidence bars authorization. No plan extends the term or permits continued harmful operation.
+- **Essential-function readiness (3.A.9, 3.C.5):** where interruption could itself cause a Floor violation for a person or living system, before authorization establish a competent independent alternate controller and designated independent substitute with lawful authority, actual access, resources, personnel, and a representative fault test under simultaneous operator/oversight/dependency failure. Establish takeover in time to prevent Floor harm, without the interrupted authority controlling the minimum. A named body or planned negotiation is not tested readiness. Use existing independent capacity where it meets the rule. The arrangement is limited by 3.B.2–5; separately authorize any power it would exercise. It cannot reserve the original authority or place several local stops under one controller.
+- **Safe handling and disposal (2.A.1):** where an activity the power carries out or authorizes creates a foreseeable serious ecological risk from abandonment, unsafe handling or disposal, show a safe route and independent cost assessment before authorization. Secure provision at supply or before the risk is created. Include already-held hazardous materials and safe surrender that does not depend solely on the final holder paying. Show access to funds and continuity of handling after expiration, transfer or insolvency. Verify actual safe handling. Use B6a; reassess on material change and at periodic review. No new fee, collection or enforcement power follows.
 - **Remedy (3.A.10):** For each power, establish a funded, independent way for people to get harm investigated, corrected, and compensated, including downstream harm. Keep it available after the power ends. Match the remedy and independently verified financial assurance to the reasonably foreseeable harm; minor status alone does not reduce them (see Step 1.2 for a minor power that cannot cause serious harm). Insurance can count if it meets the same conditions. A power capable of causing serious harm needs more than one independent route. Record the authorizing body's risk determination; if it is unclear, use the stricter rule. Reassess assurance when risk or assurance materially changes.
 - **Long obligations (3.A.8):** list every debt, contract, easement, exclusivity, or data arrangement that would outlast the term, and have each **approved individually**.
   - **Every** such arrangement must pass to any successor, and must contain nothing that restricts pausing, stopping, narrowing, or ending any power, or that forces a renewal.
@@ -363,7 +368,7 @@ Independent reviewers must be able to evaluate the power at all times (5.1). If 
 
 Keep up the public records (7.4–7.6): a plain-language ledger, a surface map, the threshold registry, the failure record, and the stop-signal record. You may never edit the stop-signal record.
 
-**Any violation that has no other named consequence pauses the operation until it is corrected** (Force and Status). A power operating without a valid, current authorization is stopped (5.5). Repeated violations of any Floor are a structural finding requiring narrowing, restructuring, replacement or ending (3.D.5).
+**Any violation that has no other named consequence pauses the operation until it is corrected** (Force and Status). A power operating without a valid, current authorization is stopped (5.5). Repeated violations of any Floor are a structural finding requiring narrowing, restructuring, replacement or ending (3.D.5). Use B9a to retain distinct incident and evidence history, recurring protective failures, cross-authority causal links, duties, deadlines and actual independently verified outcomes. A repeated reported event is not proof of causation. If independently established recurrence of the same harmful cause follows claimed correction, the affected operation pauses until removal is independently demonstrated; a crossed stop condition stops and a missed correction window leads to ending. A corrective plan or training promise is not actual correction or proof of safe continuation. Preserve the minimum essential function.
 
 ---
 
@@ -394,7 +399,8 @@ A signal that only **repeats facts already checked and found unfounded** does no
 ### Step 4.2 — Stop narrowly, protect the Floors (3.C.5)
 
 - Stop the **operation implicated**, not the whole institution, and not just one employee when the operation itself is the cause.
-- **If pausing, stopping, expiry, or ending would push people beneath any Floor** — for example, by cutting off water, medical care, or subsistence: stop the harmful part and keep only the minimum essential function. The authorizing body supervises it until it names, within 7 days, a controller with no stake in the function. No new people may be admitted into confinement. The arrangement is reviewed every 90 days, and a successor must be authorized within 12 months. The authority whose power was stopped may never run it.
+- **If pausing, stopping, expiry or ending would itself cause a Floor violation for a person or living system** — for example, by cutting off water or medical care, or abandoning containment of a hazard: stop the harmful operation and preserve only the separately lawful minimum protective function. Activate the tested pre-authorization readiness arrangement immediately. The authorizing body or its designated independent substitute supervises it until it names, within 7 days, a controller with no stake in the function. No new people may be admitted into confinement. The arrangement is reviewed every 90 days, and a successor must be authorized within 12 months where the function is still necessary. End the arrangement if the function is no longer needed. The authority whose power was stopped may never run it. No ecological threshold may be crossed.
+- **Failed control:** if both independent controllers fail, do not appoint the old operator or declare success. Use the available lawful independent routes and preserve the required stop, correction and succession deadlines. Record the actual state, the independent minimum delivered or not established, and unresolved harm (3.C.8).
 - **Powers whose purpose is to stop imminent bodily harm and that use no force against people, such as firefighting or emergency medical response:** signals and thresholds that arise mid-incident are acted on when the incident ends, or every 72 hours, whichever comes first. Anything about bodily harm, or harm to another Floor, that the operation itself is causing is acted on at once. A declared emergency or season is not an "incident". This never applies to an operation conducted with, or at the direction of, a power that uses force.
 
 ### Step 4.3 — Executing a stop
@@ -402,9 +408,10 @@ A signal that only **repeats facts already checked and found unfounded** does no
 1. Halt the operation implicated, immediately.
 2. Notify everyone who depends on it promptly (practice: within 24 hours).
 3. **Preserve the relevant records.** Accountability records, and records relevant to the stop, are placed on hold by the independent custodian (2.D.14). Ordinary deletion duties still apply to everything else.
-4. Enter the event in the public stop-signal record: category, count, check result, outcome, **never the identity of the person who signaled** (7.5).
+4. Enter the event in the public stop-signal record: category, count, check result, actual outcome, **never the identity of the person who signaled** (7.5). The [Stop Trigger Record](../02-Forms/06-Stop-Trigger.md) separates the benchmark consequence and actual operation, including missed clocks, signal kind, repeat facts and recurrence. No form is a condition of giving a signal.
 5. Independent review examines the stop (3.C.8). **Review does not restart the power;** only re-entry does.
 6. An independent body confirms that the operation has actually ceased, including in contractors' systems and derived outputs (3.C.8). Keep all applicable stop conditions and paths working during transfer, replacement, migration, narrowing, and wind-down. Verify cessation or transfer of each remaining effect to an authorized successor with tested, equally strong protection before retiring a path (3.C.1).
+7. If required oversight, verification, control or transfer fails, immediately use the pre-established available lawful independent protective routes (3.C.8). Record the required action, actual effects and actual independent control or unknown, missed limits, unresolved risk and independent review or remedy route. Establish what is evidenced: an order is not actual cessation; a missing check is not evidence that the operation continues. Preserve independent evidence and privacy. Do not extend any clocks or invent an enforcement power.
 
 ### Step 4.4 — Physically containing a hazard (3.D.2)
 
@@ -482,7 +489,7 @@ A **stopped** power has not ended: it stays stopped until re-entry, or until it 
 ### Step 6.2 — Wind-down (3.E.6)
 
 - Wind-down stays within the power's normal limits and never extends it.
-- If ending would push people beneath a Floor, the minimum essential function continues under Stage 4, Step 4.2. Otherwise, **nothing continues the power after it ends.**
+- If ending would itself cause a Floor violation for a person or living system, the minimum essential function continues under Stage 4, Step 4.2. Otherwise, **nothing continues the power after it ends.**
 - Reverse or invalidate downstream effects and derived outputs (3.E.1, 4.4), and notify every system that relied on them (4.6). The press, archives, and people's own copies are exempt.
 - **Keep** accountability records, in independent custody, and records under hold (2.D.14).
 - **Records people rely on, or that could clear them:** before destroying one, give the person a copy, or transfer it where they ask. If they can't be reached, it goes to independent custody (2.D.14).

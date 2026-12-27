@@ -40,7 +40,7 @@ grep -rlI $'\t' --include='*.md' .          # tabs
 
 ## How the fingerprints are made
 
-The hash registry, `00-SCBP-Hash-Registry.txt` in this folder, is regenerated automatically by the repository's "Refresh hash registry" workflow whenever a published file changes. The registry file is created by the repository workflow on first publication; until then, no fingerprints are recorded. Anyone can check a file with:
+The hash registry, `00-SCBP-Hash-Registry.txt` in this folder, is regenerated automatically by the repository's "Refresh hash registry" workflow whenever a published file in the covered paths changes. Reference materials are included; the registry itself is excluded to avoid a circular hash. Verify its history separately. The registry file is created by the repository workflow on first publication; until then, no fingerprints are recorded. Anyone can check a file with:
 
 ```
 sha256sum FILE

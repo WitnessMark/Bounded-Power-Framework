@@ -40,7 +40,7 @@ The power to suspend is authorized for a set term (3.E.1, 7.2). Before the term 
 - **If it does not,** renewal is refused, and the power stops.
 - **If the term runs out before renewal is decided,** the power stops until it is authorized again through re-entry (3.E.1).
 
-In each case only that power is affected. Teachers keep teaching, the buses keep running, and the school stays open. Where stopping a power would push people beneath a Floor, its minimum essential function continues (3.C.5).
+In each case only that power is affected. Teachers keep teaching, the buses keep running, and the school stays open. Where stopping a power would itself cause a Floor violation for a person or living system, its minimum essential function continues (3.C.5).
 
 The district does not decide its own renewal. Those who use a power are not those who decide whether they keep it.
 

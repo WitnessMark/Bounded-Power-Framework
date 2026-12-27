@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker v1.0.1, forms v1 and v1.0.1, and vocabulary v1 · 2026-12-26 · Published for independent review. The notes below retain development-version references to explain compatibility with earlier records.*
+*For checker v1.0.2, forms v1, v1.0.1 and v1.0.2, and vocabulary v1 · 2026-12-26 · Published for independent review. The notes below retain development-version references to explain compatibility with earlier records.*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -116,8 +116,36 @@ The v1.7 checker accepts registration cards without findings and one-power evalu
 
 Checks v1.16 card sector against institution type, function against the vocabulary, call number against the draft or allocated serial, and former call number format. Allows an empty card power list only with A6 UNKNOWN. Reads packets in memory, checks one card first, links each evaluation to its exact card version and checks linked witness institution and power. Rejects private statements in shareable packets, malformed boundaries and duplicate record identities. This does not verify actual classification, authenticity, public sources, privacy of the prose, or registry intake.
 
-## Stop Trigger Record (checker v1.9)
+## Stop Trigger Record (checker v1.0.2; earlier unversioned records retained)
 
 The checker checks required fields, stable trigger ID and revision syntax, basis/check/disposition categories, body sections, and card/power links among the supplied files. It cannot establish whether a condition occurred, a body is independent, adoption exists, a pause or stop actually occurred, a time limit was met, cessation was verified, or disclosure is safe. The form is not a precondition for giving a signal.
 
 The v1 checker accepts INS in the current vocabulary (development v1.3) and checks that a classified worked example with an EXAMPLE record ID retains an NNNN call number rather than simulating a live serial. It does not determine whether insurance coverage or payment is owed.
+
+## Implementation audit hardening (v1.0.2)
+
+- Duplicate YAML mapping keys and source IDs are errors. Blank or invalid verification and an empty Sources table fail source_checked; exact calendar dates are validated.
+- An edition identity is a recognized version/date pair with the matching Core edition. Unknown combinations fail; if a genuine historical combination is missing from the allowlist, verify its archived forms and extend that explicit map, never restamp a historical record.
+- For current public combined records and split evaluations the checker requires each B4 row and all sixteen B6 rows with real columns and permitted answer structure. Yes/no Floor answers need a source, not_applicable a reason; UNKNOWN remains valid. Historical combined records retain their earlier structural checks.
+- Public authorization records require adoption metadata and nonempty Part E. The v1.0.2 form requires an explicit authorization_status and complete labelled per-power sections. A draft can retain UNKNOWN but grants nothing. A documented authorization cannot leave required fields UNKNOWN/DRAFT, and must be attributed to the authority. No status or checker result proves actual adoption, independent authorization, or operation.
+- Withheld precision rejects either numeric coordinate; standalone institution-name discrepancies trigger human review (aliases may be legitimate), and packets retain the stricter identity check.
+- An operative trigger contradicting a supplied exact non-adopted card is an error; an unestablished date/version or adoption remains for review. Empty sections are errors; v1.0.2 trigger_form requires labelled facts and clock rows. The pre-existing signal remains valid without any form.
+- Malformed record mappings fail with a checker error rather than a traceback. Public draft status wording is fixed to prevent appended certification claims. All checks remain limited to supplied data and do not establish truth or actual cessation.
+
+The synthetic audit-hardening and adversarial-lifecycle tests exercise these boundaries. The lifecycle model tests expected transitions, not a real system or independent check of the Core.
+
+## Focused safeguard schedules (v1.0.2)
+
+- B4a requires every harm category, evidence columns, valid classification, evidence tags for non-unknown classification and no explicitly unknown low-harm dimension. A minor claim needs low or reasoned not_applicable for every category/pathway. The checker never establishes an independent classification.
+- B6a requires an exact nine-test group per pathway, including safe handling and disposal, sources/reasons for determinate findings and B6/B4 consistency. Known failure outranks unknown; unresolved ecological evidence cannot certify the Floors. No scientific verification.
+- B9a requires event status, source for determinate events and separate pattern/required and actual response fields; does not verify causal responsibility, occurrence, structural failure or actual correction.
+- Part E requires readiness and severity/ecology/recurrence fields, but nonempty text is not proof of readiness.
+- Versioned Stop Trigger Records require signal kind, benchmark consequence, labelled severity and recurrence, signal history and factual/clock record. Actual continued operation despite required stop is allowed and flagged; no metadata proves a breach or actual cessation.
+
+## Foundational alignment (proposed v1.0.2)
+
+B8 and the existing authorization and stop-path fields ask for evidence of the smallest capable unit, independent redundancy, coordination, structure and interface limits, resource caps and actual independent stoppability. These questions do not add a field to the record schema. Validation does not establish structural independence, comparative capability, adequacy of caps or actual cessation. The foundational-alignment tests exercise stipulated cases and check that the questions remain present in the forms and source bundles. A person must check the evidence against the Core Requirements.
+
+## Failed control and lifecycle disposal evidence
+
+The B5, B10, Part E and Stop Trigger Record prompts ask for lawful means, failed-control and succession evidence, actual effects, unresolved risk and independently recorded disposition under 3.A.3, 3.A.7, 3.A.9, 3.C.5 and 3.C.8. No field implies actual enforcement or continuity. In B6a, the distinct safe handling and disposal test must be present; negative or unknown findings affect the ecological summary. The checker cannot verify the funding's independence, adequacy, actual disposal, actual cessation or the existence of a lawful capable successor.

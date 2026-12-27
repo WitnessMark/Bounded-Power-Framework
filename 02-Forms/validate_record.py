@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
-BPF record checker v1.0.1 (2026-12-26), for public forms v1 (2026-12-23)
-and v1.0.1 (2026-12-26) and earlier development records.
+BPF record checker v1.0.2 (2026-12-26), for recognized public forms and archived development records.
 
 Checks registration records, witness statements, witness reports made with
 the earlier Witness Report form v1, and authority responses. Reads VOCAB.yml from its own folder.
@@ -104,11 +103,32 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1.0.1"
+CHECKER_VERSION = "v1.0.2"
 # Each public form edition and the Core Requirements edition it must name.
 PUBLIC_EDITIONS = {
     ("v1", "2026-12-23"): ("v1", "2026-12-23"),
     ("v1.0.1", "2026-12-26"): ("v1.0.1", "2026-12-26"),
+    ("v1.0.2", "2026-12-26"): ("v1.0.2", "2026-12-26"),
+}
+# Exact known development identities; extend only from an archived form/core.
+# These are accepted for compatibility, not as substitutes for the current form.
+HISTORICAL_EDITIONS = {
+    "registration": {
+        ("v1", "2026-11-05"): ("v1", "2026-11-05"),
+        ("v1.6", "2026-12-13"): ("v1", "2026-11-05"),
+        ("v1.7", "2026-12-13"): ("v1", "2026-11-05"),
+    },
+    "authority-response": {("v1", "2026-11-05"): ("v1", "2026-11-05")},
+    "witness-report": {("v1", "2026-11-05"): ("v1", "2026-11-05")},
+    "witness-statement": {("v1", "2026-12-12"): ("v1", "2026-11-05")},
+    "registration_card": {
+        ("v1.15", "2026-12-22"): ("v1.2.3", "2026-12-20"),
+        ("v1.16", "2026-12-22"): ("v1.2.3", "2026-12-20"),
+    },
+    "power_evaluation": {
+        ("v1.15", "2026-12-22"): ("v1.2.3", "2026-12-20"),
+        ("v1.16", "2026-12-22"): ("v1.2.3", "2026-12-20"),
+    },
 }
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -122,6 +142,28 @@ NUMBER_RE = re.compile(
     r"(\$\s?\d[\d,.]*|\d[\d,.]*\s?%|\b\d{1,3}(,\d{3})+\b|\b\d+(\.\d+)?\s?(million|billion|thousand|percent|years?|months?|days?|hours?|people|persons|consumers|residents|employees|staff|cases|files|records)\b|\b(19|20)\d{2}\b|\b\d{2,}\b)",
     re.I)
 PLACEHOLDER_RE = re.compile(r"\[(Institution name|Institution|short name|S#|Incident date)\]|\{SUFFIX\}|YYYY-MM-DD")
+
+
+class UniqueLoader(yaml.SafeLoader):
+    """Reject ambiguous mappings, including merged duplicate keys."""
+    def construct_mapping(self, node, deep=False):
+        self.flatten_mapping(node)
+        seen = set()
+        for key_node, _ in node.value:
+            key = self.construct_object(key_node, deep=deep)
+            try:
+                if key in seen:
+                    raise yaml.constructor.ConstructorError(
+                        None, None, "duplicate YAML key", key_node.start_mark)
+                seen.add(key)
+            except TypeError:
+                raise yaml.constructor.ConstructorError(
+                    None, None, "unhashable YAML key", key_node.start_mark)
+        return super().construct_mapping(node, deep=deep)
+
+
+def load_record_yaml(text):
+    return yaml.load(text, Loader=UniqueLoader)
 
 
 def load_vocab(path):
@@ -192,9 +234,18 @@ def check_versions(fm, r, form_name):
     cr = fm.get("core_requirements")
     if not isinstance(cr, dict) or not cr.get("version") or not cr.get("date"):
         r.err("'core_requirements' must state {version, date}")
-    if current_form(fm) and version_identity(cr) != PUBLIC_EDITIONS[version_identity(form)]:
-        core_v, core_d = PUBLIC_EDITIONS[version_identity(form)]
-        r.err(f"public {form['version']} form must name Core Requirements {core_v} dated {core_d}; "
+    identity = version_identity(form)
+    expected_core = PUBLIC_EDITIONS.get(identity)
+    if identity in (("v1.0.1", "2026-12-26"), ("v1.0.2", "2026-12-26")) and record_kind(fm) not in ("registration", "registration_card", "power_evaluation"):
+        expected_core = None
+    if expected_core is None:
+        expected_core = HISTORICAL_EDITIONS.get(record_kind(fm), {}).get(identity)
+    if expected_core is None:
+        r.err("unrecognized form edition (version and date); establish an archived edition before using historical compatibility")
+    elif version_identity(cr) != expected_core:
+        core_v, core_d = expected_core
+        label = "public" if current_form(fm) else "historical"
+        r.err(f"{label} {form['version']} form must name Core Requirements {core_v} dated {core_d}; "
               "historical evaluations retain their original stamps")
     b = fm.get("bundle")
     if b not in ("NONE", None) and not (isinstance(b, dict) and b.get("version") and b.get("date")):
@@ -210,7 +261,7 @@ def check_date(val, name, r, allow=("UNKNOWN", "NONE", "ongoing")):
         return
     if val in allow:
         return
-    if not (isinstance(val, str) and DATE_RE.match(val)):
+    if not _as_date(val):
         r.err(f"'{name}' must be YYYY-MM-DD or one of {list(allow)} (got {val!r})")
 
 
@@ -224,13 +275,15 @@ def in_vocab(val, key, vocab, r, field=None, extra=()):
         r.err(f"'{field or key}' value {val!r} not in VOCAB.yml {key}: {allowed}")
 
 
-def sources_table(body):
+def sources_table(body, r=None):
     """Return dict S# -> row cells from Part C table."""
     rows = {}
     for line in body.splitlines():
         m = re.match(r"\|\s*S(\d+)\s*\|(.*)\|\s*$", line)
         if m:
             cells = [c.strip() for c in m.group(2).split("|")]
+            if m.group(1) in rows and r is not None:
+                r.err(f"duplicate source ID S{m.group(1)}")
             rows[m.group(1)] = cells
     return rows
 
@@ -388,7 +441,7 @@ def office_conduct(body, r, offset=0):
 
 
 def check_sources(body, r):
-    rows = sources_table(body)
+    rows = sources_table(body, r)
     unver = []
     used = set(S_ONLY.findall(body))
     for sid in sorted(used - set(rows), key=int):
@@ -407,6 +460,8 @@ def check_sources(body, r):
             r.warn(f"S{sid}: say where in the source (page, section, table)")
         if kind == "quote" and len(quote.split()) < 3:
             r.err(f"S{sid}: kind is quote but no quote given (a quote needs at least three words; use data_point for a single word or figure)")
+        if len(cells) != 6:
+            r.err(f"S{sid}: source row must have six fields after its ID")
         if ver not in ("yes", "tool_text", "unverified", ""):
             r.err(f"S{sid}: verified must be yes | tool_text | unverified")
         if ver == "unverified" and kind == "quote":
@@ -553,6 +608,181 @@ def check_b6_rows(pid, sec, r):
                "(give each Floor its own row, even if the answer is not_applicable)")
 
 
+FLOOR_LABELS = B6_ROWS + ("Cognitive integrity", "Entrapment", "Future generations", "Communicative integrity")
+AUTH_FIELDS = (
+    "Description and minor-power claim", "Scope and resource limits",
+    "Harms and thresholds", "Slow accumulation and combined harms",
+    "Stop paths and cessation tests", "Oversight formation and substitutes",
+    "People's path and pattern review", "Drift review and correction windows",
+    "Ending plan and feasibility", "Essential function readiness",
+    "Severity, ecological and recurrence evidence", "Remedy and financial assurance",
+    "Long obligations and retention", "Term and decision",
+)
+
+
+def table_rows(section, label, next_label):
+    match = re.search(r"\*\*" + label + r"\..*?(?=\*\*" + next_label + r"\.|\Z)", section, re.S)
+    return [[c.strip() for c in ln.strip()[1:-1].split("|")]
+            for ln in (match.group(0) if match else "").splitlines()
+            if ln.strip().startswith("|") and ln.strip().endswith("|")]
+
+
+def row_label(label):
+    return re.sub(r"\s*\(\d+(?:\.[A-E])?(?:\.\d+)?(?:[–-]\d+)?\)\s*$", "", label.replace("*", "").strip()).lower()
+
+
+def check_required_tables(pid, sec, fd, r):
+    b4 = [row for row in table_rows(sec, "B4", "B5") if row and row_label(row[0]) in ROW_KEYS]
+    if sorted(row_label(row[0]) for row in b4) != sorted(ROW_KEYS):
+        r.err(f"{pid}: power evaluation or current registration must include each of the ten B4 rows exactly once")
+    for cells in b4:
+        if len(cells) != 4 or not all(cells):
+            r.err(f"{pid}: B4 {cells[0]} needs all four columns")
+        elif not re.fullmatch(r"(?:conforming|not[ _]conforming|(?:compliance[ _])?not[ _]demonstrated|not[ _]applicable)(?:\s*[-—:;].*)?", cells[-1].replace("*","").strip(), re.I):
+            r.err(f"{pid}: B4 {cells[0]} has an invalid finding")
+    b6 = table_rows(sec, "B6", "B7")
+    for label in FLOOR_LABELS:
+        rows = [row for row in b6 if row and row_label(row[0]) == label.lower()]
+        if len(rows) != 1:
+            r.err(f"{pid}: evaluation or current registration must include exactly one B6 row for {label}")
+            continue
+        cells = rows[0]
+        if len(cells) != 4 or not cells[1] or not cells[2]:
+            r.err(f"{pid}: B6 {label} needs a question and answer in four columns")
+            continue
+        ans = cells[2].strip()
+        if not re.match(r"^(?:yes|no|unknown|none exists|not[ _]applicable)(?=\W|$)", ans, re.I):
+            r.err(f"{pid}: B6 {label} needs yes, no, UNKNOWN, NONE EXISTS or not_applicable")
+        elif re.match(r"^(?:yes|no)(?=\W|$)", ans, re.I) and not (S_ONLY.search(cells[3]) or S_ONLY.search(ans) or "[EX]" in cells[3] or "[EX]" in ans):
+            r.err(f"{pid}: B6 {label} yes/no needs a source reference")
+        elif re.match(r"^not[ _]applicable$", ans, re.I):
+            r.err(f"{pid}: B6 {label} not_applicable needs a reason")
+
+
+HARM_CATEGORIES = ("bodily", "psychological", "economic", "ecological", "informational",
+                   "communicative", "agency", "generational", "non_participant")
+ECO_TESTS = ("Affected system and condition", "Own contribution", "Combined contributions",
+             "Reversible damage and repair", "Safe handling and disposal", "Irreversible boundary", "Authorization and limits",
+             "Warning and stop paths", "Changed conditions and exceptions")
+ECO_FINDINGS = ("conforming", "not_conforming", "not_demonstrated", "not_applicable")
+
+
+def schedule_rows(sec, label, next_label, header, pid, r):
+    match = re.search(r"\*\*" + label + r"\..*?(?=\*\*" + next_label + r"\.|\Z)", sec, re.S)
+    if not match:
+        r.err(f"{pid}: required schedule {label} missing")
+        return []
+    rows = table_rows(sec, label, next_label)
+    if not rows or rows[0] != header:
+        r.err(f"{pid}: schedule {label} needs its exact column headings")
+        return []
+    if len(rows) < 3 or len(rows[1]) != len(header) or not all(re.fullmatch(r":?-+:?", c) for c in rows[1]):
+        r.err(f"{pid}: schedule {label} needs a separator and at least one evidence row")
+        return []
+    valid = []
+    for row in rows[2:]:
+        if len(row) != len(header) or not all(row):
+            r.err(f"{pid}: schedule {label} row needs all {len(header)} cells; use UNKNOWN")
+        else:
+            valid.append(row)
+    return valid
+
+
+def supplied_source(cells):
+    return any(S_ONLY.search(c) or "[EX]" in c for c in cells)
+
+
+def check_safeguard_schedules(pid, sec, fd, r, minor_claim=False):
+    # These are structure and consistency checks for the proposed v1.0.2 form.
+    # An UNKNOWN row is a valid draft, not evidence of compliance.
+    hs = schedule_rows(sec, "B4a", "B5", ["Category", "Pathway, people and evidence",
+        "Severity, scale, duration, reversal, uncertainty", "Other powers, combined effect and time window",
+        "Classification", "Independent evidence/decision and source"], pid, r)
+    cats = {row[0] for row in hs}
+    if set(HARM_CATEGORIES) - cats:
+        r.err(f"{pid}: B4a must cover every harm category, even if unknown")
+    for row in hs:
+        if row[0] not in HARM_CATEGORIES:
+            r.err(f"{pid}: B4a unknown harm category {row[0]}")
+        if row[4] not in ("serious", "low", "other", "unknown", "not_applicable"):
+            r.err(f"{pid}: B4a invalid harm classification {row[4]}")
+        elif row[4] != "unknown" and not supplied_source(row[1:]):
+            r.err(f"{pid}: B4a assessed classification needs evidence/source, not just a label")
+        if row[4] == "low" and any(c.upper() in ("UNKNOWN", "NONE EXISTS") for c in row[1:4]+row[5:]):
+            r.err(f"{pid}: B4a low harm cannot rest on an unknown pathway, severity or combined effects")
+        if row[4] == "not_applicable" and row[1].upper() in ("UNKNOWN", "NONE EXISTS", "NOT_APPLICABLE"):
+            r.err(f"{pid}: B4a not_applicable needs a reason")
+    if minor_claim and (not hs or any(row[4] not in ("low", "not_applicable") for row in hs)):
+        r.err(f"{pid}: minor-power claim requires demonstrated low harm in every applicable B4a category")
+
+    es = schedule_rows(sec, "B6a", "B7", ["Pathway ID", "Evidence test",
+        "Observed evidence or UNKNOWN / NONE EXISTS", "Finding", "Sources"], pid, r)
+    groups = {}
+    for row in es:
+        group, test, obs, finding, source = row
+        if not re.fullmatch(r"E[1-9][0-9]*", group):
+            r.err(f"{pid}: invalid B6a pathway ID {group}")
+        groups.setdefault(group, []).append(test)
+        if finding not in ECO_FINDINGS:
+            r.err(f"{pid}: B6a invalid finding {finding}")
+        if finding != "not_demonstrated" and not supplied_source([obs,source]):
+            r.err(f"{pid}: B6a {test} {finding} needs a source")
+        if finding == "not_applicable" and obs.upper() in ("UNKNOWN", "NONE EXISTS", "NOT_APPLICABLE","NOT APPLICABLE"):
+            r.err(f"{pid}: B6a not_applicable needs a reason")
+        if obs.upper() == "UNKNOWN" and finding != "not_demonstrated":
+            r.err(f"{pid}: B6a unknown evidence cannot support {finding}")
+        if obs.upper() == "NONE EXISTS" and finding == "conforming":
+            r.err(f"{pid}: B6a absent evidence or duty cannot be conforming without explanation")
+    for group, labels in groups.items():
+        if sorted(labels) != sorted(ECO_TESTS):
+            r.err(f"{pid}: B6a {group} must include each of the nine ecological tests exactly once")
+    if es:
+        fs = {row[3] for row in es}
+        summary = ("no" if "not_conforming" in fs else
+                   "unknown" if "not_demonstrated" in fs else
+                   "not_applicable" if fs == {"not_applicable"} else "yes")
+        eco = [row for row in table_rows(sec, "B6", "B7")
+               if len(row)==4 and row_label(row[0])=="ecological"]
+        if len(eco)==1 and not re.match(r"^"+summary+r"(?=\W|$)", eco[0][2], re.I):
+            r.err(f"{pid}: B6 ecological summary must be {summary} from B6a individual findings")
+        if summary == "no" and fd.get("floors") != "not_conforming":
+            r.err(f"{pid}: known ecological nonconformance cannot be hidden by unknowns; Floors must be not_conforming")
+        if summary == "unknown" and fd.get("floors") in ("conforming","not_applicable"):
+            r.err(f"{pid}: unresolved ecological evidence cannot support a conforming or not_applicable Floors finding")
+
+    rs = schedule_rows(sec, "B9a", "B10", ["Event / pattern", "Evidence status",
+        "Power(s), related cause or exposure", "Correction, deadline and source",
+        "Verified result, recurrence and source", "Sources"], pid, r)
+    for row in rs:
+        if row[1] not in ("confirmed", "reported", "disputed", "unknown"):
+            r.err(f"{pid}: B9a invalid evidence status")
+        if row[1] != "unknown" and not supplied_source(row):
+            r.err(f"{pid}: B9a reported/confirmed/disputed event needs a source")
+    for field in ("Pattern finding and required structural consequence",
+                  "Actual response, cessation, correction and renewal evidence"):
+        match = re.findall(r"^- "+re.escape(field)+r":[ \t]*([^\n]+)$",sec,re.M)
+        if len(match)!=1 or not match[0].strip():
+            r.err(f"{pid}: B9a requires {field} (UNKNOWN allowed)")
+
+
+def check_authorization_sections(body, powers, r, structured):
+    part = re.search(r"^## PART E\b[^\n]*\n(.*?)(?=^## |\Z)", body, re.M | re.S)
+    if not part or not part.group(1).strip():
+        r.err("authorization record requires nonempty PART E")
+        return
+    if not structured:
+        return  # older public editions had no field labels
+    sections = re.split(r"^### Authorization (P[1-9]\d*)\s*$", part.group(1), flags=re.M)
+    ids = sections[1::2]
+    if set(ids) != {p.get("power_id") for p in powers} or len(ids) != len(set(ids)):
+        r.err("PART E requires exactly one Authorization P# section for every listed power")
+    for pid, section in zip(ids, sections[2::2]):
+        for label in AUTH_FIELDS:
+            answers = re.findall(r"^- " + re.escape(label) + r":[ \t]*([^\n]+)$", section, re.M)
+            if len(answers) != 1 or not answers[0].strip():
+                r.err(f"{pid}: PART E needs one nonempty {label} field (UNKNOWN allowed for a draft)")
+
+
 def record_kind(fm):
     form = fm.get("form")
     return form.get("name") if isinstance(form, dict) else None
@@ -599,6 +829,17 @@ def check_registration(fm, body, vocab, r):
         if k not in fm:
             r.err(f"missing field '{k}'")
     rt = fm.get("record_type")
+    if current_form(fm) and not split:
+        if type(fm.get("record_version")) is not int or fm["record_version"] < 1:
+            r.err("current registration record_version must be a positive integer")
+        if not isinstance(fm.get("checks"), dict):
+            r.err("current registration requires checks mapping")
+        if not STATUS_LINE_RE.search(body):
+            r.err("current registration requires Status line")
+        if not re.search(r"^## PART D\b", body, re.M):
+            r.err("current registration requires PART D")
+        if not re.search(r"^## PART A\b", body, re.M):
+            r.err("current registration requires PART A")
     in_vocab(rt, "record_type", vocab, r)
     in_vocab(fm.get("prepared_by"), "prepared_by", vocab, r)
     in_vocab(fm.get("adoption_status"), "adoption_status", vocab, r)
@@ -705,22 +946,15 @@ def check_registration(fm, body, vocab, r):
             sec = re.split(r"^## (Power P\d+|PART [C-E])\b", sec, flags=re.M)[0]
             for lab in ("B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8", "B9", "B10"):
                 if not re.search(rf"\*\*{lab}\.", sec):
-                    (r.err if evaluation else r.warn)(f"{pid}: section {lab} missing")
+                    (r.err if evaluation or current_form(fm) else r.warn)(f"{pid}: section {lab} missing")
             if not re.search(r"Can anything stop this power as a whole\?", sec):
-                (r.err if evaluation else r.warn)(f"{pid}: B5 statement 'Can anything stop this power as a whole?' missing")
+                (r.err if evaluation or current_form(fm) else r.warn)(f"{pid}: B5 statement 'Can anything stop this power as a whole?' missing")
             check_b4_consistency(pid, sec, fd, r)
             check_b6_rows(pid, sec, r)
-            if evaluation:
-                b4 = re.search(r"\*\*B4\..*?(?=\*\*B5\.|\Z)", sec, re.S)
-                rows = [ln.strip().strip("|").split("|")[0].strip().lower().replace("*", "") for ln in (b4.group(0) if b4 else "").splitlines() if ln.lstrip().startswith("|")]
-                if sorted(k for k in rows if k in ROW_KEYS) != sorted(ROW_KEYS):
-                    r.err(f"{pid}: power evaluation must include each of the ten B4 rows exactly once")
-                b6 = re.search(r"\*\*B6\..*?(?=\*\*B7\.|\Z)", sec, re.S)
-                floor_rows = [ln.strip().strip("|").split("|")[0].strip().lower() for ln in (b6.group(0) if b6 else "").splitlines() if ln.lstrip().startswith("|")]
-                labels = B6_ROWS + ("Cognitive integrity", "Entrapment", "Future generations", "Communicative integrity")
-                for label in labels:
-                    if sum(f.startswith(label.lower()) for f in floor_rows) != 1:
-                        r.err(f"{pid}: evaluation must include exactly one B6 row for {label}")
+            if evaluation or current_form(fm):
+                check_required_tables(pid, sec, fd, r)
+            if version_identity(fm.get("form")) == ("v1.0.2", "2026-12-26"):
+                check_safeguard_schedules(pid, sec, fd, r, mp in ("yes", True))
     if len(ids) != len(set(ids)):
         r.err("duplicate power_id")
     try:
@@ -748,8 +982,28 @@ def check_registration(fm, body, vocab, r):
             r.err(f"the change-history heading must read '## What changed from version {ver - 1}' (found version {', '.join(heads)})")
     if rt == "observed" and re.search(r"^## PART E\b", body, re.M):
         r.err("observed record must not contain PART E (commitments only the institution can make)")
-    if rt == "authorization" and not re.search(r"^## PART E\b", body, re.M):
-        r.err("authorization record requires PART E")
+    if rt == "authorization":
+        if not re.search(r"^## PART E\b", body, re.M):
+            r.err("authorization record requires PART E")
+        if current_form(fm):
+            if fm.get("adoption_status") != "adopted":
+                r.err("current authorization record requires adoption_status: adopted; non-adopters use an observed record")
+            structured = version_identity(fm.get("form")) == ("v1.0.2", "2026-12-26")
+            check_authorization_sections(body, powers, r, structured)
+            if structured:
+                status = fm.get("authorization_status")
+                if status not in ("draft", "documented"):
+                    r.err("v1.0.2 requires authorization_status: draft or documented")
+                elif status == "documented":
+                    if fm.get("prepared_by") != "authority":
+                        r.err("documented authorization requires prepared_by: authority")
+                    part = body.split("## PART E", 1)[-1]
+                    for label in AUTH_FIELDS:
+                        if re.search(r"^- " + re.escape(label) + r":[ \t]*(?:UNKNOWN|DRAFT)(?=\W|$)", part, re.M | re.I):
+                            r.err(f"documented authorization cannot leave {label} UNKNOWN or DRAFT")
+                    r.review("documented authorization metadata is not proof of legitimate adoption, decision, or operation; verify independently")
+    if version_identity(fm.get("form")) == ("v1.0.2", "2026-12-26") and rt != "authorization" and fm.get("authorization_status", "NONE") != "NONE":
+        r.err("only authorization records carry authorization_status draft or documented")
     if not re.search(r"^## PART C\b", body, re.M):
         r.err("PART C — Sources is missing")
     check_checks(fm, body, vocab, r)
@@ -854,7 +1108,12 @@ RISKY_BANNER_RE = re.compile(r"fabricated facts|not been checked by any human|no
 def _as_date(val):
     if isinstance(val, (datetime.date, datetime.datetime)):
         return val.isoformat()[:10]
-    return str(val) if isinstance(val, str) and DATE_RE.match(val) else None
+    if isinstance(val, str) and DATE_RE.fullmatch(val):
+        try:
+            return datetime.date.fromisoformat(val).isoformat()
+        except ValueError:
+            pass
+    return None
 
 
 def _count(val):
@@ -930,8 +1189,10 @@ def check_checks(fm, body, vocab, r):
     if st == "source_checked":
         if not pc_date:
             r.err("checks.status source_checked needs person_check: {date: YYYY-MM-DD}")
+        if not sources_table(body):
+            r.err("source_checked needs a nonempty Sources table")
         unver = [f"S{sid}" for sid, cells in sources_table(body).items()
-                 if len(cells) > 5 and cells[5] == "unverified"]
+                 if len(cells) != 6 or cells[5] not in ("yes", "tool_text")]
         if unver:
             r.err(f"checks.status source_checked, but sources are still unverified: {', '.join(sorted(unver, key=lambda x: int(x[1:])))}")
         if open_total:
@@ -943,6 +1204,8 @@ def check_checks(fm, body, vocab, r):
         if not (isinstance(ror, dict) and _as_date(ror.get("sent"))
                 and _as_date(ror.get("deadline")) and ror.get("response") in ("none", "received")):
             r.err("checks.right_of_reply must be NONE or {sent: YYYY-MM-DD, deadline: YYYY-MM-DD, response: none | received}")
+        elif _as_date(ror["deadline"]) < _as_date(ror["sent"]):
+            r.err("checks.right_of_reply deadline predates sending")
         elif (datetime.date.fromisoformat(_as_date(ror["deadline"])) - datetime.date.fromisoformat(_as_date(ror["sent"]))).days > 30:
             r.warn("checks.right_of_reply: the reply window is longer than the recommended 30 days")
     elif st == "source_checked" and (fm.get("institution") or {}).get("type") in ("private_company", "nonprofit", "other"):
@@ -956,6 +1219,8 @@ def check_checks(fm, body, vocab, r):
     want = STATUS_WORDING.get(st)
     if want and not line.startswith(want):
         r.err(f"the Status line does not match checks.status {st}: it must begin \"{want[0]}\"")
+    if current_form(fm) and st == "draft" and line != "Draft, not for publication. Its sources have not yet been checked against what it says.":
+        r.err("public draft Status line must use the complete fixed wording without additional certification claims")
     for d in ISO_DATE.findall(line):
         if d not in dates:
             r.warn(f"the Status line gives the date {d}, which is not a date in 'checks'")
@@ -1045,7 +1310,7 @@ def check_witness(fm, body, vocab, r):
                 r.err(f"location.{k} out of range")
         except (TypeError, ValueError):
             r.err(f"location.{k} must be decimal degrees, UNKNOWN, or WITHHELD")
-    if loc.get("precision") == "withheld" and (loc.get("latitude") not in ("WITHHELD", "UNKNOWN")):
+    if loc.get("precision") == "withheld" and any(loc.get(k) not in ("WITHHELD", "UNKNOWN") for k in ("latitude", "longitude")):
         r.err("precision is withheld but coordinates are given")
     # a full copy keeps names and places on purpose; a copy to share must not
     full = bool(FULL_COPY_RE.search(body))
@@ -1109,7 +1374,7 @@ def build_index(entries):
             fm_text, body = split_front_matter(re.sub(r"^(>.*\n|\s*\n)+", "", text))
             if fm_text is None:
                 fm_text, body = split_trailing_block(text)
-            fm = yaml.safe_load(fm_text) if fm_text else None
+            fm = load_record_yaml(fm_text) if fm_text else None
         except (OSError, yaml.YAMLError):
             continue
         if not isinstance(fm, dict):
@@ -1134,7 +1399,8 @@ def build_index(entries):
                 continue  # an evaluation is not an institution card
             if rid in regs and regs[rid][0] > ver:
                 continue
-            powers = {str(p.get("power_id")) for p in (fm.get("powers") or []) if isinstance(p, dict)}
+            raw_powers = fm.get("powers")
+            powers = {str(p.get("power_id")) for p in raw_powers if isinstance(p, dict)} if isinstance(raw_powers, list) else set()
             regs[rid] = (ver, powers, b11_reports(body))
     # A permanent serial identifies one holder, independent of its descriptive
     # suffix. Evaluations repeat the card serial; versions repeat the card ID.
@@ -1186,6 +1452,12 @@ def check_links(fm, body, r, index):
                 r.err("response does not name an available exact split record version")
     if "report_id" in fm:
         rec, pw = str(fm.get("record_id", "NONE")), str(fm.get("power_id", "UNKNOWN"))
+        if rec in regs:
+            linked = records.get((rec, regs[rec][0]), {})
+            institution = (linked.get("institution") or {}).get("name")
+            reported = fm.get("institution_name")
+            if institution and reported and str(institution).strip().casefold() != str(reported).strip().casefold():
+                r.review("witness institution name differs from linked registration; confirm identity or a documented alias")
         if rec in regs and pw.upper() != "UNKNOWN" and pw not in regs[rec][1]:
             r.err(f"power_id {pw} is not a power in {rec} (it lists {', '.join(sorted(regs[rec][1]))})")
     elif "record_id" in fm and "response_id" not in fm:
@@ -1258,7 +1530,7 @@ def packet_shape(entries, r, private=False):
         if fm_text is None:
             fm_text, _ = split_trailing_block(text)
         try:
-            fm = yaml.safe_load(fm_text) if fm_text else None
+            fm = load_record_yaml(fm_text) if fm_text else None
         except yaml.YAMLError:
             fm = None
         if not isinstance(fm, dict):
@@ -1342,25 +1614,78 @@ def check_trigger(fm, body, r, index):
         regs, reports, cards, records, duplicate, conflicts = index
         if type(cv) is int and (rid,cv) in records:
             linked=records[(rid,cv)]
+            if fm.get("mode") == "operative" and linked.get("adoption_status") == "not_adopted":
+                r.err("operative stop trigger contradicts linked non-adopted registration")
+            elif fm.get("mode") == "operative" and linked.get("adoption_status") != "adopted":
+                r.review("linked registration does not establish adoption")
             if record_kind(linked) == "power_evaluation":
                 r.err("stop trigger must reference the card, not an evaluation")
             elif pid != "UNKNOWN" and pid not in {p.get("power_id") for p in linked.get("powers",[]) if isinstance(p,dict)}:
                 r.err("stop trigger power is not in referenced card version")
         elif rid in regs and type(cv) is int:
             r.err("stop trigger names an unavailable card version among input files")
-        elif rid in regs and pid != "UNKNOWN" and pid not in regs[rid][1]:
-            r.err("stop trigger power is not in registration")
+        elif rid in regs:
+            if pid != "UNKNOWN" and pid not in regs[rid][1]:
+                r.err("stop trigger power is not in registration")
+            # Unknown version cannot establish contradiction with a historical card.
+            if fm.get("mode") == "operative":
+                r.review("operative trigger with unknown card version: verify adoption at event time")
         elif rid not in regs:
             r.warn("linked card not supplied; trigger link could not be checked")
     for heading in ("A. Condition and operation","B. Route and times","C. Independent check and disposition"):
-        if not re.search(r"^#{2,3} "+re.escape(heading)+r"\s*$",body,re.M):
+        match = re.search(r"^#{2,3} "+re.escape(heading)+r"[^\S\n]*\n(.*?)(?=^#{2,3} |\Z)", body, re.M | re.S)
+        if not match:
             r.err(f"stop trigger section missing: {heading}")
+        elif not match.group(1).strip():
+            r.err(f"stop trigger section empty: {heading}; write actual facts or UNKNOWN/NOT APPLICABLE")
+    if "trigger_form" in fm:
+        if version_identity(fm["trigger_form"]) != ("v1.0.2", "2026-12-26"):
+            r.err("unrecognized stop trigger form edition")
+        else:
+            kinds = {"detected_crossing":"defined_condition","reported_defined_condition":"defined_condition",
+                     "uncovered_pathway":"credible_pathway","repeat_without_new_facts":None,"UNKNOWN":None}
+            kind = fm.get("signal_kind")
+            required = fm.get("benchmark_consequence")
+            if kind not in kinds:
+                r.err("versioned stop trigger needs valid signal_kind")
+            elif kinds[kind] and fm.get("basis") != kinds[kind]:
+                r.err("signal_kind contradicts basis")
+            if required not in ("pause","stop","await_pathway_confirmation","pause_ended",
+                                "no_repeat_pause","UNKNOWN","NOT APPLICABLE"):
+                r.err("versioned stop trigger needs valid benchmark_consequence")
+            if kind == "detected_crossing" and required != "stop":
+                r.err("a detected defined crossing requires stop benchmark, regardless of actual response")
+            if kind == "repeat_without_new_facts" and required != "no_repeat_pause":
+                r.err("previously disproved repeated facts without new facts do not require another pause")
+            if kind == "reported_defined_condition" and fm.get("check_result") == "occurred" and required != "stop":
+                r.err("a confirmed defined condition requires stop benchmark")
+            if required == "stop" and fm.get("operation_status") in ("running","UNKNOWN"):
+                r.review("required stop not evidenced as actual cessation; investigate independently")
+            for label in ("Institution and operation", "Applicable condition and source",
+                          "Severity, exposure and recurrence", "Signal history and new facts",
+                          "Required consequence and basis",
+                          "Facts and sources", "Dependencies", "Safe evidence references",
+                          "Independent bodies and limits", "Independent finding", "Actual cessation",
+                          "Rollback or re-entry", "Diagnostic response", "Final disposition", "Sources"):
+                answers = re.findall(r"^- " + re.escape(label) + r":[ \t]*([^\n]+)$", body, re.M)
+                if len(answers) != 1 or not answers[0].strip():
+                    r.err(f"stop trigger needs one nonempty {label} field; use UNKNOWN or NOT APPLICABLE")
+            steps = ("Detection or receipt", "Confirmation of uncovered pathway, if applicable",
+                     "Initiation of pause or automatic stop", "Checking body's factual decision",
+                     "Transfer to designated substitute, if required", "Substitute's decision, if required",
+                     "Verified cessation, including dependent effects")
+            lines = [[c.strip() for c in ln.strip()[1:-1].split("|")]
+                     for ln in body.splitlines() if ln.strip().startswith("|") and ln.strip().endswith("|")]
+            for step in steps:
+                rows = [row for row in lines if row and row[0] == step]
+                if len(rows) != 1 or len(rows[0]) != 3 or not all(rows[0]):
+                    r.err(f"stop trigger route row {step} needs both limit and actual time or UNKNOWN/NOT APPLICABLE")
     if fm.get("mode") == "operative":
         r.review("confirm adoption, actual independent route, time limits and outcome from evidence")
     r.review("trigger metadata is not proof of a breach, a pause, authority or verified cessation; review privacy before any disclosure")
 
 
-def validate_one(path, text, vocab, index):
+def _validate_one(path, text, vocab, index):
     r = Report(path)
     # allow a test banner (lines starting with '>') before the front matter
     stripped = re.sub(r"^(>.*\n|\s*\n)+", "", text)
@@ -1373,7 +1698,7 @@ def validate_one(path, text, vocab, index):
         r.err("no fields found: a --- block at the top, or a ```yaml block under '## Technical details' at the end")
         return r
     try:
-        fm = yaml.safe_load(fm_text) or {}
+        fm = load_record_yaml(fm_text) or {}
     except yaml.YAMLError as e:
         r.err(f"front matter is not valid YAML: {e}")
         r.err("hint: a value that contains a colon (:), a # or brackets must be in double quotes, "
@@ -1417,6 +1742,15 @@ def validate_one(path, text, vocab, index):
             r.warn(f"line {i}: unfilled placeholder: {line.strip()[:80]}")
             break
     return r
+
+
+def validate_one(path, text, vocab, index):
+    try:
+        return _validate_one(path, text, vocab, index)
+    except (TypeError, AttributeError, KeyError, ValueError, IndexError):
+        r = Report(path)
+        r.err("malformed record metadata or table structure; check scalar, mapping and list field types")
+        return r
 
 
 def main(argv):
@@ -1465,6 +1799,8 @@ def main(argv):
                 r.reviews.extend(f"{name}: {x}" for x in sub.reviews)
         except ValueError as e:
             r.err(str(e))
+        except (TypeError, AttributeError, KeyError, IndexError):
+            r.err("malformed packet metadata; check scalar, mapping and list field types")
         r.show()
         any_err = any_err or bool(r.errors)
     return 1 if any_err else 0

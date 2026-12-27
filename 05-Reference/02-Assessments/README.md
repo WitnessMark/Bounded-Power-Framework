@@ -10,6 +10,10 @@ This is where independent reviews of v1 belong.
 - [Answering the Circularity Objection](Circularity-Answer.md): where the strongest objection to the framework is right, and where it does not reach.
 - [Outstanding Considerations — Adversarial Desk Review (2026-12-22)](Outstanding-Considerations-2026-12-22.md): tests four failure conditions against Core v1.2.3 and records the open questions. A commissioned, non-independent assessment.
 
+- [Foundational Alignment Audit (2026-12-26)](Foundational-Alignment-Audit-2026-12-26.md): checks the development proposal against the founding Reasoning, with separate open decisions. Not independent.
+
+- [Three Development Decisions (2026-12-26)](Approved-Design-Decisions-2026-12-26.md): records the maintainer-approved development changes for ecological continuity, safe handling and disposal, and failed independent control.
+
 ## Adding a review
 
 A review should state the version it examined (for example, Core Requirements v1), its date, and who carried it out, by role or organization. It should say whether the reviewer is independent of the project under the Core Requirements' definition of Independent. Reviews are added as new files. An earlier review is never edited to match a later version of the framework.

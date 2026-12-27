@@ -20,7 +20,7 @@ That places the burden on the people affected. They must notice the problem, obj
 
 The framework reverses the assumption: **authority does not continue by default. It must justify its continuation, and what cannot be justified ends.**
 
-The inversion applies to each power separately, not to institutions. A power that is still justified is renewed and continues without interruption. A power that cannot be justified stops, and the institution carries on without it; where stopping would push people beneath a Floor, the power's minimum essential function continues (3.C.5). [SCBP-02](SCBP-02-Foundational-Theory.md#what-the-inversion-does-not-mean) follows a worked case through renewal.
+The inversion applies to each power separately, not to institutions. A power that is still justified is renewed and continues without interruption. A power that cannot be justified stops, and the institution carries on without it; where stopping would itself cause a Floor violation for a person or living system, the power's minimum essential function continues (3.C.5). [SCBP-02](SCBP-02-Foundational-Theory.md#what-the-inversion-does-not-mean) follows a worked case through renewal.
 
 The change is small; its effect is not. Nothing continues merely because it has always been there. A power stays within its bounds instead of widening into the next area. Nothing becomes permanent unless someone makes the case, in public, for keeping it. The pressure moves from the people to the power.
 

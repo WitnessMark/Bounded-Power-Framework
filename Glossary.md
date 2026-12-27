@@ -1,6 +1,6 @@
 # Glossary
 
-Plain-language meanings of the main terms used in the Bounded Power Framework. Where a term is defined in the Core Requirements, **the Core Requirements' definition governs**; this page only summarizes it. Rule numbers refer to the Core Requirements v1.
+Plain-language meanings of the main terms used in the Bounded Power Framework. Where a term is defined in the Core Requirements, **the Core Requirements' definition governs**; this page only summarizes it. Rule numbers refer to the Core Requirements. The harm classifications below reflect the v1.0.2 development proposal, not an edition in effect.
 
 ---
 
@@ -53,7 +53,7 @@ An organization or body that holds one or more powers. A record starts with the 
 A specific activity carried out under a power.
 
 ### Minor power (3.A.4)
-A power that meets every condition of 3.A.4: no force or confinement; no effect lasting beyond 30 days or resisting ordinary reversal; low-cost substitutes available (or it only allocates a voluntary benefit); spending below a set limit; and no confirmed stop, Floor finding, successful review petition, or pattern review decided against it. Minor powers get a lighter process. The Floors and stop paths still apply in full. Remedy readiness and financial assurance follow the harm the power can cause; a minor power found not capable of serious harm may meet them with a named outside complaint route and ordinary liability insurance (3.A.10). A power loses minor status automatically when any condition fails.
+A power that meets every condition of 3.A.4: no force or confinement; no effect lasting beyond 30 days or resisting ordinary reversal; low-cost substitutes available (or it only allocates a voluntary benefit); spending below a set limit; no confirmed stop, Floor finding, successful review petition, or pattern review decided against it; and an independent finding of low harm. Low harm alone does not make a power minor. Minor powers get a lighter process. The Floors and stop paths still apply in full. Remedy readiness and financial assurance follow the harm the power can cause; a minor power found not capable of serious harm may meet them with a named outside complaint route and ordinary liability insurance (3.A.10). A power loses minor status automatically when any condition fails.
 
 ### Person
 A natural human being. The Floors protect persons and living systems. An organization may invoke due process (2.D.5) for its own property and legal standing, but no other Floor.
@@ -150,7 +150,7 @@ The general ability to pass a new law or to abolish the institution, a vote of t
 Paying, complying, declining, giving up, or turning a setting off may help one person, but it does not stop a power.
 
 ### Minimum essential function (3.C.5)
-The smallest part of a stopped power that must keep running so that people are not pushed beneath a Floor — for example, keeping water flowing. It is run under independent control, never by the authority whose power was stopped.
+The smallest separately lawful protective function that must continue to prevent an independent Floor violation for a person or living system — for example, keeping water flowing or containing an existing ecological hazard. The harmful operation stops. The minimum is run under independent control, never by the authority whose power was stopped.
 
 ### Emergency power (1.6)
 An emergency never enlarges a power or disables a stop or a Floor. A power created because of an emergency expires within 90 days and may continue only through re-entry, no more than twice.
@@ -161,6 +161,12 @@ An emergency never enlarges a power or disables a stop or a Floor. A power creat
 
 ### Harm
 Damage that reduces a person's or living system's future choice, health, safety, stability, or recoverability. It includes slow erosion as well as sudden injury, and does not require malice.
+
+### Serious harm (Definitions; 3.A.5, 3.A.10, 3.C.3)
+Reasonably foreseeable harm capable of severe loss to persons or living systems, including through failure to protect, combined effects or downstream spread. The definition serves ecological handling and disposal, harm assessment, remedy readiness and uncovered-pathway signals; it does not replace separate rules on force, medical treatment or confinement.
+
+### Low harm (Definitions; 3.A.4, 3.A.5)
+Harm independently shown to be limited and readily reversible without material burden or lasting ecological damage, and not capable of serious harm, a Floor violation, material deprivation, or accumulation into serious harm. Missing evidence does not demonstrate low harm.
 
 ### Harm categories (3.A.5)
 The kinds of harm a record must consider: bodily, psychological, economic, ecological, informational, communicative, agency, generational, and harm to non-participants.

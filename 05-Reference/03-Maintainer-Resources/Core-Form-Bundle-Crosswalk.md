@@ -2,6 +2,8 @@
 
 *Maintainer resource · 2026-12-20 · Original crosswalk (2026-12-12), with targeted updates for proposed Core Requirements v1.2.3, form and bundle v1.14 · Non-binding; the historical Before column is unchanged*
 
+**Historical baseline.** Retained as development history; see the [current implementation crosswalk](Current-Implementation-Crosswalk.md) for v1.0.2.
+
 **Purpose.** The chain of documents runs from the historical datasets, to BPF Reasoning, to the Core Requirements, to the Registration Form, to the AI Registration Bundle. This table checks the last two links. It maps every numbered rule of the Core Requirements (101 rules), and the parts of Definitions and Interpretation that a record uses, to the place where the form and the bundle capture it.
 
 **How to read it.**
@@ -272,3 +274,7 @@ Four censorship protections were added to 2.D.8 and 2.D.9: C5 (what "lawful" mea
 The [Registration Card](../../02-Forms/04-Registration-Card.md) takes Part A of v1.14 and stable power identities, without findings. The [Power Evaluation](../../02-Forms/05-Power-Evaluation.md) retains B1–B11, all ten B4 rows and all sixteen B6 rows, as well as each record's source and honesty sections, status, version history and right-of-reply provisions. Each evaluation refers to the exact card version. The card is not an authorization; the observed split has no Part E. The authorization procedure continues to use the unchanged [combined form v1.14](../../02-Forms/01-Registration.md), including Part E, pending its own review. The binding Core Requirements and every previously issued record remain unchanged.
 
 The proposed v1.16 forms and v3 witness interview add the classification key and one-document packet format without changing the requirements. Independently versioned components are retained, a witness may decline linkage, no card asserts incident allegations as facts, and registry assignment is distinct from review. The checker validates metadata and linkage only.
+
+## Development update v1.0.2
+
+The historical table is a starting map. Use [Current Implementation Crosswalk](Current-Implementation-Crosswalk.md) for the active development edition: B4a for 3.A.4–6/3.A.10, B6a for 2.A.1, B9a for 3.D.4–5/3.E.2, B5/Part E for 3.A.9/3.C.5 and separate Stop Trigger Record for 3.C.2–3. Historic records keep their stamps.
