@@ -13,8 +13,18 @@ For each distinct living system/pathway:
 4. Identify reversible damage, independent repair outcomes and deadlines, resources and cost-bearer, limits on continued damage, warning levels, and reductions if repair is ineffective. Measure actual restoration, not expenditure. Established failure to repair is not erased by an unknown irreversible boundary.
 5. Separately identify regulatory permit limits, receiving-water quality criteria, operational warnings and stops, and independently established irreversible boundaries. Establish setter, science, units, credible range, window, trajectory if supported, independent detection and stop path. No permit, target or offset authorizes crossing an irreversible boundary. A foreseeable irreversible loss with no defined independent threshold blocks authorization, not proof of crossing.
 6. Demonstrate operational limits and shared effects before authorizing. Use cautious credible ranges; do not invent a number. Reevaluate changed combined conditions; pause before repair/harm limits are breached or when compliance is no longer demonstrated; stop a defined crossing.
-7. Verify actual intervention, repair, monitoring and cessation. Where essential sanitation or water is at risk, prove competent independent alternate and substitute readiness before authorization (3.A.9); do not interrupt essentials unsafely. No continuation of harmful operation follows.
+7. Verify actual intervention, repair, monitoring and cessation. Where interruption of an essential protective function would itself threaten a Floor for a person or living system, prove competent independent alternate and substitute readiness before authorization (3.A.9); do not interrupt essentials unsafely. No continuation of harmful operation follows.
 8. Evaluate the specific drinking-water transition and survival-supply provisions against every condition only if applicable; not a generic sewage or stormwater exception.
+
+## Safe handling and disposal
+
+A hazardous material can be bought, used and stored without harm at the point of sale. Its eventual handling may create a serious ecological risk. The B6a safe handling and disposal test examines that pathway separately from reversible damage already caused and an irreversible boundary.
+
+Before authorization, identify materials and their expected lifecycle, including abandoned or already-held material. Establish the existing lawful duties, the source of the risk, the safe routes, actual independent capacity and cost. Show provision secured at supply or before the activity creates the risk. The eventual holder need not be the person who pays at purchase. A safe route cannot depend solely on the final holder's ability or willingness to pay.
+
+A protected reserve, return deposit, disposal cost included in a transaction or producer take-back are examples, not required mechanisms. Verify the adequacy and accessibility of the provision, including through ending, transfer or insolvency. Verify actual collection, treatment and final safe handling. A contract does not establish that material has been handled safely. Any power to administer, collect, or provide the arrangement is subject to its own independent authorization, scope, caps and term. No fee or additional coercive authority is created by this rule.
+
+For an observed power, record known failure separately from missing evidence. Where the test is inapplicable, state the evidence supporting that finding. Payment does not permit irreversible harm. If a stop would itself breach the ecological Floor, test the separately lawful minimum protective function under 3.A.9 and 3.C.5, including the case where both independent controllers fail (3.C.8).
 
 ## Observed records and findings
 

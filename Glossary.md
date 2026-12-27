@@ -150,7 +150,7 @@ The general ability to pass a new law or to abolish the institution, a vote of t
 Paying, complying, declining, giving up, or turning a setting off may help one person, but it does not stop a power.
 
 ### Minimum essential function (3.C.5)
-The smallest part of a stopped power that must keep running so that people are not pushed beneath a Floor — for example, keeping water flowing. It is run under independent control, never by the authority whose power was stopped.
+The smallest separately lawful protective function that must continue to prevent an independent Floor violation for a person or living system — for example, keeping water flowing or containing an existing ecological hazard. The harmful operation stops. The minimum is run under independent control, never by the authority whose power was stopped.
 
 ### Emergency power (1.6)
 An emergency never enlarges a power or disables a stop or a Floor. A power created because of an emergency expires within 90 days and may continue only through re-entry, no more than twice.
@@ -163,7 +163,7 @@ An emergency never enlarges a power or disables a stop or a Floor. A power creat
 Damage that reduces a person's or living system's future choice, health, safety, stability, or recoverability. It includes slow erosion as well as sudden injury, and does not require malice.
 
 ### Serious harm (Definitions; 3.A.5, 3.A.10, 3.C.3)
-Reasonably foreseeable harm capable of severe loss to persons or living systems, including through failure to protect, combined effects or downstream spread. The definition serves harm assessment, remedy readiness and uncovered-pathway signals; it does not replace separate rules on force, medical treatment or confinement.
+Reasonably foreseeable harm capable of severe loss to persons or living systems, including through failure to protect, combined effects or downstream spread. The definition serves ecological handling and disposal, harm assessment, remedy readiness and uncovered-pathway signals; it does not replace separate rules on force, medical treatment or confinement.
 
 ### Low harm (Definitions; 3.A.4, 3.A.5)
 Harm independently shown to be limited and readily reversible without material burden or lasting ecological damage, and not capable of serious harm, a Floor violation, material deprivation, or accumulation into serious harm. Missing evidence does not demonstrate low harm.

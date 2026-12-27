@@ -23,11 +23,11 @@ class SafeguardSchedules(h.AuditHardening):
             "| bodily | pathway | severe | other contributors | serious | no source |"), "assessed classification needs evidence")
 
     def test_missing_ecology_group_test(self):
-        self.assert_error(re.sub(r"^\| E1 \| Own contribution \|.*\n", "", self.auth(), flags=re.M), "eight ecological tests exactly once")
+        self.assert_error(re.sub(r"^\| E1 \| Own contribution \|.*\n", "", self.auth(), flags=re.M), "nine ecological tests exactly once")
 
     def test_duplicate_ecology_test(self):
         row = "| E1 | Own contribution | UNKNOWN | not_demonstrated | UNKNOWN |"
-        self.assert_error(self.auth().replace(row, row+"\n"+row), "eight ecological tests exactly once")
+        self.assert_error(self.auth().replace(row, row+"\n"+row), "nine ecological tests exactly once")
 
     def test_unknown_ecology_cannot_conform(self):
         row = "| E1 | Own contribution | UNKNOWN | not_demonstrated | UNKNOWN |"
@@ -38,6 +38,22 @@ class SafeguardSchedules(h.AuditHardening):
         text = self.auth().replace(row, "| E1 | Reversible damage and repair | Documented uncorrected loss [S1] | not_conforming | [S1] |")
         self.assert_error(text, "B6 ecological summary must be no")
         self.assert_error(text, "known ecological nonconformance cannot be hidden")
+
+    def test_disposal_test_cannot_be_omitted(self):
+        self.assert_error(re.sub(r"^\| E1 \| Safe handling and disposal \|.*\n", "", self.auth(), flags=re.M),
+                          "nine ecological tests exactly once")
+
+    def test_disposal_failure_must_drive_floor_summary(self):
+        row = "| E1 | Safe handling and disposal | UNKNOWN | not_demonstrated | UNKNOWN |"
+        text = self.auth().replace(row,
+            "| E1 | Safe handling and disposal | Verified absence of a funded safe route [S1] | not_conforming | [S1] |")
+        self.assert_error(text, "B6 ecological summary must be no")
+        self.assert_error(text, "known ecological nonconformance cannot be hidden")
+
+    def test_unverified_disposal_is_not_conforming(self):
+        row = "| E1 | Safe handling and disposal | UNKNOWN | not_demonstrated | UNKNOWN |"
+        self.assert_error(self.auth().replace(row, row.replace("not_demonstrated", "conforming").replace(
+            "conforming | UNKNOWN", "conforming | [S1]")), "unknown evidence cannot support conforming")
 
     def test_recurring_report_requires_source(self):
         self.assert_error(self.auth().replace("| UNKNOWN | unknown | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN |",

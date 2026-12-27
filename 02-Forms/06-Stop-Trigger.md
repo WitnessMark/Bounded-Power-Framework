@@ -70,15 +70,15 @@ disposition: UNKNOWN
 
 - Independent bodies and limits: UNKNOWN
 
-Identify the independent checking body, substitute, and stop-path holder by body or role, with sources. Record the overall limit and maximum time to verified cessation from the authorization (3.A.7, 3.C.3). Record any missed limit and what actually followed; do not infer operation status from an expired clock. Where confirmation cannot occur in time to prevent harm, the operation pauses before that point. Apply 3.C.5 to the minimum essential function if stopping would itself cross a Floor.
+Identify the independent checking body, substitute, and stop-path holder by body or role, with sources. Record the overall limit and maximum time to verified cessation from the authorization (3.A.7, 3.C.3). Record any missed limit and what actually followed; do not infer operation status from an expired clock. Where confirmation cannot occur in time to prevent harm, the operation pauses before that point. Apply 3.C.5 only to the separately lawful minimum protective function necessary to prevent a Floor violation for a person or living system. If an independent path, oversight or succession fails, use the existing lawful independent route (3.C.8). Record the actual route and control, available evidence or its absence, missed limits, effects and unresolved risk, not just the named body.
 
 ### C. Independent check and disposition
 
 - Independent finding: UNKNOWN (state body, evidence, date and limits; if no independent check established, say so).
-- Actual cessation: UNKNOWN (what paused, continued and its basis; verified dependent effects).
+- Actual cessation: UNKNOWN (the operation and dependent effects independently verified as paused, ceased, or continuing; or not established, with source and time. Record independently observed control and actual delivery of any essential minimum separately. Identify obstruction, refusal, primary/substitute failure, actual lawful protective route or NONE EXISTS if established, outstanding risk and missed limits; 3.C.8).
 - Rollback or re-entry: UNKNOWN (if confirmed, independent review of rollback and authorization; no restart except re-entry).
 - Diagnostic response: UNKNOWN (what response or actual change is evidenced; no response alone proves nothing).
-- Final disposition: UNKNOWN (outstanding steps and deadlines).
+- Final disposition: UNKNOWN (required consequence versus observed state, outstanding steps and deadlines, independent review or remedy route; do not infer safe transfer, actual cessation or a factual violation from the absence of verification).
 - Sources: UNKNOWN (safe public references only).
 
 An additional version of this record preserves the earlier version and states what changed and why. Record actual facts separately from allegations, proposed actions and outcomes. An independent receiver maintains the privacy-safe public record required by 7.5. A report count, aggregate alert or correspondence window never replaces 3.C.2 or 3.C.3. No real trigger records are accepted by this project yet.

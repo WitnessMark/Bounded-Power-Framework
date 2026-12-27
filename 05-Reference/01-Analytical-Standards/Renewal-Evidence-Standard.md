@@ -102,7 +102,7 @@ Each of these requires an **expanded independent review** before renewal (7.7):
 
 ## 4. No renewal means expiration
 
-A power whose renewal is not completed in time **expires**. Pending review does not extend it. Restarting needs re-entry (3.E.1). Where stopping would push people beneath a Floor, only the minimum essential function continues (3.C.5).
+A power whose renewal is not completed in time **expires**. Pending review does not extend it. Restarting needs re-entry (3.E.1). Where stopping would itself cause a Floor violation for a person or living system, only the minimum essential function continues (3.C.5).
 
 ---
 

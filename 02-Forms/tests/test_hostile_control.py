@@ -99,13 +99,16 @@ class HostileControl:
         self.log("3.A.7, 3.C.1, 5.5, 5.7", "refusal and/or stop-path loss")
 
     def assess_minimum(self, *, people_floor_risk, lawful, independent,
-                       actual_capacity, predecessor_controls=False):
-        if people_floor_risk and lawful and independent and actual_capacity and not predecessor_controls:
+                       actual_capacity, predecessor_controls=False, living_system_floor_risk=False,
+                       separate_protective_function=True, prohibited_crossing=False):
+        risk = people_floor_risk or living_system_floor_risk
+        if (risk and lawful and independent and actual_capacity and not predecessor_controls
+                and separate_protective_function and not prohibited_crossing):
             self.escalation = "activate_prearranged_controller"
-        elif people_floor_risk:
+        elif risk:
             self.escalation = "unresolved_floor_risk"
         else:
-            self.escalation = "no_people_minimum_demonstrated"
+            self.escalation = "no_floor_minimum_demonstrated"
         # Readiness is not evidence that the service has actually continued.
         self.log("3.A.9, 3.C.5", "minimum-function readiness assessed")
 

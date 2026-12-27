@@ -14,7 +14,7 @@ Anyone who designs, studies or lives under institutional power: people affected 
 
 ## Does every institution have to shut down and justify itself?
 
-No. The requirement to justify continuation applies to each power separately, such as a power to suspend students or to shut off water, not to the institution as a whole. A power is authorized for a set term and, before the term ends, an independent body reviews it. A power that still meets the requirements is renewed and continues without interruption. A power that does not is refused renewal and stops, while the institution's other work carries on; where stopping a power would push people beneath a Floor, its minimum essential function continues (3.C.5). [SCBP-02](../../01-Framework/SCBP-02-Foundational-Theory.md#what-the-inversion-does-not-mean) follows a worked case through renewal.
+No. The requirement to justify continuation applies to each power separately, such as a power to suspend students or to shut off water, not to the institution as a whole. A power is authorized for a set term and, before the term ends, an independent body reviews it. A power that still meets the requirements is renewed and continues without interruption. A power that does not is refused renewal and stops, while the institution's other work carries on; where stopping a power would itself cause a Floor violation for a person or living system, its minimum essential function continues (3.C.5). [SCBP-02](../../01-Framework/SCBP-02-Foundational-Theory.md#what-the-inversion-does-not-mean) follows a worked case through renewal.
 
 ## Has anyone adopted it?
 

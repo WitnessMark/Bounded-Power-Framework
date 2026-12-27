@@ -98,7 +98,7 @@ Some things are not stop signals by themselves:
 
 Two related rules:
 - **A crossed line needs no signal.** When a defined threshold is crossed, the operation stops at once, whether or not anyone reports it (3.C.2). A signal only makes sure someone notices.
-- **Stops are narrow.** A pause or stop applies to the operation concerned, and to any other power the finding shows to be involved, but not to the institution's unrelated powers, and never only to a single agent when the cause is the operation itself (3.C.5; Force and status: Target of consequences). If stopping would push people beneath a Floor, only the minimum essential function continues (3.C.5).
+- **Stops are narrow.** A pause or stop applies to the operation concerned, and to any other power the finding shows to be involved, but not to the institution's unrelated powers, and never only to a single agent when the cause is the operation itself (3.C.5; Force and status: Target of consequences). If stopping would itself cause a Floor violation for a person or living system, only the minimum essential function continues (3.C.5).
 
 SCBP-03 (Operations Manual), Stage 4, gives the step-by-step procedure for checking bodies and operators. The [Stop Trigger Record](../02-Forms/06-Stop-Trigger.md) is completed by the receiver or checking body to record the reported condition, applicable power, check, clocks and actual disposition. It is not an additional form the witness must fill in. It may be linked to a card or remain unlinked. A diagnostic trigger about a non-adopting authority neither activates nor substitutes for an independent stop path.
 

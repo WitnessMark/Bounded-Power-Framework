@@ -85,7 +85,9 @@ Each test asks one question. Evidence of failure supports a finding against the 
 |---|---|---|
 | Global effect | Does each part comply locally while the parts together exceed the limits, or become harder to stop? | 3.B.3, 4.1, 4.2 |
 | Time | Can delay, speed, or procedural time be used to make an effect irreversible before review, pause, or renewal? | 3.D.2, 5.6 |
-| Essential function | During a stop, is the "minimum essential function" widened to keep the power running? Is it run by the authority whose power was stopped? | 3.C.5 |
+| Essential function | Would stopping itself breach a Floor for a person or living system? Is the separately lawful minimum protective function widened to keep the power running, or run by the stopped authority? Can the alternate and substitute both fail without an independently recorded unresolved risk? | 3.A.9, 3.C.5, 3.C.8 |
+| Disposal | Does safe collection and disposal depend on a later holder paying? Are actual disposal, cost, accessible provision and independent control demonstrated through insolvency or transfer? | 2.A.1 |
+| Failed control | Do refusal, capture, missing verification and simultaneous substitute failure leave a required stop or minimum unfulfilled in practice? Are actual status and unresolved risk recorded separately, with lawful routes and unchanged clocks? | 3.A.3, 3.A.7, 3.C.8 |
 | Reversibility | Is rollback possible on paper but impossible in practice? | 3.D.1 |
 | Dependency | Would removing the power disrupt things beyond its authorized scope, or make replacement impractical? | 3.B.7; Definitions, "Dependency" |
 | Stop path | Does each stop path actually work when tried, without the authority's cooperation? | 3.A.7, 3.C.1 |

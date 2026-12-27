@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 @dataclass(frozen=True)
 class Structure:
     # Each fact stands for evidence already independently established.
+    comparison_evidenced: bool = True
     smaller_capable: bool = False
     necessary: bool = True
     independent_capacity: bool = True
@@ -27,7 +28,7 @@ class Structure:
     def structural_findings(self):
         """Only the conditions examined here; an empty set is not authorization."""
         failed = set()
-        if self.smaller_capable:
+        if self.smaller_capable or not self.comparison_evidenced:
             failed.add("3.B.2")
         if self.necessary and not (
             self.independent_capacity
@@ -51,6 +52,9 @@ class Structure:
 class FoundationalCases(unittest.TestCase):
     def test_smaller_capable_structure(self):
         self.assertIn("3.B.2", Structure(smaller_capable=True).structural_findings())
+
+    def test_absent_comparison_not_evidence_of_smallest_unit(self):
+        self.assertIn("3.B.2", Structure(comparison_evidenced=False).structural_findings())
 
     def test_two_names_under_same_control(self):
         self.assertIn("3.B.2", Structure(independent_capacity=False).structural_findings())

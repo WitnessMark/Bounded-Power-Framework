@@ -90,7 +90,7 @@ This part applies only when an institution has adopted the Core Requirements. It
 
 ### C.1 The only consequences
 
-The Core Requirements name five consequences: **pause**, **stop**, **re-entry**, **narrowing**, and **ending** (Force and Status; Definitions). Two further duties support them: **rollback** to the last conforming state (3.D.1), and keeping only the **minimum essential function** where a halt would push people beneath a Floor (3.C.5).
+The Core Requirements name five consequences: **pause**, **stop**, **re-entry**, **narrowing**, and **ending** (Force and Status; Definitions). Two further duties support them: **rollback** to the last conforming state (3.D.1), and keeping only the **minimum essential function** where a halt would itself cause a Floor violation for a person or living system (3.C.5).
 
 There is no other consequence.
 
@@ -140,7 +140,7 @@ There is no other consequence.
 ### C.4 Narrow, and protect the Floors
 
 - A pause or stop applies to the **operation implicated**. It does not reach unrelated powers of the same institution. It never falls only on one employee when the operation itself is the cause (3.C.5).
-- If a halt would push people beneath a Floor, only the **minimum essential function** continues (3.C.5; Operations Manual, Step 4.2). It is controlled by someone with no stake in it, named within 7 days, and never by the authority whose power was stopped. It is reviewed every 90 days, and a successor must be authorized within 12 months. It may not admit new people into confinement. "Essential" may never be widened to keep the power running.
+- If a halt would itself cause a Floor violation for a person or living system, only the **minimum essential function** continues (3.C.5; Operations Manual, Step 4.2). It is controlled by someone with no stake in it, named within 7 days, and never by the authority whose power was stopped. It is reviewed every 90 days, and a successor must be authorized within 12 months where the protective function is still needed. The arrangement ends when the function is no longer necessary. It may not admit new people into confinement. "Essential" may never be widened to keep the power running. Record independently verified cessation and control of the minimum separately. If a route fails, record the actual state and the applicable required consequence, outstanding risk and available lawful independent routes (3.C.8).
 - Review after a stop examines the stop. **Review never restarts a power; only re-entry does** (3.C.8).
 
 ### C.5 Consequences never add power

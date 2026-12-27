@@ -9,9 +9,17 @@ The Core Requirements are a proposed set of 101 rules describing how a power can
 
 One aspect of the BPF gathers public information about who holds a power over people, what rule grants it, when it ends, and who can review it, and puts it in one sourced record. Readers can then judge for themselves whether the arrangement is fair.
 
-> **Development proposal v1.0.2 · 2026-12-26.** The public review baseline was v1 (2026-12-23). No institution or government has adopted it. It is published so that others can test and criticize it. The [v1.0.1 correction](05-Reference/03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md) is preserved. [Proposed v1.0.2](05-Reference/03-Maintainer-Resources/Core-v1.0.2-Change-Statement.md) adds oversight formation and implementation review corrections. Independent checks remain outstanding.
+> **Development proposal v1.0.2 · 2026-12-26.** The public review baseline was v1 (2026-12-23). No institution or government has adopted it. It is published so that others can test and criticize it. The [v1.0.1 correction](05-Reference/03-Maintainer-Resources/Core-v1.0.1-Change-Statement.md) is preserved. [Proposed v1.0.2](05-Reference/03-Maintainer-Resources/Core-v1.0.2-Change-Statement.md) adds oversight formation and implementation review corrections. This is a working development proposal, not an edition in effect. Sections 6.5 and 6.6 govern canonical artifacts and editions that take effect, not the working draft. Development fingerprints, tests and review notes are retained for checking the work.
 
-Power tends to grow when it is left unattended: it widens, outlasts its purpose, and becomes difficult to question or reverse. The framework answers with one inversion: *authority does not continue by default.* Each power must justify its continuation at set intervals. A power that still meets the requirements is renewed and continues; one that cannot be justified ends, and the institution carries on without it.
+## What the framework is for
+
+The BPF is a design for future authority, with an implementation horizon of roughly 40–100 years. It is not a timetable for adoption or a term for any power.
+
+Power tends to grow when it is left unattended. A structure that could have been small becomes harder to replace, interrupt or correct as its reach grows. Under the framework, a power must be shown to be the smallest capable unit before it is granted. Necessary functions remain replaceable through independent capacity, not through a larger authority directing all the smaller ones.
+
+*Authority does not continue by default.* Each power must justify its continuation at set intervals. A persistent need does not justify permanent authority. Where a power cannot be justified, it ends; the institution carries on without it, with the minimum protective function preserved only where the Floors require it.
+
+The [historical data](05-Reference/04-Supporting-Data/README.md) informed [BPF Reasoning](00-Reading/3-Understand-the-Framework/BPF-Reasoning.md), which explains the design. The [Core Requirements](01-Framework/SCBP-04-Core-Requirements.md) state the proposed binding conditions. The Power Evaluation and its supporting documents derive their questions and evidence requirements from the Core. The Reasoning and the forms do not independently grant authority.
 
 ## Three ways in
 
@@ -39,7 +47,7 @@ Power tends to grow when it is left unattended: it widens, outlasts its purpose,
 
 ## What is in v1
 
-- **The Core Requirements:** seven parts, including four **Floors**, minimum protections beneath which no authority may push a person. They are the framework's only binding text: [SCBP-04](01-Framework/SCBP-04-Core-Requirements.md). The framework documents, SCBP-01 to SCBP-09, form the *Structural Constitution of Bounded Power*.
+- **The Core Requirements:** seven parts, including four **Floors**, minimum protections for persons and living systems that no authority may violate. They are the framework's only binding text: [SCBP-04](01-Framework/SCBP-04-Core-Requirements.md). The framework documents, SCBP-01 to SCBP-09, form the *Structural Constitution of Bounded Power*.
 - **Forms and tools:** a standalone registration card that identifies an institution and its powers, a separate Power Evaluation for each chosen power, a witness statement form, and an authority response form, with a shared vocabulary, a checker, and AI bundles that help people complete them in one document: [02-Forms](02-Forms/). See the [classification key and map](00-Reading/2-Examine-an-Institution/Classification-Key.md).
 - **Worked examples:** 34 fictional institutions recorded with the forms, from police departments and water utilities to data brokers and libraries, with witness reports and institutions' responses: [03-Examples](03-Examples/).
 - **BPF's own record:** the project recorded against its own rules: [04-Registry](04-Registry/).
@@ -59,7 +67,11 @@ v1 holds no records of real institutions. A record or a report that anyone makes
 
 ## Who makes this
 
-BPF is maintained by one volunteer, publishing under the GitHub account **WitnessMark**. AI assistants (Claude, by Anthropic, and ChatGPT, by OpenAI) help draft, check and edit much of the text, the forms and the checker; the maintainer decides what is published. The project's [own record](04-Registry/SCBP-REG-0001-BPF.md) describes its powers and gaps against its own rules.
+BPF is maintained by one volunteer, publishing under the GitHub account **WitnessMark**. AI assistants (Claude, by Anthropic, and ChatGPT, by OpenAI) help draft, check and edit much of the text, the forms and the checker; the maintainer decides what is published.
+
+ChatGPT (OpenAI) contributed the December 2026 implementation, adversarial, hostile-control and foundational alignment audits, and helped develop the oversight formation, ecological evidence, recurring-harm, stop-path and structural containment changes, their forms, bundles and regression tests. This is a drafting and development contribution, not independent certification.
+
+The project's [own record](04-Registry/SCBP-REG-0001-BPF.md) describes its powers and gaps against its own rules.
 
 ## Guiding principle
 

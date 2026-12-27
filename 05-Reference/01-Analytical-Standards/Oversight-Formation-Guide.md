@@ -30,6 +30,12 @@ Each model requires a lawful founding instrument, a public record, effective ind
 
 Before relying on a function, examine outstanding material objections. An independent challenge procedure resolves allegations against the published formation rules, with correction, exclusion or reselection when necessary. A bare objection is not proof of invalidity. However, where the required formation conditions cannot be demonstrated, the function is not established. A power requiring it cannot start or continue on the strength of an announcement or interim appointee. The independent substitute must have been established in advance, not selected by the operator in the emergency. Apply 3.C.5 where cessation threatens a Floor; essential minimum service does not revive the failed authorization.
 
+## Loss of independence during a term
+
+Before authorization, record the independent body and harm-based limit for reviewing a credible loss of independence while an oversight function is operating. A bare objection does not establish capture. Evidence that required independence is no longer demonstrated makes the predesignated independent substitute responsible at once. An established loss requires replacement. The supervised power does not select its own substitute.
+
+If both functions fail, the operation that requires them pauses or stops according to the applicable Core rule. Keep the earlier clocks. Record who may lawfully act, independent access, the action required, actual control and effects, unresolved risk and review or remedy routes. Where both control and verification fail, a stop order does not establish cessation and a promise of a successor does not establish a safe minimum. Use the lawful independent means identified before authorization (3.A.7, 3.C.8). There is no new superior body or power to compel.
+
 ## Adversarial checks before use
 
 Run and record a contested-selection exercise, a challenge by an unorganized affected group, a material conflict arising mid-term, an operator-funded intermediary, a budget withdrawal attempted after an adverse finding, a missed checking deadline and failure of the designated substitute. For each, verify who can act, who cannot veto, how fast the action occurs, evidence of the outcome and what operation, if any, remains authorized. A simulated success is not evidence of a live test.

@@ -137,7 +137,7 @@ The synthetic audit-hardening and adversarial-lifecycle tests exercise these bou
 ## Focused safeguard schedules (v1.0.2)
 
 - B4a requires every harm category, evidence columns, valid classification, evidence tags for non-unknown classification and no explicitly unknown low-harm dimension. A minor claim needs low or reasoned not_applicable for every category/pathway. The checker never establishes an independent classification.
-- B6a requires an exact eight-test group per pathway, sources/reasons for determinate findings and B6/B4 consistency. Known failure outranks unknown; unresolved ecological evidence cannot certify the Floors. No scientific verification.
+- B6a requires an exact nine-test group per pathway, including safe handling and disposal, sources/reasons for determinate findings and B6/B4 consistency. Known failure outranks unknown; unresolved ecological evidence cannot certify the Floors. No scientific verification.
 - B9a requires event status, source for determinate events and separate pattern/required and actual response fields; does not verify causal responsibility, occurrence, structural failure or actual correction.
 - Part E requires readiness and severity/ecology/recurrence fields, but nonempty text is not proof of readiness.
 - Versioned Stop Trigger Records require signal kind, benchmark consequence, labelled severity and recurrence, signal history and factual/clock record. Actual continued operation despite required stop is allowed and flagged; no metadata proves a breach or actual cessation.
@@ -145,3 +145,7 @@ The synthetic audit-hardening and adversarial-lifecycle tests exercise these bou
 ## Foundational alignment (proposed v1.0.2)
 
 B8 and the existing authorization and stop-path fields ask for evidence of the smallest capable unit, independent redundancy, coordination, structure and interface limits, resource caps and actual independent stoppability. These questions do not add a field to the record schema. Validation does not establish structural independence, comparative capability, adequacy of caps or actual cessation. The foundational-alignment tests exercise stipulated cases and check that the questions remain present in the forms and source bundles. A person must check the evidence against the Core Requirements.
+
+## Failed control and lifecycle disposal evidence
+
+The B5, B10, Part E and Stop Trigger Record prompts ask for lawful means, failed-control and succession evidence, actual effects, unresolved risk and independently recorded disposition under 3.A.3, 3.A.7, 3.A.9, 3.C.5 and 3.C.8. No field implies actual enforcement or continuity. In B6a, the distinct safe handling and disposal test must be present; negative or unknown findings affect the ecological summary. The checker cannot verify the funding's independence, adequacy, actual disposal, actual cessation or the existence of a lawful capable successor.
