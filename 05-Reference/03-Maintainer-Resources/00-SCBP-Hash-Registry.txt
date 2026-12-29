@@ -16,9 +16,10 @@ a6e45c3b38723e109fd30d00ae5c2d1bffbb34faa740bb68e568f957c1b41126  00-Reading/2-E
 6320d8a90f0926d4161e60a884b2d0095a12bbefa2a7048e6e02467aaeb6819c  00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md
 126af2a5674145084c85ca8c38a98889d461ff1f7f9f08cc7510c54a83781fb0  00-Reading/3-Understand-the-Framework/BPF-Reasoning.md
 f7bc2ef81fe6230190c8442d11997cf39657389f9d5365101bd89afff22d36bd  00-Reading/3-Understand-the-Framework/Core-Requirements-Outline.md
-241ed68f2f632d592bd65a2230385efa71db96699cf5910c3e5e0df45c2591ad  00-Reading/3-Understand-the-Framework/FAQ.md
+bc1ed6a4f7ca077bf88ead7158a312550ee0cb4f7fbeb3896bc4a7083e0a501a  00-Reading/3-Understand-the-Framework/FAQ.md
 52f6d7e4a0fbb3e2f452f626202ddc2b4795ecbe7b2cb796c13abf900af20bfa  00-Reading/3-Understand-the-Framework/Historical-Context.md
 ca9c3803603faf5df95a36364460aa47daa8b65a2435904dde6419d57c698e68  00-Reading/3-Understand-the-Framework/What-This-Is-and-Is-Not.md
+6fef55e211c3e02eb95d27ea3e1ac64cb17f80be3749779182d0986655ed6ec4  00-Reading/3-Understand-the-Framework/Why-Confinement-Is-Not-Punishment.md
 5b111ada343ff6b188665c7f32d261d5497d87c2951ae8c635098fa986c625b6  01-Framework/README.md
 ae139144bb5aa6bd5f6430b5b666486a64eec4c768487c17e7534f18ea87ba1c  01-Framework/SCBP-01-Orientation.md
 6fca21a026c0afed4f5173edaa4891f7d55fb2ecba14b330e5a2c8a31eca177a  01-Framework/SCBP-02-Foundational-Theory.md
@@ -242,6 +243,7 @@ e2bd6e6f793cc58de6f0892e311451a19b340931f6d4b76cbc282f18e03cfbcb  05-Reference/0
 255129815d766286ee54e0687f675e279c9f104eaa40ddeb498c145b9d1a52a8  05-Reference/02-Assessments/Adversarial-Operational-Audit-2026-12-26.md
 002515d374d09ec05ec4e4ce820d354d5afdca17b38721a5c3bf1dd1a0b9a5af  05-Reference/02-Assessments/Approved-Design-Decisions-2026-12-26.md
 463aff710a0a763af3f960095616311a0dbcd0f0be03ed5d3a5fd7ca4d8c7093  05-Reference/02-Assessments/Circularity-Answer.md
+196c100e9240fbd7ef78f8f6fe1db353255154060ae94f9b2045c304ce49f380  05-Reference/02-Assessments/Confinement-and-Restitution-Review-2026-12-29.md
 ef0f1afed275c1299c64756cd4b3b113b7d943c887d669d9336f4e23e047a270  05-Reference/02-Assessments/Ethical-Questions-for-Further-Development.md
 924a6c03f1b2fff886afb653b95b37eea2810ad7a6f31136f49d10cd1b63e742  05-Reference/02-Assessments/Foundational-Alignment-Audit-2026-12-26.md
 78e0573506ccb10657ca9993ebb7adb639f43ab04dc134c36da63519f44c0948  05-Reference/02-Assessments/Hostile-Control-Audit-2026-12-26.md
