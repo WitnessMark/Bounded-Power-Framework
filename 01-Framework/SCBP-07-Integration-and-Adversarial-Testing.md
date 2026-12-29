@@ -129,3 +129,5 @@ For an adopting authority, missing tests have consequences under the Core Requir
 ## Focused development cases
 
 Testing-protocol R18–R24 exercise low-harm relief under rare severe outcomes; combined harm across independent powers; reversible ecological damage with unknown irreversible boundaries; simultaneous operator and oversight failure with protected minimum; confirmed recurrence after claimed correction; duplicate reports versus corroboration; actual operation continuing despite required stop. Inspect independently available evidence of actual effects, not only prescribed outcomes. Synthetic tests do not prove operational implementation or independent 6.6 review.
+
+Confinement and restitution working-draft revision: exercise R36–R44 in [SCBP-05](SCBP-05-Testing-Protocol.md) across sanctioning, custody, licensing, debt collection, succession and independently controlled protective functions. Test functional effects, elapsed time, actual release and repair, missing evidence versus confirmed violations, and the narrow lost-time qualification. Never treat release planning, collection discharge or the end of a power as proof of restored loss.

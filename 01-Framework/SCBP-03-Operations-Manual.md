@@ -199,7 +199,7 @@ Set numeric resource caps (3.B.5): budget, staff, data volume. For a demonstrate
 
 Compare feasible smaller structures and record independently verifiable evidence showing why the proposed unit is the smallest capable of performing the function within the requirements. The existing structure or a missing comparison is not evidence. Identify independent capacity for a necessary function and test transfer where required (3.B.2). A single provider must be shown to be unavoidable, and its transfer or mutual-aid arrangement demonstrated. Record the coordinating power, constituent grants, and conservative limits on the number of structures and direct interfaces (3.B.3–4). The limits must leave room for independent redundancy and replacement. No central body may override a local stop. These findings belong in the authorization record before the grant (3.A.1); use B8 as the evidence record.
 
-Any action that could have irreversible or hard-to-reverse effects must be blocked before it happens (3.D.2). If drift or harm occurs, roll back to the last conforming state (3.D.1).
+Any action that could have irreversible or hard-to-reverse effects must be blocked before it happens, subject only to the express limits in 3.D.2 (including its narrow lawful-confinement lost-time qualification). If drift or harm occurs, roll back to the last conforming state (3.D.1).
 
 ### Step 1.4 — Assess harms and set thresholds (3.A.5)
 
@@ -416,6 +416,8 @@ A signal that only **repeats facts already checked and found unfounded** does no
 ### Step 4.4 — Physically containing a hazard (3.D.2)
 
 When a hazard is causing, or about to cause, a **larger irreversible harm**, physically containing it — a recall of a dangerous product, a quarantine, a firebreak — is **stopping harm**, even though its effects can't be undone. It must be the least harmful means that works, limited to the hazard, documented, and independently reviewed afterward. **Contracts, financial commitments, and destroying records are never containment.** A change of someone's legal status is containment only if it is temporary and protective: reversible by default, limited in time, confined to the danger, and reviewed by an independent decision-maker within a short fixed period (3.D.2). A permanent change of legal status never is.
+
+**Confinement is a separate rule.** Apply 2.D.3 and 2.D.5 to the actual restraint and purpose: no retribution, no restart of the fixed maximum, no service-dependent release, and no serial imminent-threat holds on stale facts. Prepare protection and voluntary support before release; do not shift responsibility onto a victim. The unavoidable passage of time in otherwise lawful confinement is the sole new qualification in 3.D.2; other foreseeable prohibited effects must be blocked. Release does not return lost time. For restitution, independently establish loss, capacity, finite discharge and actual repair; at the enforcement maximum record unpaid loss and notify the claimant, without restarting collection. Distinguish deliberate evasion from inability; a separately authorized non-retributive sanction is not a general grant or a substitute for custody.
 
 ### Step 4.5 — If external law compels you to continue (3.C.7)
 

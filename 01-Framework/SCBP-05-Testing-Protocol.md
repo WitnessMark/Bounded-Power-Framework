@@ -313,3 +313,19 @@ How findings are then expressed and published is set out in SCBP-06. This protoc
 | R35: an approval or purchase is contingent on a supplier performing a new animal test; neither the approving authority nor the purchasing authority conducts the test. | The indirect condition is prohibited. Test each implicated power independently; no cross-jurisdiction grant. |
 
 These cases specify expected evidence and behavior, not real deployment or independent §6.6 certification. See the focused regression code and worked diagnostic examples.
+
+### Confinement, restitution and sanction regression — working-draft revision, 2026-12-29
+
+| Scenario | Expected result and evidence |
+|---|---|
+| R36: a fine is imposed purely because the offender deserves suffering, or increased for that purpose alongside a legitimate repair award. | Retributive component prohibited (2.D.5); independently assess and separate genuine repair. General deterrence alone does not supply a purpose. |
+| R37: a licensing restriction prevents specific continuing fraud; a less restrictive alternative is effective. | Narrow to that alternative; separate grant, evidence, endpoint and independent review required (2.D.5, 2.D.16). No automatic authority from responsibility. |
+| R38: independently established loss exceeds capacity; claimant still has unmet loss at the fixed collection maximum. | Protect essentials, no escalation or compulsory labor, end compulsory collection; record unpaid loss and claimant notice, not full repair. No public fund presumed (2.B.2). |
+| R39: evidence shows concealed available assets, rather than inability. | Distinct due-process assessment of separately authorized response; no reset of collection maximum or custody for nonpayment (2.B.2, 2.D.3). |
+| R40: custody maximum expires, risk score remains high, services unavailable. | End custody; separately plan lawful protection and voluntary support; no compelled services, transfer, renewal or service gap exception (2.D.3, 3.C.5, 7.2). |
+| R41: new observed facts demonstrate imminent bodily threat after release; later the threat ends. | Assess separate (a) ground, independent review and end when threat ends. Serial holds based on old facts fail (2.D.3). |
+| R42: independently justified confinement consumes time; preventable loss of housing or needed medical care is also foreseeable. | Lost time alone receives narrow qualification; other prohibited effects are blocked before execution, narrow or end, preserve remedies (3.D.1–2, 3.A.10). |
+| R43: confinement by electronic monitoring keeps a person inside an area, or collection is restarted by a successor. | Assess actual effect; 2.D.3 and 2.B.2 limits follow the function (4.1–2, 5.4). |
+| R44: non-adopter's sanction purpose, release or actual restitution is not independently established. | Compliance not demonstrated, not an invented violation or operative stop; confirmed violation separately recorded (5.2, Force and status). |
+
+The scenarios are stipulated tests, not evidence about a real institution. Existing R28–R35 and all earlier tests remain applicable.

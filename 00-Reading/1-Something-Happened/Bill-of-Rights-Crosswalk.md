@@ -43,3 +43,6 @@ These have no direct counterpart in the Bill of Rights:
 ## What this guide is not
 
 It is not legal advice. It compares ideas and does not predict how any court would rule. The binding text is the [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md). Practical options are in [What You Can Do](What-You-Can-Do.md).
+
+
+Development revision (2026-12-29): 2.D.5 additionally excludes retribution as a sanction purpose and compulsory labor as sanction or restitution; 2.B.2 sets a finite restitution enforcement period; 2.D.3 makes the fixed maximum a hard endpoint, and 3.D.2 recognizes only unavoidable lost time during otherwise lawful confinement. This is a comparison of the proposed framework standards, not a claim about constitutional doctrine.

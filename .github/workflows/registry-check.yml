@@ -53,6 +53,7 @@ jobs:
           python 02-Forms/tests/test_foundational_alignment.py
           python 02-Forms/tests/test_approved_design.py
           python 02-Forms/tests/test_ethical_safeguards.py
+          python 02-Forms/tests/test_confinement_restitution.py
 
       - name: Test reproducible example aggregation
         run: |

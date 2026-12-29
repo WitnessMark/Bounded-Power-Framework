@@ -47,6 +47,8 @@ The framework's proposed choice is different: an authority may not vary charges,
 
 The opposing choice is to permit bargaining in exchange for administrative savings, certainty or earlier resolution. The framework places usable rights and independent proof ahead of such savings. The practical question is how to design a system with adequate independent adjudication and counsel without making surrender of a right the means of financing or reducing its work. The smallest capable unit and independent redundancy remain requirements, even if more capacity is needed. See 2.C.2, 2.D.5 and 3.A.1.
 
+> Update on the development discussion: the subsequent [confinement and restitution amendment audit](Confinement-and-Restitution-Amendment-Audit.md) records the choices made in the 2026-12-29 working-draft revision; the questions below describe the earlier proposal and its remaining tradeoffs.
+
 ## Restitution and confinement
 
 Two different needs can follow harm. The first is to prevent its continuation. The second is to repair what can be repaired. Neither requires making a person suffer simply because they have caused suffering.

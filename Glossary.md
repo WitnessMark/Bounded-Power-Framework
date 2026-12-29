@@ -229,3 +229,6 @@ In v1, the `04-Registry/` folder explains how records work and holds BPF's own r
 
 ### WitnessMark
 The name under which the Bounded Power Framework is published. WitnessMark grants no authority, issues no legal judgments, and enforces nothing.
+
+
+**Retribution** — A burden justified by deserved suffering for past wrongdoing rather than a separately evidenced lawful purpose. The current working-draft revision excludes it as a sanction purpose (2.D.5). **Restitution** — Evidenced repair of harm; actual repair and unpaid loss remain distinct, and authority to compel collection has a finite endpoint (2.B.2).

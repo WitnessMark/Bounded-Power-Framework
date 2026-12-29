@@ -28,6 +28,8 @@ Rule 4.1 (General Closure and Shared Responsibility) states the principle direct
 
 ---
 
+**Worked application:** A punitive fine renamed a compliance fee, coercive home monitoring renamed rehabilitation, successive confinement holds on the same facts, or restitution collected through a successor after its maximum all require scrutiny of actual purpose, function and effects (2.B.2, 2.D.3, 2.D.5, 2.D.16, 4.1–2). The lost-time qualification in 3.D.2 cannot be exported to other powers or used to excuse consequential harm.
+
 ## Why this is the whole of it
 
 Read top to bottom, the table is one sentence: *you cannot escape a limit by changing the name, the shape, the speed, the route, the variable, the place the effect lands, or the wording — because the framework tests what the authority actually does, not how it describes itself.*

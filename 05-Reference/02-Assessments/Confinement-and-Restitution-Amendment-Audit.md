@@ -1,0 +1,49 @@
+# Confinement and restitution amendment: normative choices and cross-rule audit
+
+*2026-12-29 · development-only proposal after merged PR #10 · non-binding audit, not an independent review or canonical edition.*
+
+Base: [post-merge main at a37eb0f](https://github.com/WitnessMark/Bounded-Power-Framework/tree/a37eb0f71ec6e94b2a1a4c4f589be04f3ea5b2d6). This revises the v1.0.2 working draft, retaining its structural rule numbers and existing form schema. Identify the revised text by its 2026-12-29 revision marker and Git commit; do not silently apply it to records assessed against earlier text. Rules 6.5 and 6.6 do not govern this development revision per maintainer direction; their wording, archives, registry, published artifacts and formal adoption process are unchanged. No authority is granted and no adoption or independent certification is asserted.
+
+## Choices requiring maintainer scrutiny
+
+- **Retribution:** exclude deserved suffering as a sanction purpose even when mixed with a legitimate purpose. General deterrence alone cannot justify a burden; separately authorized repair, disgorgement, specified protection and evidence-based compliance may. Incidental deterrence and non-coercive moral condemnation remain possible. This is a substantive additional Floor constraint, not an interpretation of the earlier noncustodial-sanction language. Compulsory labor as sanction or restitution is also excluded; this eliminates mandatory community-service sentences even if framed as repair. A person's moral responsibility remains.
+- **Restitution:** independently determine responsibility, causation, loss, capacity and actual repair. Protect essentials and dependants. Fix an attainable enforcement endpoint, even where the responsible person cannot fully repay. Distinguish deliberate asset evasion from inability, with separately authorized due process and no restart. End *compulsory collection*, not moral responsibility or the historical record of unmet loss. This strengthens the debtor's protection but limits a harmed person's ability to obtain full compulsory recovery; the unpaid loss may fall on that person unless independently lawful help exists. No duty to establish or finance a compensation fund, nor new tax, collection or monitoring grant. Authority-caused harm duties are not discharged by this rule.
+- **Custody:** hard maximum even if a reviewer still predicts danger. No service scarcity, renewal, transfer or serial hold substitutes for a longer term. Only independently reviewable new observed facts that meet an existing ground can support a genuinely separate imminent-threat hold. Release planning does not give authority a veto over release. This deliberately leaves some residual safety risk rather than licensing potentially indefinite detention. Planning must not impose contact, risk or caregiving on a victim.
+- **Irreversibility:** expressly qualify 3.D.1–2 for unavoidable elapsed time in otherwise lawful confinement. This reconciles the text's existing confinement grounds with its literal irreversibility ban, but **is a narrow substantive relaxation of the literal prohibition**; it is not an editorial correction or proof of equal protection. Lost time is real harm, not restored by release. Other irreversible or materially hard-to-reverse effects are still prohibited; no extension to force, punishment, economic loss or other authorities. Retain independent review, rollback, stop and remedy, including 2.D.1's distinct force limit.
+
+## Rule-by-rule compatibility review
+
+| Rules or provisions | Result |
+|---|---|
+| Force and status; Interpretation; Definitions; 1.1–7 | Retribution defined by purpose/design/effect; no new grant, emergency exception, self-interpretation or reduced evidence burden. Qualification in 3.D.2 explicitly disclosed against 1.1's reversibility commitment. |
+| 2.1; 2.A.1 | Floor precedence, children, ecological thresholds and animal protection unchanged. Neither retribution nor release planning overrides a Floor. |
+| 2.B.1–4 | 2.B.2 adds finite restitution, independently determined loss and capacity, no reset; preserve essentials, no escalation and economic reversibility. Ordinary support as it falls due remains distinct. Unmet claimant loss expressly recognized. |
+| 2.C.1–3 | Usable notice, independent assistance and no waiver remain; exit does not itself erase valid obligations, but neither does exit rule defeat the new maximum. |
+| 2.D.1–2 | No changes to bodily integrity, torture, force, emergency medical care, least harmful means or review; lost-time qualification is not a force exception. |
+| 2.D.3 | All four grounds, 48 hours, pretrial limits, 30-day review, individualized necessity, health holds, children, property-specific limits, no speech/risk-score/nonpayment or coercive labor grounds retained. Hard maximum and planning added. No prevention-only power outside the rule. |
+| 2.D.4–7 | 2.D.5 adds sanction purpose, proportionate means and ending conditions. No change to counsel, silence, hearing, double jeopardy, retroactivity, no rights-conditioned offers, children's protections, structural entrapment or future generations. |
+| 2.D.8–14 | Existing expression, equality, identification, privacy and evidence-hold rules unchanged; planning and records are subject to them, not new grounds to collect data. |
+| 2.D.15–16 | Seizure finding is necessary not sufficient; non-retributive movement sanction must satisfy 2.D.5 and any functional confinement 2.D.3. No wider license, closure, return or seizure power. |
+| 3.A.1–12 | Separate grant, authorizing and oversight bodies, minor-power exclusion, combined harms, stop-path tests, surviving obligations, ending plans, remedy readiness, non-participants and no trading harms all persist. Successor obligations cannot restart individual enforcement; no discharge exempts the authority's remedy duties. |
+| 3.B.1–9 | Growth, coordination, local stops, resources and monitoring unchanged. 3.B.6 explicitly retains no penalty proceeds and forbids disguised restitution. |
+| 3.C.1–8 | Existing immediate stop, no retaliation, independent verification and minimum essential protective function remain. 3.C.5 expressly cannot extend the person's custody maximum; no admissions under minimum function. |
+| 3.D.1–5 | Express narrow qualification to rollback/irreversibility only; hazard containment, legal-status safeguards, correction, contraction and pattern response retained. Preventable effects and correction duties remain. |
+| 3.E.1–7; 7.2 | Power expiry/renewal/re-entry, necessity decay and safe ending unchanged; authorization term cannot extend individual custody or collection maximum. No designation creates restraint. |
+| 4.1–8; 5.1–7 | Function over form, shared responsibility, evidence/causation, independent review, actual effects, enforcement and correction windows intact. Record proof gaps separately from confirmed violations, especially for non-adopters. |
+| 6.1–6.6; 7.1, 7.3–7.7 | No change; 6.5/6.6 not applied in this working-draft edit. No new adoption, log, records, or registry obligation beyond existing rules. |
+
+## Supporting material and verification
+
+Updated FAQ, explanatory essay, glossary, Operations Manual, Anti-Evasion Map, testing and integration protocols, Bill of Rights crosswalk, registration and power-evaluation evidence instructions, registration and review AI source prompts and their generated bundles. Prior assessment proposals marked historical with pointers. The Core outline's numbered links remain unchanged; historical editions, worked records, version-change statements and registry are not rewritten. Form structure and validator semantics remain unchanged: substantive evaluation is a review task, not a syntax-check result. The pinned website remains at its existing commit; this is not a website deployment.
+
+The regression protocol R36–R44 and focused tabletop/source tests cover retribution, lawful alternatives, capacity and evasion, unpaid loss, custody maximum and serial holds, lost-time scope and prompt alignment. Local checks: 90/90 fixture files behaved as expected; 122 unittest cases passed across nine suites (including 9 new cases); 50 worked/registry records validated with existing advisory output; example aggregate matched; three bundle freshness checks and diff whitespace check passed. These tests use stipulated facts and static assertions, not independent real-world validation.
+
+## Open tradeoffs and review questions
+
+- How to set credible offence-specific maxima and assess continuing necessity without a risk score alone or an unchallengeable clinical judgment; how to manage high residual danger at expiry without unlawful restraint.
+- How to set a restitution maximum and capacity methodology that deter asset concealment without indefinite debt; claimant priority, insolvency, lost earnings, future care, multiple claimants and public or voluntary compensation are unresolved policy design issues.
+- How evidence can distinguish mixed institutional motives, incidental deterrence and a compliance incentive; how to prevent regulators replacing retributive fines with nominally protective charges.
+- What counts as genuinely unavoidable lost time, or as foreseeable and difficult-to-reverse secondary harm (e.g. housing, family relationships, disability, work); where no lawful effective protective alternative exists, an unresolved Floor risk remains, not a new exception.
+- What practical resources enable timely independent review, counsel, accessible challenge, actual safe release and compensation for wrongful confinement. No claim that these arrangements already exist or are funded.
+
+The drafter's audit cannot certify the proposed framework's ethical adequacy or operational performance. Review these choices before adopting or publishing any edition.

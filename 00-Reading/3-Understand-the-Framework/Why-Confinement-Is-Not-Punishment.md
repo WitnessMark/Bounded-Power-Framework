@@ -21,7 +21,7 @@ A response to wrongdoing may seek several things:
 | Protecting others | What restriction prevents further qualifying harm? | Individualized necessity; review and release when it ends (2.D.3). |
 | Restitution and repair | What loss can actually be restored? | Evidence of harm; no escalating debt or confinement for nonpayment (2.B.2, 2.D.3). |
 | Condemnation | How is the wrong acknowledged publicly? | Recognition does not by itself grant force or confinement. |
-| Retribution | What suffering does the person deserve? | This is not an authorized purpose of confinement under 2.D.3. |
+| Retribution | What suffering does the person deserve? | Not an authorized purpose of confinement or other sanctions under the revised 2.D.3 and 2.D.5. |
 
 The burden of a protective measure can be serious even when it is not intended as punishment. A loss of liberty does not become harmless because it has a different name. The framework therefore requires a narrower showing, not merely a better label: a lawful ground, least restrictive effective means, individualized evidence, independent review, a fixed maximum, and a way to stop. Renaming a sentence "protection" cannot defeat these limits (1.3, 4.1).
 
@@ -41,7 +41,7 @@ A stolen sum can sometimes be returned. Property can sometimes be restored. Medi
 
 Some harms cannot be fully repaired. The death of a person, permanent injury, and lasting trauma cannot be priced into equivalence. Acknowledging this limit does not erase responsibility. It prevents a fiction that additional suffering cancels the original harm. Protection, recognition, material support and prevention remain important even when complete restoration is impossible.
 
-Restitution must also face inability to pay. Under 2.B.2, an obligation may not grow because its debtor cannot satisfy it, and it must have an attainable path to discharge. Under 2.D.3, nonpayment is no ground for confinement. These rules protect basic material agency without saying that a loss to another person disappears.
+Restitution must also face inability to pay. Under 2.B.2, an obligation may not grow because its debtor cannot satisfy it, and it must have an attainable path to discharge. Under 2.D.3, nonpayment is no ground for confinement. The revised 2.B.2 also requires compulsory collection to end at a fixed maximum, even if repair is incomplete. These rules protect basic material agency without saying that a loss to another person disappears.
 
 One possible policy, **not required by the Core**, is to compensate victims promptly through an independently administered fund and pursue bounded repayment from the responsible person according to means. That raises difficult questions of public cost, eligibility, proof, recovery rights and fairness to other victims. The Core constrains any authority that adopts such a scheme; it does not create the scheme or its funding.
 
@@ -59,9 +59,11 @@ Restorative participation also cannot be compelled. No victim must meet, reconci
 
 **"Preventive confinement treats a person as a danger rather than an agent."** That is a risk. The finding of responsibility, rights of counsel and challenge, privacy, humane conditions, least-restrictive requirement and prohibition on treating past conduct alone as continuing proof are safeguards against it. Protective necessity is not a permanent identity or moral verdict.
 
-**"Why may the state fine someone but not imprison them to punish them?"** The current Core does **not** prohibit every noncustodial sanction. It regulates fines, property restrictions and other penalties under separate provisions, while prohibiting punitive confinement and bodily pain as punishment. Whether to disallow all sanctions with an exclusively retributive purpose remains an open question. It should not be concealed by saying that the framework has abolished punishment.
+**"Why may the state fine someone but not imprison them to punish them?"** The current Core does **not** prohibit every noncustodial sanction. It regulates fines, property restrictions and other penalties under separate provisions, while prohibiting punitive confinement and bodily pain as punishment. The 2026-12-29 working-draft revision takes a further normative position: retribution may not justify any sanction, even as an additional purpose; general deterrence alone is insufficient. It still permits separately authorized, evidenced repair, removal of unlawful gains, protection and compliance measures. This is not the abolition of every consequence.
 
-## The unresolved boundaries
+## The revised boundaries and remaining uncertainties
+
+The revised draft fixes the custody maximum, requires release planning without creating a new ground, makes compulsory restitution collection finite even when loss remains unmet, and expressly recognizes that lost time in otherwise lawful confinement cannot be returned. These are limits on power, not guarantees of safety or compensation. See the [amendment audit](../../05-Reference/02-Assessments/Confinement-and-Restitution-Amendment-Audit.md).
 
 The following need adversarial testing, not a reassuring slogan:
 
@@ -70,7 +72,7 @@ The following need adversarial testing, not a reassuring slogan:
 3. **Unrecoverable harm:** how to allocate uncompensated loss without granting an institution a new extraction power or shifting all costs to victims.
 4. **Economic capacity:** what an attainable discharge path means for an obligation owed to another person, as distinct from administrative penalties.
 5. **Time and irreversibility:** how confinement complies with 3.D.2's prevention of materially difficult-to-reverse effects when lost time itself cannot be returned.
-6. **Other sanctions:** which noncustodial restrictions have a legitimate independently specified purpose, and whether retribution alone should ever suffice.
+6. **Other sanctions:** how independent reviewers establish a legitimate, non-retributive purpose in practice, especially where motivations are mixed.
 
 These questions belong in independent review. An explanatory answer cannot silently loosen or strengthen a binding rule.
 
