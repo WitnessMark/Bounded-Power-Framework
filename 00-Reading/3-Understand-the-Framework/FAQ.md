@@ -12,6 +12,12 @@ Anyone who designs, studies or lives under institutional power: people affected 
 
 **Structural Constitution of Bounded Power.** The nine framework documents are numbered SCBP-01 to SCBP-09, and SCBP-04, the Core Requirements, is its binding text. Record identifiers carry the same prefix: `SCBP-REG` for a registration record, `SCBP-WR` for a witness report, `SCBP-RSP` for an authority response.
 
+## Does the framework reject punishment or release dangerous people?
+
+No. It distinguishes responsibility, restitution, necessary protection and retribution. Under the proposed Core Requirements (2.D.3), confinement may be justified only on specified grounds and may not be used as punishment. Continued confinement after a finding of responsibility requires individualized evidence of protective necessity, a fixed maximum term and frequent independent review; it ends when that necessity cannot be shown. The framework does not prohibit every noncustodial sanction, and it does not require victims to forgive or meet a person who harmed them.
+
+[Why Confinement Is Not Punishment](Why-Confinement-Is-Not-Punishment.md) explains the philosophical case, acknowledges objections and identifies what remains unresolved. [Confinement and Restitution Review](../../05-Reference/02-Assessments/Confinement-and-Restitution-Review-2026-12-29.md) records proposals for testing the boundaries. Neither document changes the binding Core.
+
 ## Does every institution have to shut down and justify itself?
 
 No. The requirement to justify continuation applies to each power separately, such as a power to suspend students or to shut off water, not to the institution as a whole. A power is authorized for a set term and, before the term ends, an independent body reviews it. A power that still meets the requirements is renewed and continues without interruption. A power that does not is refused renewal and stops, while the institution's other work carries on; where stopping a power would itself cause a Floor violation for a person or living system, its minimum essential function continues (3.C.5). [SCBP-02](../../01-Framework/SCBP-02-Foundational-Theory.md#what-the-inversion-does-not-mean) follows a worked case through renewal.
