@@ -84,6 +84,10 @@ It claims something narrower: **responsibility may justify obligations and neces
 
 The purpose is not to make judgment gentler. It is to keep the power exercised after judgment bounded, checkable and stoppable.
 
+**Responsibility does not require cruelty.**  
+**Protection does not require retribution.**  
+**Repair does not require captivity.**
+
 ## Further reading and comparison
 
 - Cesare Beccaria, *On Crimes and Punishments* (1764): necessity and limits of penal power.
