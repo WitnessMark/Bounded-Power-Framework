@@ -133,7 +133,7 @@ A full authorization decision, as if the power were new. It is the only way back
 Reducing a power's scope, duration, reach, speed, intensity, resources, opacity, dependency, or downstream impact.
 
 ### Ending
-Permanent termination of a power, including reversal of its downstream effects. A lasting effect shown in advance to be harmless, such as a completed bridge, may remain (3.D.1).
+Permanent termination of a power, including reversal of its harmful downstream effects. An effect is harmful unless shown otherwise beforehand; one that restricts a person or counts against them always is (3.D.1).
 
 ### Stop signal (3.C.3)
 A report, by anyone in a position to see it, that a stop condition has occurred or that there is a credible pathway to serious harm.

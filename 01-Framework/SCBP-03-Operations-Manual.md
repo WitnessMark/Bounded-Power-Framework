@@ -200,7 +200,7 @@ Set numeric resource caps (3.B.5): budget, staff, data volume. For a demonstrate
 
 Compare feasible smaller structures and record independently verifiable evidence showing why the proposed unit is the smallest capable of performing the function within the requirements. The existing structure or a missing comparison is not evidence. Identify independent capacity for a necessary function and test transfer where required (3.B.2). A single provider must be shown to be unavoidable, and its transfer or mutual-aid arrangement demonstrated. Record the coordinating power, constituent grants, and conservative limits on the number of structures and direct interfaces (3.B.3–4). The limits must leave room for independent redundancy and replacement. No central body may override a local stop. These findings belong in the authorization record before the grant (3.A.1); use B8 as the evidence record.
 
-Any action that could have irreversible or hard-to-reverse effects must be blocked before it happens, unless the authority has first shown the lasting effect to be harmless (3.D.1, 3.D.2). If drift or harm occurs, roll back to the last conforming state (3.D.1).
+Any action that could have irreversible or hard-to-reverse effects must be blocked before it happens, unless the authority has first shown that the effect is not harmful (3.D.1, 3.D.2). If drift or harm occurs, roll back to the last conforming state (3.D.1).
 
 ### Step 1.4 — Assess harms and set thresholds (3.A.5)
 
@@ -226,7 +226,7 @@ Rules for thresholds:
 - **Include a data-exposure size**: how large an unauthorized exposure of personal information must be to stop the operation. If you set none, every exposure is a stop condition (3.C.2).
 - **Define indicators of slow accumulation** (3.A.6): signs that harm, or your advantage over those who could stop, challenge, renew, replace, or exit the power, is building up even when no single event crosses a line. Set observable warning conditions, independently set corrective action and its window; verify correction independently before harm or loss of stoppability. A warning does not replace a stop.
 - **Non-participants** (3.A.11): set stricter limits for people who never chose to deal with the power. Crossing them is a stop condition.
-- **No trading of harms** (3.A.12): no threshold may let one person or group absorb harm for another's benefit, including a public improvement that could be given up. Paying for harm while it continues is not a substitute for stopping it. Sharing out what is unavoidably scarce, on the terms of 3.A.12, is not a trade.
+- **No trading of harms** (3.A.12): no threshold may let one person or group absorb harm for another's benefit, including a public improvement that could be given up. Paying for harm while it continues is not a substitute for stopping it. Sharing out what is unavoidably scarce, on the terms of 3.A.12, is not a trade, but it excuses no Floor violation. Nor is stopping or repairing harm a person causes, where these requirements permit the measure.
 - Thresholds are published in a threshold registry with a record of every change (7.4). They can be **tightened** at any time, with a recorded reason and impact analysis. They can be **loosened** only through re-entry.
 
 ### Step 1.5 — Design and test the stop paths (3.A.7, 3.C.1)
@@ -334,7 +334,7 @@ Growth happens through small steps. Watch for:
 - your public statements describing a bigger role than your authorization does;
 - dependence on one vendor, funder, or data source;
 - advantages you are building (exclusive data, contracts, skills) that would make you harder to replace (3.B.7);
-- a personal financial interest, beyond what everyone subject to the power shares, held by anyone who exercises the power or decides on its authorization, renewal, or review, which must be disclosed and then divested or stepped aside from (3.B.6);
+- a personal financial interest, beyond what every individual subject to the power shares, held by anyone who exercises the power or decides on its authorization, renewal, or review, which must be disclosed and then divested or stepped aside from (3.B.6);
 - proceeds of fines, fees, forfeitures, or other penalties your own powers impose, which must go to a body with no control over the power (3.B.6).
 
 Record what you find and disclose it (3.B.6, 3.B.8).
@@ -345,7 +345,7 @@ Coordination is allowed when each party can leave at will and stays independentl
 
 ### Step 2.6 — Equal treatment (2.D.10)
 
-Watch for differences in how the power's burdens fall across race, ethnicity, sex, religion, disability, language, and the other listed characteristics. A material difference requires an independent review, completed within 90 days. A difference the review doesn't find explained by other factors must be corrected within a set window; otherwise the affected operation pauses until it is. Accommodations, translated services, and support for documented disadvantage are not discrimination.
+Watch for differences in how the power's burdens fall across race, ethnicity, sex, religion, disability, language, and the other listed characteristics. A material difference requires an independent review, completed within 90 days. A difference the review doesn't find explained by other factors must be corrected within a set window; a missed window ends the power (5.6). Accommodations, translated services, and support for documented disadvantage are not discrimination.
 
 ---
 
@@ -356,7 +356,7 @@ Watch for differences in how the power's burdens fall across race, ethnicity, se
 | Continuously | Thresholds (automatic stop when crossed) | Crossing stops the operation at once (3.C.2) |
 | Monthly (practice) | Distance from each threshold; trend | Rising for 3 months → escalate to independent review (practice) |
 | Monthly (practice) | Stop-signal counts vs activity | Signals falling while activity grows → independent review within 30 days; if suppression is found, the operation pauses (3.B.8) |
-| Quarterly (practice) | What the power actually does vs its authorization, in all six dimensions | Growth without authorization is stopped (3.B.1). Remove it, or seek a new authorization |
+| Quarterly (practice) | What the power actually does vs its authorization, in all six dimensions | Growth without authorization is stopped and the power returns to its authorized scope; if the two cannot be separated, the operation stops (3.B.1). A wider scope needs a new authorization |
 | At the independently set interval and when a warning condition occurs | Slow-accumulation indicators (3.A.6) | Begin correction at the warning; independently show correction within the defined window. Pause before harm or loss of stoppability if correction cannot prevent it. |
 | Periodically (at least annually), on credible evidence of drift, and before changed safeguards are used | Independent drift review and affected safeguard tests | Apply the relevant correction, pause or stop; do not wait for renewal (3.B.8) |
 | On reaching the independently set pattern conditions | Harm reports, distinct from petition participation | Early review before a different independent authorizing body, within the published time limit; not a stop by itself (3.E.5) |

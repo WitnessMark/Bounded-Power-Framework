@@ -551,6 +551,15 @@ def name_heuristic(body, r, offset=0):
                 r.review(f"line {i}: possible personal name near accusation words: {cand[:3]} — roles, not names")
 
 
+def private_identifiers(body, r, offset=0):
+    """Contact and identity numbers never belong in a copy meant to be shared (6.5)."""
+    for i, line in enumerate(body.splitlines(), 1 + offset):
+        if re.search(r"(?<![\d-])(?!000|666|9\d\d)\d{3}-(?!00)\d{2}-(?!0000)\d{4}(?![\d-])", line):
+            r.err(f"line {i}: a number shaped like a Social Security number — remove it before sharing")
+        if re.search(r"[\w.+-]+@[\w-]+\.[\w.-]*[A-Za-z]|(?<![\d-])(?:\(\d{3}\) ?|\d{3}[-. ])\d{3}[-. ]\d{4}(?![\d-])", line):
+            r.review(f"line {i}: email address or telephone number — keep it only if it is an institution's published contact")
+
+
 ROW_KEYS = {"authorization": "authorization", "maximum term": "maximum_term", "harm thresholds": "harm_thresholds",
             "stop paths": "stop_paths", "ending plan": "ending_plan", "remedy": "remedy", "data limits": "data_limits",
             "visibility": "visibility", "floors": "floors", "evasion": "evasion"}
@@ -1789,6 +1798,7 @@ def _validate_one(path, text, vocab, index):
     if not (is_witness and bool(FULL_COPY_RE.search(body))):
         office_conduct(body, r, offset=offset)
         name_heuristic(body, r, offset=offset)
+        private_identifiers(body, r, offset=offset)
         title_names(body, r, offset=offset, witness=is_witness)
     for i, line in enumerate(body.splitlines(), 1 + offset):
         if PLACEHOLDER_RE.search(line) and "```" not in line:

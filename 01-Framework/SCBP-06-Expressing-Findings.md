@@ -105,9 +105,9 @@ There is no other consequence.
 | Undeclared influence: outcomes not explained by declared inputs | **Pause** until the inputs are shown complete | 5.3 |
 | Manipulated metrics, delayed disclosure, or restricted audit access | **Pause** pending independent review | 3.B.8 |
 | Stop signals falling while activity grows | Independent review within 30 days; if suppression is found, **pause** | 3.B.8 |
-| Unexplained disparity across protected groups not corrected in its window | **Pause** of the affected operation until corrected | 2.D.10 |
-| Growth beyond the grant in any of the six dimensions | **Stop** of the growth; remove it or authorize it as a new power | 3.B.1 |
-| Practical effects beyond authorized scope | **Narrowing** to authorized scope, or **stop** | 5.4 |
+| Unexplained disparity across protected groups not corrected in its window | **Ending** of the power | 2.D.10, 5.6 |
+| Growth beyond the grant in any of the six dimensions | **Stop** of the growth and return to authorized scope; **stop** of the whole operation if the growth cannot be separated | 3.B.1 |
+| Practical effects beyond authorized scope | The same as growth beyond the grant | 5.4, 3.B.1 |
 | Operating without a valid, current authorization | **Stop**; restart only through re-entry | 5.5 |
 | Term ends without completed renewal | Expiry; **stop**; restart only through re-entry | 3.E.1 |
 | Emergency power reaches its term limit | Expiry; continuation only through re-entry, no more than twice, each for a shorter term; then only ordinary authorization | 1.6 |
@@ -119,7 +119,7 @@ There is no other consequence.
 | Repeated crossings of the same threshold or confirmed stops for the same cause | No renewal unless independent evidence establishes removal of the cause; earlier stop and ending duties remain | 3.E.2 |
 | Early review reached by the people's path, through a petition or a pattern of harm reports | May narrow, shorten, or end; never lengthens the term; review does not itself pause | 3.E.5 |
 | Unauthorized exposure of personal information not promptly notified, repeated within 12 months, or larger than the size set; every exposure if no size set | **Stop** of the operation that exposed it | 3.C.2 |
-| Risk of an irreversible effect not shown to be harmless | Blocked before it happens | 3.D.1, 3.D.2 |
+| Risk of an irreversible harmful effect; an effect is harmful unless shown otherwise beforehand | Blocked before it happens | 3.D.1, 3.D.2 |
 | Drift or harm | **Rollback** to the last conforming state; if impossible, isolate the effects | 3.D.1 |
 | Power reached a dependency that resists removal | **Narrowing**, division, or transfer within a defined window | 3.B.7 |
 | Resources over the cap | Automatic **narrowing** to the cap, or **ending** | 3.B.5 |
@@ -131,7 +131,7 @@ There is no other consequence.
 
 ### C.3 No ladder, no discretion
 
-- **No ladder.** Consequences do not climb a fixed ladder. Each trigger leads to its own consequence. A crossed threshold stops at once (3.C.2). A bypassed safeguard leads straight to ending (5.7). When a power exceeds its limits, the response moves directly to narrowing or ending, not through layers of review (3.D.4).
+- **No ladder.** Consequences do not climb a fixed ladder. Each trigger leads to its own consequence. A crossed threshold stops at once (3.C.2). A bypassed safeguard leads straight to ending (5.7). When a power exceeds its limits, the response moves directly to the consequence set for that limit, not through layers of review (3.D.4).
 - **No discretion.** Within an adopting authority, a met trigger is acted on. Usefulness, cost, convenience, or popularity cannot override it (5.5, 3.C.3).
 - **Short clocks.** Every correction, review, pause, and ending has a short, defined time window. The window is an outer boundary, not a permitted delay; correction not completed within it leads to ending (Interpretation, 5.6).
 - **A substitute when a checker fails.** If a checking or oversight body misses its time limit, its pre-designated substitute acts at once within the remaining overall limit (3.A.3, 3.C.3).

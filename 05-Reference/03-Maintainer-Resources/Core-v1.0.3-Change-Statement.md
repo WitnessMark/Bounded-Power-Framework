@@ -10,14 +10,16 @@ These need the closest reading.
 
 | Rule | Before | Proposed | What limits it |
 |---|---|---|---|
-| 3.D.1, 3.D.2, 3.E.1, Ending | Every effect of a power must be reversible | A lasting effect may remain if shown harmless in advance | The authority bears the burden. An effect that restricts a person or counts against them never qualifies |
+| 3.D.1, 3.D.2, 3.E.1, Ending | Every effect of a power must be reversible | Every harmful effect must be reversible | An effect is harmful unless the authority shows otherwise in advance. One that restricts a person or counts against them is always harmful |
 | 2.D.3 | Confinement ends at the fixed maximum | It may continue after intentional harm that caused death or irreversible bodily harm | A new finding of serious danger at least once a year, reviews every 30 days, and doubt ends it |
-| 2.D.1 | Irreversible bodily harm only to stop a threat to others | Also to save that same person in emergency care | The conditions of 2.D.2, the least harmful means, and a greater harm avoided |
-| 3.A.12 | Allocating scarce essentials is allowed in an emergency | Allowed whenever the scarcity is unavoidable | The authority did not cause it and uses its existing means to reduce it |
+| 2.D.2 | 2.D.1 bars emergency treatment with irreversible effects, such as an amputation | It is permitted to save that person | The conditions of 2.D.2, the least harmful means, and a greater harm avoided |
+| 3.A.12 | Allocating scarce essentials is allowed in an emergency | Allowed whenever the scarcity is unavoidable | The authority did not cause it and uses its existing means to reduce it. No Floor violation is excused |
+| 3.A.12 | A lawful measure against a person who causes harm can be read as a trade of harms | It is not a trade | Only measures these requirements permit |
+| 3.D.4, 5.4 | Exceeding limits leads to narrowing, a stop or ending, depending on the rule | The consequence set for that limit. For growth: the growth stops and the power returns to its scope, or the whole operation stops | It takes effect at once. Ending is no longer an alternative for a first excess |
 | 2.B.2 | Every obligation has an attainable path to discharge | Restitution lasts until the loss is repaired | Payment follows ability, leaves essentials, and never leads to confinement |
 | 4.7, Causation Ladder | A prohibited proxy needs tier 5 | It needs tier 6 | Reproducible evidence of the effect; correlation alone never suffices |
 | 7.1 | A limit of 12 months, or up to 3 years, to authorize existing powers after adoption | No limit on preparation before adoption | Adoption takes effect only for authorized powers; the rest stop |
-| 3.B.6 | Any personal financial interest excludes a decision-maker | An interest shared on the same terms by everyone does not | A special interest still excludes |
+| 3.B.6 | Any personal financial interest excludes a decision-maker | An interest an individual shares on the same terms with everyone does not | A special interest still excludes. An organization can never rely on this |
 
 ## Changes that tighten a rule
 
@@ -27,17 +29,18 @@ These need the closest reading.
 | 2.1 | The Floors expressly protect people harmed when a protective function fails |
 | 2.D.3 | A person harmed may be heard in confinement reviews. The burden stays with the authority |
 | 2.D.5 | A sanction must prevent or repair harm. Retribution and deterring others are not purposes |
+| 2.D.10 | An unexplained disparity not corrected in time ends the power (5.6), instead of pausing the operation |
 | 3.A.3 | Too little checking capacity narrows the power. It never restricts reporting |
 | 3.A.10 | The remedy process covers harm from a justified action |
 | 3.A.12 | A public improvement does not justify a harm that giving it up would avoid. Those who lose by containment without causing the hazard are compensated |
-| 6.5 | Private information published by mistake is removed at once. A note of the removal stays |
+| 6.5 | Nothing is published while it contains private information. Any found later is removed at once, and a note of the removal stays |
 
 "Intentional harm" is newly defined, because 2.D.3 uses it. One repeated sentence is removed from 3.A.4.
 
 ## Left open
 
-Minor powers; a right to see and correct personal records; the result of a missed review under 6.4; the wording of 2.D.7; planned acquisition of property for protection, such as a flood barrier; the measures allowed against proven evasion of restitution.
+Whether a court's judgment outlasts the term of the court's power; minor powers; a right to see and correct personal records; the result of a missed review under 6.4; the wording of 2.D.7; planned acquisition of property for protection, such as a flood barrier; the measures allowed against proven evasion of restitution.
 
 ## Supporting changes
 
-The forms, bundles, checker, manuals, Glossary and reading follow the proposed text. Records made under v1.0.2 keep their stamps and are still checked. The maps describe v1.0.2 and are not yet revised. Cases R36 to R41 in the [Testing Protocol](../../01-Framework/SCBP-05-Testing-Protocol.md) test the new boundaries on paper.
+The forms, bundles, checker, manuals, Glossary and reading follow the proposed text. Records made under v1.0.2 keep their stamps and are still checked. The maps describe v1.0.2 and are not yet revised. Cases R36 to R45 in the [Testing Protocol](../../01-Framework/SCBP-05-Testing-Protocol.md) test the new boundaries on paper.

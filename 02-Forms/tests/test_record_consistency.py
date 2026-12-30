@@ -97,6 +97,12 @@ class RecordConsistency(unittest.TestCase):
         missing = re.sub(r"(?m)^\| bodily \|.*\n", "", new)
         self.assertTrue(any("every harm category" in e for e in self.errors(missing)))
 
+    def test_private_identifiers(self):
+        found = self.base.check(self.auth + "\nCall 212-555-0187 about 123-45-6789 [S1].\n")
+        self.assertTrue(any("Social Security" in e for e in found.errors))
+        self.assertTrue(any("telephone" in e for e in found.reviews))
+        self.assertFalse(any("Social Security" in e for e in self.errors(self.auth)))
+
     def test_private_and_shareable_copies_may_share_an_id(self):
         shared = h.fixture("TEST-GOOD-WITNESS-NEW-LAYOUT")
         private = h.fixture("TEST-GOOD-WITNESS-NEW-LAYOUT-FULL-COPY")

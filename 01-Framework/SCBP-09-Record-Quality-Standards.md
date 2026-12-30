@@ -150,7 +150,7 @@ Good practice:
 
 ## Section V — Versions and responses: no silent replacement
 
-**Nothing is overwritten, and nothing disappears.** Private information published by mistake is the exception (6.5). It is removed at once from every public version, and a note records what kind of information was removed, when, why and by whom, without repeating it.
+**Nothing is overwritten, and nothing disappears.** Nothing is published while it contains private information; it is returned for correction first (6.5). Private information found later is removed at once from every public version, and a note records what kind of information was removed, when, why and by whom, without repeating it.
 
 ### New versions (version 2 and later)
 
@@ -221,7 +221,7 @@ The framework does not publish these in v1. If you choose to publish your own, t
 1. **Public interest.** The institution exercises authority, or materially affects an identifiable population, and the visibility you give it is proportionate to that.
 2. **Public, cited sources only,** under the three-answer rule.
 3. **Uncertainty is marked,** never filled in by assumption.
-4. **No natural person is named.**
+4. **No natural person is named,** and no private information is included. A draft that contains it is not published until corrected (6.5).
 5. **Correction is easy.** You tell the institution how to respond, and you keep its responses beside your record, under the no-silent-replacement rule.
 6. **Checked before publishing.** Every specific fact (each date, amount, count, quotation and court case) has been checked against its cited source by a person. An independent review with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), by the other of Claude and ChatGPT (not the one that drafted the record), helps find errors first. The record's Status line says which of these was done, and never more (registration form, "Checks before publishing"). A warning that the record may contain invented facts is not a substitute for checking them.
 7. **Right of reply (recommended).** For a private organization, the record was sent to it before publishing, with up to 30 days to reply ([Right of Reply Guide](../00-Reading/2-Examine-an-Institution/Right-of-Reply-Guide.md)).
@@ -249,6 +249,7 @@ It reports three levels:
 - Every controlled value comes from the shared vocabulary (`VOCAB.yml`).
 - **Numbers without sources.** Any sentence or table row stating a figure with no `[S#]` (or, in examples, `[EX]`) tag is flagged. Rule numbers, power IDs, source IDs, and record IDs are not counted. This is how invented values get caught. In records it is an error; in witness reports, which are often first-hand, it is a warning.
 - Possible personal names near accusation words are flagged for review.
+- Outside a witness's private copy, a number shaped like a US Social Security number is an error, and an email address or US telephone number is flagged for review. The checker cannot recognize every kind of private information, so a person still reads the record before it is published.
 - Unfilled template placeholders are warned.
 
 ### Registration records (observed, authorization, example)

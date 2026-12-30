@@ -216,7 +216,7 @@ Records relevant to a filed report or stop signal are placed on hold by an indep
 
 *This applies to an adopting authority's record and to any future place to send reports. In v1, the person who writes a report keeps it.*
 
-- **Nothing is overwritten.** A correction to a report is added as a new version. The original stays, except private information published by mistake, which is removed at once (6.5).
+- **Nothing is overwritten.** A correction to a report is added as a new version. The original stays. A report containing private information is not published until corrected, and any found later is removed at once (6.5).
 - **Linked, not merged.** Several reports about one incident are linked. Each account is kept as written.
 - **Counted.** Every report, including one that does not pause anything, is evidence for review and renewal (3.E.5, 7.7). The report count is not a count of distinct people or verified petition participants.
 

@@ -50,6 +50,8 @@ The checker cannot establish that two records refer to the same real institution
 | Placeholder text left unfilled | WARN | |
 | Quotes seen only in a summary, not the original | REVIEW | Check against the original |
 | Possible personal names near accusation words | REVIEW | Replace names with roles |
+| Outside a private witness copy: a number shaped like a US Social Security number | ERROR | Remove it; other private information still needs a person to find it |
+| Outside a private witness copy: an email address or US telephone number | REVIEW | Keep only an institution's published contact |
 | Conduct words beside an office that one person holds (the Sheriff, the Mayor) | REVIEW | Attribute it to the office or the institution |
 | A court case named ("A v. B") with no source tag | ERROR | |
 | A title or rank followed by a capitalized word that is not a role word ("Officer D…", "Dr. …") | WARN | Replace names with roles |

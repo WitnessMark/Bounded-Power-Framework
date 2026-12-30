@@ -98,7 +98,7 @@ Judge the power by what it does, not by what it is declared to do. If its practi
 
 Compare today's power with its original grant in all six dimensions. Look for growth in small steps that each looked minor. Also compare the slow-accumulation indicators with their authorized baseline (3.A.6). Check warning conditions, required correction windows and independent evidence of correction, and the periodic and evidence-triggered independent drift reviews (3.B.8).
 
-Growth without new authorization is **stopped** (3.B.1). It must be removed, or authorized as a new power. **Renewal cannot approve growth** (3.E.2). If the power was never authorized, there is no grant to compare against; the authorization row already reads **NONE EXISTS**.
+Growth without new authorization is **stopped**, and the power returns to its authorized scope. Where the growth cannot be separated, the whole operation stops (3.B.1). A wider scope must be authorized as a new power. **Renewal cannot approve growth** (3.E.2). If the power was never authorized, there is no grant to compare against; the authorization row already reads **NONE EXISTS**.
 
 ### Check 6 — Is it split, outsourced, or routed to escape limits?
 
@@ -312,7 +312,11 @@ How findings are then expressed and published is set out in SCBP-06. This protoc
 | R37: the maximum term ends for a robbery that caused no irreversible bodily harm; a risk score is high. | Confinement ends (2.D.3). |
 | R38: a city takes a home for a road that would shorten journeys, and pays full compensation. | Trade of harms: giving up the road avoids the harm (3.A.12). Compensation does not change the finding. |
 | R39: a firebreak destroys the barn of a person who did not cause the fire. No less harmful means works. | Containment (3.D.2), with compensation (3.A.12). |
-| R40: an authority calls a permanent blocklist entry a harmless lasting effect. | It counts against a person, so it never qualifies (3.D.1). |
+| R40: an authority says a permanent blocklist entry is not a harmful effect. | It counts against a person, so it is always harmful (3.D.1). |
 | R41: independent, reproducible evidence shows that a scoring variable reproduces the effect of a characteristic in 2.D.10. No shared rules between systems are shown. | Prohibited proxy at tier 6 (4.7). No finding that the systems are one authority (4.2). |
+| R42: a disparity the review could not explain is still uncorrected when its window closes. | The power ends (2.D.10, 5.6). Any minimum essential function continues under 3.C.5. |
+| R43: a permit office begins to screen tenants with the data and staff of its permit power. | The screening stops at once and the permit power returns to its grant. If the two cannot be separated, the whole operation stops (3.B.1, 5.4). |
+| R44: a utility rations water to some homes below survival need while it holds usable water. | Scarcity is no excuse; a Floor violation (2.1, 3.A.12). |
+| R45: a company that owns the contractor says its interest is no different from that of other ratepayers. | A company is not a person and cannot rely on a shared interest (3.B.6). |
 
 These cases specify expected evidence and behavior, not real deployment or independent §6.6 certification. See the focused regression code and worked diagnostic examples.
