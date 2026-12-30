@@ -65,7 +65,7 @@ A record is not a verdict and not an accusation (Step 0.6). It records structure
 
 - BPF publishes only **worked examples** (all fictional) and **its own record**.
 - Anyone who prepares a record, by hand or with the AI registration bundle, keeps it. Whether to publish it is **their choice and their responsibility**.
-- In v1, BPF does not run a register of records about real institutions. The framework is designed for one: a later version is intended to hold records as a public register and to publish aggregate reports across them. See [the public register (planned)](../04-Registry/README.md#the-public-register-planned).
+- In v1, BPF does not run a register of records about real institutions. The framework is designed for one: a later version is intended to hold records as a public register and to publish aggregate reports across them. See [the public register (planned)](../../04-Registry/README.md#the-public-register-planned).
 
 ### B.2 No silent replacement
 
@@ -80,7 +80,7 @@ An institution described in a record may file an **authority response** beside i
 
 Anyone may write a witness statement (Witness Statement form). Whoever receives it decides whether it is a stop signal. For a non-adopting institution, the report is a record its author keeps and may publish; it pauses nothing. For an adopting institution, a stop signal starts pause-then-check (3.C.3; Operations Manual, Stage 4). SCBP-08 (Witness Reports and Stop Signals) explains how reports, stop signals, and the people's path (3.E.5) work together.
 
-Reports are not filed anywhere yet. How reports would be received and counted is part of the [planned public register](../04-Registry/README.md#the-public-register-planned). No host has been chosen and nothing is live.
+Reports are not filed anywhere yet. How reports would be received and counted is part of the [planned public register](../../04-Registry/README.md#the-public-register-planned). No host has been chosen and nothing is live.
 
 ---
 

@@ -19,7 +19,7 @@ The Core Requirements already say what must happen. This document puts those rul
 - the public stop-signal record (7.5);
 - warning signs at renewal (7.7).
 
-The witness's tool for all of it is the **[Witness Statement](../02-Forms/02-Witness-Statement.md)**: one page, in the witness's own words, about what happened, what it did, and what they want to happen.
+The witness's tool for all of it is the **[Witness Statement](../../02-Forms/02-Witness-Statement.md)**: one page, in the witness's own words, about what happened, what it did, and what they want to happen.
 
 ### Four jobs around a report
 
@@ -142,7 +142,7 @@ A successful review petition also takes away a power's minor status (3.A.4).
 
 ### The form
 
-Use the **[Witness Statement](../02-Forms/02-Witness-Statement.md)**. Most people should start with the [web form](https://witnessmark.org/witness-report/), the plain [Witness Statement Guide](../00-Reading/1-Something-Happened/Witness-Report-Guide.md), or the [AI witness interview](../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md). What matters most:
+Use the **[Witness Statement](../../02-Forms/02-Witness-Statement.md)**. Most people should start with the [web form](https://witnessmark.org/witness-report/), the plain [Witness Statement Guide](../../00-Reading/1-Something-Happened/Witness-Report-Guide.md), or the [AI witness interview](../../00-Reading/1-Something-Happened/AI-Witness-Interview-Bundle.md). What matters most:
 
 - **Write what you know. Leave the rest as UNKNOWN.** You do not need to be a lawyer, an expert, or a formal party (2.C.2).
 - **Say how you know.** What you saw yourself, and what someone told you, are both welcome. Say which is which.
@@ -157,7 +157,7 @@ A registration record shows how a power is built: its limits, its protections, a
 
 Making that connection is the **assess** job, not the witness's. The statement does not ask which protection failed, which record applies, or which part of it the incident bears on. A lawyer, an oversight body, or anyone the witness asks can do that from the statement, if the witness wants it. If a place to send reports exists in future, the receiver would make the same connection so that statements about one power can be read together (7.5, 7.7).
 
-Witness reports made with the earlier form ([v1, replaced](../02-Forms/previous/02-Witness-Report-v1.md)) may already name a record and a power. They stay valid.
+Witness reports made with the earlier form ([v1, replaced](../../02-Forms/previous/02-Witness-Report-v1.md)) may already name a record and a power. They stay valid.
 
 ### Choosing how identified you are
 

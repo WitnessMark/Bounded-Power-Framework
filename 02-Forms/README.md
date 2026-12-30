@@ -62,13 +62,13 @@ python3 02-Forms/tests/run_tests.py
 
 The checker confirms that each number has a source tag. It cannot confirm that the source says what the record claims. An independent review with the [AI Record Review Bundle](../00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md), by the other of Claude and ChatGPT, catches many errors; a person must still check the sources. The record's `checks` field and Status line say which of these was done, and the checker makes sure they claim no more than that.
 
-To rebuild the AI bundle after changing the form, the vocabulary, the bundle text, or the Core Requirements:
+To rebuild the three AI bundles after changing a form, the vocabulary, a bundle's own text, or the Core Requirements:
 
 ```
 python3 02-Forms/build_bundle.py
 ```
 
-This writes [`00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md`](../00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md). To confirm the bundle is up to date without writing anything, add `--check`.
+To confirm that the bundles are up to date without writing anything, add `--check`.
 
 ## Planned: automatic cross-company review
 
@@ -91,4 +91,4 @@ Development v1.0.2 adds strict record parsing and targeted structural checks, st
 
 ## Proposed v1.0.2 evidence schedules
 
-Combined registrations and evaluations require B4a (every harm category and combined pathway), B6a (eight distinct ecological duties for each receiving system/pathway, preserving failure despite unknowns), and B9a (distinct events, independent evidence, correction, recurrence and actual response). UNKNOWN with an evidentiary gap is valid for a draft. No checker pass establishes harm, authority, low-harm status or correction. See the [Ecological Evidence Guide](../05-Reference/01-Analytical-Standards/Ecological-Evidence-Guide.md) and [Recurring Harm and Combined Effects Evidence Guide](../05-Reference/01-Analytical-Standards/Recurring-Harm-Evidence-Guide.md). Trigger events can be reviewed separately using the AI Record Review Bundle; no form is needed to signal.
+Combined registrations and evaluations require B4a (every harm category and combined pathway), B6a (eleven distinct ecological tests for each receiving system/pathway, preserving failure despite unknowns), and B9a (distinct events, independent evidence, correction, recurrence and actual response). UNKNOWN with an evidentiary gap is valid for a draft. No checker pass establishes harm, authority, low-harm status or correction. See the [Ecological Evidence Guide](../05-Reference/01-Analytical-Standards/Ecological-Evidence-Guide.md) and [Recurring Harm and Combined Effects Evidence Guide](../05-Reference/01-Analytical-Standards/Recurring-Harm-Evidence-Guide.md). Trigger events can be reviewed separately using the AI Record Review Bundle; no form is needed to signal.

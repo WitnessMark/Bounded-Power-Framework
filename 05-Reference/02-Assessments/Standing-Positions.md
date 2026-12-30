@@ -1,6 +1,6 @@
 # Standing Positions: read before assessing
 
-*For reviewers of v1 (Core Requirements v1, 2026-11-05). An assessment aid, not a rule. Where it seems to differ from the [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md), they govern.*
+*For reviewers of the current [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md). An assessment aid, not a rule. Where it seems to differ from them, they govern.*
 
 ---
 
@@ -50,7 +50,7 @@ BPF's own record finds that most of the project's powers are influence only: it 
 
 ### 8. Altered copies are made visible, not prevented
 
-Every canonical file gets a SHA-256 fingerprint in the hash registry; the workflow currently fingerprints every published file outside `05-Reference/` (background material). A file that differs is not an official version (6.5). A matching fingerprint establishes a content match, not whether a version was properly authorized or is currently in effect. Those questions require the publication and independent-review safeguards of 6.5–6.6. No edition may weaken a protection except by a stated, reviewed change (6.6).
+Every canonical file gets a SHA-256 fingerprint in the hash registry; the workflow fingerprints every published file except the registry itself. A file that differs is not an official version (6.5). A matching fingerprint establishes a content match, not whether a version was properly authorized or is currently in effect. Those questions require the publication and independent-review safeguards of 6.5–6.6. No edition may weaken a protection except by a stated, reviewed change (6.6).
 
 The open licences still allow people to copy and change the text. Fingerprints help identify differences between copies; they cannot prevent altered versions from circulating.
 

@@ -35,7 +35,7 @@ These standards are a quality bar, not a gate. Meeting them does not mean a reco
 | **Observed** | Anyone outside the institution: an affected person, a researcher, a journalist, an AI assistant helping them | `record_type: observed`. Describes what exists today from public sources and first-hand observation, and compares it with the Core Requirements. Contains no commitments (no Part E) |
 | **Authorization** | An institution that has adopted the Core Requirements | `record_type: authorization`. Sets each power's limits *before* it operates (Part III-A). Must include Part E |
 | **Worked example** | The framework | `example: true`. Fictional. Shows how the framework applies to a *kind* of institution (Section VI) |
-| **New version** | Only the original preparer | `record_version: 2` or higher, with `supersedes` and a "What changed" section (Section IV) |
+| **New version** | Only the original preparer | `record_version: 2` or higher, with `supersedes` and a "What changed" section (Section V) |
 | **Authority response** | The institution described in a record | Filed beside the record it answers. Never replaces it (Section V) |
 
 **Power first.** Every record starts with the institution and then lists each of its powers separately (P1, P2…). The power, not the institution, is what is authorized, bounded, renewed, paused, stopped, and ended (Definitions: Power; 3.A.1).
@@ -108,7 +108,7 @@ Record evidence for shared dependencies, elapsed time to cessation, and any harm
 - **There is no minimum number.** Record every real stop path, and what each can actually stop: the `whole_power`, `one_practice`, or `one_case`.
 - **State plainly whether anything can stop the power as a whole.** A whole-power path means a holder independent of the institution can, under current law, halt the power entirely.
 - **These do not count as whole-power stop paths:** the general ability to pass a new law or to abolish the institution; a vote by the institution's own governing body; forking or replacing the institution. If only a new law or abolition could stop the power, the answer is NONE EXISTS.
-- **When a legislature or other body counts.** A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count.
+- **When a legislature or other body counts** is set out in the Operations Manual, Step 0.4.
 - **Self-help is not a stop path:** paying, complying, declining, or turning a setting off.
 - **Holder independence** is recorded as independent, partly independent, not independent, or UNKNOWN, with the reason.
 

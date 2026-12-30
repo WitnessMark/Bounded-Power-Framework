@@ -22,11 +22,7 @@ Measuring these dimensions shows growth that a review of the formal grant would 
 
 ## Drift, and the inversion
 
-Power seldom expands in one visible act. It **drifts**: it accumulates through small steps, each reasonable on its own, none of which looks like the problem on the day it happens. A clinic adds one more form. A platform changes one default. A temporary measure becomes permanent. No single step is the problem. The pattern is.
-
-Drift follows from an assumption so common it is rarely examined: *authority continues unless someone stops it.* That places the whole burden on the people affected. They must notice, object, and reverse what has accumulated, against a system that becomes harder to move every year. Few can carry that burden, which is why things continue.
-
-The framework reverses the assumption. Authority does not continue by default. It must justify its continuation, and what cannot be justified ends. Every power is authorized for a set term and expires at the end of it unless it is renewed on current evidence (3.E.1, 3.E.2).
+Power seldom expands in one visible act. It **drifts**: it accumulates through small steps, each reasonable on its own. [SCBP-01](SCBP-01-Orientation.md#the-inversion) describes how that happens, and the inversion that answers it: authority does not continue by default. Every power is authorized for a set term and expires at the end of it unless it is renewed on current evidence (3.E.1, 3.E.2).
 
 ### What the inversion does not mean
 
@@ -80,7 +76,7 @@ Choosing structure over morality is not cynicism about people. It is realism abo
 
 The same reasoning explains the framework's preferences: stops over debates, defaults over discretion, reversibility over optimization. Each moves safety out of judgment, where it can be argued away, and into structure, where it holds.
 
-From this follows a definition of safety that has nothing to do with how a system feels. A system is safe only if it can still be **stopped, examined, corrected or replaced** without bringing everything down with it. The Core Requirements state this as three conditions (1.1): power remains small enough to stop; harm remains interruptible; mistakes remain correctable. A system that cannot be stopped is unsafe by this definition, even if it has never caused harm. The definition is a premise, adopted openly, not a proof; [Answering the Circularity Objection](../05-Reference/02-Assessments/Circularity-Answer.md) sets out where it is open to challenge.
+From this follows a [definition of safety](SCBP-01-Orientation.md#what-safety-means) that has nothing to do with how a system feels. The Core Requirements state it as three conditions (1.1): power remains small enough to stop; harm remains interruptible; mistakes remain correctable. The definition is a premise, adopted openly, not a proof; [Answering the Circularity Objection](../05-Reference/02-Assessments/Circularity-Answer.md) sets out where it is open to challenge.
 
 Bounded authority is not an adversarial idea. When authority stays bounded, clear, renewable and interruptible, people have less reason to live in suspicion of it. Clarity reduces suspicion. Reversibility reduces fear. Expiry reduces permanence. The aim is not to fight power. It is to keep power small enough that fighting it is rarely necessary.
 

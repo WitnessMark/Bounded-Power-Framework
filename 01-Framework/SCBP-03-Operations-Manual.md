@@ -75,7 +75,7 @@ For each power, record:
 
 ### Step 0.3 — Observed vs required
 
-For each requirement below, fill in two columns: what you **observed** (value with source, UNKNOWN, or NONE EXISTS) and what the Core Requirements **require**. Then give a finding of **conforming**, **not conforming**, or **compliance not demonstrated**.
+For each requirement below, fill in two columns: what you **observed** (value with source, UNKNOWN, or NONE EXISTS) and what the Core Requirements **require**. Then give one of the four findings in Step 0.3b.
 
 | Requirement (Core rule) | What to look for |
 |---|---|
@@ -120,6 +120,7 @@ For each question, answer yes, no, UNKNOWN, NONE EXISTS, or not_applicable, and 
 - **Conforming** — sourced evidence shows the requirement is met.
 - **Not conforming** — affirmative, sourced evidence shows it is not met. "NONE EXISTS" is such evidence: for example, "no expiration date exists" means the term requirement is not met.
 - **Compliance not demonstrated** — the answer is UNKNOWN, or access was refused. This is not proof of a violation (5.2).
+- **Not applicable** — the requirement does not apply to this power, with the reason stated.
 
 A finding that two systems are really one authority, that one system's output is operationalized by another (limb (a)), or that a variable is a proxy must state the strength of its evidence on the Causation Ladder. It needs at least tier 5, "shared decision criteria". Weaker evidence supports only a recorded concern. A limb (b) finding rests on practical effect and needs no tier.
 

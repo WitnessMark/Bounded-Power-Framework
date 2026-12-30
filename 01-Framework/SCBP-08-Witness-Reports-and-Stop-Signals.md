@@ -236,7 +236,7 @@ The stop-signal record is also evidence about the institution.
 
 ## Section V — The institution's response
 
-An **adopting authority** is expected to respond publicly to a report about it within a **published response window**. A non-adopting institution owes no response; if a report is published and it stays silent, that silence is simply a fact. The Core Requirements require every correction, review, and pause to happen within defined, short time windows (5.6), but do not set one number for responses to reports.
+An adopting authority is expected to respond publicly to a report about it within a published response window **(practice)**. A non-adopting institution owes no response; if a report is published and it stays silent, that silence is simply a fact. The Core Requirements require every correction, review, and pause to happen within defined, short time windows (5.6), but do not set one number for responses to reports.
 
 - **Non-response is recorded.** It is a fact in the public record, not by itself proof of wrongdoing.
 - **Disagreement is recorded beside the report.** The institution may dispute a report's accuracy. The report stays; the dispute sits beside it; readers and reviewers see both.
@@ -287,8 +287,10 @@ Reports can be misused. A coordinated campaign could try to bury a checking body
 
 ---
 
-*SCBP-08 — Witness Reports and Stop Signals — guidance under the Core Requirements*
-
-### Recurring harm versus reports (proposed v1.0.2)
+## Section IX — Recurring harm and reports
 
 The optional Stop Trigger Record is made by the receiver, not the witness. Distinguish detected defined crossing, reported defined condition, uncovered pathway, repeated disproved facts and actual observed operation, independent evidence, clocks and verified cessation. A non-adopter record is diagnostic. Independently established recurring Floor breaches and harmful protective failures require 3.D.5's response; when the same harmful cause recurs after claimed correction, pause until independently demonstrated removal. A count of reports is not independent proof of occurrence, relationship or cause. Use B9a for distinct incidents, correction evidence and privacy-safe links; keep the separate pattern review route. No reporting burden or new authority follows.
+
+---
+
+*SCBP-08 — Witness Reports and Stop Signals — guidance under the Core Requirements*

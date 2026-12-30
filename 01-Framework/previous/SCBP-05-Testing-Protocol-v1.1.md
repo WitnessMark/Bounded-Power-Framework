@@ -1,6 +1,6 @@
 # SCBP-05 — Testing Protocol
 
-*v1.1 · 2026-12-20 · Proposed guidance for independent review · Not adopted by anyone · [Previous version](previous/SCBP-05-Testing-Protocol-v1.md)*
+*v1.1 · 2026-12-20 · Proposed guidance for independent review · Not adopted by anyone · [Previous version](../previous/SCBP-05-Testing-Protocol-v1.md)*
 
 **Status:** Guidance. It explains how to check a power against the Core Requirements. It may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this protocol and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow. Items marked (practice) are not requirements.
 
