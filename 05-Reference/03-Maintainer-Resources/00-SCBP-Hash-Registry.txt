@@ -273,8 +273,16 @@ b7b6fe94a4704127d672b0bdb5e9ac86e35bd7ef6781538ee8fd87bafbf64cd8  05-Reference/0
 ef6c9a0875caa68787ebc5a6cdfce5b3f10198e5d880234c256292dd1f369300  05-Reference/04-Supporting-Data/Major-World-Structural-Safeguards-1962-2024.csv
 3fa8ce8aa2b3e480a8966874e2e32548c6cf6aa1f3e3389e0cb1f43094310187  05-Reference/04-Supporting-Data/Present-Day-Structural-Gaps-2026.csv
 38909042bfb7c05c8329d896eb427d7ef5d61f737972ae433f249eca95b5fbf0  05-Reference/04-Supporting-Data/README.md
+a2140f87b0d920e28c2eb582a9552d4cb1025e6b302576fa934e068f96837c62  05-Reference/05-Maps/BPF-Architectural-Blueprint.md
+09d1c7cb29c7e964e51c19c72ae2911ff4b17a6d780651180fef4169965c7f87  05-Reference/05-Maps/BPF-Authority-Map.md
 6bdcfe78fafcedcca56de44dbc909074d38ecdf743233d13a6d767efa508eb43  05-Reference/05-Maps/BPF-Dependency-and-Independence-Map.md
+90df251cd1f947e05b2bc7e5a5a625d4da50d03ca5358de3961fe50f868ba0bb  05-Reference/05-Maps/BPF-Foundational-Map.md
+752b81dbba621d32179a07d38b12f757203d2a4bedc08bcbf3b251dab574fef4  05-Reference/05-Maps/BPF-Harm-Map.md
+18b43c6759968901ed61975f6fd38c2037ad6a86290d46ee2582cb4f10fc6580  05-Reference/05-Maps/BPF-Lifecycle-Map.md
+c6342d155d9d5bad32578f1d18d67562d38abe8183590dde96c250d78b60c3b2  05-Reference/05-Maps/BPF-Power-Map.md
+4402847a3f7f85e662bfc1b25bfc167716498176e715705a4e3c74311b75d2bb  05-Reference/05-Maps/BPF-Protective-Mechanisms-Map.md
 f84f0f4998a4b9bd044d1cdde2f7e5b118ab7be1b4b88078dc2964fad6892a51  05-Reference/05-Maps/BPF-Repair-and-Recovery-Map.md
+800cec5ffef904381799a3f0cf2d90eab716e0ad0e63feb1fe7434b70c4a825c  05-Reference/05-Maps/BPF-Reverse-Map.md
 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b  05-Reference/05-Maps/delete.txt
 760e812a093ddc091b681a13ae20fbeb69f336b096e18fe9da0a609c9f8e0c2b  05-Reference/Assets/AvatarWitnessMark.png
 1cc176e4c205c4103327c6011940978c167c62fe697f60e0d392be4092601d12  05-Reference/README.md
