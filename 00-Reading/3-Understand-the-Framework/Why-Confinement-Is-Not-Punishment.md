@@ -41,7 +41,7 @@ A stolen sum can sometimes be returned. Property can sometimes be restored. Medi
 
 Some harms cannot be fully repaired. The death of a person, permanent injury, and lasting trauma cannot be priced into equivalence. Acknowledging this limit does not erase responsibility. It prevents a fiction that additional suffering cancels the original harm. Protection, recognition, material support and prevention remain important even when complete restoration is impossible.
 
-Restitution must also face inability to pay. Under 2.B.2, an obligation may not grow because its debtor cannot satisfy it, and it must have an attainable path to discharge. Under 2.D.3, nonpayment is no ground for confinement. The revised 2.B.2 also requires compulsory collection to end at a fixed maximum, even if repair is incomplete. These rules protect basic material agency without saying that a loss to another person disappears.
+Restitution must also face inability to pay. Under 2.B.2, an obligation may not grow because its debtor cannot satisfy it, and it must have an attainable path to discharge. Under 2.D.3, nonpayment is no ground for confinement. The revised 2.B.2 also requires compulsory collection to end at a fixed maximum, even if repair is incomplete. These rules protect basic material agency without saying that a loss to another person disappears. They do not authorize the institution to transfer additional harm to the claimant, evade distinct repair obligations, or turn the unpaid loss into a permanent adverse classification. The authority must assess the effects on both people and preserve all existing protections.
 
 One possible policy, **not required by the Core**, is to compensate victims promptly through an independently administered fund and pursue bounded repayment from the responsible person according to means. That raises difficult questions of public cost, eligibility, proof, recovery rights and fairness to other victims. The Core constrains any authority that adopts such a scheme; it does not create the scheme or its funding.
 
@@ -63,7 +63,7 @@ Restorative participation also cannot be compelled. No victim must meet, reconci
 
 ## The revised boundaries and remaining uncertainties
 
-The revised draft fixes the custody maximum, requires release planning without creating a new ground, makes compulsory restitution collection finite even when loss remains unmet, and expressly recognizes that lost time in otherwise lawful confinement cannot be returned. These are limits on power, not guarantees of safety or compensation. See the [amendment audit](../../05-Reference/02-Assessments/Confinement-and-Restitution-Amendment-Audit.md).
+The revised draft fixes the custody maximum, requires advance institutional release readiness and individual planning without creating a new ground, makes compulsory restitution collection finite even when loss remains unmet, and expressly recognizes in 1.1 and 3.D.2 that unavoidable lost liberty during the shortest otherwise lawful confinement cannot be returned. The qualification does not excuse mistakes or wrongful confinement; even when an initial judgment appears justified, later correction cannot restore lost time. These are limits on power, not guarantees of safety or compensation. See the [amendment audit](../../05-Reference/02-Assessments/Confinement-and-Restitution-Amendment-Audit.md).
 
 The following need adversarial testing, not a reassuring slogan:
 

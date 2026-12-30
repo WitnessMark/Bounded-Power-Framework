@@ -28,7 +28,7 @@ Rule 4.1 (General Closure and Shared Responsibility) states the principle direct
 
 ---
 
-**Worked application:** A punitive fine renamed a compliance fee, coercive home monitoring renamed rehabilitation, successive confinement holds on the same facts, or restitution collected through a successor after its maximum all require scrutiny of actual purpose, function and effects (2.B.2, 2.D.3, 2.D.5, 2.D.16, 4.1–2). The lost-time qualification in 3.D.2 cannot be exported to other powers or used to excuse consequential harm.
+**Worked application:** A punitive fine renamed a compliance fee, coercive home monitoring renamed rehabilitation, successive confinement holds on the same facts, or restitution collected through a successor after its maximum all require scrutiny of actual purpose, function and effects (2.B.2, 2.D.3, 2.D.5, 2.D.16, 4.1–2). The lost-time qualification in 1.1 and 3.D.2 cannot be exported to other powers or used to excuse consequential harm. A generic compliance claim or repeated equivalent sanction cannot restart its maximum; using retained discharge records to deny essentials or pressure payment is operational enforcement, not accountability (2.B.2, 2.D.5, 4.4, 4.6).
 
 ## Why this is the whole of it
 
