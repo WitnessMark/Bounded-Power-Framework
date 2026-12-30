@@ -47,6 +47,24 @@ The [ethical questions for further development](02-Assessments/Ethical-Questions
 
 Historical datasets behind the framework's patterns. They are read for the reader in [Historical Context](../00-Reading/3-Understand-the-Framework/Historical-Context.md). They are history, not records under the framework and not findings about anyone or any institution.
 
+## Maps — [`05-Maps/`](05-Maps/)
+
+The Core Requirements state each rule once. The maps show how the rules connect. They are working documents for review. They explain; they do not change a requirement or add one.
+
+| Map | The question it answers |
+|---|---|
+| [Architectural Blueprint](05-Maps/BPF-Architectural-Blueprint.md) | How does the whole framework fit together? |
+| [Authority Map](05-Maps/BPF-Authority-Map.md) | Who can act, and through which relationship? |
+| [Power Map](05-Maps/BPF-Power-Map.md) | What can a power do, and where are its limits? |
+| [Harm Map](05-Maps/BPF-Harm-Map.md) | What can be harmed, and how does harm spread? |
+| [Dependency and Independence Map](05-Maps/BPF-Dependency-and-Independence-Map.md) | What is connected, and what would fail together? |
+| [Protective Mechanisms Map](05-Maps/BPF-Protective-Mechanisms-Map.md) | What detects a problem and stops it? |
+| [Lifecycle Map](05-Maps/BPF-Lifecycle-Map.md) | When does a power begin, change and end? |
+| [Repair and Recovery Map](05-Maps/BPF-Repair-and-Recovery-Map.md) | How is harm undone, and what remains after ending? |
+| [Foundational Map](05-Maps/BPF-Foundational-Map.md) | Which rules carry out each founding idea? |
+| [Reverse Map](05-Maps/BPF-Reverse-Map.md) | Why does each rule exist? |
+| [Anti-Evasion Map](../01-Framework/SCBP-04-Anti-Evasion-Map.md) | How might a limit be avoided, and which rule closes that way? |
+
 ## Templates — [`Templates/`](Templates/)
 
 The [Human Review Summary](Templates/Human-Review-Summary.md): a template for writing down what a person checked in a record, covering the checks the checker cannot make. A review does not certify or change a record.

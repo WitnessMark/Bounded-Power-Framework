@@ -7,7 +7,7 @@ Run from anywhere:
 Inputs:
   02-Forms/bundle-core.md, 02-Forms/review-core.md, 02-Forms/01-Registration.md,
   02-Forms/04-Registration-Card.md, 02-Forms/05-Power-Evaluation.md,
-  02-Forms/VOCAB.yml, 01-Framework/SCBP-04-Core-Requirements.md
+  02-Forms/06-Stop-Trigger.md, 02-Forms/VOCAB.yml, 01-Framework/SCBP-04-Core-Requirements.md
 Outputs (the self-contained files people download):
   00-Reading/2-Examine-an-Institution/AI-Registration-Bundle.md
   00-Reading/2-Examine-an-Institution/AI-Record-Review-Bundle.md

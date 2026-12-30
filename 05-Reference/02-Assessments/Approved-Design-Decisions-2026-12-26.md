@@ -20,7 +20,7 @@ The new text in 2.A.1 requires adequate financing no later than supply or creati
 
 This requirement does not create a general disposal fee, a power to charge people retrospectively, a monopoly provider, or a power to direct suppliers and other jurisdictions. Every power exercised in the arrangement has its own lawful basis, authorization, caps and term. Payment is not a license to harm.
 
-The evaluation records safe handling and disposal as a distinct ninth B6a test. A known failed duty cannot be hidden behind an unknown irreversible boundary. If the question is inapplicable, give the reason on evidence. The checker validates the schedule and summary, not the truth or adequacy of a disposal arrangement.
+The evaluation records safe handling and disposal as a distinct B6a test. A known failed duty cannot be hidden behind an unknown irreversible boundary. If the question is inapplicable, give the reason on evidence. The checker validates the schedule and summary, not the truth or adequacy of a disposal arrangement.
 
 ## When control fails in fact
 

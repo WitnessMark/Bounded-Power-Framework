@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker v1.0.2, forms v1, v1.0.1 and v1.0.2, and vocabulary v1 · 2026-12-26 · Published for independent review. The notes below retain development-version references to explain compatibility with earlier records.*
+*For checker v1.0.2, forms v1, v1.0.1 and v1.0.2, and vocabulary v1 · 2026-12-30 · Published for independent review. The notes below retain development-version references to explain compatibility with earlier records.*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 
@@ -29,7 +29,9 @@ The checker cannot establish that two records refer to the same real institution
 | Each listed power has its own section, and all ten finding rows | ERROR | |
 | Front-matter findings match the finding column of the B4 table | ERROR | |
 | B6 has its own row for each of the twelve Floors of form v1 (the rows added in forms v1.2 and v1.3 are not required, so older records pass) | WARN | |
-| Whether each Floor answer is right, and whether the `floors` finding follows from the B6 rows | | ✓ |
+| In a current form, an UNKNOWN B6 row does not sit under a `conforming` or `not_applicable` Floors finding, and a row that says "the Floor is not met" sits under `not_conforming` | ERROR | |
+| Whether each Floor answer is right, and what a bare yes or no means for the `floors` finding; the B6 questions do not all point the same way | | ✓ |
+| Among the files given together, no two registrations, statements, responses or stop triggers of the same kind and version share an ID; a statement's private and shareable copies may | ERROR | |
 | A minor power is claimed only in an authorization record, and never for force or confinement (3.A.4) | ERROR | |
 | A version above 1 states what it supersedes and has a "What changed" section | ERROR | |
 | A version above 1: `supersedes` names the same record ID and the version just before, and the heading reads "What changed from version N" for that version | ERROR | |
@@ -136,10 +138,11 @@ The synthetic audit-hardening and adversarial-lifecycle tests exercise these bou
 
 ## Focused safeguard schedules (v1.0.2)
 
-- B4a requires every harm category, evidence columns, valid classification, evidence tags for non-unknown classification and no explicitly unknown low-harm dimension. A minor claim needs low or reasoned not_applicable for every category/pathway. The checker never establishes an independent classification.
+- B4a requires every harm category, evidence columns, valid classification, evidence tags for non-unknown classification and no explicitly unknown low-harm dimension. A source tag beside UNKNOWN does not make it evidence. A minor claim needs low or reasoned not_applicable for every category/pathway. The checker never establishes an independent classification.
 - B6a requires an exact eleven-test group per pathway, including safe handling and disposal, animal welfare and animal testing, sources/reasons for determinate findings and B6/B4 consistency. Known failure outranks unknown; unresolved ecological evidence cannot certify the Floors. No scientific verification.
 - B9a requires event status, source for determinate events and separate pattern/required and actual response fields; does not verify causal responsibility, occurrence, structural failure or actual correction.
 - Part E requires readiness and severity/ecology/recurrence fields, but nonempty text is not proof of readiness.
+- In a versioned Stop Trigger Record, a pause cannot end while the check is pending. A stop recorded after a check found no trigger is flagged for a person, because a missed time limit can require it (3.C.3).
 - Versioned Stop Trigger Records require signal kind, benchmark consequence, labelled severity and recurrence, signal history and factual/clock record. Actual continued operation despite required stop is allowed and flagged; no metadata proves a breach or actual cessation.
 
 ## Foundational alignment (proposed v1.0.2)

@@ -6,6 +6,7 @@
 #     02-Forms/bundle-core.md        (the registration bundle's own text)
 #     02-Forms/review-core.md        (the review bundle's own text)
 #     02-Forms/01-Registration.md    (the registration form)
+#     02-Forms/06-Stop-Trigger.md    (the stop trigger record)
 #     02-Forms/VOCAB.yml                (the vocabulary)
 #     01-Framework/SCBP-04-Core-Requirements.md
 #   into the two self-contained files people download, in 00-Reading/2-Examine-an-Institution/:
@@ -32,6 +33,7 @@ on:
       - '02-Forms/01-Registration.md'
       - '02-Forms/04-Registration-Card.md'
       - '02-Forms/05-Power-Evaluation.md'
+      - '02-Forms/06-Stop-Trigger.md'
       - '02-Forms/VOCAB.yml'
       - '02-Forms/build_bundle.py'
       - '01-Framework/SCBP-04-Core-Requirements.md'
@@ -46,6 +48,7 @@ on:
       - '02-Forms/01-Registration.md'
       - '02-Forms/04-Registration-Card.md'
       - '02-Forms/05-Power-Evaluation.md'
+      - '02-Forms/06-Stop-Trigger.md'
       - '02-Forms/VOCAB.yml'
       - '02-Forms/build_bundle.py'
       - '01-Framework/SCBP-04-Core-Requirements.md'
