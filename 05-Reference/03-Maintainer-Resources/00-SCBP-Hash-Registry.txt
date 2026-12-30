@@ -273,6 +273,8 @@ b7b6fe94a4704127d672b0bdb5e9ac86e35bd7ef6781538ee8fd87bafbf64cd8  05-Reference/0
 ef6c9a0875caa68787ebc5a6cdfce5b3f10198e5d880234c256292dd1f369300  05-Reference/04-Supporting-Data/Major-World-Structural-Safeguards-1962-2024.csv
 3fa8ce8aa2b3e480a8966874e2e32548c6cf6aa1f3e3389e0cb1f43094310187  05-Reference/04-Supporting-Data/Present-Day-Structural-Gaps-2026.csv
 38909042bfb7c05c8329d896eb427d7ef5d61f737972ae433f249eca95b5fbf0  05-Reference/04-Supporting-Data/README.md
+6bdcfe78fafcedcca56de44dbc909074d38ecdf743233d13a6d767efa508eb43  05-Reference/05-Maps/BPF-Dependency-and-Independence-Map.md
+f84f0f4998a4b9bd044d1cdde2f7e5b118ab7be1b4b88078dc2964fad6892a51  05-Reference/05-Maps/BPF-Repair-and-Recovery-Map.md
 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b  05-Reference/05-Maps/delete.txt
 760e812a093ddc091b681a13ae20fbeb69f336b096e18fe9da0a609c9f8e0c2b  05-Reference/Assets/AvatarWitnessMark.png
 1cc176e4c205c4103327c6011940978c167c62fe697f60e0d392be4092601d12  05-Reference/README.md
