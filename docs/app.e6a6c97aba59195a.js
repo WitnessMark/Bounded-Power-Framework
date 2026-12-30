@@ -221,16 +221,111 @@ function standardStatement(){const y=k=>draft[k]||'Not provided';const lead=(dra
 function loadProblem(message='Part of the preview could not load.'){
  setPage('<section class="pageintro"><h1>'+esc(message)+'</h1><p>Refresh the page to load the current version. You can still read the framework directly from its source repository.</p><div class="actions">'+btn('Return home','#home','secondary')+'<a class="btn" href="'+esc(REPOSITORY)+'" target="_blank" rel="noopener noreferrer">Source repository</a></div></section>','Preview loading problem');
 }
+// Maps tab. The map data is large, so it is loaded only when the tab is first opened.
+let mapsLoading=false,mapsIndex=null;
+const mapUrl=(m,s)=>'#maps/'+m.key+(s?'?section='+encodeURIComponent(s):'');
+const ruleUrl=id=>'#maps/rule/'+id;
+const count=(n,one,many=one+'s')=>n+' '+(n===1?one:many);
+function loadMaps(then){
+ if(window.WM_MAPS)return then();
+ setPage('<section class="pageintro"><h1>Framework maps</h1><p>Loading the maps…</p></section>','Maps');
+ if(mapsLoading)return;mapsLoading=true;
+ const s=document.createElement('script');s.src=document.querySelector('meta[name="maps-data"]').content;
+ s.onload=()=>{mapsLoading=false;render()};
+ s.onerror=()=>{mapsLoading=false;s.remove();if(location.hash.startsWith('#maps'))loadProblem('The maps could not load.')};
+ document.head.append(s);
+}
+function nestSections(list){
+ const root={level:0,children:[]},stack=[root];
+ for(const s of list){while(stack.at(-1).level>=s.level)stack.pop();const n={...s,children:[]};stack.at(-1).children.push(n);stack.push(n)}
+ return root.children;
+}
+// Every paragraph, table row and diagram, with the rules it cites.
+function mapPassages(){
+ if(mapsIndex)return mapsIndex;
+ const all=[],parser=new DOMParser();
+ for(const m of window.WM_MAPS.maps)for(const s of m.sections){
+  all.push({m,s,i:-1,text:s.title,rules:s.rules});
+  parser.parseFromString(s.html,'text/html').querySelectorAll('tr,p,pre').forEach((e,i)=>{
+   if(e.querySelector('th'))return;
+   const text=e.tagName==='TR'?[...e.cells].map(c=>c.textContent.trim()).filter(Boolean).join(' | '):e.textContent;
+   all.push({m,s,i,text:text.replace(/\s+/g,' ').trim(),rules:(e.dataset.rules||'').split(' ').filter(Boolean)});
+  });
+ }
+ return mapsIndex=all;
+}
+function passageGroups(list,words=[]){
+ const rx=words.length&&new RegExp('('+words.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
+ const show=p=>{
+  const at=words.length?p.text.toLowerCase().indexOf(words[0]):0,from=at>120?at-80:0;
+  const cut=(from?'…':'')+p.text.slice(from,from+280)+(p.text.length>from+280?'…':'');
+  return '<li><a href="'+esc(mapUrl(p.m,p.s.slug)+(p.i<0?'':'&passage='+p.i))+'"><small>'+esc(p.s.title)+'</small>'+(p.i<0?'<span>Section heading</span>':'<span>'+(rx?cut.split(rx).map((t,i)=>i%2?'<mark>'+esc(t)+'</mark>':esc(t)).join(''):esc(cut))+'</span>')+'</a></li>'};
+ return window.WM_MAPS.maps.map(m=>{
+  const own=list.filter(p=>p.m===m);
+  return own.length?'<details class="reader-node"'+openAttr(list.length<30)+'><summary>'+esc(m.title)+' <span class="meta">'+count(own.length,'passage')+'</span></summary><ul class="passages">'+own.slice(0,60).map(show).join('')+'</ul>'+(own.length>60?'<p>Showing the first 60 of '+own.length+'. Add a word to narrow the search.</p>':'')+'</details>':''}).join('');
+}
+function mapsMenu(currentKey,rule){
+ let group='',maps='',part='',sub='',rules='',open=false;
+ const branch=n=>n.children.length?'<details><summary>'+esc(n.title)+'</summary><div>'+(n.html?'<a href="'+esc(mapUrl(branch.map,n.slug))+'">Overview</a>':'')+n.children.map(branch).join('')+'</div></details>':'<a href="'+esc(mapUrl(branch.map,n.slug))+'">'+esc(n.title)+'</a>';
+ for(const m of window.WM_MAPS.maps){
+  if(m.group!==group){group=m.group;maps+='<h3>'+esc(group)+'</h3>'}
+  branch.map=m;
+  maps+='<details'+openAttr(m.key===currentKey)+'><summary>'+esc(m.title)+'</summary><div><a href="'+mapUrl(m)+'">Whole map</a>'+nestSections(m.sections).map(branch).join('')+'</div></details>';
+ }
+ const at=window.WM_MAPS.rules.find(r=>r.id===rule);
+ for(const r of window.WM_MAPS.rules){
+  if(r.part!==part){if(open)rules+=(sub?'</div></details>':'')+'</div></details>';part=r.part;sub='';open=true;const [a,b='']=part.split(' — ');rules+='<details'+openAttr(at?.part===part)+'><summary>'+esc(a.replace('PART','Part')+': '+b.charAt(0)+b.slice(1).toLowerCase())+'</summary><div>'}
+  if(r.group!==sub){if(sub)rules+='</div></details>';sub=r.group;if(sub)rules+='<details'+openAttr(at?.part===part&&at.group===sub)+'><summary>'+esc(sub)+'</summary><div>'}
+  rules+='<a href="'+ruleUrl(r.id)+'"'+(r===at?' aria-current="page"':'')+'>'+esc(r.id+' '+r.title)+'</a>';
+ }
+ if(open)rules+=(sub?'</div></details>':'')+'</div></details>';
+ return '<aside class="maps-menu" aria-label="Browse the maps"><details class="maps-branch"'+openAttr(!rule)+'><summary>Browse by map</summary><div>'+maps+'</div></details><details class="maps-branch"'+openAttr(rule)+'><summary>Browse by rule</summary><div>'+rules+'</div></details></aside>';
+}
+function mapsPage(trail,title,intro,actions,body,currentKey,rule,query=''){
+ setPage('<section class="pageintro maps-intro">'+crumb(trail)+'<h1>'+esc(title)+'</h1><p>'+esc(intro)+'</p><form class="searchbar" id="maps-search"><span class="search-icon" aria-hidden="true"></span><input name="q" type="search" value="'+esc(query)+'" placeholder="Search every map, or a rule such as 3.A.7" aria-label="Search every map"><button class="btn" type="submit">Search</button></form></section><div class="maps-layout">'+mapsMenu(currentKey,rule)+'<section class="maps-main">'+(actions?'<div class="actions">'+actions+'</div>':'')+body+'</section></div>',title==='Framework maps'?'Maps':title);
+ document.querySelector('#maps-search').addEventListener('submit',e=>{e.preventDefault();const q=new FormData(e.currentTarget).get('q').trim(),r=window.WM_MAPS.rules.find(r=>r.id===q.toUpperCase());route(r?'maps/rule/'+r.id:'maps/search?q='+encodeURIComponent(q))});
+}
+function mapsHome(){
+ let group='',list='';
+ for(const m of window.WM_MAPS.maps){if(m.group!==group){group=m.group;list+='<h2>'+esc(group)+'</h2>'}list+='<a class="map-question" href="'+mapUrl(m)+'"><strong>'+esc(m.question||m.title)+'</strong><span>'+(m.question?esc(m.title)+' · ':'')+count(m.cited,'rule')+' cited</span></a>'}
+ mapsPage([['Maps']],'Framework maps','Choose a question to open the map that answers it. The maps are working documents and not binding; the Core Requirements control.','',list);
+}
+function mapView(m,params){
+ const section=params.get('section'),passage=params.get('passage');
+ const node=(n,i)=>'<details class="reader-node level-'+n.level+'" id="section-'+esc(n.slug)+'"'+openAttr(i===0&&!section)+'><summary>'+esc(n.title)+'</summary><div class="reader-content"><div class="map-text">'+n.html+'</div>'+n.children.map(c=>node(c)).join('')+'</div></details>';
+ mapsPage([['Maps','#maps'],[m.title]],m.title,m.question,'<button class="btn secondary small" id="expand-map">Expand all</button><button class="btn secondary small" id="collapse-map">Collapse all</button>'+sourceLink(m.source,'View source on GitHub'),'<div class="reader-body" id="map-body">'+nestSections(m.sections).map((n,i)=>node(n,i)).join('')+'</div>',m.key);
+ const body=document.querySelector('#map-body');
+ document.querySelector('#expand-map').addEventListener('click',()=>toggleDetails(body,true));
+ document.querySelector('#collapse-map').addEventListener('click',()=>toggleDetails(body,false));
+ body.querySelectorAll('table').forEach(t=>{const heads=[...t.rows[0].cells].map(c=>c.textContent);t.querySelectorAll('tbody tr').forEach(r=>[...r.cells].forEach((c,i)=>{c.dataset.label=heads[i]||''}))});
+ if(section&&passage!==null)return ()=>{const p=document.getElementById('section-'+section)?.querySelector('.map-text').querySelectorAll('tr,p,pre')[passage];if(p){p.classList.add('found');p.scrollIntoView({block:'center'})}};
+}
+function mapRule(r){
+ const found=mapPassages().filter(p=>p.rules.includes(r.id)),maps=new Set(found.map(p=>p.m)).size;
+ mapsPage([['Maps','#maps'],['Rule '+r.id]],r.id+' '+r.title,'Cited in '+maps+' of '+count(window.WM_MAPS.maps.length,'map')+', '+count(found.length,'passage')+'.',btn('Read this rule','#read/core?view=full&section='+encodeURIComponent(r.slug),'small'),passageGroups(found)||empty('No map cites this rule yet.'),'',r.id);
+}
+function mapsSearch(q){
+ const words=q.toLowerCase().split(/\s+/).filter(Boolean),has=t=>words.every(w=>t.toLowerCase().includes(w));
+ const found=words.length?mapPassages().filter(p=>has(p.text)):[],rules=words.length?window.WM_MAPS.rules.filter(r=>has(r.id+' '+r.title)).slice(0,12):[];
+ mapsPage([['Maps','#maps'],['Search']],count(found.length,'match','matches'),'For “'+q+'” in every map.',rules.map(r=>btn(r.id+' '+r.title,ruleUrl(r.id),'secondary small')).join(''),passageGroups(found,words)||empty('No passage contains all of those words. Try fewer words, or use the menu.'),'','',q);
+}
+function maps(parts,params){
+ if(parts[1]==='rule'){const r=window.WM_MAPS.rules.find(r=>r.id===parts[2]);if(r)return mapRule(r)}
+ if(parts[1]==='search')return mapsSearch(params.get('q')||'');
+ const m=window.WM_MAPS.maps.find(m=>m.key===parts[1]);
+ return m?mapView(m,params):mapsHome();
+}
 function render(){
  try {
- let [raw,q='']=location.hash.slice(1).split('?'),parts=raw.split('/'),params=new URLSearchParams(q);
+ let after;let [raw,q='']=location.hash.slice(1).split('?'),parts=raw.split('/'),params=new URLSearchParams(q);
  if(parts[0]!=='power'){powerTab='overview';selectedEvaluation=''}
- if(parts[0]==='catalog')catalog(params.get('q')||'',params.get('view'));else if(parts[0]==='institution')institution(parts[1]);else if(parts[0]==='power'){powerTab='overview';selectedEvaluation='';power(parts[1],parts[2])}else if(parts[0]==='witness')witness(params);else if(parts[0]==='about')about();else if(parts[0]==='read')readDocument(parts[1],params.get('view')==='full');else if(parts[0]==='evaluate')evaluation();else home();
+ if(parts[0]==='catalog')catalog(params.get('q')||'',params.get('view'));else if(parts[0]==='institution')institution(parts[1]);else if(parts[0]==='power'){powerTab='overview';selectedEvaluation='';power(parts[1],parts[2])}else if(parts[0]==='witness')witness(params);else if(parts[0]==='about')about();else if(parts[0]==='read')readDocument(parts[1],params.get('view')==='full');else if(parts[0]==='evaluate')evaluation();else if(parts[0]==='maps')loadMaps(()=>{after=maps(parts,params)});else home();
  window.scrollTo(0,0);
- if(parts[0]==='read'&&params.get('section')){
+ if(['read','maps'].includes(parts[0])&&params.get('section')){
   const target=document.getElementById('section-'+params.get('section'));
   if(target){let parent=target;while(parent){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement;}target.scrollIntoView({block:'start'});}
  }
+ after?.();
  } catch(error){console.error('WitnessMark route failed',error);loadProblem();}
 }
 window.addEventListener('hashchange',render);render();

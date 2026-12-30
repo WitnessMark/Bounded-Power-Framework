@@ -31,10 +31,10 @@ on:
       - '!05-Reference/03-Maintainer-Resources/00-SCBP-Hash-Registry.txt'
       - 'docs/**'
       - '.github/workflows/hash-registry.yml'
-  # A bundle rebuilt by the "Build AI Bundle" workflow is committed by a bot, and bot
-  # commits do not start other workflows. This makes sure the new bundle is hashed.
+  # Bundles and website pages rebuilt by the two workflows below are committed by a bot,
+  # and bot commits do not start other workflows. This makes sure the new files are hashed.
   workflow_run:
-    workflows: ["Build AI Bundle"]
+    workflows: ["Build AI Bundle", "Build website"]
     types: [completed]
   workflow_dispatch: {}
 
