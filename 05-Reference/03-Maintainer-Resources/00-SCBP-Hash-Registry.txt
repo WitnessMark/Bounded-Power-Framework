@@ -283,7 +283,6 @@ c6342d155d9d5bad32578f1d18d67562d38abe8183590dde96c250d78b60c3b2  05-Reference/0
 4402847a3f7f85e662bfc1b25bfc167716498176e715705a4e3c74311b75d2bb  05-Reference/05-Maps/BPF-Protective-Mechanisms-Map.md
 f84f0f4998a4b9bd044d1cdde2f7e5b118ab7be1b4b88078dc2964fad6892a51  05-Reference/05-Maps/BPF-Repair-and-Recovery-Map.md
 800cec5ffef904381799a3f0cf2d90eab716e0ad0e63feb1fe7434b70c4a825c  05-Reference/05-Maps/BPF-Reverse-Map.md
-01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b  05-Reference/05-Maps/delete.txt
 760e812a093ddc091b681a13ae20fbeb69f336b096e18fe9da0a609c9f8e0c2b  05-Reference/Assets/AvatarWitnessMark.png
 1cc176e4c205c4103327c6011940978c167c62fe697f60e0d392be4092601d12  05-Reference/README.md
 3791fb92d3fa2878a1c35842c58f635565db4e72083d976b1fd46ed774d320a0  05-Reference/Templates/Human-Review-Summary.md
