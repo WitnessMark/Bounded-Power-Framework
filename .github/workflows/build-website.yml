@@ -1,0 +1,103 @@
+# GitHub Action: keep the website in docs/ in step with the framework.
+#
+# WHAT IT DOES, IN PLAIN TERMS:
+#   Whenever a framework document, example, map or website file changes on main,
+#   this runs website/build.sh and commits the rebuilt pages in docs/.
+#   On a pull request it only checks that the site still builds; nothing is committed.
+#   If a check fails, the run goes red and the site stays as it was.
+#
+# HOW TO RUN IT BY HAND (optional):
+#   On GitHub, open the "Actions" tab, pick "Build website", click "Run workflow".
+
+name: Build website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Glossary.md'
+      - '00-Reading/**'
+      - '01-Framework/**'
+      - '02-Forms/**'
+      - '03-Examples/**'
+      - '05-Reference/05-Maps/**'
+      - 'website/**'
+      - '.github/workflows/build-website.yml'
+  pull_request:
+    paths:
+      - 'Glossary.md'
+      - '00-Reading/**'
+      - '01-Framework/**'
+      - '02-Forms/**'
+      - '03-Examples/**'
+      - '05-Reference/05-Maps/**'
+      - 'website/**'
+      - '.github/workflows/build-website.yml'
+  # A bundle rebuilt by the "Build AI Bundle" workflow is committed by a bot, and bot
+  # commits do not start other workflows. This makes sure the site shows the new bundle.
+  workflow_run:
+    workflows: ["Build AI Bundle"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-website-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: python3 -m pip install -r website/requirements-build.txt
+      - run: sh website/build.sh
+
+  build:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - name: Get the repo
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Rebuild and check the site
+        run: |
+          python3 -m pip install -r website/requirements-build.txt
+          sh website/build.sh
+
+      - name: Commit the rebuilt site if it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A docs
+          if git diff --cached --quiet; then
+            echo "Website already up to date - nothing to commit."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Auto: rebuild website"
+          for try in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && break
+            [ "$try" = 3 ] && exit 1
+            sleep 5
+          done
+          # A commit made by an action may not publish GitHub Pages by itself, so ask for it.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "::warning::Could not ask GitHub Pages to publish. Check the Pages settings."

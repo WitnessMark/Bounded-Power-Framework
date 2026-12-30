@@ -1,7 +1,7 @@
-"""Read framework files from one exact commit of a local checkout.
+"""Read framework files from this repository as they are now.
 
-site-config.json holds the only two values that say where the framework lives:
-the repository address and the commit. Every script uses them from here.
+site-config.json says where the framework is published: the repository address
+and the branch that source links open. Every script uses them from here.
 """
 import json
 import subprocess
@@ -11,8 +11,7 @@ from urllib.parse import quote
 HERE = Path(__file__).resolve().parent
 CONFIG = json.loads((HERE / "site-config.json").read_text(encoding="utf-8"))
 REPOSITORY = CONFIG["repository"].rstrip("/")
-COMMIT = CONFIG["commit"]
-BASE = f"{REPOSITORY}/blob/{COMMIT}/"
+BASE = f"{REPOSITORY}/blob/{CONFIG['branch']}/"
 
 
 def source_url(path):
@@ -21,12 +20,10 @@ def source_url(path):
 
 class Checkout:
     def __init__(self, root):
-        self.root = str(root)
-        self.files = self._git("ls-tree", "-r", "-z", "--name-only", COMMIT).decode("utf-8").rstrip("\0").split("\0")
-
-    def _git(self, *args):
-        return subprocess.run(["git", "-C", self.root, *args], check=True, capture_output=True).stdout
+        self.root = Path(root)
+        listed = subprocess.run(["git", "-C", str(root), "ls-files", "-z"], check=True, capture_output=True).stdout
+        self.files = [f for f in listed.decode("utf-8").split("\0") if f and (self.root / f).is_file()]
 
     def read(self, path):
-        """The file as it is at the pinned commit, whatever is checked out."""
-        return self._git("show", f"{COMMIT}:{path}").decode("utf-8")
+        """The file as it is now in the checkout."""
+        return (self.root / path).read_bytes().decode("utf-8")

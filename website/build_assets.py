@@ -18,7 +18,7 @@ if not links:
 for old in output.glob("*.*.*"):
     if re.fullmatch(r"\w+\.[a-f0-9]{16}\.(js|css)", old.name):
         old.unlink()
-for file in (generated / "data.js", generated / "reading.js", generated / "bundles.js", src / "app.js", src / "style.css"):
+for file in (generated / "data.js", generated / "reading.js", generated / "bundles.js", generated / "maps.js", src / "app.js", src / "style.css"):
     data = file.read_bytes()
     target = f"{file.stem}.{hashlib.sha256(data).hexdigest()[:16]}{file.suffix}"
     (output / target).write_bytes(data)

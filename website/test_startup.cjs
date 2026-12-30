@@ -72,13 +72,13 @@ assert(boot({hash:'#power/EX-0034/P2',tab:'witnesses'}).includes('SCBP-WR-EXAMPL
 assert(boot({hash:'#read/aggregate?view=full'}).includes('Distinct current powers'));
 assert(boot({hash:'#read/insurance?view=full'}).includes('Fictional source exhibits'));
 assert(boot({hash:'#witness'}).includes('Try insurance example'));
-assert(boot({hash:'#read/core?view=full'}).includes(config.commit));
+assert(boot({hash:'#read/core?view=full'}).includes(config.repository+'/blob/'+config.branch+'/'));
 
 assert(html.includes('data-nav="orientation">Orientation</a>'));
 assert(html.includes(config.repository));
 const core=boot({hash:'#read/core?view=full'});
 assert((core.match(/<summary>[1-7]\.(?:[A-E]\.)?\d+ /g)||[]).length===101);
-assert(core.includes('Published for independent review · Independent checks under 6.6 remain outstanding · Not in effect · Not adopted by anyone'));
+assert(core.includes('Not in effect · Not adopted by anyone'));
 // The site shows the current framework only, with no version history or corrections.
 const generated=scripts.filter(n=>/^(reading|app)\./.test(n)).map(n=>fs.readFileSync(path.join(root,n),'utf8')).join('')+html;
 // The site is public, and its working witness form keeps its own address.
@@ -86,4 +86,20 @@ assert(!/private design/i.test(generated));
 assert(fs.existsSync(path.join(root,'witness-report','index.html')));
 assert(boot({hash:'#read/witness-guide?view=full'}).includes('href="witness-report/"'));
 for(const phrase of ['previous/','change statement','Change-Statement','corrects [v1','corrects <a','development archive','BPF-2026-12-23','release baseline','v1 baseline'])assert(!generated.toLowerCase().includes(phrase.toLowerCase()),'Framework history is shown: '+phrase);
+// Maps tab: its data is fingerprinted, loaded on demand, and complete.
+const mapsFile=html.match(/<meta name="maps-data" content="([^"]+)">/)[1],mapsText=fs.readFileSync(path.join(root,mapsFile),'utf8');
+assert(mapsFile.includes(crypto.createHash('sha256').update(mapsText).digest('hex').slice(0,16)));
+const mapsWindow={window:{}};vm.runInNewContext(mapsText,mapsWindow);const {maps:allMaps,rules}=mapsWindow.window.WM_MAPS;
+assert.equal(allMaps.length,fs.readdirSync(path.join(__dirname,'..','05-Reference','05-Maps')).filter(f=>f.endsWith('.md')&&f!=='README.md').length);
+assert.equal(rules.length,101);
+assert(!/ style="/.test(mapsText.replaceAll('\\"','"')),'The security policy blocks inline styles');
+const openMaps=hash=>boot({hash,action:mapsText+';render()'});
+assert(openMaps('#maps').includes('Browse by rule'));
+for(const m of allMaps){
+ assert(openMaps('#maps').includes('href="#maps/'+m.key+'"'));
+ const shown=openMaps('#maps/'+m.key);
+ for(const s of m.sections)assert(shown.includes('id="section-'+s.slug+'"'),m.key+' is missing '+s.title);
+}
+const coreSlugs=new Set([...core.matchAll(/id="section-([^"]+)"/g)].map(m=>m[1]));
+for(const r of rules)assert(coreSlugs.has(r.slug),'No section for rule '+r.id);
 console.log('Verified exact fingerprinted release, current and older reader compatibility, visible fallback on missing data or bundle, and key route.');

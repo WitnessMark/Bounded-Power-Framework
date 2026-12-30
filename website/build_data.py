@@ -6,7 +6,7 @@ record IDs, versions, findings, card references, and evidence as published.
 import json, re, sys
 from pathlib import Path
 import yaml
-from source_repo import BASE, COMMIT, HERE, REPOSITORY, Checkout, source_url as source
+from source_repo import BASE, HERE, REPOSITORY, Checkout, source_url as source
 
 ALIASES=json.loads((HERE/'catalog-display-aliases.json').read_text())
 CHECKOUT=Checkout(sys.argv[1])
@@ -159,6 +159,6 @@ assert all(r['source'].startswith(BASE) for r in cards+evaluations+notices+respo
 assert len([n for n in notices if n['card_id'] and n['power_id']!='UNKNOWN'])==4
 # No live intake or personal data. Exact public file references remain accessible.
 data=dict(cards=cards,evaluations=evaluations,notices=notices,responses=responses,triggers=triggers,
-          commit=COMMIT,repository=REPOSITORY,source='Fictional worked examples; each record keeps its own version stamps')
+          repository=REPOSITORY,source='Fictional worked examples; each record keeps its own version stamps')
 DEST.write_text('window.WM_DATA = '+json.dumps(data,ensure_ascii=True,separators=(',',':'),default=str)+';\n',encoding='utf-8')
 print(f"{len(cards)} institutions, {sum(len(c['powers']) for c in cards)} powers, {len(evaluations)} per-power record versions, {len(notices)} reports, {len(responses)} responses, {len(triggers)} diagnostic triggers")

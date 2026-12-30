@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, quote, unquote
 from markdown_it import MarkdownIt
 import yaml
-from source_repo import BASE, COMMIT, REPOSITORY, Checkout, source_url
+from source_repo import BASE, REPOSITORY, Checkout, source_url
 
 # key: (path, title, line shown under the title; None shows the document's own version and date)
 SOURCES = {
@@ -127,14 +127,26 @@ def edition(text):
 # The site presents the current framework only. These notes about earlier editions
 # are left out of the pages it displays. The AI bundles are never altered.
 WITHOUT_HISTORY = [
-    # Core Requirements status line: "...review edition; corrects v1 as set out in its change statement ·"
-    ("core", r"Public review (?:edition|baseline); [^\n]*? · (?=Independent checks)", "Published for independent review · "),
     ("witness-guide", r"## Statements made with the earlier form\n+[^\n]+\n+", ""),
     ("glossary", r" Reports made with the earlier Witness Report form v1 [^.\n]*\.", ""),
 ]
 HISTORY_LEFT = re.compile(r"previous/|change statement|development archive|BPF-2026-12-23|corrects \[?v1|earlier (?:Witness Report )?form|release baseline", re.I)
 
+def status_line(line):
+    """The Core Requirements status line without its notes and links about earlier editions.
+    The status itself, such as "Working draft" or "Not in effect", always stays."""
+    parts = []
+    for part in line.split(" · "):
+        if HISTORY_LEFT.search(part):
+            part = part.partition(";")[0]
+            if HISTORY_LEFT.search(part):
+                continue
+        parts.append(part)
+    return " · ".join(parts)
+
 def current_only(key, text):
+    if key == "core":
+        text = re.sub(r"^\*SCBP-04 · .*$", lambda m: status_line(m[0]), text, count=1, flags=re.M)
     for target, pattern, replacement in WITHOUT_HISTORY:
         if target == key:
             text = re.sub(pattern, replacement, text)
@@ -160,7 +172,7 @@ def main():
     docs["classification"]["codes"] = {"sector": vocab["card_sector"], "function": vocab["card_function"]}
     docs["core"]["outlineSource"] = source_url(OUTLINE_PATH)
     for name, var, data in (("reading.js", "WM_READING", docs), ("bundles.js", "WM_BUNDLES", bundles)):
-        (output / name).write_text("// Generated from " + REPOSITORY + " at " + COMMIT + "\nwindow." + var + " = " + json.dumps(data, ensure_ascii=True, separators=(",", ":")) + ";\n", encoding="utf-8")
+        (output / name).write_text("// Generated from " + REPOSITORY + "\nwindow." + var + " = " + json.dumps(data, ensure_ascii=True, separators=(",", ":")) + ";\n", encoding="utf-8")
 
 if __name__ == "__main__":
     main()
