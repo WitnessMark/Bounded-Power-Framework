@@ -1,6 +1,6 @@
 # SCBP-07 — Integration and Adversarial Testing
 
-*v1.0.1 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.3 · 2026-12-30 · Proposed guidance for independent review · Not adopted by anyone*
 
 **Status:** Guidance. It may never narrow, waive, or reinterpret the Core Requirements (6.1). Where it and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow.
 
@@ -13,7 +13,7 @@ The Core Requirements apply to an existing institution without replacing it. The
 | Situation | What happens | Where it is set out |
 |---|---|---|
 | Someone records an existing institution from the outside | Institution first, then each power (P1, P2…). Observed vs required. Findings only. | Operations Manual, Stage 0; registration form |
-| An institution adopts the Core Requirements | Every existing power is authorized within 12 months, or on an approved schedule of up to 3 years | Core 7.1; Operations Manual, Step 1.11 |
+| An institution adopts the Core Requirements | Every existing power is authorized before adoption takes effect; a power that is not stops on that date | Core 7.1; Operations Manual, Step 1.11 |
 | A new power is created by an adopting institution | Authorized separately, by an independent body, before it operates | Core 3.A.1, 3.A.2; Operations Manual, Stage 1 |
 | An authorized power operates | Monitoring, stop signals, pauses and stops | Operations Manual, Stages 2–4 |
 | People report harm, signal a stop, or petition for review | Witness Statement form; pause-then-check for adopting institutions; early review through a petition or a pattern of harm reports | Core 3.C.3, 3.E.5; SCBP-08 |
@@ -128,4 +128,4 @@ For an adopting authority, missing tests have consequences under the Core Requir
 
 ## Focused development cases
 
-Testing Protocol cases R18–R35 exercise low-harm relief under rare severe outcomes; combined harm across independent powers; reversible ecological damage with unknown irreversible boundaries; simultaneous operator and oversight failure with protected minimum; confirmed recurrence after claimed correction; duplicate reports versus corroboration; actual operation continuing despite required stop; containment and disposal; procedural rights, confinement limits, children and exit; and animal welfare and testing. Inspect independently available evidence of actual effects, not only prescribed outcomes. Synthetic tests do not prove operational implementation or independent 6.6 review.
+Testing Protocol cases R18–R41 exercise low-harm relief under rare severe outcomes; combined harm across independent powers; reversible ecological damage with unknown irreversible boundaries; simultaneous operator and oversight failure with protected minimum; confirmed recurrence after claimed correction; duplicate reports versus corroboration; actual operation continuing despite required stop; containment and disposal; procedural rights, confinement limits, children and exit; and animal welfare and testing. Inspect independently available evidence of actual effects, not only prescribed outcomes. Synthetic tests do not prove operational implementation or independent 6.6 review.

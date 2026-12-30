@@ -14,7 +14,7 @@ For each distinct living system/pathway:
 5. Separately identify regulatory permit limits, receiving-water quality criteria, operational warnings and stops, and independently established irreversible boundaries. Establish setter, science, units, credible range, window, trajectory if supported, independent detection and stop path. No permit, target or offset authorizes crossing an irreversible boundary. A foreseeable irreversible loss with no defined independent threshold blocks authorization, not proof of crossing.
 6. Demonstrate operational limits and shared effects before authorizing. Use cautious credible ranges; do not invent a number. Reevaluate changed combined conditions; pause before repair/harm limits are breached or when compliance is no longer demonstrated; stop a defined crossing.
 7. Verify actual intervention, repair, monitoring and cessation. Where interruption of an essential protective function would itself threaten a Floor for a person or living system, prove competent independent alternate and substitute readiness before authorization (3.A.9); do not interrupt essentials unsafely. No continuation of harmful operation follows.
-8. Evaluate the specific drinking-water transition and survival-supply provisions against every condition only if applicable; not a generic sewage or stormwater exception.
+8. Where a survival supply of water is claimed, check that it is the minimum and that no other safe source exists. It is not a sewage or stormwater exception.
 
 ## Safe handling and disposal
 

@@ -2,6 +2,8 @@
 
 *Maintainer review proposal · 2026-12-29 · Non-binding · Based on the Core Requirements v1.0.2 working draft (2026-12-26). No amendment is enacted or certified here.*
 
+> **Later proposal.** Core v1.0.3 proposes answers to sections A, B and C, including a narrow exception to the maximum term. See the [change statement](../03-Maintainer-Resources/Core-v1.0.3-Change-Statement.md). The text below is kept as written.
+
 ## Scope and change discipline
 
 The accompanying [explanation](../../00-Reading/3-Understand-the-Framework/Why-Confinement-Is-Not-Punishment.md) defends the existing exclusion of punitive confinement in 2.D.3. It does not amend the Core. This review sheet records possible repairs and their costs. Any binding change requires a separately identified new development edition, change statement, tests against the previous edition, and the independent check described in 6.6. The drafter cannot perform that independent certification.

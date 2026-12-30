@@ -1,6 +1,6 @@
 # SCBP-08 — Witness Reports and Stop Signals
 
-*v1.0.1 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.3 · 2026-12-30 · Proposed guidance for independent review · Not adopted by anyone*
 
 *Guidance document. Subordinate to the Core Requirements. Guidance may explain how to meet the Core Requirements; it may never narrow, waive, or reinterpret them (6.1).*
 
@@ -216,7 +216,7 @@ Records relevant to a filed report or stop signal are placed on hold by an indep
 
 *This applies to an adopting authority's record and to any future place to send reports. In v1, the person who writes a report keeps it.*
 
-- **Nothing is overwritten.** A correction to a report is added as a new version. The original stays.
+- **Nothing is overwritten.** A correction to a report is added as a new version. The original stays, except private information published by mistake, which is removed at once (6.5).
 - **Linked, not merged.** Several reports about one incident are linked. Each account is kept as written.
 - **Counted.** Every report, including one that does not pause anything, is evidence for review and renewal (3.E.5, 7.7). The report count is not a count of distinct people or verified petition participants.
 
@@ -266,7 +266,7 @@ Reports can be misused. A coordinated campaign could try to bury a checking body
 1. **No gatekeeping at the door.** Reporting needs no prescribed format, prior approval, proof, payment, or expertise (2.C.2). Any filter strict enough to keep out bad-faith reports would also keep out frightened, tired, or inexperienced people.
 2. **Repeats are confirmation, not noise.** The volume of reports about the same condition does not dilute the response (2.C.2).
 3. **No re-pause on facts already checked.** A signal that only repeats facts already independently checked and found unfounded does not pause the operation again unless it adds new facts. It is still recorded and considered in review; eligibility and distinct participation govern the separate petition count (2.C.2, 3.C.3, 3.E.5).
-4. **One question, short time limits, a substitute ready.** The check asks only whether the trigger fact occurred. If the checking body is flooded and misses its time limit, its designated substitute acts at once. Each authorizing body must make sure its checking bodies can meet their time limits (3.A.3, 3.C.3).
+4. **One question, short time limits, a substitute ready.** The check asks only whether the trigger fact occurred. If the checking body is flooded and misses its time limit, its designated substitute acts at once. Each authorizing body must make sure its checking bodies can meet their time limits; where they cannot, the power is narrowed (3.A.3, 3.C.3).
 5. **Falling signals are reviewed, not paused.** A drop in signals while activity grows leads to an independent review within 30 days, not an automatic pause. A flood that ends cannot set off a second pause just by ending (3.B.8).
 6. **Commercial interests cannot trigger the people's path.** They may give evidence, but they do not count toward a review petition's threshold (3.E.5). A party's own economic cost is not a ground for a stop signal against a power that exists to stop harm by that party (3.C.3).
 7. **The rules cannot be turned into weapons.** Protections that limit authority may not be used by an authority, or by a party with a commercial stake, to obstruct the protection of others (6.3).

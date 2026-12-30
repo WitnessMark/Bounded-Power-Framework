@@ -35,6 +35,7 @@ The [ethical questions for further development](02-Assessments/Ethical-Questions
 - **[Canonical Text Standard](03-Maintainer-Resources/Canonical-Text-Standard.md).** The file format rules that keep fingerprints stable.
 - **[Findability](03-Maintainer-Resources/Findability.md).** How the project stays discoverable and checkable without constant promotion or the maintainer's presence.
 - **[Current implementation crosswalk](03-Maintainer-Resources/Current-Implementation-Crosswalk.md).** Development v1.0.2 traceability baseline, including machine and human responsibility.
+- **[Core v1.0.3 Change Statement](03-Maintainer-Resources/Core-v1.0.3-Change-Statement.md).** Contradictions settled, with the changes that loosen a rule listed first.
 - **[Core v1.0.2 Change Statement](03-Maintainer-Resources/Core-v1.0.2-Change-Statement.md).** Proposed oversight formation and implementation corrections.
 - **[Core, Form and Bundle Crosswalk](03-Maintainer-Resources/Core-Form-Bundle-Crosswalk.md).** Where each Core Requirement is captured in the registration form and the AI Registration Bundle, and what was missing before form and bundle v1.3.
 - **[Core Requirements v1.1: Change Statement](03-Maintainer-Resources/Core-v1.1-Change-Statement.md).** Each change from v1 to v1.1, its reason, and where every v1 protection now sits, for the independent check under rule 6.6.

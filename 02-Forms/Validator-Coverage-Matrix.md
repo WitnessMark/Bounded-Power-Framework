@@ -1,6 +1,6 @@
 # Validator Coverage Matrix
 
-*For checker v1.0.2, forms v1, v1.0.1 and v1.0.2, and vocabulary v1 · 2026-12-30 · Published for independent review. The notes below retain development-version references to explain compatibility with earlier records.*
+*For checker v1.0.3, forms v1, v1.0.1, v1.0.2 and v1.0.3, and vocabulary v1 · 2026-12-30 · Published for independent review. The notes below retain development-version references to explain compatibility with earlier records.*
 
 **Purpose:** show which checks the automated checker makes on a record, and which only a person can make.
 

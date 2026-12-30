@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BPF record checker v1.0.2 (2026-12-30), for recognized public forms and archived development records.
+BPF record checker v1.0.3 (2026-12-30), for recognized public forms and archived development records.
 
 Checks registration records, witness statements, witness reports made with
 the earlier Witness Report form v1, and authority responses. Reads VOCAB.yml from its own folder.
@@ -103,13 +103,16 @@ except ImportError:
     print("This checker needs PyYAML:  pip install pyyaml")
     sys.exit(2)
 
-CHECKER_VERSION = "v1.0.2"
+CHECKER_VERSION = "v1.0.3"
 # Each public form edition and the Core Requirements edition it must name.
 PUBLIC_EDITIONS = {
     ("v1", "2026-12-23"): ("v1", "2026-12-23"),
     ("v1.0.1", "2026-12-26"): ("v1.0.1", "2026-12-26"),
     ("v1.0.2", "2026-12-26"): ("v1.0.2", "2026-12-26"),
+    ("v1.0.3", "2026-12-30"): ("v1.0.3", "2026-12-30"),
 }
+# Forms with the B4a, B6a and B9a schedules and a structured Part E.
+SCHEDULED_FORMS = {("v1.0.2", "2026-12-26"), ("v1.0.3", "2026-12-30")}
 # Exact known development identities; extend only from an archived form/core.
 # These are accepted for compatibility, not as substitutes for the current form.
 HISTORICAL_EDITIONS = {
@@ -236,7 +239,7 @@ def check_versions(fm, r, form_name):
         r.err("'core_requirements' must state {version, date}")
     identity = version_identity(form)
     expected_core = PUBLIC_EDITIONS.get(identity)
-    if identity in (("v1.0.1", "2026-12-26"), ("v1.0.2", "2026-12-26")) and record_kind(fm) not in ("registration", "registration_card", "power_evaluation"):
+    if identity in SCHEDULED_FORMS | {("v1.0.1", "2026-12-26")} and record_kind(fm) not in ("registration", "registration_card", "power_evaluation"):
         expected_core = None
     if expected_core is None:
         expected_core = HISTORICAL_EDITIONS.get(record_kind(fm), {}).get(identity)
@@ -708,7 +711,7 @@ def supplied_source(cells):
 
 
 def check_safeguard_schedules(pid, sec, fd, r, minor_claim=False):
-    # These are structure and consistency checks for the proposed v1.0.2 form.
+    # These are structure and consistency checks for forms from v1.0.2.
     # An UNKNOWN row is a valid draft, not evidence of compliance.
     hs = schedule_rows(sec, "B4a", "B5", ["Category", "Pathway, people and evidence",
         "Severity, scale, duration, reversal, uncertainty", "Other powers, combined effect and time window",
@@ -968,7 +971,7 @@ def check_registration(fm, body, vocab, r):
             check_b6_rows(pid, sec, r)
             if evaluation or current_form(fm):
                 check_required_tables(pid, sec, fd, r)
-            if version_identity(fm.get("form")) == ("v1.0.2", "2026-12-26"):
+            if version_identity(fm.get("form")) in SCHEDULED_FORMS:
                 check_safeguard_schedules(pid, sec, fd, r, mp in ("yes", True))
     if len(ids) != len(set(ids)):
         r.err("duplicate power_id")
@@ -1003,12 +1006,12 @@ def check_registration(fm, body, vocab, r):
         if current_form(fm):
             if fm.get("adoption_status") != "adopted":
                 r.err("current authorization record requires adoption_status: adopted; non-adopters use an observed record")
-            structured = version_identity(fm.get("form")) == ("v1.0.2", "2026-12-26")
+            structured = version_identity(fm.get("form")) in SCHEDULED_FORMS
             check_authorization_sections(body, powers, r, structured)
             if structured:
                 status = fm.get("authorization_status")
                 if status not in ("draft", "documented"):
-                    r.err("v1.0.2 requires authorization_status: draft or documented")
+                    r.err("this form requires authorization_status: draft or documented")
                 elif status == "documented":
                     if fm.get("prepared_by") != "authority":
                         r.err("documented authorization requires prepared_by: authority")
@@ -1017,7 +1020,7 @@ def check_registration(fm, body, vocab, r):
                         if re.search(r"^- " + re.escape(label) + r":[ \t]*(?:UNKNOWN|DRAFT)(?=\W|$)", part, re.M | re.I):
                             r.err(f"documented authorization cannot leave {label} UNKNOWN or DRAFT")
                     r.review("documented authorization metadata is not proof of legitimate adoption, decision, or operation; verify independently")
-    if version_identity(fm.get("form")) == ("v1.0.2", "2026-12-26") and rt != "authorization" and fm.get("authorization_status", "NONE") != "NONE":
+    if version_identity(fm.get("form")) in SCHEDULED_FORMS and rt != "authorization" and fm.get("authorization_status", "NONE") != "NONE":
         r.err("only authorization records carry authorization_status draft or documented")
     if not re.search(r"^## PART C\b", body, re.M):
         r.err("PART C — Sources is missing")

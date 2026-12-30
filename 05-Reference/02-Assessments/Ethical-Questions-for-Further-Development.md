@@ -2,6 +2,8 @@
 
 *Development discussion · 2026-12-26 · Core v1.0.2 proposal. Drafted with the assistance of ChatGPT (OpenAI). Not an independent assessment, a grant of authority, or binding text.*
 
+> **Later proposal.** Core v1.0.3 proposes answers to several questions under Restitution and confinement. See the [change statement](../03-Maintainer-Resources/Core-v1.0.3-Change-Statement.md). The text below is kept as written.
+
 ## What is being protected
 
 An authority may be small, independently reviewed, replaceable and readily stoppable, and still cause harm. The structural requirements and the Floors address different parts of that problem. The structure makes it possible to stop power. The Floors describe conditions it may never breach.

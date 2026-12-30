@@ -41,7 +41,7 @@ The same applies to witness reports and authority responses you write with the f
 
 **No silent replacement.** A record, or a document of this framework, is never quietly changed or swapped out.
 
-- **Records.** A record changes only by a new version from its original preparer. The new version quotes, word for word, everything it changed or removed, with the reason. Earlier versions stay available.
+- **Records.** A record changes only by a new version from its original preparer. The new version quotes, word for word, everything it changed or removed, with the reason. Earlier versions stay available. Private information published by mistake is the exception (6.5). It is removed at once from every public version, and a note records what kind of information was removed, when, why and by whom, without repeating it.
 - **Institutions answer beside the record.** An institution that thinks a record about it is wrong files an **authority response** (`02-Forms/`). The response is published beside the record and never replaces it. Readers see both. Anyone who publishes a record is asked to publish any authority response beside it.
 - **Framework documents.** Changes to the Core Requirements and other framework documents are published as new versions, and superseded versions stay public (Core Requirements 6.5). A change that weakens a protection must be stated separately with its reasons (6.6).
 

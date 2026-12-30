@@ -26,7 +26,7 @@ People should not have to spend their lives watching institutions. The framework
 
 The original design looked forty to a hundred years ahead: toward institutions built with these limits from the beginning, rather than today's institutions fitted with them after the fact. That is a design aim, not a timetable for adoption. Necessary functions should be served by small, independently replaceable units. A common set of questions and procedures may make those limits familiar without requiring a common operator.
 
-Examining an institution today describes the structure it has. Designing a future institution asks what structure it should have. Adoption is the step between the two: the [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md) specify the transition (7.1), not a promise that today's institutions can complete it easily. The [Adversarial Desk Review](../../05-Reference/02-Assessments/Outstanding-Considerations-2026-12-22.md) examines those different conditions and what remains to be tested.
+Examining an institution today describes the structure it has. Designing a future institution asks what structure it should have. Adoption is the step between the two: the [Core Requirements](../../01-Framework/SCBP-04-Core-Requirements.md) specify how it takes effect (7.1), not a promise that today's institutions can prepare for it easily. The [Adversarial Desk Review](../../05-Reference/02-Assessments/Outstanding-Considerations-2026-12-22.md) examines those different conditions and what remains to be tested.
 
 ## How it was built
 

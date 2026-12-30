@@ -1,6 +1,6 @@
 # Glossary
 
-Plain-language meanings of the main terms used in the Bounded Power Framework. Where a term is defined in the Core Requirements, **the Core Requirements' definition governs**; this page only summarizes it. Rule numbers refer to the Core Requirements. The harm classifications below reflect the v1.0.2 development proposal, not an edition in effect.
+Plain-language meanings of the main terms used in the Bounded Power Framework. Where a term is defined in the Core Requirements, **the Core Requirements' definition governs**; this page only summarizes it. Rule numbers refer to the Core Requirements. The harm classifications below reflect the v1.0.3 development proposal, not an edition in effect.
 
 ---
 
@@ -133,7 +133,7 @@ A full authorization decision, as if the power were new. It is the only way back
 Reducing a power's scope, duration, reach, speed, intensity, resources, opacity, dependency, or downstream impact.
 
 ### Ending
-Permanent termination of a power, including reversal of its downstream effects.
+Permanent termination of a power, including reversal of its downstream effects. A lasting effect shown in advance to be harmless, such as a completed bridge, may remain (3.D.1).
 
 ### Stop signal (3.C.3)
 A report, by anyone in a position to see it, that a stop condition has occurred or that there is a credible pathway to serious harm.
@@ -172,11 +172,14 @@ Reasonably foreseeable harm capable of severe loss to persons or living systems,
 ### Low harm (Definitions; 3.A.4, 3.A.5)
 Harm independently shown to be limited and readily reversible without material burden or lasting ecological damage, and not capable of serious harm, a Floor violation, material deprivation, or accumulation into serious harm. Missing evidence does not demonstrate low harm.
 
+### Intentional harm (Definitions; 2.D.3)
+Harm someone sets out to cause, or knowingly lets their own act go on causing when they could stop it. Harm that began by accident becomes intentional from that point.
+
 ### Harm categories (3.A.5)
 The kinds of harm a record must consider: bodily, psychological, economic, ecological, informational, communicative, agency, generational, and harm to non-participants.
 
 ### Causation Ladder
-The evidence standard for findings that several systems are really one authority, that a variable is a prohibited proxy, or that one system's outputs are built into another's decisions. Seven tiers, strongest first: (1) formal control; (2) contractual dependency; (3) data dependency; (4) operational reliance; (5) shared decision criteria; (6) statistically shown proxy effect; (7) residual correlation. A finding needs tier 5 or stronger (tiers 1–5). Tiers 6–7 support only a recorded concern and a request for evidence. The ladder governs findings about structure; it never governs stopping.
+The evidence standard for findings that several systems are really one authority, that a variable is a prohibited proxy, or that one system's outputs are built into another's decisions. Seven tiers, strongest first: (1) formal control; (2) contractual dependency; (3) data dependency; (4) operational reliance; (5) shared decision criteria; (6) statistically shown proxy effect; (7) residual correlation. A finding that systems are one authority, or that an output is operationalized, needs tier 5 or stronger. A finding of a prohibited proxy needs tier 6 or stronger. Weaker evidence supports only a recorded concern and a request for evidence. The ladder governs findings about structure; it never governs stopping.
 
 ### Three-answer rule
 Every factual field in a record takes one of three answers: a **value with its source** (`[S#]`); **UNKNOWN** (the available evidence does not establish the answer, including information that could not be found, accessed, or verified); or **NONE EXISTS** (evidence establishes that it is absent; a failed search is not enough). Never invent a value. NONE EXISTS is often the most important finding in a record.

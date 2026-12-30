@@ -1,6 +1,6 @@
 # SCBP-09 — Record Quality Standards
 
-*v1.0.1 · 2026-12-26 · Published for independent review · Not adopted by anyone*
+*v1.0.3 · 2026-12-30 · Published for independent review · Not adopted by anyone*
 
 *Guidance document. Subordinate to the Core Requirements. Guidance may explain how to meet the Core Requirements; it may never narrow, waive, or reinterpret them (6.1).*
 
@@ -97,7 +97,7 @@ Each row ends in one finding:
 Rules for sound findings:
 - **Front matter and table must agree.** A finding stated in the front matter must match the table.
 - **Visibility** is judged on whether people can learn the facts. A publicly stated "no expiry" can be conforming for visibility; the failure belongs in the Maximum term row.
-- **Causation Ladder.** A finding that systems are one authority, that a variable is a prohibited proxy, or that an output is operationalized by another party needs evidence at tier 5 or stronger. Tiers 6 and 7 support only a recorded concern (Definitions: Causation Ladder).
+- **Causation Ladder.** A finding that two systems are one authority, or that one system's output is operationalized by another, needs tier 5 or stronger. A finding of a prohibited proxy needs tier 6 or stronger. Weaker evidence supports only a recorded concern (Definitions: Causation Ladder).
 - **Patterns.** A finding of a pattern of Floor violations (3.D.5) needs established Floor violations. A settlement without admission, or unproven allegations, supports only a recorded concern.
 - **For a non-adopting institution,** every finding is a public finding, not an imposed obligation (Force and status).
 
@@ -150,7 +150,7 @@ Good practice:
 
 ## Section V — Versions and responses: no silent replacement
 
-**Nothing is overwritten, and nothing disappears.**
+**Nothing is overwritten, and nothing disappears.** Private information published by mistake is the exception (6.5). It is removed at once from every public version, and a note records what kind of information was removed, when, why and by whom, without repeating it.
 
 ### New versions (version 2 and later)
 

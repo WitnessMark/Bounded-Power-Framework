@@ -1,6 +1,6 @@
 # AI Witness Interview Bundle
 
-*Bundle v1.0.2 · 2026-12-26 · Published for independent review · Not adopted · Produces: Witness Statement form v1 and Registration Card v1.0.2 when safe to identify the institution · Core Requirements v1 for the statement, v1.0.2 for the card · Statement vocabulary v1; card vocabulary v1*
+*Bundle v1.0.3 · 2026-12-30 · Published for independent review · Not adopted · Produces: Witness Statement form v1 and Registration Card v1.0.3 when safe to identify the institution · Core Requirements v1 for the statement, v1.0.3 for the card · Statement vocabulary v1; card vocabulary v1*
 
 ---
 
@@ -110,7 +110,7 @@ Fill the template in Appendix A.
 - Everything else is short sentences, in the first person, the way the witness talks. Their dates and times as they said them, with the confirmed date in brackets once: "last Tuesday (2026-08-12)". People by role, with any name they gave in square brackets.
 - No words that judge or soften, such as "brutal" or "seemed to". No reading of your own ("failure to address…", "subjected to…").
 - "Anything else" holds only what they said. Leave it out if there is nothing.
-- In the technical details: `bundle` is `{version: v1.0.2, date: 2026-12-26}`; `filed_date` is today; `identity_disclosure` is `identified` (a name), `pseudonymous` (a made-up name) or `anonymous` (no name); `status` comes from whether it is still going on; `record_id` and `power_id` name the card and power prepared or reused above, or stay NONE and UNKNOWN when no safe card identity is established or the witness declines linkage.
+- In the technical details: `bundle` is `{version: v1.0.3, date: 2026-12-30}`; `filed_date` is today; `identity_disclosure` is `identified` (a name), `pseudonymous` (a made-up name) or `anonymous` (no name); `status` comes from whether it is still going on; `record_id` and `power_id` name the card and power prepared or reused above, or stay NONE and UNKNOWN when no safe card identity is established or the witness declines linkage.
 
 Then check, and fix what fails (but never the witness's words):
 - [ ] The fields under "Technical details" are all present, with their names unchanged, in a ```yaml block, and valid YAML.
@@ -240,7 +240,7 @@ power_id: UNKNOWN
 
 # APPENDIX B — What the framework says (for reference)
 
-*Summary of proposed Core Requirements v1.0.2 (2026-12-26); the witness statement itself retains its form v1. Used only when the witness asks whether something is allowed or what should happen. Do not assume adoption or legal effect; rights under law apply in full.*
+*Summary of proposed Core Requirements v1.0.3 (2026-12-30); the witness statement itself retains its form v1. Used only when the witness asks whether something is allowed or what should happen. Do not assume adoption or legal effect; rights under law apply in full.*
 
 **What a person is owed**
 - **Told plainly, without asking (2.C.1).** An authority acting on a person must explain, without being asked, what it is doing, why, and how to question, challenge, or stop it, in a way the person can actually understand.
@@ -265,7 +265,7 @@ power_id: UNKNOWN
 
 ## Registration Card
 
-*Form v1.0.2 · 2026-12-26 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.2 · Vocabulary: VOCAB.yml v1*
+*Form v1.0.3 · 2026-12-30 · Published for independent review · Not adopted · For use with proposed Core Requirements v1.0.3 · Vocabulary: VOCAB.yml v1*
 
 A registration card identifies an institution and the powers it holds. It does not measure those powers or state whether they conform. Each [Power Evaluation](https://github.com/WitnessMark/Bounded-Power-Framework/blob/main/02-Forms/05-Power-Evaluation.md) is a separate record, attached to one power on the card. A card may be made, accepted into the registry and kept on its own, without an evaluation or witness statement. It may later have one evaluation or many; their absence is not a finding. Registration identifies; it does not assess.
 
@@ -354,9 +354,9 @@ supersedes: NONE
 record_url: NONE
 # Optional direct URL to the published registration. NONE if unpublished or no URL is available.
 # This does not imply BPF received, reviewed, or accepted the record.
-form: {name: registration_card, version: v1.0.2, date: 2026-12-26}
+form: {name: registration_card, version: v1.0.3, date: 2026-12-30}
 # The form version used. Leave as written.
-core_requirements: {version: v1.0.2, date: 2026-12-26}
+core_requirements: {version: v1.0.3, date: 2026-12-30}
 # The Core Requirements version the record is measured against.
 bundle: NONE
 # NONE | {version: x.y.z, date: YYYY-MM-DD} if made with the AI bundle

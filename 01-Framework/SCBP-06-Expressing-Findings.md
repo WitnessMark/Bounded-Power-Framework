@@ -1,6 +1,6 @@
 # SCBP-06 — Expressing Findings
 
-*v1.0.1 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.3 · 2026-12-30 · Proposed guidance for independent review · Not adopted by anyone*
 
 **Status:** Guidance. It may never narrow, waive, or reinterpret the Core Requirements (6.1). Where it and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow.
 
@@ -50,7 +50,7 @@ Do not add stronger words. For a non-adopting authority, don't write "illegal", 
 
 - Every observed value carries a source [S#], or reads UNKNOWN or NONE EXISTS. Never invent a value.
 - Keep adjudicated or admitted facts apart from allegations (VOCAB `claim_type`).
-- A structural finding (one authority across several systems, limb (a) operationalization, a proxy) states its **Causation Ladder tier**. Tier 5 or stronger is needed. Tiers 6–7 support only a recorded concern and a request for evidence.
+- A structural finding (one authority across several systems, limb (a) operationalization, a proxy) states its **Causation Ladder tier**. The first two need tier 5 or stronger; a proxy needs tier 6 or stronger. Weaker evidence supports only a recorded concern and a request for evidence.
 - Refer to people by role, never by name.
 
 ### A.4 What a finding is not
@@ -119,7 +119,7 @@ There is no other consequence.
 | Repeated crossings of the same threshold or confirmed stops for the same cause | No renewal unless independent evidence establishes removal of the cause; earlier stop and ending duties remain | 3.E.2 |
 | Early review reached by the people's path, through a petition or a pattern of harm reports | May narrow, shorten, or end; never lengthens the term; review does not itself pause | 3.E.5 |
 | Unauthorized exposure of personal information not promptly notified, repeated within 12 months, or larger than the size set; every exposure if no size set | **Stop** of the operation that exposed it | 3.C.2 |
-| Risk of an irreversible effect | Blocked before it happens | 3.D.2 |
+| Risk of an irreversible effect not shown to be harmless | Blocked before it happens | 3.D.1, 3.D.2 |
 | Drift or harm | **Rollback** to the last conforming state; if impossible, isolate the effects | 3.D.1 |
 | Power reached a dependency that resists removal | **Narrowing**, division, or transfer within a defined window | 3.B.7 |
 | Resources over the cap | Automatic **narrowing** to the cap, or **ending** | 3.B.5 |

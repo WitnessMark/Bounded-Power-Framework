@@ -56,7 +56,7 @@ Answer for each power reviewed. Write "yes", "no", "partly", or "could not check
 | 1 | Does each source checked say what the record claims? (Section 2) | | |
 | 2 | Could an UNKNOWN have been found? Was each NONE EXISTS looked for where the thing would be? | | |
 | 3 | Does each Observed answer lead to the right finding? (for example, NONE EXISTS for a required item → `not_conforming`; UNKNOWN → `not_demonstrated`) | | |
-| 4 | Is the authority basis right (direct, operationalized, directive control, influence only)? If a structural finding is made, is its Causation Ladder tier stated and at least tier 5? | | |
+| 4 | Is the authority basis right (direct, operationalized, directive control, influence only)? If a structural finding is made, is its Causation Ladder tier stated and strong enough: tier 5 for one authority or operationalized output, tier 6 for a proxy? | | |
 | 5 | Stop paths: does each really reach what the record says (whole power, one practice, one case)? Is each holder's independence right? Are the general ability to pass a new law or abolish the institution, the institution's own governing body, a fork, and self-help kept out of the whole-power paths? Does any legislature or other body counted have an existing, usable procedure that can end the power within a defined time? | | |
 | 6 | Thresholds (authorization records): does each depend on nothing the institution counts, classifies, or confirms (3.A.5)? | | |
 | 7 | Minor-power claims (authorization records): are all the conditions of 3.A.4 met, not only the force condition? | | |

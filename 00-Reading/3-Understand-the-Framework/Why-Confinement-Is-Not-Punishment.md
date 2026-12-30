@@ -1,6 +1,6 @@
 # Why confinement is not punishment
 
-*Explanatory reading for the Bounded Power Framework · Development discussion, 2026-12-29 · Non-binding. This document explains and challenges the choice in [Core Requirements 2.D.3](../../01-Framework/SCBP-04-Core-Requirements.md). It grants no authority and does not amend the Core.*
+*Explanatory reading for the Bounded Power Framework · Development discussion, 2026-12-30 · Non-binding. This document explains and challenges the choice in [Core Requirements 2.D.3](../../01-Framework/SCBP-04-Core-Requirements.md). It grants no authority and does not amend the Core.*
 
 ## The distinction
 
@@ -21,9 +21,9 @@ A response to wrongdoing may seek several things:
 | Protecting others | What restriction prevents further qualifying harm? | Individualized necessity; review and release when it ends (2.D.3). |
 | Restitution and repair | What loss can actually be restored? | Evidence of harm; no escalating debt or confinement for nonpayment (2.B.2, 2.D.3). |
 | Condemnation | How is the wrong acknowledged publicly? | Recognition does not by itself grant force or confinement. |
-| Retribution | What suffering does the person deserve? | This is not an authorized purpose of confinement under 2.D.3. |
+| Retribution | What suffering does the person deserve? | Not an authorized purpose of confinement (2.D.3) or of any other sanction (2.D.5). |
 
-The burden of a protective measure can be serious even when it is not intended as punishment. A loss of liberty does not become harmless because it has a different name. The framework therefore requires a narrower showing, not merely a better label: a lawful ground, least restrictive effective means, individualized evidence, independent review, a fixed maximum, and a way to stop. Renaming a sentence "protection" cannot defeat these limits (1.3, 4.1).
+The burden of a protective measure can be serious even when it is not intended as punishment. A loss of liberty does not become harmless because it has a different name. The framework therefore requires a narrower showing, not merely a better label: a lawful ground, least restrictive effective means, individualized evidence, independent review, a fixed maximum with one narrow exception, and a way to stop. Renaming a sentence "protection" cannot defeat these limits (1.3, 4.1).
 
 ## Why the framework draws the line
 
@@ -41,7 +41,7 @@ A stolen sum can sometimes be returned. Property can sometimes be restored. Medi
 
 Some harms cannot be fully repaired. The death of a person, permanent injury, and lasting trauma cannot be priced into equivalence. Acknowledging this limit does not erase responsibility. It prevents a fiction that additional suffering cancels the original harm. Protection, recognition, material support and prevention remain important even when complete restoration is impossible.
 
-Restitution must also face inability to pay. Under 2.B.2, an obligation may not grow because its debtor cannot satisfy it, and it must have an attainable path to discharge. Under 2.D.3, nonpayment is no ground for confinement. These rules protect basic material agency without saying that a loss to another person disappears.
+Restitution must also face inability to pay. Under 2.B.2, an obligation may not grow because its debtor cannot satisfy it, and restitution is paid according to ability until the loss is repaired. Under 2.D.3, nonpayment is no ground for confinement. Proven evasion is different from inability, and may be answered by other measures. The obligation can persist without every conceivable means of enforcing it becoming permissible.
 
 One possible policy, **not required by the Core**, is to compensate victims promptly through an independently administered fund and pursue bounded repayment from the responsible person according to means. That raises difficult questions of public cost, eligibility, proof, recovery rights and fairness to other victims. The Core constrains any authority that adopts such a scheme; it does not create the scheme or its funding.
 
@@ -51,26 +51,26 @@ Restorative participation also cannot be compelled. No victim must meet, reconci
 
 **"The offender deserves punishment."** This is a serious retributive position, not a confusion. Even if accepted as a moral claim, it leaves a distinct institutional question: what authorizes a fallible body to impose suffering, with what safeguards and stopping rule? The framework declines to convert moral desert alone into a power of confinement.
 
-**"Without punishment, there is no deterrence."** Credible detection, responsibility, loss of unlawful gains, restitution and narrowly justified restrictions may influence behavior. How strongly they deter particular offenses is an empirical question; this document does not claim equal or superior deterrence. The framework would still disallow confinement solely for retribution, even if an added punitive term were found to deter.
+**"Without punishment, there is no deterrence."** Credible detection, responsibility, loss of unlawful gains, restitution and narrowly justified restrictions may influence behavior. How strongly they deter particular offenses is an empirical question; this document does not claim equal or superior deterrence. The framework would still disallow the added term, even if it were found to deter. Burdening one person to influence others is a trade of harms (3.A.12).
 
-**"Victims need justice."** Victims may want retribution, repair, public acknowledgment, safety, or some combination. Their views matter. No individual preference, whether from a victim or a majority, can by itself create a new institutional power or waive another person's Floors. Nor may the system force a victim into a reconciliation process.
+**"Victims need justice."** Victims may want retribution, repair, public acknowledgment, safety, or some combination. Their views matter. No individual preference, whether from a victim or a majority, can by itself create a new institutional power or waive another person's Floors. Nor may the system force a victim into a reconciliation process. A person harmed may be heard when confinement is reviewed, without having to prove that protection is needed (2.D.3).
 
-**"Dangerous people might be released."** The framework does permit confinement after a finding of responsibility where it is the least restrictive effective way to prevent further qualifying harm, subject to individualized evidence and frequent independent review. It rejects indefinite custody justified by a score, a prediction or the completed offense alone. This leaves real risk at a maximum term boundary; the framework chooses not to resolve uncertainty by conferring unlimited detention power. A new imminent threat, if actually observed and independently reviewable, is addressed only within the separate and narrow ground in 2.D.3(a). Repeated use of that ground cannot become a disguised extension of the prior term.
+**"Dangerous people might be released."** The framework does permit confinement after a finding of responsibility where it is the least restrictive effective way to prevent further qualifying harm, subject to individualized evidence and frequent independent review. It rejects indefinite custody justified by a score, a prediction or the completed offense alone. One exception exists at the end of a maximum term: a person who intentionally caused death or irreversible bodily harm may be held longer while an independent judicial officer finds, at least once a year, that serious danger remains. The confinement may last a lifetime, but only if the authority can show the need each time. The opposing view is that a hard limit is the only safe one, because any exception can grow. The framework accepts that risk to protect the people who would bear the danger, and narrows it by the kind of harm, the burden of proof and the yearly finding. A new imminent threat, if actually observed and independently reviewable, is addressed only within the separate and narrow ground in 2.D.3(a). Repeated use of that ground cannot become a disguised extension of the prior term.
 
 **"Preventive confinement treats a person as a danger rather than an agent."** That is a risk. The finding of responsibility, rights of counsel and challenge, privacy, humane conditions, least-restrictive requirement and prohibition on treating past conduct alone as continuing proof are safeguards against it. Protective necessity is not a permanent identity or moral verdict.
 
-**"Why may the state fine someone but not imprison them to punish them?"** The current Core does **not** prohibit every noncustodial sanction. It regulates fines, property restrictions and other penalties under separate provisions, while prohibiting punitive confinement and bodily pain as punishment. Whether to disallow all sanctions with an exclusively retributive purpose remains an open question. It should not be concealed by saying that the framework has abolished punishment.
+**"May the state still fine someone?"** Yes, where the fine prevents further harm or repairs it (2.D.5). A fine imposed only to cause suffering, or to warn others, has no such purpose.
 
 ## The unresolved boundaries
 
 The following need adversarial testing, not a reassuring slogan:
 
 1. **Protective necessity:** how to demonstrate the least restrictive effective means without relying on unsupported predictions or treating an offense as permanent evidence of danger.
-2. **Maximum term:** how to protect potential victims when a lawful maximum ends, without indefinite detention by a changed label.
+2. **Maximum term:** whether the exception for grave intentional harm stays narrow in practice, and whether a yearly finding becomes a formality.
 3. **Unrecoverable harm:** how to allocate uncompensated loss without granting an institution a new extraction power or shifting all costs to victims.
-4. **Economic capacity:** what an attainable discharge path means for an obligation owed to another person, as distinct from administrative penalties.
+4. **Restitution:** which measures against proven evasion are acceptable.
 5. **Time and irreversibility:** how confinement complies with 3.D.2's prevention of materially difficult-to-reverse effects when lost time itself cannot be returned.
-6. **Other sanctions:** which noncustodial restrictions have a legitimate independently specified purpose, and whether retribution alone should ever suffice.
+6. **Other sanctions:** how to show that a noncustodial restriction prevents or repairs harm, rather than punishing under another name.
 
 These questions belong in independent review. An explanatory answer cannot silently loosen or strengthen a binding rule.
 

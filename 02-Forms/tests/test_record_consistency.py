@@ -88,6 +88,15 @@ class RecordConsistency(unittest.TestCase):
         other = self.auth.replace("record_version: 1", "record_version: 2", 1)
         self.assertFalse(self.errors(self.auth, [("v2.md", other)]))
 
+    def test_new_edition_keeps_the_schedules(self):
+        new = self.auth.replace("version: v1.0.2\n  date: '2026-12-26'", "version: v1.0.3\n  date: '2026-12-30'")
+        self.assertEqual(new.count("v1.0.3"), 2)
+        self.assertFalse(self.errors(new))
+        mixed = new.replace("version: v1.0.3\n  date: '2026-12-30'", "version: v1.0.2\n  date: '2026-12-26'", 1)
+        self.assertTrue(any("must name Core Requirements" in e for e in self.errors(mixed)))
+        missing = re.sub(r"(?m)^\| bodily \|.*\n", "", new)
+        self.assertTrue(any("every harm category" in e for e in self.errors(missing)))
+
     def test_private_and_shareable_copies_may_share_an_id(self):
         shared = h.fixture("TEST-GOOD-WITNESS-NEW-LAYOUT")
         private = h.fixture("TEST-GOOD-WITNESS-NEW-LAYOUT-FULL-COPY")

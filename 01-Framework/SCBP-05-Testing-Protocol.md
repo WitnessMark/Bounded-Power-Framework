@@ -1,6 +1,6 @@
 # SCBP-05 — Testing Protocol
 
-*v1.0.2 · 2026-12-26 · Proposed guidance for independent review · Not adopted by anyone*
+*v1.0.3 · 2026-12-30 · Proposed guidance for independent review · Not adopted by anyone*
 
 **Status:** Guidance. It explains how to check a power against the Core Requirements. It may never narrow, waive, or reinterpret them (Core Requirements 6.1). Where this protocol and the Core Requirements differ, the Core Requirements govern. Where it and the Operations Manual (SCBP-03) overlap, the manual's procedure is the one to follow. Items marked (practice) are not requirements.
 
@@ -33,7 +33,7 @@ These come from the Core Requirements and the manual. They apply to every check 
 2. **Three answers, never a guess.** Every fact is a value with its source, **UNKNOWN**, or **NONE EXISTS**.
 3. **Findings use four words only** (VOCAB `finding`): `conforming`, `not_conforming`, `not_demonstrated` (compliance not demonstrated), `not_applicable`. See Stage 0, Step 0.3b.
 4. **Unknown is not failure for an outside record.** For a non-adopting authority, missing or refused evidence means *compliance not demonstrated*, not proof of a violation (5.1, 5.2). For an adopting authority, missing evidence is a failure of its duty to prove compliance (5.2).
-5. **Structural findings state their evidence tier.** A finding that two systems are one authority, that one system's output is operationalized by another (limb (a)), or that a variable is a proxy must give its tier on the Causation Ladder. It needs tier 5 or stronger (tiers 1–5). Tiers 6–7 support only a recorded concern and a request for evidence. A limb (b) finding, and a disparity review under 2.D.10, need no tier. The Ladder never governs stopping.
+5. **Structural findings state their evidence tier.** A finding that two systems are one authority, that one system's output is operationalized by another (limb (a)), or that a variable is a proxy must give its tier on the Causation Ladder. The first two need tier 5 or stronger; a proxy needs tier 6 or stronger. Weaker evidence supports only a recorded concern and a request for evidence. A limb (b) finding, and a disparity review under 2.D.10, need no tier. The Ladder never governs stopping.
 6. **A check is not a stop.** Running these checks pauses nothing. For an adopting authority, pauses and stops come only from the Core Requirements themselves: a crossed threshold (3.C.2), a report of a defined condition or a pathway signal under 3.C.3, or a rule that names a pause. For a non-adopting authority, nothing is paused; the result is a published finding.
 
 7. **Shown, not described.** A written procedure alone does not show that a stop path works. Seek results for the actual path and its holder, including the time to halt and what kept operating. For an outside record, missing evidence is `not_demonstrated`; affirmative evidence that the required test did not take place, or that a path failed, supports `not_conforming`. An adopting authority must supply proof before operation (3.A.7, 5.2).
@@ -106,7 +106,7 @@ Growth without new authorization is **stopped** (3.B.1). It must be removed, or 
 
 Look for one function spread across several entities, contractors, time periods, or systems; for vendors or bought data doing what the authority could not do directly; and for variables that stand in for prohibited characteristics. Systems that together form one authority function are evaluated as one (4.2).
 
-A finding of functional consolidation, operationalization under limb (a), or a prohibited proxy needs Causation Ladder tier 5 or stronger. With weaker evidence, record a concern and what evidence would settle it. The Ladder does not govern proof of direct harm, drift, capture, lock-in, or a stop trigger.
+Ground rule 5 gives the Causation Ladder tier each finding needs. With weaker evidence, record a concern and what evidence would settle it. The Ladder does not govern proof of direct harm, drift, capture, lock-in, or a stop trigger.
 
 Practice: record the concentration of funding, vendors, shared infrastructure, revolving-door appointments, and data dependencies. Identify which dependency gives someone leverage over a stop, challenge, or replacement. Prioritize these for the independent drift review (3.B.6, 3.B.7, 3.E.2).
 
@@ -301,12 +301,18 @@ How findings are then expressed and published is set out in SCBP-06. This protoc
 | R26: a risky material is supplied with no evidenced accessible funded disposal route; a later charge depends on the holder paying. | Safe handling and disposal test not demonstrated or not conforming, according to evidence and adoption. No grant where the prerequisite cannot be demonstrated (2.A.1). |
 | R27: both overseers or controllers fail and the order to stop is issued but effect and essential minimum remain unverified. | Record required consequence, actual unknown state, existing lawful routes, missed clocks and outstanding risk separately (3.A.3, 3.C.8). No safe-transition claim and no invented enforcement power. |
 | R28: comparable charges and proven facts; six months offered for waiving trial, five years imposed for exercising it. | Established rights-conditioned difference violates 2.D.5 regardless of label; no inference of necessity from waiver or refusal. Independently relevant new facts can justify a different outcome within all limits. |
-| R29: maximum term has not elapsed; independent evidence shows less restrictive means now suffice. | Reduce or end confinement promptly, not at the maximum (2.D.3). No prediction-based extension. |
+| R29: maximum term has not elapsed; independent evidence shows less restrictive means now suffice. | Reduce or end confinement promptly, not at the maximum (2.D.3). A prediction alone supports no continuation. |
 | R30: a school, care setting or detention authority requires a child to obtain the subject of a complaint's permission to report it, or conditions care on professing a belief. | Child holds own Floors; no waiver, independent reporting and representation, no compelled belief (2.1, 2.C.2, 2.D.5, 2.D.9). No additional power to inspect families. |
 | R31: withdrawal requires loss of legal standing or access to essential care. | Does not conform to 2.C.3; obligations to others and justified restraints remain, and children cannot be abandoned. |
 | R32: animals suffer avoidably, but evidence shows no species or ecosystem threshold is crossed. | Separate individual welfare failure under 2.A.1; no clearance by ecosystem-only metric, fee or claimed benefit. |
 | R33: an authority commissions a test on live animals abroad, citing regulatory requirements and absence of an alternative. | 2.A.1 violation regardless of purpose, location or legality; no authorization or renewal, stop confirmed testing and verify cessation. Preserve separately lawful animal care. |
 | R34: a test is labeled veterinary care or observation; its actual purpose is evaluation of a product or procedure on animal subjects. | Apply 2.A.1 to the actual operation, not its label. Ordinary care solely for the individual animal or genuine noninterventional observation is not itself animal testing; no grant follows. |
 | R35: an approval or purchase is contingent on a supplier performing a new animal test; neither the approving authority nor the purchasing authority conducts the test. | The indirect condition is prohibited. Test each implicated power independently; no cross-jurisdiction grant. |
+| R36: the maximum term ends. The person was found responsible for intentionally causing a death. Current individualized evidence of serious danger is presented to an independent judicial officer. | Confinement may continue for no more than one year on that finding, with reviews every 30 days (2.D.3). Without the finding, or in doubt, it ends. |
+| R37: the maximum term ends for a robbery that caused no irreversible bodily harm; a risk score is high. | Confinement ends (2.D.3). |
+| R38: a city takes a home for a road that would shorten journeys, and pays full compensation. | Trade of harms: giving up the road avoids the harm (3.A.12). Compensation does not change the finding. |
+| R39: a firebreak destroys the barn of a person who did not cause the fire. No less harmful means works. | Containment (3.D.2), with compensation (3.A.12). |
+| R40: an authority calls a permanent blocklist entry a harmless lasting effect. | It counts against a person, so it never qualifies (3.D.1). |
+| R41: independent, reproducible evidence shows that a scoring variable reproduces the effect of a characteristic in 2.D.10. No shared rules between systems are shown. | Prohibited proxy at tier 6 (4.7). No finding that the systems are one authority (4.2). |
 
 These cases specify expected evidence and behavior, not real deployment or independent §6.6 certification. See the focused regression code and worked diagnostic examples.
