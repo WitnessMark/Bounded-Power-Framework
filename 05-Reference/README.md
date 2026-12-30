@@ -19,6 +19,8 @@ Deeper guides that add examples and common mistakes to the Operations Manual. Th
 - [Renewal Evidence Standard](01-Analytical-Standards/Renewal-Evidence-Standard.md): what evidence a renewal needs (3.E.2, 3.E.3).
 - [Authority Surface Mapping Guide](01-Analytical-Standards/Authority-Surface-Mapping-Guide.md): mapping a power's six dimensions of growth (3.B.1).
 - [Structural Failure Casebook](01-Analytical-Standards/Structural-Failure-Casebook.md): recurring patterns of failure, with generic illustrations.
+- [Ecological Evidence Guide](01-Analytical-Standards/Ecological-Evidence-Guide.md): condition, contributions, repair, thresholds and a verified stop for each living system (2.A.1).
+- [Recurring Harm and Combined Effects Evidence Guide](01-Analytical-Standards/Recurring-Harm-Evidence-Guide.md): distinct events, recurrence, combined contributions and actual correction (3.A.5, 3.D.5).
 
 ## Assessments — [`02-Assessments/`](02-Assessments/)
 
@@ -26,11 +28,10 @@ Examinations of the framework, made at a particular time. They are evaluations, 
 
 The [ethical questions for further development](02-Assessments/Ethical-Questions-for-Further-Development.md) record the distinction between proposed safeguards and open value choices.
 
-## Maintainer resources
+## Maintainer resources — [`03-Maintainer-Resources/`](03-Maintainer-Resources/)
 
-- **[v1 release baseline](03-Maintainer-Resources/V1-Release-Baseline.md).** The public review edition, exact development source, version mapping and preserved record provenance. — [`03-Maintainer-Resources/`](03-Maintainer-Resources/)
-
-- **Hash registry.** A SHA-256 fingerprint of published files, including this reference folder but excluding the hash registry itself (which cannot hash its own final contents), kept current automatically (Core Requirements 6.5). Check any file with `sha256sum FILE`. A file that differs from its registered fingerprint is not an official version. A matching fingerprint shows only that the file's contents match the recorded version. It does not show that the version was authorized or is in effect; that is governed by 6.5–6.6. The registry file is created by the repository workflow on first publication; until then, no fingerprints are recorded.
+- **[v1 release baseline](03-Maintainer-Resources/V1-Release-Baseline.md).** The public review edition, exact development source, version mapping and preserved record provenance.
+- **Hash registry.** A SHA-256 fingerprint of published files, including this reference folder but excluding the hash registry itself (which cannot hash its own final contents), kept current automatically (Core Requirements 6.5). Check any file with `sha256sum FILE`. A file that differs from its registered fingerprint is not an official version. A matching fingerprint shows only that the file's contents match the recorded version. It does not show that the version was authorized or is in effect; that is governed by 6.5–6.6.
 - **[Canonical Text Standard](03-Maintainer-Resources/Canonical-Text-Standard.md).** The file format rules that keep fingerprints stable.
 - **[Findability](03-Maintainer-Resources/Findability.md).** How the project stays discoverable and checkable without constant promotion or the maintainer's presence.
 - **[Current implementation crosswalk](03-Maintainer-Resources/Current-Implementation-Crosswalk.md).** Development v1.0.2 traceability baseline, including machine and human responsibility.
@@ -47,6 +48,24 @@ The [ethical questions for further development](02-Assessments/Ethical-Questions
 
 Historical datasets behind the framework's patterns. They are read for the reader in [Historical Context](../00-Reading/3-Understand-the-Framework/Historical-Context.md). They are history, not records under the framework and not findings about anyone or any institution.
 
+## Maps — [`05-Maps/`](05-Maps/)
+
+The Core Requirements state each rule once. The maps show how the rules connect. They are working documents for review. They explain; they do not change a requirement or add one.
+
+| Map | The question it answers |
+|---|---|
+| [Architectural Blueprint](05-Maps/BPF-Architectural-Blueprint.md) | How does the whole framework fit together? |
+| [Authority Map](05-Maps/BPF-Authority-Map.md) | Who can act, and through which relationship? |
+| [Power Map](05-Maps/BPF-Power-Map.md) | What can a power do, and where are its limits? |
+| [Harm Map](05-Maps/BPF-Harm-Map.md) | What can be harmed, and how does harm spread? |
+| [Dependency and Independence Map](05-Maps/BPF-Dependency-and-Independence-Map.md) | What is connected, and what would fail together? |
+| [Protective Mechanisms Map](05-Maps/BPF-Protective-Mechanisms-Map.md) | What detects a problem and stops it? |
+| [Lifecycle Map](05-Maps/BPF-Lifecycle-Map.md) | When does a power begin, change and end? |
+| [Repair and Recovery Map](05-Maps/BPF-Repair-and-Recovery-Map.md) | How is harm undone, and what remains after ending? |
+| [Foundational Map](05-Maps/BPF-Foundational-Map.md) | Which rules carry out each founding idea? |
+| [Reverse Map](05-Maps/BPF-Reverse-Map.md) | Why does each rule exist? |
+| [Anti-Evasion Map](../01-Framework/SCBP-04-Anti-Evasion-Map.md) | How might a limit be avoided, and which rule closes that way? |
+
 ## Templates — [`Templates/`](Templates/)
 
 The [Human Review Summary](Templates/Human-Review-Summary.md): a template for writing down what a person checked in a record, covering the checks the checker cannot make. A review does not certify or change a record.
@@ -62,6 +81,3 @@ Images used by the repository.
 - **No records of real institutions.** v1 holds only worked examples ([03-Examples](../03-Examples/)) and BPF's own record ([04-Registry](../04-Registry/)).
 - **No registry operating rules or submission process.** v1 has no place to submit records or reports.
 - **No checker or builder.** They live with the forms in [02-Forms](../02-Forms/). What the checker can and cannot check is set out in the [Validator Coverage Matrix](../02-Forms/Validator-Coverage-Matrix.md).
-
-- [Ecological Evidence Guide](01-Analytical-Standards/Ecological-Evidence-Guide.md) — condition, measured contributions, repair, thresholds and independently verified stop per living system.
-- [Recurring Harm and Combined Effects Evidence Guide](01-Analytical-Standards/Recurring-Harm-Evidence-Guide.md) — distinct events, recurrence, combined power contributions and actual correction.

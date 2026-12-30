@@ -148,7 +148,7 @@ A real way to pause or stop a power that does not depend on the authority's coop
 - **one case** — it can stop the power only as applied to one person or case.
 
 ### Whole power: what does not count
-The general ability to pass a new law or to abolish the institution, a vote of the institution's own governing body, and forking or replacing the institution are not whole-power stop paths. If only a new law or abolition could stop the power as a whole, the answer is NONE EXISTS. A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count.
+The general ability to pass a new law or to abolish the institution, a vote of the institution's own governing body, and forking or replacing the institution are not whole-power stop paths. If only a new law or abolition could stop the power as a whole, the answer is NONE EXISTS. A legislature or other body counts only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place.
 
 ### Self-help is not a stop path
 Paying, complying, declining, giving up, or turning a setting off may help one person, but it does not stop a power.
@@ -157,7 +157,7 @@ Paying, complying, declining, giving up, or turning a setting off may help one p
 The smallest separately lawful protective function that must continue to prevent an independent Floor violation for a person or living system — for example, keeping water flowing or containing an existing ecological hazard. The harmful operation stops. The minimum is run under independent control, never by the authority whose power was stopped.
 
 ### Emergency power (1.6)
-An emergency never enlarges a power or disables a stop or a Floor. A power created because of an emergency expires within 90 days and may continue only through re-entry, no more than twice.
+An emergency never enlarges a power or disables a stop or a Floor. A power created because of an emergency expires within 90 days and may continue only through re-entry, no more than twice, each time for a shorter term. After that it is an ordinary power.
 
 ---
 

@@ -92,7 +92,7 @@ For each requirement below, fill in two columns: what you **observed** (value wi
 
 A row that cites several rules is judged on all of them. It is not conforming if any part is shown not met, and compliance is not demonstrated if no part is shown not met but any part is UNKNOWN. Good intentions, reputation, popularity, good results and long use never change a finding (1.4).
 
-Rules with no row of their own are recorded in the text of the record: growth and entrenchment (3.B.1, 3.B.7), who decides the power's reach (7.3), restraint that rests on one person (1.2), the independence of overseers (3.A.3), patterns of Floor violations (3.D.5), trading of harms (3.A.12), and bypassed safeguards (5.7). The [registration form](../02-Forms/01-Registration.md) gives a prompt for each.
+Rules with no row of their own are recorded in the text of the record: growth and entrenchment (3.B.1, 3.B.7), who decides the power's reach (7.3), restraint that rests on one person (1.2), the independence of overseers (3.A.3), patterns of Floor violations (3.D.5), trading of harms (3.A.12), and bypassed safeguards (5.7). The [registration form](../../02-Forms/01-Registration.md) gives a prompt for each.
 
 ### Step 0.3a — Floor checklist
 

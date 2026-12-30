@@ -26,7 +26,7 @@ Whatever keeps it findable should be low-maintenance, repeatable by others, and 
 - **Search.** The repository's name, description, and topics use the words people actually search for. The core documents describe the problem in plain language.
 - **Entry points.** The root README and [Start Here](../../00-Reading/00-Start-Here.md) orient a new reader. Other short documents in [00-Reading](../../00-Reading/) give separate ways in.
 - **Plain formats.** Documents are Markdown and plain text, so they are easy to read, copy, and reuse.
-- **Integrity.** Each published file outside `05-Reference/` has a SHA-256 fingerprint in the hash registry (Core Requirements 6.5). Anyone can check a copy with `sha256sum`. See [04-Maintainer-Resources](./). The registry file is created by the repository workflow on first publication; until then, no fingerprints are recorded.
+- **Integrity.** Each published file outside `05-Reference/` has a SHA-256 fingerprint in the hash registry (Core Requirements 6.5). Anyone can check a copy with `sha256sum`. See [04-Maintainer-Resources](./).
 - **Copies.** The open licences let anyone copy, mirror, or fork the work without permission. No single host is required. The project itself maintains no mirror today ([BPF's own record](../../04-Registry/SCBP-REG-0001-BPF.md), P1 B8).
 
 ## Permitted, limited actions

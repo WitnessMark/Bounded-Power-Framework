@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BPF record checker v1.0.2 (2026-12-26), for recognized public forms and archived development records.
+BPF record checker v1.0.2 (2026-12-30), for recognized public forms and archived development records.
 
 Checks registration records, witness statements, witness reports made with
 the earlier Witness Report form v1, and authority responses. Reads VOCAB.yml from its own folder.
@@ -631,6 +631,16 @@ def row_label(label):
     return re.sub(r"\s*\(\d+(?:\.[A-E])?(?:\.\d+)?(?:[–-]\d+)?\)\s*$", "", label.replace("*", "").strip()).lower()
 
 
+def is_unknown(cell):
+    """True when a cell says only UNKNOWN or NONE EXISTS, even with a source tag beside it."""
+    return re.sub(r"\[(?:S\d+|EX)\]", "", cell).strip(" .;,").upper() in ("UNKNOWN", "NONE EXISTS")
+
+
+# Only the form's own wording counts: a clause that opens "the Floor is not met".
+# A bare yes or no is not read, because the B6 questions do not all point the same way.
+FLOOR_NOT_MET = re.compile(r"(?:^|[.;:,(]\s*|\s[-—–]\s*)(?:so |therefore )?(?:the |this )?floor is not met\b", re.I)
+
+
 def check_required_tables(pid, sec, fd, r):
     b4 = [row for row in table_rows(sec, "B4", "B5") if row and row_label(row[0]) in ROW_KEYS]
     if sorted(row_label(row[0]) for row in b4) != sorted(ROW_KEYS):
@@ -657,6 +667,11 @@ def check_required_tables(pid, sec, fd, r):
             r.err(f"{pid}: B6 {label} yes/no needs a source reference")
         elif re.match(r"^not[ _]applicable$", ans, re.I):
             r.err(f"{pid}: B6 {label} not_applicable needs a reason")
+        if re.match(r"^unknown(?=\W|$)", ans, re.I):
+            if fd.get("floors") in ("conforming", "not_applicable"):
+                r.err(f"{pid}: B6 {label} is UNKNOWN, so the Floors finding cannot be {fd.get('floors')}")
+        elif FLOOR_NOT_MET.search(ans) and fd.get("floors") != "not_conforming":
+            r.err(f"{pid}: B6 {label} says the Floor is not met, so the Floors finding must be not_conforming")
 
 
 HARM_CATEGORIES = ("bodily", "psychological", "economic", "ecological", "informational",
@@ -708,7 +723,7 @@ def check_safeguard_schedules(pid, sec, fd, r, minor_claim=False):
             r.err(f"{pid}: B4a invalid harm classification {row[4]}")
         elif row[4] != "unknown" and not supplied_source(row[1:]):
             r.err(f"{pid}: B4a assessed classification needs evidence/source, not just a label")
-        if row[4] == "low" and any(c.upper() in ("UNKNOWN", "NONE EXISTS") for c in row[1:4]+row[5:]):
+        if row[4] == "low" and any(is_unknown(c) for c in row[1:4]+row[5:]):
             r.err(f"{pid}: B4a low harm cannot rest on an unknown pathway, severity or combined effects")
         if row[4] == "not_applicable" and row[1].upper() in ("UNKNOWN", "NONE EXISTS", "NOT_APPLICABLE"):
             r.err(f"{pid}: B4a not_applicable needs a reason")
@@ -729,7 +744,7 @@ def check_safeguard_schedules(pid, sec, fd, r, minor_claim=False):
             r.err(f"{pid}: B6a {test} {finding} needs a source")
         if finding == "not_applicable" and obs.upper() in ("UNKNOWN", "NONE EXISTS", "NOT_APPLICABLE","NOT APPLICABLE"):
             r.err(f"{pid}: B6a not_applicable needs a reason")
-        if obs.upper() == "UNKNOWN" and finding != "not_demonstrated":
+        if is_unknown(obs) and "UNKNOWN" in obs.upper() and finding != "not_demonstrated":
             r.err(f"{pid}: B6a unknown evidence cannot support {finding}")
         if obs.upper() == "NONE EXISTS" and finding == "conforming":
             r.err(f"{pid}: B6a absent evidence or duty cannot be conforming without explanation")
@@ -1364,11 +1379,29 @@ def b11_reports(body):
     return out
 
 
+def event_key(fm, text):
+    """The identity of a trigger, statement or response, or None for a registration.
+    A statement's private copy and its shareable copy keep one report_id, so each kind is counted separately."""
+    if "trigger_id" in fm:
+        return ("stop trigger", str(fm["trigger_id"]), str(fm.get("trigger_version")))
+    if "report_id" in fm:
+        return ("private statement" if FULL_COPY_RE.search(text) else "statement", str(fm["report_id"]))
+    if "response_id" in fm:
+        return ("response", str(fm["response_id"]))
+    return None
+
+
+def check_duplicate_event(fm, text, r, index):
+    event = event_key(fm, text)
+    if event in index[4]:
+        r.err(f"duplicate {event[0]} ID among input files: {event[1]}")
+
+
 def build_index(entries):
     """Read every file's fields once (at the top, or at the end of a witness report), so links between files given
     together can be checked: registrations by record ID (latest version wins)
     and witness reports by report ID."""
-    regs, reports, cards, records, duplicate = {}, {}, {}, {}, set()
+    regs, reports, cards, records, duplicate, seen = {}, {}, {}, {}, set(), set()
     for path, text in entries:
         try:
             fm_text, body = split_front_matter(re.sub(r"^(>.*\n|\s*\n)+", "", text))
@@ -1379,6 +1412,9 @@ def build_index(entries):
             continue
         if not isinstance(fm, dict):
             continue
+        event = event_key(fm, text)
+        if event:
+            (duplicate if event in seen else seen).add(event)
         if "trigger_id" in fm:
             continue  # event record, not a holder or evaluation
         if "report_id" in fm:
@@ -1423,6 +1459,13 @@ def check_links(fm, body, r, index):
         ver = fm.get("record_version")
         if type(ver) is int and (str(fm.get("record_id")), ver) in duplicate:
             r.err("duplicate split record ID and version among input files")
+    elif kind == "registration":
+        try:
+            ver = int(fm.get("record_version", 1))
+        except (TypeError, ValueError):
+            ver = 1
+        if (str(fm.get("record_id")), ver) in duplicate:
+            r.err("duplicate registration ID and version among input files")
     if kind == "power_evaluation":
         ref = fm.get("card_ref")
         if isinstance(ref, dict) and type(ref.get("record_version")) is int:
@@ -1659,6 +1702,12 @@ def check_trigger(fm, body, r, index):
                 r.err("previously disproved repeated facts without new facts do not require another pause")
             if kind == "reported_defined_condition" and fm.get("check_result") == "occurred" and required != "stop":
                 r.err("a confirmed defined condition requires stop benchmark")
+            if fm.get("check_result") == "pending" and required == "pause_ended":
+                r.err("a pause does not end while the check is pending")
+            if kind == "uncovered_pathway" and fm.get("check_result") == "occurred" and required in ("pause_ended","no_repeat_pause"):
+                r.err("a confirmed pathway to serious harm does not end the pause")
+            if kind == "reported_defined_condition" and fm.get("check_result") == "not_occurred" and required == "stop":
+                r.review("the check found that the condition did not occur, but a stop is required; confirm that a missed time limit or another event required it")
             if required == "stop" and fm.get("operation_status") in ("running","UNKNOWN"):
                 r.review("required stop not evidenced as actual cessation; investigate independently")
             for label in ("Institution and operation", "Applicable condition and source",
@@ -1712,6 +1761,7 @@ def _validate_one(path, text, vocab, index):
     offset = 0 if trailing else stripped[: stripped.find(body)].count("\n") + (len(text) - len(stripped) and text[: len(text) - len(stripped)].count("\n"))
     if trailing and "report_id" not in fm:
         r.err("only witness reports may keep their fields at the end")
+    check_duplicate_event(fm, text, r, index)
     if "trigger_id" in fm:
         check_trigger(fm, body, r, index)
         return r

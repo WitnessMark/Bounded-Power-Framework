@@ -109,7 +109,6 @@ There is no other consequence.
 | Growth beyond the grant in any of the six dimensions | **Stop** of the growth; remove it or authorize it as a new power | 3.B.1 |
 | Practical effects beyond authorized scope | **Narrowing** to authorized scope, or **stop** | 5.4 |
 | Operating without a valid, current authorization | **Stop**; restart only through re-entry | 5.5 |
-| No clear external stop path | Authorization invalid; **stop** | 3.A.7, 5.5 |
 | Term ends without completed renewal | Expiry; **stop**; restart only through re-entry | 3.E.1 |
 | Emergency power reaches its term limit | Expiry; continuation only through re-entry, no more than twice, each for a shorter term; then only ordinary authorization | 1.6 |
 | Founding assumptions no longer hold, reality exceeds the problem description, or there is no active function | **Ending** | 3.E.4 |

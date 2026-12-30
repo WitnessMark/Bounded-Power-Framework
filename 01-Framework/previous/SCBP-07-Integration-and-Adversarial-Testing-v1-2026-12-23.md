@@ -118,7 +118,7 @@ Each test produces:
 | During transition | Maintain and test applicable stop coverage until cessation or verified handoff | 3.C.1 |
 | Before a proposed edition takes effect | Published independent check including the protection map and regression tests | 6.6; SCBP-05, Part B |
 
-Use the evidence ladder in [SCBP-05, Check 7b](SCBP-05-Testing-Protocol.md#check-7b--has-stopping-been-shown-to-work) to judge what each test establishes. Part B describes the edition check; Part C describes tests of the protocol itself.
+Use the evidence ladder in [SCBP-05, Check 7b](../SCBP-05-Testing-Protocol.md#check-7b--has-stopping-been-shown-to-work) to judge what each test establishes. Part B describes the edition check; Part C describes tests of the protocol itself.
 
 For an adopting authority, missing tests have consequences under the Core Requirements:
 - A power without tested, working required stop paths has an invalid authorization for the operation concerned (3.A.7, 5.5).

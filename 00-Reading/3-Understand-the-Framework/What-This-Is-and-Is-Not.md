@@ -59,7 +59,7 @@ A record should be *accurate to a defender and a critic alike.* Its value comes 
 - **It shows structure, not verdicts.** A record can show that a power has no independent way to be stopped, has no expiry date, or keeps data indefinitely. The conclusion is the reader's.
 - **Three answers, never a guess.** Every fact is a sourced value, **UNKNOWN** (the evidence does not establish the answer), or **NONE EXISTS** (evidence establishes that it is absent). An honest gap is itself a finding, and NONE EXISTS is often the most important one.
 - **An outside record reports what exists.** It compares what exists with what the Core Requirements require, and never fills in what only the institution can set. Stop paths, thresholds and expiry dates set in advance are what an institution would declare if it adopted the framework; until then, their absence is the finding. See [Why do most records say nothing can stop a power?](FAQ.md#why-do-most-records-say-nothing-can-stop-a-power)
-- **Findings have three outcomes:** conforming, not conforming, or compliance not demonstrated, where the evidence is insufficient either way.
+- **A finding is one of four:** conforming; not conforming; compliance not demonstrated, where the evidence is insufficient either way; or not applicable, with the reason.
 
 ## Records of real institutions
 

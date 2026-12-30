@@ -28,7 +28,7 @@ v1 contains no records of real institutions. The only record of a real body in v
 
 ## 5. Records you make with the AI bundle are your own
 
-You can use the AI bundle in `02-Forms/` with an AI assistant to draft a record of a real institution. If you do:
+You can use the AI bundle in `00-Reading/2-Examine-an-Institution/` with an AI assistant to draft a record of a real institution. If you do:
 
 - **The record is yours.** It is not sent to, filed with, reviewed by, or published by this project.
 - **Publishing it is your choice and your responsibility.** If you publish it, you are its publisher.
@@ -45,7 +45,7 @@ The same applies to witness reports and authority responses you write with the f
 - **Institutions answer beside the record.** An institution that thinks a record about it is wrong files an **authority response** (`02-Forms/`). The response is published beside the record and never replaces it. Readers see both. Anyone who publishes a record is asked to publish any authority response beside it.
 - **Framework documents.** Changes to the Core Requirements and other framework documents are published as new versions, and superseded versions stay public (Core Requirements 6.5). A change that weakens a protection must be stated separately with its reasons (6.6).
 
-**Reporting an error in this repository.** The maintainer's public contact is the GitHub account **WitnessMark** and the project email address **WitnessMarkGitHub@proton.me**. GitHub Issues are temporarily closed. Please don't send personal information about yourself or others, or reports about real people or institutions; this repository doesn't publish them. Comments open when Issues reopen, through the review-comment form described in the README.
+**Reporting an error in this repository.** The maintainer's public contact is the GitHub account **WitnessMark** and the project email address **WitnessMarkGitHub@proton.me**. Questions and corrections are welcome in [GitHub Discussions](https://github.com/WitnessMark/Bounded-Power-Framework/discussions); GitHub Issues are closed. Please don't send personal information about yourself or others, or reports about real people or institutions; this repository doesn't publish them.
 
 When you report an error, please name the file and the statement, and say what you think is wrong. Corrections, where warranted, are made by a new version with a note of the change.
 

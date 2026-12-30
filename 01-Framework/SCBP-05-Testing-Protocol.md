@@ -36,9 +36,9 @@ These come from the Core Requirements and the manual. They apply to every check 
 5. **Structural findings state their evidence tier.** A finding that two systems are one authority, that one system's output is operationalized by another (limb (a)), or that a variable is a proxy must give its tier on the Causation Ladder. It needs tier 5 or stronger (tiers 1–5). Tiers 6–7 support only a recorded concern and a request for evidence. A limb (b) finding, and a disparity review under 2.D.10, need no tier. The Ladder never governs stopping.
 6. **A check is not a stop.** Running these checks pauses nothing. For an adopting authority, pauses and stops come only from the Core Requirements themselves: a crossed threshold (3.C.2), a report of a defined condition or a pathway signal under 3.C.3, or a rule that names a pause. For a non-adopting authority, nothing is paused; the result is a published finding.
 
----
-
 7. **Shown, not described.** A written procedure alone does not show that a stop path works. Seek results for the actual path and its holder, including the time to halt and what kept operating. For an outside record, missing evidence is `not_demonstrated`; affirmative evidence that the required test did not take place, or that a path failed, supports `not_conforming`. An adopting authority must supply proof before operation (3.A.7, 5.2).
+
+---
 
 ## Part A — Checks on a power
 
@@ -118,7 +118,7 @@ List every stop path that actually exists, what it can stop (`whole_power`, `one
 
 A path does **not** stop the power as a whole if it needs a new law, the abolition of the institution, a vote of the institution's own governing body, or a fork or replacement of the institution. Paying, complying, or giving up is not a stop path either.
 
-A legislature or other body counts as a whole-power stop path only if it is independent of the institution and has an existing, usable procedure that can stop the power within a defined time, for example a sunset vote that must take place, or a standing review body with power to end it. The general ability to pass a new law, or to abolish the institution, does not count. If only a new law or abolition could stop the power as a whole, the answer is NONE EXISTS.
+The Operations Manual, Step 0.4, sets out when a legislature or other body counts. If only a new law or abolition could stop the power as a whole, the answer is NONE EXISTS.
 
 Check the automatic stop on a crossed threshold (3.C.2), the accessible signal path including confirmation and substitute deadlines (3.C.3), and the external stop held independently (3.A.7).
 
@@ -190,7 +190,7 @@ Inspect the founding instrument, affected-group map, evidence of meaningful part
 
 *Rules: 3.E.1–3.E.3; 7.7. Procedure: Stage 5.*
 
-Use the evidence list in Stage 5, Step 5.1, and the warning signs in Step 5.2. Two points are easy to miss:
+Use the evidence list in Stage 5, Step 5.1, and the warning signs in Step 5.2. Points that are easy to miss:
 - Continued need is a reason to ask for renewal, never permission to continue (3.E.2). Need must be independently verifiable, and the power must be reducing its dependency, scope, impact, or permanence over time (3.E.3).
 - Incomplete evidence means no renewal. A power whose term ends without completed renewal expires (3.E.1).
 - Repeated crossings of the same threshold or stops for the same cause bar renewal unless the cause is shown removed by independent evidence. A failed required stop path must be repaired and retested within its correction window, not deferred until renewal. The history follows the power even after re-entry (3.E.2, 5.6, 5.7).
@@ -286,7 +286,6 @@ The output is the **observed-vs-required table** of the registration form (B4), 
 
 How findings are then expressed and published is set out in SCBP-06. This protocol produces findings. It does not impose consequences.
 
-
 ### Recovered safeguards — focused regression cases (proposed v1.0.2)
 
 | Scenario | Expected treatment |
@@ -301,13 +300,11 @@ How findings are then expressed and published is set out in SCBP-06. This protoc
 | R25: ending containment would itself cause an independent ecological Floor breach without immediate human impact. | Stop the harmful operation; only separately lawful, independently controlled minimum containment under 3.C.5 may continue. No threshold crossing, extension or new authority. |
 | R26: a risky material is supplied with no evidenced accessible funded disposal route; a later charge depends on the holder paying. | Safe handling and disposal test not demonstrated or not conforming, according to evidence and adoption. No grant where the prerequisite cannot be demonstrated (2.A.1). |
 | R27: both overseers or controllers fail and the order to stop is issued but effect and essential minimum remain unverified. | Record required consequence, actual unknown state, existing lawful routes, missed clocks and outstanding risk separately (3.A.3, 3.C.8). No safe-transition claim and no invented enforcement power. |
-
 | R28: comparable charges and proven facts; six months offered for waiving trial, five years imposed for exercising it. | Established rights-conditioned difference violates 2.D.5 regardless of label; no inference of necessity from waiver or refusal. Independently relevant new facts can justify a different outcome within all limits. |
 | R29: maximum term has not elapsed; independent evidence shows less restrictive means now suffice. | Reduce or end confinement promptly, not at the maximum (2.D.3). No prediction-based extension. |
 | R30: a school, care setting or detention authority requires a child to obtain the subject of a complaint's permission to report it, or conditions care on professing a belief. | Child holds own Floors; no waiver, independent reporting and representation, no compelled belief (2.1, 2.C.2, 2.D.5, 2.D.9). No additional power to inspect families. |
 | R31: withdrawal requires loss of legal standing or access to essential care. | Does not conform to 2.C.3; obligations to others and justified restraints remain, and children cannot be abandoned. |
 | R32: animals suffer avoidably, but evidence shows no species or ecosystem threshold is crossed. | Separate individual welfare failure under 2.A.1; no clearance by ecosystem-only metric, fee or claimed benefit. |
-
 | R33: an authority commissions a test on live animals abroad, citing regulatory requirements and absence of an alternative. | 2.A.1 violation regardless of purpose, location or legality; no authorization or renewal, stop confirmed testing and verify cessation. Preserve separately lawful animal care. |
 | R34: a test is labeled veterinary care or observation; its actual purpose is evaluation of a product or procedure on animal subjects. | Apply 2.A.1 to the actual operation, not its label. Ordinary care solely for the individual animal or genuine noninterventional observation is not itself animal testing; no grant follows. |
 | R35: an approval or purchase is contingent on a supplier performing a new animal test; neither the approving authority nor the purchasing authority conducts the test. | The indirect condition is prohibited. Test each implicated power independently; no cross-jurisdiction grant. |
