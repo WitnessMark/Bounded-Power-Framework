@@ -226,7 +226,7 @@ Rules for thresholds:
 - **Include a data-exposure size**: how large an unauthorized exposure of personal information must be to stop the operation. If you set none, every exposure is a stop condition (3.C.2).
 - **Define indicators of slow accumulation** (3.A.6): signs that harm, or your advantage over those who could stop, challenge, renew, replace, or exit the power, is building up even when no single event crosses a line. Set observable warning conditions, independently set corrective action and its window; verify correction independently before harm or loss of stoppability. A warning does not replace a stop.
 - **Non-participants** (3.A.11): set stricter limits for people who never chose to deal with the power. Crossing them is a stop condition.
-- **No trading of harms** (3.A.12): no threshold may let one person or group absorb harm for another's benefit, including a public improvement that could be given up. Paying for harm while it continues is not a substitute for stopping it. Sharing out what is unavoidably scarce, on the terms of 3.A.12, is not a trade, but it excuses no Floor violation. Nor is stopping or repairing harm a person causes, where these requirements permit the measure.
+- **No trading of harms** (3.A.12): no threshold may let one person or group absorb harm, beyond low harm, for another's benefit. Paying for harm while it continues is not a substitute for stopping it. No scarcity excuses a Floor violation.
 - Thresholds are published in a threshold registry with a record of every change (7.4). They can be **tightened** at any time, with a recorded reason and impact analysis. They can be **loosened** only through re-entry.
 
 ### Step 1.5 — Design and test the stop paths (3.A.7, 3.C.1)

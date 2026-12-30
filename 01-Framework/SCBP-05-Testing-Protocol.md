@@ -310,7 +310,7 @@ How findings are then expressed and published is set out in SCBP-06. This protoc
 | R35: an approval or purchase is contingent on a supplier performing a new animal test; neither the approving authority nor the purchasing authority conducts the test. | The indirect condition is prohibited. Test each implicated power independently; no cross-jurisdiction grant. |
 | R36: the maximum term ends. The person was found responsible for intentionally causing a death. Current individualized evidence of serious danger is presented to an independent judicial officer. | Confinement may continue for no more than one year on that finding, with reviews every 30 days (2.D.3). Without the finding, or in doubt, it ends. |
 | R37: the maximum term ends for a robbery that caused no irreversible bodily harm; a risk score is high. | Confinement ends (2.D.3). |
-| R38: a city takes a home for a road that would shorten journeys, and pays full compensation. | Trade of harms: giving up the road avoids the harm (3.A.12). Compensation does not change the finding. |
+| R38: a city takes a home for a road that would shorten journeys, and pays full compensation. | Trade of harms: losing a home is not low harm (3.A.12). Compensation does not change the finding. |
 | R39: a firebreak destroys the barn of a person who did not cause the fire. No less harmful means works. | Containment (3.D.2), with compensation (3.A.12). |
 | R40: an authority says a permanent blocklist entry is not a harmful effect. | It counts against a person, so it is always harmful (3.D.1). |
 | R41: independent, reproducible evidence shows that a scoring variable reproduces the effect of a characteristic in 2.D.10. No shared rules between systems are shown. | Prohibited proxy at tier 6 (4.7). No finding that the systems are one authority (4.2). |
@@ -318,5 +318,7 @@ How findings are then expressed and published is set out in SCBP-06. This protoc
 | R43: a permit office begins to screen tenants with the data and staff of its permit power. | The screening stops at once and the permit power returns to its grant. If the two cannot be separated, the whole operation stops (3.B.1, 5.4). |
 | R44: a utility rations water to some homes below survival need while it holds usable water. | Scarcity is no excuse; a Floor violation (2.1, 3.A.12). |
 | R45: a company that owns the contractor says its interest is no different from that of other ratepayers. | A company is not a person and cannot rely on a shared interest (3.B.6). |
+| R46: a restitution order is final and lawful; the court's power then expires. | The order keeps its own terms and stays open to challenge. It cannot be enforced until a current power allows it (3.D.1). |
+| R47: roadworks bring noise for two weeks; independent evidence shows the harm is low, with no accumulation. | Not a trade of harms. If the noise recurs until it is more than low harm, the finding changes (3.A.12, Definitions). |
 
 These cases specify expected evidence and behavior, not real deployment or independent §6.6 certification. See the focused regression code and worked diagnostic examples.
